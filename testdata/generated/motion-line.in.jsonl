@@ -1,0 +1,577 @@
+{"id": "lr-3.dollar-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "3$", "tags": ["motion", "left-right"]}
+{"id": "lr-3.bs-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "3<BS>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-home-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "<Home>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-plain-1.7", "before": ["first ‸line here", "  second", "", "third one is the longest line", "x"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-caret-plain-1.7", "before": ["first ‸line here", "  second", "", "third one is the longest line", "x"], "keys": "^", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-1.7", "before": ["first ‸line here", "  second", "", "third one is the longest line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-plain-1.7", "before": ["first ‸line here", "  second", "", "third one is the longest line", "x"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-left-plain-1.7", "before": ["first ‸line here", "  second", "", "third one is the longest line", "x"], "keys": "<Left>", "tags": ["motion", "left-right"]}
+{"id": "lr-l-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "l", "tags": ["motion", "left-right"]}
+{"id": "lr-0-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-caret-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "^", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-space-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3l-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "3l", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-home-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "<Home>", "tags": ["motion", "left-right"]}
+{"id": "lr-end-plain-1.13", "before": ["first line h‸ere", "  second", "", "third one is the longest line", "x"], "keys": "<End>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-5.bar-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "5|", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-3.bs-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "3<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-space-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "3h", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-left-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "<Left>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-end-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "<End>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-plain-2.7", "before": ["first line here", "  seco‸nd", "", "third one is the longest line", "x"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-l-plain-2.7", "before": ["first line here", "  seco‸nd", "", "third one is the longest line", "x"], "keys": "l", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-2.7", "before": ["first line here", "  seco‸nd", "", "third one is the longest line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-bs-plain-2.7", "before": ["first line here", "  seco‸nd", "", "third one is the longest line", "x"], "keys": "<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-l-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "l", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-home-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "<Home>", "tags": ["motion", "left-right"]}
+{"id": "lr-end-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "<End>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "h", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-caret-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "^", "tags": ["motion", "left-right"]}
+{"id": "lr-3.dollar-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "3$", "tags": ["motion", "left-right"]}
+{"id": "lr-2g.under-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "2g_", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-left-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "<Left>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-right-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "<Right>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-dollar-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "$", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-left-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "<Left>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-h-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-2g.under-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "2g_", "tags": ["motion", "left-right"]}
+{"id": "lr-5.bar-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "5|", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3.bs-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "3<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-right-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "<Right>", "tags": ["motion", "left-right"]}
+{"id": "lr-home-plain-4.7", "before": ["first line here", "  second", "", "third ‸one is the longest line", "x"], "keys": "<Home>", "tags": ["motion", "left-right"]}
+{"id": "lr-caret-plain-4.13", "before": ["first line here", "  second", "", "third one is‸ the longest line", "x"], "keys": "^", "tags": ["motion", "left-right"]}
+{"id": "lr-2.dollar-plain-4.13", "before": ["first line here", "  second", "", "third one is‸ the longest line", "x"], "keys": "2$", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-plain-4.13", "before": ["first line here", "  second", "", "third one is‸ the longest line", "x"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-right-plain-4.13", "before": ["first line here", "  second", "", "third one is‸ the longest line", "x"], "keys": "<Right>", "tags": ["motion", "left-right"]}
+{"id": "lr-home-plain-4.13", "before": ["first line here", "  second", "", "third one is‸ the longest line", "x"], "keys": "<Home>", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-4.19", "before": ["first line here", "  second", "", "third one is the l‸ongest line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-plain-4.19", "before": ["first line here", "  second", "", "third one is the l‸ongest line", "x"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-plain-4.19", "before": ["first line here", "  second", "", "third one is the l‸ongest line", "x"], "keys": "3h", "tags": ["motion", "left-right"]}
+{"id": "lr-2.dollar-plain-4.19", "before": ["first line here", "  second", "", "third one is the l‸ongest line", "x"], "keys": "2$", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-plain-4.25", "before": ["first line here", "  second", "", "third one is the longest‸ line", "x"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-space-plain-4.25", "before": ["first line here", "  second", "", "third one is the longest‸ line", "x"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-2g.under-plain-4.25", "before": ["first line here", "  second", "", "third one is the longest‸ line", "x"], "keys": "2g_", "tags": ["motion", "left-right"]}
+{"id": "lr-5.bar-plain-4.25", "before": ["first line here", "  second", "", "third one is the longest‸ line", "x"], "keys": "5|", "tags": ["motion", "left-right"]}
+{"id": "lr-left-plain-4.25", "before": ["first line here", "  second", "", "third one is the longest‸ line", "x"], "keys": "<Left>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-0-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-bs-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3.bs-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "3<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "h", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-l-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "l", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-0-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "3<Space>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-3.bs-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "3<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-left-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "<Left>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-end-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "<End>", "tags": ["motion", "left-right"]}
+{"id": "ud-k-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "k", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-2G-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-down-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-50.pct-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "ud-plus-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "+", "tags": ["motion", "up-down"]}
+{"id": "ud-minus-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "-", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-2G-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-up-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "<Up>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-cn-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "<C-n>", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "<C-j>", "tags": ["motion", "up-down"]}
+{"id": "ud-50.pct-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "ud-plus-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "+", "tags": ["motion", "up-down"]}
+{"id": "ud-under-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "_", "tags": ["motion", "up-down"]}
+{"id": "ud-2k-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "2k", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "<C-m>", "tags": ["motion", "up-down"]}
+{"id": "ud-3.plus-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "3+", "tags": ["motion", "up-down"]}
+{"id": "ud-2.minus-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "2-", "tags": ["motion", "up-down"]}
+{"id": "ud-2G-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-plus-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "+", "tags": ["motion", "up-down"]}
+{"id": "ud-under-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "_", "tags": ["motion", "up-down"]}
+{"id": "ud-cr-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "<CR>", "tags": ["motion", "up-down"]}
+{"id": "ud-2G-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-4gg-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-up-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "<Up>", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "<C-m>", "tags": ["motion", "up-down"]}
+{"id": "ud-2.minus-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "2-", "tags": ["motion", "up-down"]}
+{"id": "ud-G-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "G", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "<C-j>", "tags": ["motion", "up-down"]}
+{"id": "ud-1.pct-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "1%", "tags": ["motion", "up-down"]}
+{"id": "ud-minus-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "-", "tags": ["motion", "up-down"]}
+{"id": "ud-2j-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "2j", "tags": ["motion", "up-down"]}
+{"id": "ud-2k-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "2k", "tags": ["motion", "up-down"]}
+{"id": "ud-2.minus-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "2-", "tags": ["motion", "up-down"]}
+{"id": "ud-3.under-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "3_", "tags": ["motion", "up-down"]}
+{"id": "ud-4gg-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-plain-4.29", "before": ["first line here", "  second", "", "third one is the longest lin‸e", "x"], "keys": "<C-m>", "tags": ["motion", "up-down"]}
+{"id": "ud-k-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "k", "tags": ["motion", "up-down"]}
+{"id": "ud-cr-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "<CR>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-2k-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "2k", "tags": ["motion", "up-down"]}
+{"id": "ud-gg-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "gg", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-cp-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "<C-p>", "tags": ["motion", "up-down"]}
+{"id": "ud-50.pct-plain-5.1", "before": ["first line here", "  second", "", "third one is the longest line", "‸x"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "want-dollar.k-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$k", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.jj-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$jj", "tags": ["motion", "curswant"]}
+{"id": "want-jk-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "jk", "tags": ["motion", "curswant"]}
+{"id": "want-kj-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "kj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-lj-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "lj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.hj-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$hj", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.jk-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "10|jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jrxj-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$jrxj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.tilde.k-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$j~k", "tags": ["motion", "curswant"]}
+{"id": "want-fej-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "fej", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.Gk-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$Gk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyjp-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$yyjp", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ddj-plain-1.1", "before": ["‸first line here", "  second", "", "third one is the longest line", "x"], "keys": "$ddj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jk-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "$jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jj-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "$jj", "tags": ["motion", "curswant"]}
+{"id": "want-g.under.j-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "g_j", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.jj-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "10|jj", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.jk-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "10|jk", "tags": ["motion", "curswant"]}
+{"id": "want-ej-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "ej", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jx-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "$jx", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jix.esc.j-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "$jix<Esc>j", "tags": ["motion", "curswant"]}
+{"id": "want-jlk-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "jlk", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.jJk-plain-1.15", "before": ["first line her‸e", "  second", "", "third one is the longest line", "x"], "keys": "$jJk", "tags": ["motion", "curswant"]}
+{"id": "want-jk-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "jk", "tags": ["motion", "curswant"]}
+{"id": "want-jlk-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "jlk", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-I.esc.j-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "I<Esc>j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.Gk-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "$Gk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyjp-plain-2.1", "before": ["first line here", "‸  second", "", "third one is the longest line", "x"], "keys": "$yyjp", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.k-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "$k", "tags": ["motion", "curswant"]}
+{"id": "want-jk-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jh-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "$jh", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.j.dollar.k-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyj-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "$yyj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ddj-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "$ddj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jJk-plain-2.8", "before": ["first line here", "  secon‸d", "", "third one is the longest line", "x"], "keys": "$jJk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "$j", "tags": ["motion", "curswant"]}
+{"id": "want-lj-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "lj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-caret.j-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "^j", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.j-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "10|j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jJk-plain-3.1", "before": ["first line here", "  second", "‸", "third one is the longest line", "x"], "keys": "$jJk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jk-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "$jk", "tags": ["motion", "curswant"]}
+{"id": "want-kj-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "kj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.hj-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "$hj", "tags": ["motion", "curswant"]}
+{"id": "want-g.under.j-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "g_j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jl-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "$jl", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.jh-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "$jh", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-wj-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "wj", "tags": ["motion", "curswant"]}
+{"id": "want-ej-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "ej", "tags": ["motion", "curswant"]}
+{"id": "want-jlk-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "jlk", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.j.tilde.k-plain-4.1", "before": ["first line here", "  second", "", "‸third one is the longest line", "x"], "keys": "$j~k", "tags": ["motion", "curswant"]}
+{"id": "lr-0-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-bs-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "<BS>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-20.bar-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-0-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-dollar-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-space-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-3l-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "3l", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-left-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "<Left>", "tags": ["motion", "left-right"]}
+{"id": "lr-space-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "3h", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-5.bar-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "5|", "tags": ["motion", "left-right"]}
+{"id": "lr-right-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "<Right>", "tags": ["motion", "left-right"]}
+{"id": "lr-h-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "3h", "tags": ["motion", "left-right"]}
+{"id": "lr-3.dollar-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "3$", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-20.bar-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-l-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "l", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-2g.under-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "2g_", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-left-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "<Left>", "tags": ["motion", "left-right"]}
+{"id": "ud-j-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "j", "tags": ["motion", "up-down"]}
+{"id": "ud-2j-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "2j", "tags": ["motion", "up-down"]}
+{"id": "ud-2k-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "2k", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-3.under-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "3_", "tags": ["motion", "up-down"]}
+{"id": "ud-G-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "G", "tags": ["motion", "up-down"]}
+{"id": "ud-down-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "<C-j>", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "<C-m>", "tags": ["motion", "up-down"]}
+{"id": "ud-50.pct-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "ud-1.pct-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "1%", "tags": ["motion", "up-down"]}
+{"id": "ud-plus-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "+", "tags": ["motion", "up-down"]}
+{"id": "ud-2.minus-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "2-", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-gg-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "gg", "tags": ["motion", "up-down"]}
+{"id": "ud-4gg-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-up-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "<Up>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-100.pct-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "100%", "tags": ["motion", "up-down"]}
+{"id": "ud-k-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "k", "tags": ["motion", "up-down"]}
+{"id": "ud-2j-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "2j", "tags": ["motion", "up-down"]}
+{"id": "ud-3.plus-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "3+", "tags": ["motion", "up-down"]}
+{"id": "ud-gg-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "gg", "tags": ["motion", "up-down"]}
+{"id": "ud-2G-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-down-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-cn-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "<C-n>", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "<C-j>", "tags": ["motion", "up-down"]}
+{"id": "ud-j-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "j", "tags": ["motion", "up-down"]}
+{"id": "ud-minus-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "-", "tags": ["motion", "up-down"]}
+{"id": "ud-3.plus-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "3+", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-up-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "<Up>", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "<C-m>", "tags": ["motion", "up-down"]}
+{"id": "ud-100.pct-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "100%", "tags": ["motion", "up-down"]}
+{"id": "ud-1.pct-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "1%", "tags": ["motion", "up-down"]}
+{"id": "ud-j-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "j", "tags": ["motion", "up-down"]}
+{"id": "ud-2k-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "2k", "tags": ["motion", "up-down"]}
+{"id": "ud-3.under-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "3_", "tags": ["motion", "up-down"]}
+{"id": "ud-up-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "<Up>", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "<C-j>", "tags": ["motion", "up-down"]}
+{"id": "ud-2.under-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "2_", "tags": ["motion", "up-down"]}
+{"id": "ud-3.under-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "3_", "tags": ["motion", "up-down"]}
+{"id": "ud-4gg-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-cn-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "<C-n>", "tags": ["motion", "up-down"]}
+{"id": "ud-100.pct-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "100%", "tags": ["motion", "up-down"]}
+{"id": "ud-1.pct-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "1%", "tags": ["motion", "up-down"]}
+{"id": "ud-plus-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "+", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-minus-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "-", "tags": ["motion", "up-down"]}
+{"id": "ud-cr-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "<CR>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-2.under-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "2_", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-2G-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-4gg-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "<C-j>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-cm-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "<C-m>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-50.pct-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "ud-100.pct-tabs-4.1", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "‸\t\t"], "keys": "100%", "tags": ["motion", "up-down"]}
+{"id": "ud-k-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "k", "tags": ["motion", "up-down"]}
+{"id": "ud-cp-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "<C-p>", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "<C-m>", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-50.pct-tabs-4.2", "before": ["\tone\ttwo", "  \t mixed", "no tabs at all", "\t‸\t"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "want-caret.j-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "^j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.dollar.k-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.jj-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "10|jj", "tags": ["motion", "curswant"]}
+{"id": "want-wj-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "wj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jx-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$jx", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jix.esc.j-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$jix<Esc>j", "tags": ["motion", "curswant"]}
+{"id": "want-fej-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "fej", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.Gk-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$Gk", "tags": ["motion", "curswant"]}
+{"id": "want-3.bar.jjj-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "3|jjj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyjp-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$yyjp", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ddj-tabs-1.1", "before": ["‸\tone\ttwo", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$ddj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jj-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$jj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.hj-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$hj", "tags": ["motion", "curswant"]}
+{"id": "want-g.under.j-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "g_j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jl-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$jl", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.j.dollar.k-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.tilde.k-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "$j~k", "tags": ["motion", "curswant"]}
+{"id": "want-3.bar.jjj-tabs-1.8", "before": ["\tone\ttw‸o", "  \t mixed", "no tabs at all", "\t\t"], "keys": "3|jjj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jj-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "$jj", "tags": ["motion", "curswant"]}
+{"id": "want-jk-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "jk", "tags": ["motion", "curswant"]}
+{"id": "want-jjkk-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "jjkk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.dollar.k-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-fej-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "fej", "tags": ["motion", "curswant"]}
+{"id": "want-3.bar.jjj-tabs-2.1", "before": ["\tone\ttwo", "‸  \t mixed", "no tabs at all", "\t\t"], "keys": "3|jjj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.jj-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "$jj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.dollar.k-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.Gk-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "$Gk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ddj-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "$ddj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jJk-tabs-2.9", "before": ["\tone\ttwo", "  \t mixe‸d", "no tabs at all", "\t\t"], "keys": "$jJk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jk-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "$jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.dollar.k-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.jj-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "10|jj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-ej-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "ej", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.tilde.k-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "$j~k", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ggj-tabs-3.1", "before": ["\tone\ttwo", "  \t mixed", "‸no tabs at all", "\t\t"], "keys": "$ggj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "$j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jk-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "$jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.hj-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "$hj", "tags": ["motion", "curswant"]}
+{"id": "want-caret.j-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "^j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jl-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "$jl", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-10.bar.j-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "10|j", "tags": ["motion", "curswant"]}
+{"id": "want-wj-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "wj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.jx-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "$jx", "tags": ["motion", "curswant"]}
+{"id": "want-fej-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "fej", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.yyj-tabs-3.14", "before": ["\tone\ttwo", "  \t mixed", "no tabs at al‸l", "\t\t"], "keys": "$yyj", "tags": ["motion", "curswant"]}
+{"id": "lr-0-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-caret-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "^", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-space-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "3h", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-3l-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "3l", "tags": ["motion", "left-right"]}
+{"id": "lr-3.dollar-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "3$", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-3.bs-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "3<BS>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-h-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "h", "tags": ["motion", "left-right"]}
+{"id": "lr-0-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "0", "tags": ["motion", "left-right"]}
+{"id": "lr-g.under-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "g_", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-2.dollar-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "2$", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-l-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "l", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-3.space-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "3<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "3h", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-left-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "<Left>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-end-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "<End>", "tags": ["motion", "left-right"]}
+{"id": "lr-bar-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-bs-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "3h", "tags": ["motion", "left-right"]}
+{"id": "lr-20.bar-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-right-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "<Right>", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-bar-mb-4.1", "before": ["héllo wörld", "日本語テスト", "ab", "‸→→→ end"], "keys": "|", "tags": ["motion", "left-right"]}
+{"id": "lr-space-mb-4.1", "before": ["héllo wörld", "日本語テスト", "ab", "‸→→→ end"], "keys": "<Space>", "tags": ["motion", "left-right"]}
+{"id": "lr-bs-mb-4.1", "before": ["héllo wörld", "日本語テスト", "ab", "‸→→→ end"], "keys": "<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-dollar-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "$", "tags": ["motion", "left-right"]}
+{"id": "lr-bs-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "<BS>", "tags": ["motion", "left-right"]}
+{"id": "lr-3h-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "3h", "tags": ["motion", "left-right"]}
+{"id": "lr-3l-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "3l", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-2g.under-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "2g_", "tags": ["motion", "left-right", "expect-fail"]}
+{"id": "lr-20.bar-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "20|", "tags": ["motion", "left-right"]}
+{"id": "lr-end-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "<End>", "tags": ["motion", "left-right"]}
+{"id": "ud-k-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "k", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-3.plus-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "3+", "tags": ["motion", "up-down"]}
+{"id": "ud-2G-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-50.pct-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "ud-1.pct-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "1%", "tags": ["motion", "up-down"]}
+{"id": "ud-k-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "k", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-gg-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "gg", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-50.pct-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "50%", "tags": ["motion", "up-down"]}
+{"id": "ud-2j-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "2j", "tags": ["motion", "up-down"]}
+{"id": "ud-G-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "G", "tags": ["motion", "up-down"]}
+{"id": "ud-down-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-cj-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "<C-j>", "tags": ["motion", "up-down"]}
+{"id": "ud-k-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "k", "tags": ["motion", "up-down"]}
+{"id": "ud-3.plus-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "3+", "tags": ["motion", "up-down"]}
+{"id": "ud-2.minus-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "2-", "tags": ["motion", "up-down"]}
+{"id": "ud-gg-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "gg", "tags": ["motion", "up-down"]}
+{"id": "ud-4gg-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-down-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-cm-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "<C-m>", "tags": ["motion", "up-down"]}
+{"id": "ud-1.pct-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "1%", "tags": ["motion", "up-down"]}
+{"id": "ud-minus-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "-", "tags": ["motion", "up-down"]}
+{"id": "ud-cr-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "<CR>", "tags": ["motion", "up-down"]}
+{"id": "ud-2j-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "2j", "tags": ["motion", "up-down"]}
+{"id": "ud-3.under-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "3_", "tags": ["motion", "up-down"]}
+{"id": "ud-down-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-2k-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "2k", "tags": ["motion", "up-down"]}
+{"id": "ud-2.under-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "2_", "tags": ["motion", "up-down"]}
+{"id": "ud-2G-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "2G", "tags": ["motion", "up-down"]}
+{"id": "ud-9G-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "9G", "tags": ["motion", "up-down"]}
+{"id": "ud-down-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "<Down>", "tags": ["motion", "up-down"]}
+{"id": "ud-100.pct-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "100%", "tags": ["motion", "up-down"]}
+{"id": "ud-3.plus-mb-4.1", "before": ["héllo wörld", "日本語テスト", "ab", "‸→→→ end"], "keys": "3+", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-4gg-mb-4.1", "before": ["héllo wörld", "日本語テスト", "ab", "‸→→→ end"], "keys": "4gg", "tags": ["motion", "up-down"]}
+{"id": "ud-plus-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "+", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-under-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "_", "tags": ["motion", "up-down"]}
+{"id": "ud-3.plus-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "3+", "tags": ["motion", "up-down", "expect-fail"]}
+{"id": "ud-gg-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "gg", "tags": ["motion", "up-down"]}
+{"id": "ud-cp-mb-4.7", "before": ["héllo wörld", "日本語テスト", "ab", "→→→ en‸d"], "keys": "<C-p>", "tags": ["motion", "up-down"]}
+{"id": "want-dollar.jj-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "$jj", "tags": ["motion", "curswant"]}
+{"id": "want-kj-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "kj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-jjkk-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "jjkk", "tags": ["motion", "curswant"]}
+{"id": "want-wj-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "wj", "tags": ["motion", "curswant"]}
+{"id": "want-ej-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "ej", "tags": ["motion", "curswant"]}
+{"id": "want-fej-mb-1.1", "before": ["‸héllo wörld", "日本語テスト", "ab", "→→→ end"], "keys": "fej", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.j-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "$j", "tags": ["motion", "curswant"]}
+{"id": "want-lj-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "lj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-0j-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "0j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jl-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "$jl", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-10.bar.jk-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "10|jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jx-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "$jx", "tags": ["motion", "curswant"]}
+{"id": "want-jlk-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "jlk", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-fej-mb-1.11", "before": ["héllo wörl‸d", "日本語テスト", "ab", "→→→ end"], "keys": "fej", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-jk-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "jk", "tags": ["motion", "curswant"]}
+{"id": "want-kj-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "kj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.hj-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "$hj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jl-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "$jl", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-10.bar.jj-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "10|jj", "tags": ["motion", "curswant"]}
+{"id": "want-ej-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "ej", "tags": ["motion", "curswant"]}
+{"id": "want-jlk-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "jlk", "tags": ["motion", "curswant"]}
+{"id": "want-A.esc.j-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "A<Esc>j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyjp-mb-2.1", "before": ["héllo wörld", "‸日本語テスト", "ab", "→→→ end"], "keys": "$yyjp", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j.dollar.k-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "$j$k", "tags": ["motion", "curswant"]}
+{"id": "want-10.bar.jj-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "10|jj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jx-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "$jx", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ggj-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "$ggj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyj-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "$yyj", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.yyjp-mb-2.6", "before": ["héllo wörld", "日本語テス‸ト", "ab", "→→→ end"], "keys": "$yyjp", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.j-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.k-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$k", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jk-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jj-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$jj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-10.bar.jj-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "10|jj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-10.bar.jk-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "10|jk", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jix.esc.j-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$jix<Esc>j", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.j.tilde.k-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$j~k", "tags": ["motion", "curswant"]}
+{"id": "want-fej-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "fej", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-3.bar.jjj-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "3|jjj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.yyjp-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$yyjp", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.ddj-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$ddj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.jJk-mb-3.1", "before": ["héllo wörld", "日本語テスト", "‸ab", "→→→ end"], "keys": "$jJk", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-jjkk-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "jjkk", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-dollar.hj-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "$hj", "tags": ["motion", "curswant"]}
+{"id": "want-g.under.j-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "g_j", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jx-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "$jx", "tags": ["motion", "curswant"]}
+{"id": "want-dollar.jrxj-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "$jrxj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "want-A.esc.j-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "A<Esc>j", "tags": ["motion", "curswant"]}
+{"id": "want-3.bar.jjj-mb-3.2", "before": ["héllo wörld", "日本語テスト", "a‸b", "→→→ end"], "keys": "3|jjj", "tags": ["motion", "curswant", "expect-fail"]}
+{"id": "ww-none-3l-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-d3l-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "d3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-X-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "X", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-a.right.right.x.esc-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "a<Right><Right>x<Esc>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-l-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-bs-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "<BS>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-4.bs-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "4<BS>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-x-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "x", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-X-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "X", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-tilde-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "~", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-3.tilde-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "3~", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-yl-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "yl", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-right-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "<Right>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-4.bs-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "4<BS>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-dl-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "dl", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-d3l-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "d3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-x-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "x", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-tilde-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "~", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-a.right.right.x.esc-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "a<Right><Right>x<Esc>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-l-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-3l-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-3h-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "3h", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-dl-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "dl", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-d.space-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "d<Space>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-space-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "<Space>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-left-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "<Left>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-dh-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "dh", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-d3l-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "d3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-x-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "x", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-X-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "X", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-i.left.left.x.esc-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "i<Left><Left>x<Esc>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-a.right.right.x.esc-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "a<Right><Right>x<Esc>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-5.space-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "5<Space>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-4.bs-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "4<BS>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-dl-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "dl", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-d3l-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "d3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-x-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "x", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-l-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-bs-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "<BS>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-3l-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "3l", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-5.space-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "5<Space>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-none-4.bs-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "4<BS>", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-dh-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "dh", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-none-3.tilde-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "3~", "options": ["whichwrap="], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-space-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-5.space-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "5<Space>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-3.tilde-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "3~", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-h-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "h", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-bs-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "<BS>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-dh-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "dh", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-tilde-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "~", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-3.tilde-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "3~", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-a.right.right.x.esc-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "a<Right><Right>x<Esc>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-h-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "h", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-3l-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "3l", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-l-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "l", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-space-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-right-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "<Right>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-d3l-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "d3l", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-X-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "X", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-i.left.left.x.esc-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "i<Left><Left>x<Esc>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-space-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-right-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "<Right>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-dh-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "dh", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-3h-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "3h", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-5.space-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "5<Space>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-3.tilde-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "3~", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-i.left.left.x.esc-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "i<Left><Left>x<Esc>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s-dh-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "dh", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-d.space-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "d<Space>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-tilde-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "~", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s-a.right.right.x.esc-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "a<Right><Right>x<Esc>", "options": ["whichwrap=b,s"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-l-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "l", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-d3l-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "d3l", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-x-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "x", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-tilde-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "~", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-i.left.left.x.esc-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "i<Left><Left>x<Esc>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-a.right.right.x.esc-1.1", "before": ["‸ab", "", "cd", "ef"], "keys": "a<Right><Right>x<Esc>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-space-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-3l-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "3l", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-dh-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "dh", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-3.tilde-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "3~", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-yl-1.2", "before": ["a‸b", "", "cd", "ef"], "keys": "yl", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-space-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-3l-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "3l", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-tilde-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "~", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-yl-2.1", "before": ["ab", "‸", "cd", "ef"], "keys": "yl", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-space-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-5.space-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "5<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-d3l-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "d3l", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-X-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "X", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-3.tilde-3.1", "before": ["ab", "", "‸cd", "ef"], "keys": "3~", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-space-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-right-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "<Right>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-dl-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "dl", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-d.space-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "d<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-X-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "X", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-3.tilde-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "3~", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-i.left.left.x.esc-3.2", "before": ["ab", "", "c‸d", "ef"], "keys": "i<Left><Left>x<Esc>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-bs-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "<BS>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-5.space-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "5<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-4.bs-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "4<BS>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-d.space-4.1", "before": ["ab", "", "cd", "‸ef"], "keys": "d<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-space-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "<Space>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option", "expect-fail"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-left-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "<Left>", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "ww-comma.s.comma.h.comma.l.comma.lt.comma.g-X-4.2", "before": ["ab", "", "cd", "e‸f"], "keys": "X", "options": ["whichwrap=b,s,h,l,<,>,~,[,]"], "tags": ["motion", "whichwrap", "option"]}
+{"id": "sol-st-3G-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "3G", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-50.pct-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "50%", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-colon.3.cr-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": ":3<CR>", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-Vjd-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "Vjd", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-P-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "P", "options": ["startofline"], "registers": {"\"": {"text": ["LINE"], "type": "V"}}, "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-dd-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "dd", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-2dd-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "2dd", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-gt.gt-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": ">>", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-d2j-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "d2j", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-J-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "J", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-Vjd-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "Vjd", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-ddp-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "ddp", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-ddP-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "ddP", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-p-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "p", "options": ["startofline"], "registers": {"\"": {"text": ["LINE"], "type": "V"}}, "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-dj-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "dj", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-lt.lt-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "<lt><lt>", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-Vjd-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "Vjd", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-cv.jd-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "<C-v>jd", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-P-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "P", "options": ["startofline"], "registers": {"\"": {"text": ["LINE"], "type": "V"}}, "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-rbrk.p-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "]p", "options": ["startofline"], "registers": {"\"": {"text": ["LINE"], "type": "V"}}, "tags": ["motion", "startofline", "option"]}
+{"id": "sol-st-colon.m0.cr-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": ":m0<CR>", "options": ["startofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-dk-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "dk", "options": ["nostartofline"], "tags": ["motion", "startofline", "option", "expect-fail"]}
+{"id": "sol-no-gt.gt-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": ">>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-50.pct-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "50%", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-colon.3.cr-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": ":3<CR>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-colon.2d.cr-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": ":2d<CR>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-rbrk.p-1.9", "before": ["    alph‸a beta", "gamma delta epsilon", "\tzeta", "eta theta", "  iota"], "keys": "]p", "options": ["nostartofline"], "registers": {"\"": {"text": ["LINE"], "type": "V"}}, "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-G-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "G", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-2dd-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "2dd", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-dj-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "dj", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-dk-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "dk", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-lt.lt-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "<lt><lt>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-d2j-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "d2j", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-Vjd-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "Vjd", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-ddp-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "ddp", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-cv.jd-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "<C-v>jd", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-rbrk.p-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": "]p", "options": ["nostartofline"], "registers": {"\"": {"text": ["LINE"], "type": "V"}}, "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-colon.t.dot.cr-2.13", "before": ["    alpha beta", "gamma delta ‸epsilon", "\tzeta", "eta theta", "  iota"], "keys": ":t.<CR>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-3G-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "3G", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-gt.gt-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": ">>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}
+{"id": "sol-no-Vj.gt-4.5", "before": ["    alpha beta", "gamma delta epsilon", "\tzeta", "eta ‸theta", "  iota"], "keys": "Vj>", "options": ["nostartofline"], "tags": ["motion", "startofline", "option"]}

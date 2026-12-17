@@ -1,0 +1,24 @@
+{"id":"dw-middle","before":["one two three","four ‸five six"],"keys":"dw"}
+{"id":"motion-2w","before":["‸one two three"],"keys":"2w"}
+{"id":"j-short-line","before":["a long first li‸ne","short"],"keys":"j"}
+{"id":"yank-word","before":["‸foo bar"],"keys":"yw"}
+{"id":"insert-stay","before":["hello ‸world"],"keys":"ibig "}
+{"id":"insert-esc","before":["hello ‸world"],"keys":"ibig <Esc>"}
+{"id":"visual-word","before":["‸foo bar baz"],"keys":"wve"}
+{"id":"block-visual","before":["‸abcd","efgh","ijkl"],"keys":"<C-v>jl"}
+{"id":"op-pending","before":["‸abc"],"keys":"d"}
+{"id":"yank-put-seq","before":["‸one","two"],"keys":"yyjp"}
+{"id":"f-repeat","before":["‸a.b.c.d"],"keys":"f.;;"}
+{"id":"dot-repeat","before":["‸a b c d e"],"keys":"dw.."}
+{"id":"substitute-ex","before":["‸foo bar","foo baz"],"keys":":%s/foo/qux/<CR>"}
+{"id":"shift-opt","options":["shiftwidth=4","expandtab"],"before":["‸x"],"keys":">>"}
+{"id":"mark-jump","before":["‸one","two","three"],"keys":"majjmb'a"}
+{"id":"failed-f","before":["‸abc"],"keys":"fz"}
+{"id":"ex-error","before":["‸abc"],"keys":":nosuchcmd<CR>"}
+{"id":"lt-literal","before":["‸abc"],"keys":"i<lt>b><Esc>"}
+{"id":"unicode","before":["‸héllo wörld ünï"],"keys":"wdw"}
+{"id":"cmdline-pending","before":["‸abc"],"keys":":s/a"}
+{"id":"bad-incomplete","before":["‸abc"],"keys":"f"}
+{"id":"bad-nomarker","before":["abc"],"keys":"x"}
+{"id":"scroll","size":[10,40],"before":["‸1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30"],"keys":"<C-f>"}
+{"id":"HML","size":[10,40],"before":["‸1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30"],"keys":"L"}

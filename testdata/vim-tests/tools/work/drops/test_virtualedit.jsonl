@@ -1,0 +1,15 @@
+{"why": "start: cursor coladd", "fn": "Test_global_local_virtualedit", "lnum": 440, "keys": "gg7l", "pre": ["a"], "precur": [1, 2, 6, 2], "want": ["a"], "wantcur": [1, 2], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_global_local_virtualedit", "lnum": 441, "keys": "rx", "pre": ["a"], "precur": [1, 2, 6, 2], "want": ["a      x"], "wantcur": [1, 8], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_global_local_virtualedit", "lnum": 440, "keys": "gg7l", "pre": ["a"], "precur": [1, 2, 6, 2], "want": ["a"], "wantcur": [1, 2], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_global_local_virtualedit", "lnum": 441, "keys": "rx", "pre": ["a"], "precur": [1, 2, 6, 2], "want": ["a      x"], "wantcur": [1, 8], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 143, "keys": "p", "pre": ["a\tb", ""], "precur": [1, 2, 6, 2], "want": ["a\txyzb", ""], "wantcur": [1, 5], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 149, "keys": "P", "pre": ["a\tb", ""], "precur": [1, 2, 6, 2], "want": ["a      xyz b", ""], "wantcur": [1, 10], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 170, "keys": "p", "pre": ["a\tb", ""], "precur": [1, 2, 6, 2], "want": ["a\txyzb", ""], "wantcur": [1, 4], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 176, "keys": "P", "pre": ["a\tb", ""], "precur": [1, 2, 6, 2], "want": ["a      xyz b", ""], "wantcur": [1, 8], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 198, "keys": "gp", "pre": ["a\tb", ""], "precur": [1, 2, 6, 2], "want": ["a\txyzb", ""], "wantcur": [1, 6], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 215, "keys": "\"rgp", "pre": ["a\tb", ""], "precur": [1, 2, 2, 2], "want": ["a   xyz    b", ""], "wantcur": [1, 8], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 205, "keys": "gP", "pre": ["a\tb", ""], "precur": [1, 2, 6, 2], "want": ["a      xyz b", ""], "wantcur": [1, 12], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_paste_in_tab", "lnum": 222, "keys": "\"rgP", "pre": ["a\tb", ""], "precur": [1, 2, 2, 2], "want": ["a  xyz     b", ""], "wantcur": [1, 7], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_virtualedit_mouse", "lnum": 624, "keys": "j14zl", "pre": ["text\tword", "aaaaaaaaaaaaaaaaaaa"], "precur": [1, 10, 7, 10], "want": ["text\tword", "aaaaaaaaaaaaaaaaaaa"], "wantcur": [2, 20], "got": null}
+{"why": "start: cursor coladd", "fn": "Test_yank_in_tab", "lnum": 237, "keys": "\"ry5l", "pre": ["a\tb"], "precur": [1, 2, 2, 2], "want": ["a\tb"], "wantcur": [1, 2], "got": null}
+{"why": "text differs from test", "fn": "Test_edit_special_char", "lnum": 111, "keys": "a<C-v>0", "pre": [""], "precur": [1, 1, 0, 1], "want": [" \n"], "wantcur": [1, 2], "got": {"keys": ":se ve=all<CR>a<C-v>0", "opts": [], "after": [" \n<F36‸>"], "mode": "n", "aborted": true, "error": ""}}

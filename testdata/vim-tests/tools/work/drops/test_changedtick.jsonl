@@ -1,0 +1,1 @@
+{"why": "text differs from test", "fn": "Test_changedtick_increments", "lnum": 13, "keys": ":undo<CR>", "pre": ["hello"], "precur": [1, 1, 0, 1], "want": [""], "wantcur": [1, 1], "got": {"keys": ":undo<CR>", "opts": [], "after": ["‸hello"], "mode": "n", "aborted": null, "error": ""}}

@@ -1,0 +1,436 @@
+{"id": "sent-v.lpar-1.1", "before": ["‸First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-1.4", "before": ["Fir‸st one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence", "expect-fail"]}
+{"id": "sent-2.rpar-1.4", "before": ["Fir‸st one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-1.4", "before": ["Fir‸st one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-1.4", "before": ["Fir‸st one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-1.7", "before": ["First ‸one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-1.7", "before": ["First ‸one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-1.10", "before": ["First one‸. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-1.10", "before": ["First one‸. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-1.10", "before": ["First one‸. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-1.10", "before": ["First one‸. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-1.13", "before": ["First one. S‸econd  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-1.13", "before": ["First one. S‸econd  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-1.13", "before": ["First one. S‸econd  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "3)", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-1.16", "before": ["First one. Seco‸nd  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-1.16", "before": ["First one. Seco‸nd  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-c.rpar.X.esc-1.16", "before": ["First one. Seco‸nd  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "c)X<Esc>", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-1.19", "before": ["First one. Second ‸ one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-1.19", "before": ["First one. Second ‸ one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-1.22", "before": ["First one. Second  on‸e!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-1.22", "before": ["First one. Second  on‸e!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-c.rpar.X.esc-1.22", "before": ["First one. Second  on‸e!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "c)X<Esc>", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-1.22", "before": ["First one. Second  on‸e!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-1.22", "before": ["First one. Second  on‸e!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-1.22", "before": ["First one. Second  on‸e!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-1.25", "before": ["First one. Second  one! ‸ Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-1.25", "before": ["First one. Second  one! ‸ Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-1.28", "before": ["First one. Second  one!  Th‸ird?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "3)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.rpar-1.28", "before": ["First one. Second  one!  Th‸ird?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-1.28", "before": ["First one. Second  one!  Th‸ird?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-2.rpar-1.31", "before": ["First one. Second  one!  Third‸?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-1.31", "before": ["First one. Second  one!  Third‸?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "3)", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-2.1", "before": ["First one. Second  one!  Third?", "‸Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-2.1", "before": ["First one. Second  one!  Third?", "‸Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.rpar-2.1", "before": ["First one. Second  one!  Third?", "‸Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.rpar-2.1", "before": ["First one. Second  one!  Third?", "‸Still third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-2.4", "before": ["First one. Second  one!  Third?", "Sti‸ll third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-2.4", "before": ["First one. Second  one!  Third?", "Sti‸ll third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-2.4", "before": ["First one. Second  one!  Third?", "Sti‸ll third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "3)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-2.4", "before": ["First one. Second  one!  Third?", "Sti‸ll third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-2.7", "before": ["First one. Second  one!  Third?", "Still ‸third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-2.7", "before": ["First one. Second  one!  Third?", "Still ‸third.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-2.10", "before": ["First one. Second  one!  Third?", "Still thi‸rd.) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-2.13", "before": ["First one. Second  one!  Third?", "Still third.‸) Fourth", "", "", "New para. End.", "  indented sent. x"], "keys": "3)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-2.16", "before": ["First one. Second  one!  Third?", "Still third.) F‸ourth", "", "", "New para. End.", "  indented sent. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-2.16", "before": ["First one. Second  one!  Third?", "Still third.) F‸ourth", "", "", "New para. End.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-2.16", "before": ["First one. Second  one!  Third?", "Still third.) F‸ourth", "", "", "New para. End.", "  indented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-2.19", "before": ["First one. Second  one!  Third?", "Still third.) Four‸th", "", "", "New para. End.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-2.20", "before": ["First one. Second  one!  Third?", "Still third.) Fourt‸h", "", "", "New para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-2.20", "before": ["First one. Second  one!  Third?", "Still third.) Fourt‸h", "", "", "New para. End.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-2.20", "before": ["First one. Second  one!  Third?", "Still third.) Fourt‸h", "", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.rpar-2.20", "before": ["First one. Second  one!  Third?", "Still third.) Fourt‸h", "", "", "New para. End.", "  indented sent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-2.20", "before": ["First one. Second  one!  Third?", "Still third.) Fourt‸h", "", "", "New para. End.", "  indented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-2.20", "before": ["First one. Second  one!  Third?", "Still third.) Fourt‸h", "", "", "New para. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-3.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "‸", "", "New para. End.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-3.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "‸", "", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.rpar-3.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "‸", "", "New para. End.", "  indented sent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-4.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "‸", "New para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-d.rpar-4.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "‸", "New para. End.", "  indented sent. x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-4.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "‸", "New para. End.", "  indented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-4.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "‸", "New para. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-d.rpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-5.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New‸ para. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-c.rpar.X.esc-5.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New pa‸ra. End.", "  indented sent. x"], "keys": "c)X<Esc>", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-5.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New pa‸ra. End.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-5.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New pa‸ra. End.", "  indented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-5.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New pa‸ra. End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-5.10", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para.‸ End.", "  indented sent. x"], "keys": "3)", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-5.10", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para.‸ End.", "  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-5.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. En‸d.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-2.rpar-5.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. En‸d.", "  indented sent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-5.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. En‸d.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-5.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. En‸d.", "  indented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-5.14", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End‸.", "  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-rpar-5.14", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End‸.", "  indented sent. x"], "keys": ")", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-5.14", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End‸.", "  indented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-5.14", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End‸.", "  indented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-6.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "‸  indented sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-c.rpar.X.esc-6.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "‸  indented sent. x"], "keys": "c)X<Esc>", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-6.1", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "‸  indented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-6.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  i‸ndented sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-6.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  i‸ndented sent. x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-6.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  i‸ndented sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-6.4", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  i‸ndented sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.rpar-6.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  inde‸nted sent. x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-6.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  inde‸nted sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-6.7", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  inde‸nted sent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-6.10", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indente‸d sent. x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-y.rpar-6.10", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indente‸d sent. x"], "keys": "y)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-6.10", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indente‸d sent. x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.lpar-6.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented s‸ent. x"], "keys": "2(", "tags": ["motion", "sentence"]}
+{"id": "sent-2.rpar-6.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented s‸ent. x"], "keys": "2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.rpar-6.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented s‸ent. x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-d2.rpar-6.13", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented s‸ent. x"], "keys": "d2)", "tags": ["motion", "sentence"]}
+{"id": "sent-d.lpar-6.16", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent‸. x"], "keys": "d(", "tags": ["motion", "sentence"]}
+{"id": "sent-lpar-6.18", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. ‸x"], "keys": "(", "tags": ["motion", "sentence"]}
+{"id": "sent-3.rpar-6.18", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. ‸x"], "keys": "3)", "tags": ["motion", "sentence", "expect-fail"]}
+{"id": "sent-d.rpar-6.18", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. ‸x"], "keys": "d)", "tags": ["motion", "sentence"]}
+{"id": "sent-c.rpar.X.esc-6.18", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. ‸x"], "keys": "c)X<Esc>", "tags": ["motion", "sentence"]}
+{"id": "sent-v.rpar-6.18", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. ‸x"], "keys": "v)", "tags": ["motion", "sentence"]}
+{"id": "sent-v.lpar-6.18", "before": ["First one. Second  one!  Third?", "Still third.) Fourth", "", "", "New para. End.", "  indented sent. ‸x"], "keys": "v(", "tags": ["motion", "sentence"]}
+{"id": "para-3.rbrace-1.1", "before": ["‸a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "3}", "tags": ["motion", "paragraph"]}
+{"id": "para-d.rbrace-1.1", "before": ["‸a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "d}", "tags": ["motion", "paragraph"]}
+{"id": "para-rbrace-1.2", "before": ["a‸1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-d.lbrace-1.2", "before": ["a‸1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "d{", "tags": ["motion", "paragraph"]}
+{"id": "para-d2.rbrace-1.2", "before": ["a‸1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "d2}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-1.2", "before": ["a‸1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.lbrace-1.2", "before": ["a‸1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "9{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-d.lbrace-2.1", "before": ["a1", "‸a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "d{", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-2.1", "before": ["a1", "‸a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-2.1", "before": ["a1", "‸a2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.lbrace-2.2", "before": ["a1", "a‸2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "2{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-3.rbrace-2.2", "before": ["a1", "a‸2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "3}", "tags": ["motion", "paragraph"]}
+{"id": "para-v.lbrace-2.2", "before": ["a1", "a‸2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "v{", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-2.2", "before": ["a1", "a‸2", "", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.rbrace-3.1", "before": ["a1", "a2", "‸", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "2}", "tags": ["motion", "paragraph"]}
+{"id": "para-3.rbrace-3.1", "before": ["a1", "a2", "‸", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "3}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-y.rbrace-3.1", "before": ["a1", "a2", "‸", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-V.rbrace-3.1", "before": ["a1", "a2", "‸", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "V}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-3.1", "before": ["a1", "a2", "‸", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.lbrace-3.1", "before": ["a1", "a2", "‸", "", "b1", "   ", "c1", "c2", "", "d1"], "keys": "9{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-2.rbrace-4.1", "before": ["a1", "a2", "", "‸", "b1", "   ", "c1", "c2", "", "d1"], "keys": "2}", "tags": ["motion", "paragraph"]}
+{"id": "para-d.lbrace-4.1", "before": ["a1", "a2", "", "‸", "b1", "   ", "c1", "c2", "", "d1"], "keys": "d{", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-4.1", "before": ["a1", "a2", "", "‸", "b1", "   ", "c1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-c.rbrace.X.esc-4.1", "before": ["a1", "a2", "", "‸", "b1", "   ", "c1", "c2", "", "d1"], "keys": "c}X<Esc>", "tags": ["motion", "paragraph"]}
+{"id": "para-v.lbrace-4.1", "before": ["a1", "a2", "", "‸", "b1", "   ", "c1", "c2", "", "d1"], "keys": "v{", "tags": ["motion", "paragraph"]}
+{"id": "para-2.lbrace-5.1", "before": ["a1", "a2", "", "", "‸b1", "   ", "c1", "c2", "", "d1"], "keys": "2{", "tags": ["motion", "paragraph"]}
+{"id": "para-3.rbrace-5.1", "before": ["a1", "a2", "", "", "‸b1", "   ", "c1", "c2", "", "d1"], "keys": "3}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-gt.rbrace-5.1", "before": ["a1", "a2", "", "", "‸b1", "   ", "c1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "2}", "tags": ["motion", "paragraph"]}
+{"id": "para-3.rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "3}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-y.rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-c.rbrace.X.esc-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "c}X<Esc>", "tags": ["motion", "paragraph"]}
+{"id": "para-v.rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "v}", "tags": ["motion", "paragraph"]}
+{"id": "para-v.lbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "v{", "tags": ["motion", "paragraph"]}
+{"id": "para-d2.rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "d2}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.rbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "9}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-9.lbrace-5.2", "before": ["a1", "a2", "", "", "b‸1", "   ", "c1", "c2", "", "d1"], "keys": "9{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-d.rbrace-6.1", "before": ["a1", "a2", "", "", "b1", "‸   ", "c1", "c2", "", "d1"], "keys": "d}", "tags": ["motion", "paragraph"]}
+{"id": "para-c.rbrace.X.esc-6.1", "before": ["a1", "a2", "", "", "b1", "‸   ", "c1", "c2", "", "d1"], "keys": "c}X<Esc>", "tags": ["motion", "paragraph"]}
+{"id": "para-v.lbrace-6.1", "before": ["a1", "a2", "", "", "b1", "‸   ", "c1", "c2", "", "d1"], "keys": "v{", "tags": ["motion", "paragraph"]}
+{"id": "para-rbrace-6.2", "before": ["a1", "a2", "", "", "b1", " ‸  ", "c1", "c2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-3.rbrace-6.2", "before": ["a1", "a2", "", "", "b1", " ‸  ", "c1", "c2", "", "d1"], "keys": "3}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-y.rbrace-6.2", "before": ["a1", "a2", "", "", "b1", " ‸  ", "c1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-6.2", "before": ["a1", "a2", "", "", "b1", " ‸  ", "c1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.lbrace-6.2", "before": ["a1", "a2", "", "", "b1", " ‸  ", "c1", "c2", "", "d1"], "keys": "9{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-rbrace-6.3", "before": ["a1", "a2", "", "", "b1", "  ‸ ", "c1", "c2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.lbrace-6.3", "before": ["a1", "a2", "", "", "b1", "  ‸ ", "c1", "c2", "", "d1"], "keys": "2{", "tags": ["motion", "paragraph"]}
+{"id": "para-d.lbrace-6.3", "before": ["a1", "a2", "", "", "b1", "  ‸ ", "c1", "c2", "", "d1"], "keys": "d{", "tags": ["motion", "paragraph"]}
+{"id": "para-v.rbrace-6.3", "before": ["a1", "a2", "", "", "b1", "  ‸ ", "c1", "c2", "", "d1"], "keys": "v}", "tags": ["motion", "paragraph"]}
+{"id": "para-d2.rbrace-6.3", "before": ["a1", "a2", "", "", "b1", "  ‸ ", "c1", "c2", "", "d1"], "keys": "d2}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.rbrace-6.3", "before": ["a1", "a2", "", "", "b1", "  ‸ ", "c1", "c2", "", "d1"], "keys": "9}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-lbrace-7.1", "before": ["a1", "a2", "", "", "b1", "   ", "‸c1", "c2", "", "d1"], "keys": "{", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-7.1", "before": ["a1", "a2", "", "", "b1", "   ", "‸c1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-V.rbrace-7.1", "before": ["a1", "a2", "", "", "b1", "   ", "‸c1", "c2", "", "d1"], "keys": "V}", "tags": ["motion", "paragraph"]}
+{"id": "para-gU.rbrace-7.1", "before": ["a1", "a2", "", "", "b1", "   ", "‸c1", "c2", "", "d1"], "keys": "gU}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.rbrace-7.1", "before": ["a1", "a2", "", "", "b1", "   ", "‸c1", "c2", "", "d1"], "keys": "9}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "2}", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-v.rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "v}", "tags": ["motion", "paragraph"]}
+{"id": "para-v.lbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "v{", "tags": ["motion", "paragraph"]}
+{"id": "para-d2.rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "d2}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.rbrace-7.2", "before": ["a1", "a2", "", "", "b1", "   ", "c‸1", "c2", "", "d1"], "keys": "9}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-rbrace-8.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "‸c2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-8.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "‸c2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-d2.rbrace-8.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "‸c2", "", "d1"], "keys": "d2}", "tags": ["motion", "paragraph"]}
+{"id": "para-V.rbrace-8.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "‸c2", "", "d1"], "keys": "V}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-8.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "‸c2", "", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-lbrace-8.2", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c‸2", "", "d1"], "keys": "{", "tags": ["motion", "paragraph"]}
+{"id": "para-rbrace-8.2", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c‸2", "", "d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-8.2", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c‸2", "", "d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-v.rbrace-8.2", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c‸2", "", "d1"], "keys": "v}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.rbrace-9.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "‸", "d1"], "keys": "2}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-c.rbrace.X.esc-9.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "‸", "d1"], "keys": "c}X<Esc>", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-9.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "‸", "d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-gU.rbrace-9.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "‸", "d1"], "keys": "gU}", "tags": ["motion", "paragraph"]}
+{"id": "para-9.rbrace-9.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "‸", "d1"], "keys": "9}", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-9.lbrace-9.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "‸", "d1"], "keys": "9{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "para-rbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "}", "tags": ["motion", "paragraph"]}
+{"id": "para-d.lbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "d{", "tags": ["motion", "paragraph"]}
+{"id": "para-y.rbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "y}", "tags": ["motion", "paragraph"]}
+{"id": "para-c.rbrace.X.esc-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "c}X<Esc>", "tags": ["motion", "paragraph"]}
+{"id": "para-v.lbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "v{", "tags": ["motion", "paragraph"]}
+{"id": "para-V.rbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "V}", "tags": ["motion", "paragraph"]}
+{"id": "para-gt.rbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": ">}", "tags": ["motion", "paragraph"]}
+{"id": "para-gU.rbrace-10.1", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "‸d1"], "keys": "gU}", "tags": ["motion", "paragraph"]}
+{"id": "para-2.lbrace-10.2", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d‸1"], "keys": "2{", "tags": ["motion", "paragraph"]}
+{"id": "para-9.lbrace-10.2", "before": ["a1", "a2", "", "", "b1", "   ", "c1", "c2", "", "d‸1"], "keys": "9{", "tags": ["motion", "paragraph", "expect-fail"]}
+{"id": "code-rbrk.rbrk-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lpar-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rpar-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.lbrk.lbrace-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[{", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rbrace-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-pct-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "%", "tags": ["motion", "bracket"]}
+{"id": "code-v.pct-1.1", "before": ["‸int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "v%", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrk-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2]]", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.lbrk-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d][", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrace-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rpar-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "])", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrace-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.lbrk.lpar-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[(", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrace-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rpar-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d])", "tags": ["motion", "bracket"]}
+{"id": "code-d.pct-1.8", "before": ["int f(i‸nt a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d%", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrk-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.rbrk-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[]", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lpar-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rpar-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rpar-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rbrace-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lpar-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rpar-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-y.pct-1.14", "before": ["int f(int a) ‸{", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "y%", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrk-2.1", "before": ["int f(int a) {", "‸  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[[", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-2.1", "before": ["int f(int a) {", "‸  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-2.1", "before": ["int f(int a) {", "‸  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.lbrk-2.1", "before": ["int f(int a) {", "‸  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d][", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrace-2.1", "before": ["int f(int a) {", "‸  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket"]}
+{"id": "code-c.pct.X.esc-2.1", "before": ["int f(int a) {", "‸  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "c%X<Esc>", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrk-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrk-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2]]", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.lbrk-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d][", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.rbrk-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[]", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lpar-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[(", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrace-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrace-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-d.pct-2.8", "before": ["int f(int a) {", "  if (a‸[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d%", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-2.15", "before": ["int f(int a) {", "  if (a[0] > (‸b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrk-2.15", "before": ["int f(int a) {", "  if (a[0] > (‸b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2]]", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.lbrk.rbrk-2.15", "before": ["int f(int a) {", "  if (a[0] > (‸b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[]", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rpar-2.15", "before": ["int f(int a) {", "  if (a[0] > (‸b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lbrace-2.15", "before": ["int f(int a) {", "  if (a[0] > (‸b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[{", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrace-2.15", "before": ["int f(int a) {", "  if (a[0] > (‸b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-2.22", "before": ["int f(int a) {", "  if (a[0] > (b + c))‸ {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-lbrk.lbrace-2.22", "before": ["int f(int a) {", "  if (a[0] > (b + c))‸ {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrace-2.22", "before": ["int f(int a) {", "  if (a[0] > (b + c))‸ {", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrk-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[[", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrk-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrk-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d]]", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lpar-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-lbrk.lbrace-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lpar-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.lbrk.lbrace-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[{", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrace-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-c.pct.X.esc-2.23", "before": ["int f(int a) {", "  if (a[0] > (b + c)) ‸{", "    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "c%X<Esc>", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-3.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "‸    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-3.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "‸    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-lbrk.lpar-3.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "‸    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rpar-3.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "‸    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rbrace-3.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "‸    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket"]}
+{"id": "code-v.pct-3.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "‸    return {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "v%", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrk-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "[[", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrk-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.lbrk-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d][", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrace-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrace-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[{", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lpar-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-y.pct-3.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    ret‸urn {1, (2)};", "  }", "}", "", "void g() {", "}"], "keys": "y%", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rpar-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rbrace-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrace-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "2[{", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lpar-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rpar-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "d])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-pct-3.15", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1,‸ (2)};", "  }", "}", "", "void g() {", "}"], "keys": "%", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.lbrk-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "d][", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrace-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrace-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rpar-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rbrace-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrace-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-y.pct-3.20", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)}‸;", "  }", "}", "", "void g() {", "}"], "keys": "y%", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-lbrk.rbrk-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lbrk-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "d[[", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lpar-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-lbrk.lbrace-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrace-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrace-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-v.pct-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "v%", "tags": ["motion", "bracket"]}
+{"id": "code-c.pct.X.esc-4.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "‸  }", "}", "", "void g() {", "}"], "keys": "c%X<Esc>", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrk-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "[[", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rbrk-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "d]]", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.lbrk-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "d][", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrace-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lpar-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "2[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rpar-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rbrace-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket"]}
+{"id": "code-pct-4.3", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  ‸}", "}", "", "void g() {", "}"], "keys": "%", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrk-5.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "‸}", "", "void g() {", "}"], "keys": "2]]", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.lbrk.rbrk-5.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "‸}", "", "void g() {", "}"], "keys": "d[]", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrace-5.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "‸}", "", "void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.lbrk.lbrace-5.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "‸}", "", "void g() {", "}"], "keys": "d[{", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrk-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrk-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "d]]", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lbrk-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "d[[", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.lbrace-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "[{", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rpar-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rbrace-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.lbrk.lbrace-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "2[{", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rpar-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.rbrk.rbrace-6.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "‸", "void g() {", "}"], "keys": "d]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rbrk-7.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "‸void g() {", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-2.lbrk.lbrk-7.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "‸void g() {", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-rbrk.rbrace-7.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "‸void g() {", "}"], "keys": "]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rpar-7.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "‸void g() {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rbrace-7.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "‸void g() {", "}"], "keys": "2]}", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-c.pct.X.esc-7.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "‸void g() {", "}"], "keys": "c%X<Esc>", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-d.rbrk.rbrk-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "d]]", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.lbrk-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "d[[", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rpar-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.lbrk.lpar-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "2[(", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rpar-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.pct-7.8", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g(‸) {", "}"], "keys": "d%", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "]]", "tags": ["motion", "bracket"]}
+{"id": "code-lbrk.rbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "[]", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "2]]", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.lbrk.lbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "2[[", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-d.lbrk.lbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "d[[", "tags": ["motion", "bracket"]}
+{"id": "code-d.lbrk.rbrk-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "d[]", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.rpar-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-pct-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "%", "tags": ["motion", "bracket"]}
+{"id": "code-c.pct.X.esc-7.10", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() ‸{", "}"], "keys": "c%X<Esc>", "tags": ["motion", "bracket"]}
+{"id": "code-rbrk.lbrk-8.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "‸}"], "keys": "][", "tags": ["motion", "bracket"]}
+{"id": "code-2.rbrk.rbrk-8.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "‸}"], "keys": "2]]", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-2.rbrk.rpar-8.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "‸}"], "keys": "2])", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "code-pct-8.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "‸}"], "keys": "%", "tags": ["motion", "bracket"]}
+{"id": "code-v.pct-8.1", "before": ["int f(int a) {", "  if (a[0] > (b + c)) {", "    return {1, (2)};", "  }", "}", "", "void g() {", "‸}"], "keys": "v%", "tags": ["motion", "bracket"]}
+{"id": "pct-d.pct-1.6", "before": ["(a [b‸ {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-1.7", "before": ["(a [b ‸{c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-1.7", "before": ["(a [b ‸{c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-1.10", "before": ["(a [b {c}‸ d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-1.13", "before": ["(a [b {c} d]‸ e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-1.15", "before": ["(a [b {c} d] e‸) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-1.17", "before": ["(a [b {c} d] e) ‸<x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-d.pct-1.18", "before": ["(a [b {c} d] e) <‸x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-v.pct-1.19", "before": ["(a [b {c} d] e) <x‸> (", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-v.pct-1.21", "before": ["(a [b {c} d] e) <x> ‸(", "if (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-d.pct-2.2", "before": ["(a [b {c} d] e) <x> (", "i‸f (x) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-2.6", "before": ["(a [b {c} d] e) <x> (", "if (x‸) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.6", "before": ["(a [b {c} d] e) <x> (", "if (x‸) /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.7", "before": ["(a [b {c} d] e) <x> (", "if (x)‸ /* c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.8", "before": ["(a [b {c} d] e) <x> (", "if (x) ‸/* c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-2.9", "before": ["(a [b {c} d] e) <x> (", "if (x) /‸* c (y) */ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.9", "before": ["(a [b {c} d] e) <x> (", "if (x) /‸* c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-2.10", "before": ["(a [b {c} d] e) <x> (", "if (x) /*‸ c (y) */ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.11", "before": ["(a [b {c} d] e) <x> (", "if (x) /* ‸c (y) */ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-2.13", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c ‸(y) */ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-2.13", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c ‸(y) */ { }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-2.17", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) ‸*/ { }", "\"(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.19", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */‸ { }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-2.20", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ ‸{ }", "\"(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-2.20", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ ‸{ }", "\"(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-3.2", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"‸(\" ( ')' )"], "keys": "%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-d.pct-3.2", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"‸(\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-v.pct-3.2", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"‸(\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent", "expect-fail"]}
+{"id": "pct-pct-3.3", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(‸\" ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-3.3", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(‸\" ( ')' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-3.3", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(‸\" ( ')' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-3.4", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\"‸ ( ')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-3.7", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ‸')' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-pct-3.8", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( '‸)' )"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-3.8", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( '‸)' )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-3.9", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')‸' )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "pct-d.pct-3.10", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')'‸ )"], "keys": "d%", "tags": ["motion", "percent"]}
+{"id": "pct-v.pct-3.10", "before": ["(a [b {c} d] e) <x> (", "if (x) /* c (y) */ { }", "\"(\" ( ')'‸ )"], "keys": "v%", "tags": ["motion", "percent"]}
+{"id": "mps-eq.lpar.colon.rpar.comma.lbrace.colon.rb-5", "before": ["<a (‸b) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs=(:),{:},[:]"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-eq.lpar.colon.rpar.comma.lbrace.colon.rb-9", "before": ["<a (b) [‸c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs=(:),{:},[:]"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-eq.lpar.colon.rpar.comma.lbrace.colon.rb-17", "before": ["<a (b) [c] {d}> ‸«e» x=y;"], "keys": "%", "options": ["matchpairs=(:),{:},[:]"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-eq.lpar.colon.rpar.comma.lbrace.colon.rb-21", "before": ["<a (b) [c] {d}> «e» ‸x=y;"], "keys": "%", "options": ["matchpairs=(:),{:},[:]"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-eq.lpar.colon.rpar.comma.lbrace.colon.rb-23", "before": ["<a (b) [c] {d}> «e» x=‸y;"], "keys": "%", "options": ["matchpairs=(:),{:},[:]"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-plus.eq.lt.colon.gt-1", "before": ["‸<a (b) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.lt.colon.gt-5", "before": ["<a (‸b) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.lt.colon.gt-9", "before": ["<a (b) [‸c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.lt.colon.gt-13", "before": ["<a (b) [c] {‸d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.lt.colon.gt-15", "before": ["<a (b) [c] {d}‸> «e» x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.lt.colon.gt-16", "before": ["<a (b) [c] {d}>‸ «e» x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-plus.eq.lt.colon.gt-20", "before": ["<a (b) [c] {d}> «e»‸ x=y;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-plus.eq.lt.colon.gt-24", "before": ["<a (b) [c] {d}> «e» x=y‸;"], "keys": "%", "options": ["matchpairs+=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-eq.lt.colon.gt-2", "before": ["<‸a (b) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-eq.lt.colon.gt-3", "before": ["<a‸ (b) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-eq.lt.colon.gt-12", "before": ["<a (b) [c] ‸{d}> «e» x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-eq.lt.colon.gt-15", "before": ["<a (b) [c] {d}‸> «e» x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-eq.lt.colon.gt-16", "before": ["<a (b) [c] {d}>‸ «e» x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-eq.lt.colon.gt-19", "before": ["<a (b) [c] {d}> «e‸» x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-eq.lt.colon.gt-21", "before": ["<a (b) [c] {d}> «e» ‸x=y;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-eq.lt.colon.gt-24", "before": ["<a (b) [c] {d}> «e» x=y‸;"], "keys": "%", "options": ["matchpairs=<:>"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-plus.eq.uab.colon.ubb-2", "before": ["<‸a (b) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.uab.colon.ubb-8", "before": ["<a (b) ‸[c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.uab.colon.ubb-9", "before": ["<a (b) [‸c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.uab.colon.ubb-12", "before": ["<a (b) [c] ‸{d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.uab.colon.ubb-15", "before": ["<a (b) [c] {d}‸> «e» x=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.uab.colon.ubb-19", "before": ["<a (b) [c] {d}> «e‸» x=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.uab.colon.ubb-22", "before": ["<a (b) [c] {d}> «e» x‸=y;"], "keys": "%", "options": ["matchpairs+=«:»"], "tags": ["motion", "percent", "matchpairs", "option", "expect-fail"]}
+{"id": "mps-plus.eq.eq.colon.semi-6", "before": ["<a (b‸) [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-7", "before": ["<a (b)‸ [c] {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-11", "before": ["<a (b) [c]‸ {d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-13", "before": ["<a (b) [c] {‸d}> «e» x=y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-17", "before": ["<a (b) [c] {d}> ‸«e» x=y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-20", "before": ["<a (b) [c] {d}> «e»‸ x=y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-23", "before": ["<a (b) [c] {d}> «e» x=‸y;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "mps-plus.eq.eq.colon.semi-24", "before": ["<a (b) [c] {d}> «e» x=y‸;"], "keys": "%", "options": ["matchpairs+==:;"], "tags": ["motion", "percent", "matchpairs", "option"]}
+{"id": "npct-10", "before": ["1", "2", "3", "4", "‸5", "6", "7", "8", "9", "10"], "keys": "10%", "tags": ["motion", "percent-line"]}
+{"id": "npct-over-100", "before": ["1", "2", "3", "4", "‸5", "6", "7", "8", "9", "10"], "keys": "101%", "tags": ["motion", "percent-line", "expect-fail"]}
+{"id": "unmatched-paren-back", "before": ["a (b ‸c"], "keys": "[(", "tags": ["motion", "bracket"]}
+{"id": "unmatched-paren-none", "before": ["a b ‸c"], "keys": "[(", "tags": ["motion", "bracket", "expect-fail"]}
+{"id": "bracket-star", "before": ["/* a", " * ‸b", " */ c"], "keys": "[*", "tags": ["motion", "comment"]}
+{"id": "bracket-slash-fwd", "before": ["/* a", " * ‸b", " */ c"], "keys": "]/", "tags": ["motion", "comment"]}
+{"id": "pct-comment", "before": ["‸/* a (b */ c"], "keys": "%", "tags": ["motion", "percent", "comment"]}
+{"id": "pct-comment-end", "before": ["/* a (b *‸/ c"], "keys": "%", "tags": ["motion", "percent", "comment"]}
+{"id": "pct-searches-forward-on-line", "before": ["‸foo (bar) baz"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-in-quotes-ignored", "before": ["‸(a \")\" b)"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-backslash-escaped", "before": ["‸(a \\) b)"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-multiline", "before": ["‸{", "  (", "  )", "}"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "d-pct-multiline-linewise-ish", "before": ["x ‸{", "  a", "} y"], "keys": "d%", "tags": ["motion", "percent", "operator"]}
+{"id": "pct-preproc", "before": ["‸#if A", "x", "#else", "y", "#endif"], "keys": "%", "tags": ["motion", "percent"]}
+{"id": "pct-preproc-2", "before": ["‸#if A", "x", "#else", "y", "#endif"], "keys": "%%", "tags": ["motion", "percent"]}
+{"id": "pct-preproc-3", "before": ["‸#if A", "x", "#else", "y", "#endif"], "keys": "%%%", "tags": ["motion", "percent"]}

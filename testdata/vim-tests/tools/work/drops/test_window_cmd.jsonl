@@ -1,0 +1,2 @@
+{"why": "oracle: Vim(set):E594: Need at least 12 columns:", "fn": "Test_split_cmds_with_no_room", "lnum": 1339, "keys": "2G", "pre": ["#define FOO 1", "FOO"], "precur": [1, 1, 0, 1], "want": ["#define FOO 1", "FOO"], "wantcur": [2, 1], "got": null}
+{"why": "mode differs from test", "fn": "Test_insert_cleared_on_switch_to_term", "lnum": 769, "keys": "i<C-o>", "pre": [""], "precur": [1, 1, 0, 1], "want": [""], "wantcur": [1, 1], "got": {"keys": "i<C-o><Esc>", "opts": [], "after": ["‸"], "mode": "i", "aborted": null, "error": ""}}

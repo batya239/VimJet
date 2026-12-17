@@ -1,0 +1,355 @@
+{"id": "x.sp.7.sp.y-default-3.ca.dot", "before": ["‸x 7 y"], "keys": "3<C-a>.", "tags": ["increment"]}
+{"id": "x.sp.7.sp.y-default-ca.ca", "before": ["‸x 7 y"], "keys": "<C-a><C-a>", "tags": ["increment"]}
+{"id": "x.sp.7.sp.y-none-5.ca", "before": ["‸x 7 y"], "keys": "5<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-none-100.ca", "before": ["‸x 7 y"], "keys": "100<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-hex-10.ca", "before": ["‸x 7 y"], "keys": "10<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-bin-5.ca", "before": ["‸x 7 y"], "keys": "5<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-alpha-ca", "before": ["‸x 7 y"], "keys": "<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-alpha-dollar.cx", "before": ["‸x 7 y"], "keys": "$<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-octal.comma.hex.comma.bin.comma.alpha-5.ca", "before": ["‸x 7 y"], "keys": "5<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-octal.comma.hex.comma.bin.comma.alpha-ca.dot", "before": ["‸x 7 y"], "keys": "<C-a>.", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-bin.comma.hex.comma.unsigned-dollar.ca", "before": ["‸x 7 y"], "keys": "$<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "x.sp.7.sp.y-alpha.comma.hex-5.ca", "before": ["‸x 7 y"], "keys": "5<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-alpha.comma.hex-cx.u", "before": ["‸x 7 y"], "keys": "<C-x>u", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.sp.7.sp.y-alpha.comma.hex-dollar.cx", "before": ["‸x 7 y"], "keys": "$<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-none-5.cx", "before": ["‸a-5 b"], "keys": "5<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-none-l.ca", "before": ["‸a-5 b"], "keys": "l<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-octal-cx.u", "before": ["‸a-5 b"], "keys": "<C-x>u", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-hex-5.cx", "before": ["‸a-5 b"], "keys": "5<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-hex-dollar.cx", "before": ["‸a-5 b"], "keys": "$<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "a.minus.5.sp.b-bin-ca", "before": ["‸a-5 b"], "keys": "<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-alpha-100.ca", "before": ["‸a-5 b"], "keys": "100<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-octal.comma.hex.comma.bin.comma.alpha-3.ca.dot", "before": ["‸a-5 b"], "keys": "3<C-a>.", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-blank-10.ca", "before": ["‸a-5 b"], "keys": "10<C-a>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a.minus.5.sp.b-blank-cx.u", "before": ["‸a-5 b"], "keys": "<C-x>u", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-default-5.ca", "before": ["‸-12"], "keys": "5<C-a>", "tags": ["increment"]}
+{"id": "minus.12-default-3.ca.dot", "before": ["‸-12"], "keys": "3<C-a>.", "tags": ["increment"]}
+{"id": "minus.12-octal-cx", "before": ["‸-12"], "keys": "<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-bin-5.ca", "before": ["‸-12"], "keys": "5<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-bin-ca.ca", "before": ["‸-12"], "keys": "<C-a><C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-alpha-10.ca", "before": ["‸-12"], "keys": "10<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-alpha-dollar.ca", "before": ["‸-12"], "keys": "$<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-blank-dollar.cx", "before": ["‸-12"], "keys": "$<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-alpha.comma.hex-3.ca.dot", "before": ["‸-12"], "keys": "3<C-a>.", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.12-alpha.comma.hex-cx.u", "before": ["‸-12"], "keys": "<C-x>u", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x0f-octal-3.ca.dot", "before": ["‸0x0f"], "keys": "3<C-a>.", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x0f-octal-dollar.ca", "before": ["‸0x0f"], "keys": "$<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "0x0f-hex-cx.u", "before": ["‸0x0f"], "keys": "<C-x>u", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x0f-octal.comma.hex.comma.bin.comma.alpha-cx", "before": ["‸0x0f"], "keys": "<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x0f-octal.comma.hex.comma.bin.comma.alpha-10.ca", "before": ["‸0x0f"], "keys": "10<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x0f-blank-3.ca.dot", "before": ["‸0x0f"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x0f-alpha.comma.hex-dollar.ca", "before": ["‸0x0f"], "keys": "$<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0XFF-octal-ca.dot", "before": ["‸0XFF"], "keys": "<C-a>.", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0XFF-bin.comma.hex.comma.unsigned-ca.ca", "before": ["‸0XFF"], "keys": "<C-a><C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0XFF-blank-cx", "before": ["‸0XFF"], "keys": "<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0XFF-blank-3.ca.dot", "before": ["‸0XFF"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0XFF-blank-l.ca", "before": ["‸0XFF"], "keys": "l<C-a>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "0XFF-alpha.comma.hex-ca.ca", "before": ["‸0XFF"], "keys": "<C-a><C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-none-3.ca.dot", "before": ["‸007"], "keys": "3<C-a>.", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-octal-5.ca", "before": ["‸007"], "keys": "5<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-hex-cx", "before": ["‸007"], "keys": "<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-hex-5.cx", "before": ["‸007"], "keys": "5<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-alpha-ca.dot", "before": ["‸007"], "keys": "<C-a>.", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-alpha-l.ca", "before": ["‸007"], "keys": "l<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-octal.comma.hex.comma.bin.comma.alpha-100.ca", "before": ["‸007"], "keys": "100<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-bin.comma.hex.comma.unsigned-10.ca", "before": ["‸007"], "keys": "10<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-bin.comma.hex.comma.unsigned-l.ca", "before": ["‸007"], "keys": "l<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-blank-16.cx", "before": ["‸007"], "keys": "16<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "007-blank-dollar.cx", "before": ["‸007"], "keys": "$<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-octal-5.ca", "before": ["‸0b101"], "keys": "5<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-octal-16.cx", "before": ["‸0b101"], "keys": "16<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-bin-ca", "before": ["‸0b101"], "keys": "<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-alpha-3.ca.dot", "before": ["‸0b101"], "keys": "3<C-a>.", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-octal.comma.hex.comma.bin.comma.alpha-dollar.cx", "before": ["‸0b101"], "keys": "$<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-alpha.comma.hex-ca", "before": ["‸0b101"], "keys": "<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-alpha.comma.hex-5.cx", "before": ["‸0b101"], "keys": "5<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b101-alpha.comma.hex-16.cx", "before": ["‸0b101"], "keys": "16<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-hex-3.ca.dot", "before": ["‸0B11"], "keys": "3<C-a>.", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-bin-10.ca", "before": ["‸0B11"], "keys": "10<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-bin-cx.u", "before": ["‸0B11"], "keys": "<C-x>u", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-alpha-ca.ca", "before": ["‸0B11"], "keys": "<C-a><C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-octal.comma.hex.comma.bin.comma.alpha-dollar.ca", "before": ["‸0B11"], "keys": "$<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-bin.comma.hex.comma.unsigned-ca", "before": ["‸0B11"], "keys": "<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0B11-alpha.comma.hex-dollar.ca", "before": ["‸0B11"], "keys": "$<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-default-cx.u", "before": ["‸x9z"], "keys": "<C-x>u", "tags": ["increment"]}
+{"id": "x9z-default-dollar.ca", "before": ["‸x9z"], "keys": "$<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "x9z-default-ll.cx", "before": ["‸x9z"], "keys": "ll<C-x>", "tags": ["increment", "expect-fail"]}
+{"id": "x9z-none-5.cx", "before": ["‸x9z"], "keys": "5<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-none-16.cx", "before": ["‸x9z"], "keys": "16<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-none-cx.u", "before": ["‸x9z"], "keys": "<C-x>u", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-octal-ca", "before": ["‸x9z"], "keys": "<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-hex-cx", "before": ["‸x9z"], "keys": "<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-alpha-5.cx", "before": ["‸x9z"], "keys": "5<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-octal.comma.hex.comma.bin.comma.alpha-l.ca", "before": ["‸x9z"], "keys": "l<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x9z-blank-dollar.cx", "before": ["‸x9z"], "keys": "$<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "x9z-alpha.comma.hex-5.ca", "before": ["‸x9z"], "keys": "5<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "abc-default-16.cx", "before": ["‸abc"], "keys": "16<C-x>", "tags": ["increment", "expect-fail"]}
+{"id": "abc-default-dollar.ca", "before": ["‸abc"], "keys": "$<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "abc-octal-ca", "before": ["‸abc"], "keys": "<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "abc-octal-5.cx", "before": ["‸abc"], "keys": "5<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "abc-octal-l.ca", "before": ["‸abc"], "keys": "l<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "abc-alpha-ca.dot", "before": ["‸abc"], "keys": "<C-a>.", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "abc-octal.comma.hex.comma.bin.comma.alpha-10.ca", "before": ["‸abc"], "keys": "10<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "abc-bin.comma.hex.comma.unsigned-100.ca", "before": ["‸abc"], "keys": "100<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "abc-alpha.comma.hex-ca", "before": ["‸abc"], "keys": "<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-none-dollar.ca", "before": ["‸foo-1"], "keys": "$<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-octal-16.cx", "before": ["‸foo-1"], "keys": "16<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-alpha-cx", "before": ["‸foo-1"], "keys": "<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-octal.comma.hex.comma.bin.comma.alpha-ca.dot", "before": ["‸foo-1"], "keys": "<C-a>.", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-octal.comma.hex.comma.bin.comma.alpha-3.ca.dot", "before": ["‸foo-1"], "keys": "3<C-a>.", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-bin.comma.hex.comma.unsigned-ll.cx", "before": ["‸foo-1"], "keys": "ll<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-blank-ca.dot", "before": ["‸foo-1"], "keys": "<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-blank-3.ca.dot", "before": ["‸foo-1"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-blank-ll.cx", "before": ["‸foo-1"], "keys": "ll<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-alpha.comma.hex-5.cx", "before": ["‸foo-1"], "keys": "5<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "foo.minus.1-alpha.comma.hex-16.cx", "before": ["‸foo-1"], "keys": "16<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.dot.5-none-3.ca.dot", "before": ["‸1.5"], "keys": "3<C-a>.", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.dot.5-none-dollar.cx", "before": ["‸1.5"], "keys": "$<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.dot.5-octal-100.ca", "before": ["‸1.5"], "keys": "100<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.dot.5-octal-dollar.ca", "before": ["‸1.5"], "keys": "$<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-none-ca", "before": ["‸99"], "keys": "<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-octal-cx", "before": ["‸99"], "keys": "<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-octal-l.ca", "before": ["‸99"], "keys": "l<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-hex-5.cx", "before": ["‸99"], "keys": "5<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-hex-ca.ca", "before": ["‸99"], "keys": "<C-a><C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-hex-cx.u", "before": ["‸99"], "keys": "<C-x>u", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-bin-5.cx", "before": ["‸99"], "keys": "5<C-x>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-alpha-5.ca", "before": ["‸99"], "keys": "5<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-alpha-ca.ca", "before": ["‸99"], "keys": "<C-a><C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-alpha.comma.hex-3.ca.dot", "before": ["‸99"], "keys": "3<C-a>.", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "99-alpha.comma.hex-ll.cx", "before": ["‸99"], "keys": "ll<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "minus.1-default-dollar.ca", "before": ["‸-1"], "keys": "$<C-a>", "tags": ["increment"]}
+{"id": "minus.1-default-dollar.cx", "before": ["‸-1"], "keys": "$<C-x>", "tags": ["increment"]}
+{"id": "minus.1-none-5.ca", "before": ["‸-1"], "keys": "5<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-octal-ca.ca", "before": ["‸-1"], "keys": "<C-a><C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-hex-5.cx", "before": ["‸-1"], "keys": "5<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-hex-ca.dot", "before": ["‸-1"], "keys": "<C-a>.", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-bin-ca.dot", "before": ["‸-1"], "keys": "<C-a>.", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-alpha-cx", "before": ["‸-1"], "keys": "<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-alpha-cx.u", "before": ["‸-1"], "keys": "<C-x>u", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-blank-3.ca.dot", "before": ["‸-1"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.1-alpha.comma.hex-100.ca", "before": ["‸-1"], "keys": "100<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-default-5.cx", "before": ["‸0"], "keys": "5<C-x>", "tags": ["increment"]}
+{"id": "0-default-ca.dot", "before": ["‸0"], "keys": "<C-a>.", "tags": ["increment"]}
+{"id": "0-none-100.ca", "before": ["‸0"], "keys": "100<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-none-l.ca", "before": ["‸0"], "keys": "l<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "0-hex-ca.dot", "before": ["‸0"], "keys": "<C-a>.", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-bin-ca.dot", "before": ["‸0"], "keys": "<C-a>.", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-bin-dollar.ca", "before": ["‸0"], "keys": "$<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-alpha-5.ca", "before": ["‸0"], "keys": "5<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-blank-ca.dot", "before": ["‸0"], "keys": "<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-alpha.comma.hex-ca", "before": ["‸0"], "keys": "<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0-alpha.comma.hex-5.ca", "before": ["‸0"], "keys": "5<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-default-3.ca.dot", "before": ["‸v1.9.9"], "keys": "3<C-a>.", "tags": ["increment"]}
+{"id": "v1.dot.9.dot.9-default-cx.u", "before": ["‸v1.9.9"], "keys": "<C-x>u", "tags": ["increment"]}
+{"id": "v1.dot.9.dot.9-none-5.ca", "before": ["‸v1.9.9"], "keys": "5<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-none-cx.u", "before": ["‸v1.9.9"], "keys": "<C-x>u", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-none-dollar.cx", "before": ["‸v1.9.9"], "keys": "$<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-hex-10.ca", "before": ["‸v1.9.9"], "keys": "10<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-alpha-ca", "before": ["‸v1.9.9"], "keys": "<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-octal.comma.hex.comma.bin.comma.alpha-dollar.cx", "before": ["‸v1.9.9"], "keys": "$<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "v1.dot.9.dot.9-bin.comma.hex.comma.unsigned-5.cx", "before": ["‸v1.9.9"], "keys": "5<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "hash.ff00aa-none-ll.cx", "before": ["‸#ff00aa"], "keys": "ll<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "hash.ff00aa-bin-l.ca", "before": ["‸#ff00aa"], "keys": "l<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "hash.ff00aa-octal.comma.hex.comma.bin.comma.alpha-dollar.ca", "before": ["‸#ff00aa"], "keys": "$<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "hash.ff00aa-blank-5.cx", "before": ["‸#ff00aa"], "keys": "5<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "hash.ff00aa-blank-cx.u", "before": ["‸#ff00aa"], "keys": "<C-x>u", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x-default-10.ca", "before": ["‸0x"], "keys": "10<C-a>", "tags": ["increment"]}
+{"id": "0x-hex-3.ca.dot", "before": ["‸0x"], "keys": "3<C-a>.", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x-bin.comma.hex.comma.unsigned-cx", "before": ["‸0x"], "keys": "<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x-bin.comma.hex.comma.unsigned-5.cx", "before": ["‸0x"], "keys": "5<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x-bin.comma.hex.comma.unsigned-100.ca", "before": ["‸0x"], "keys": "100<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x-alpha.comma.hex-3.ca.dot", "before": ["‸0x"], "keys": "3<C-a>.", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0x-alpha.comma.hex-dollar.ca", "before": ["‸0x"], "keys": "$<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-none-10.ca", "before": ["‸08"], "keys": "10<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-hex-5.ca", "before": ["‸08"], "keys": "5<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-hex-100.ca", "before": ["‸08"], "keys": "100<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-hex-dollar.cx", "before": ["‸08"], "keys": "$<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-alpha-ll.cx", "before": ["‸08"], "keys": "ll<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "08-bin.comma.hex.comma.unsigned-ca.ca", "before": ["‸08"], "keys": "<C-a><C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-bin.comma.hex.comma.unsigned-100.ca", "before": ["‸08"], "keys": "100<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-bin.comma.hex.comma.unsigned-dollar.ca", "before": ["‸08"], "keys": "$<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-bin.comma.hex.comma.unsigned-l.ca", "before": ["‸08"], "keys": "l<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "08-alpha.comma.hex-cx.u", "before": ["‸08"], "keys": "<C-x>u", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0xfg-default-cx", "before": ["‸0xfg"], "keys": "<C-x>", "tags": ["increment"]}
+{"id": "0xfg-default-100.ca", "before": ["‸0xfg"], "keys": "100<C-a>", "tags": ["increment"]}
+{"id": "0xfg-none-l.ca", "before": ["‸0xfg"], "keys": "l<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "0xfg-alpha-cx", "before": ["‸0xfg"], "keys": "<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0xfg-bin.comma.hex.comma.unsigned-5.ca", "before": ["‸0xfg"], "keys": "5<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.sp.2-default-ca.ca", "before": ["‸1 2"], "keys": "<C-a><C-a>", "tags": ["increment"]}
+{"id": "1.sp.2-octal-dollar.cx", "before": ["‸1 2"], "keys": "$<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.sp.2-hex-cx", "before": ["‸1 2"], "keys": "<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.sp.2-bin-10.ca", "before": ["‸1 2"], "keys": "10<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.sp.2-bin-3.ca.dot", "before": ["‸1 2"], "keys": "3<C-a>.", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.sp.2-alpha-l.ca", "before": ["‸1 2"], "keys": "l<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "1.sp.2-octal.comma.hex.comma.bin.comma.alpha-cx", "before": ["‸1 2"], "keys": "<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "sp.minus.3.sp-default-ca", "before": ["‸ -3 "], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "sp.minus.3.sp-none-ca.dot", "before": ["‸ -3 "], "keys": "<C-a>.", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "sp.minus.3.sp-alpha-ca", "before": ["‸ -3 "], "keys": "<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "sp.minus.3.sp-octal.comma.hex.comma.bin.comma.alpha-ca", "before": ["‸ -3 "], "keys": "<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "sp.minus.3.sp-bin.comma.hex.comma.unsigned-dollar.ca", "before": ["‸ -3 "], "keys": "$<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "sp.minus.3.sp-alpha.comma.hex-ca.ca", "before": ["‸ -3 "], "keys": "<C-a><C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "sp.minus.3.sp-alpha.comma.hex-100.ca", "before": ["‸ -3 "], "keys": "100<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-none-ca.dot", "before": ["‸x-0x10"], "keys": "<C-a>.", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-octal-ca", "before": ["‸x-0x10"], "keys": "<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-hex-dollar.cx", "before": ["‸x-0x10"], "keys": "$<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-bin-ca.ca", "before": ["‸x-0x10"], "keys": "<C-a><C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-alpha-5.ca", "before": ["‸x-0x10"], "keys": "5<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-octal.comma.hex.comma.bin.comma.alpha-16.cx", "before": ["‸x-0x10"], "keys": "16<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "x.minus.0x10-bin.comma.hex.comma.unsigned-5.ca", "before": ["‸x-0x10"], "keys": "5<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "18446744073709-default-ca.dot", "before": ["‸18446744073709551615"], "keys": "<C-a>.", "tags": ["increment"]}
+{"id": "18446744073709-octal-100.ca", "before": ["‸18446744073709551615"], "keys": "100<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "18446744073709-hex-ca.dot", "before": ["‸18446744073709551615"], "keys": "<C-a>.", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "18446744073709-bin-10.ca", "before": ["‸18446744073709551615"], "keys": "10<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "18446744073709-alpha.comma.hex-5.ca", "before": ["‸18446744073709551615"], "keys": "5<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-default-dollar.cx", "before": ["‸-9223372036854775808"], "keys": "$<C-x>", "tags": ["increment"]}
+{"id": "minus.92233720-none-16.cx", "before": ["‸-9223372036854775808"], "keys": "16<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-octal-l.ca", "before": ["‸-9223372036854775808"], "keys": "l<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-hex-l.ca", "before": ["‸-9223372036854775808"], "keys": "l<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-bin-ll.cx", "before": ["‸-9223372036854775808"], "keys": "ll<C-x>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-alpha-5.cx", "before": ["‸-9223372036854775808"], "keys": "5<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-bin.comma.hex.comma.unsigned-5.ca", "before": ["‸-9223372036854775808"], "keys": "5<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-bin.comma.hex.comma.unsigned-100.ca", "before": ["‸-9223372036854775808"], "keys": "100<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-blank-10.ca", "before": ["‸-9223372036854775808"], "keys": "10<C-a>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-blank-100.ca", "before": ["‸-9223372036854775808"], "keys": "100<C-a>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-alpha.comma.hex-cx", "before": ["‸-9223372036854775808"], "keys": "<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-alpha.comma.hex-5.cx", "before": ["‸-9223372036854775808"], "keys": "5<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "minus.92233720-alpha.comma.hex-cx.u", "before": ["‸-9223372036854775808"], "keys": "<C-x>u", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-octal-ca.ca", "before": ["‸0777"], "keys": "<C-a><C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-hex-l.ca", "before": ["‸0777"], "keys": "l<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-alpha-cx.u", "before": ["‸0777"], "keys": "<C-x>u", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-octal.comma.hex.comma.bin.comma.alpha-ll.cx", "before": ["‸0777"], "keys": "ll<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-bin.comma.hex.comma.unsigned-5.cx", "before": ["‸0777"], "keys": "5<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-bin.comma.hex.comma.unsigned-ll.cx", "before": ["‸0777"], "keys": "ll<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-blank-3.ca.dot", "before": ["‸0777"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0777-alpha.comma.hex-10.ca", "before": ["‸0777"], "keys": "10<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-none-cx.u", "before": ["‸0o17"], "keys": "<C-x>u", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-hex-16.cx", "before": ["‸0o17"], "keys": "16<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-bin-10.ca", "before": ["‸0o17"], "keys": "10<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-bin-100.ca", "before": ["‸0o17"], "keys": "100<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-octal.comma.hex.comma.bin.comma.alpha-10.ca", "before": ["‸0o17"], "keys": "10<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-bin.comma.hex.comma.unsigned-5.ca", "before": ["‸0o17"], "keys": "5<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-bin.comma.hex.comma.unsigned-10.ca", "before": ["‸0o17"], "keys": "10<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0o17-alpha.comma.hex-ca.dot", "before": ["‸0o17"], "keys": "<C-a>.", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-none-5.cx", "before": ["‸a1b2"], "keys": "5<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-alpha-10.ca", "before": ["‸a1b2"], "keys": "10<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-bin.comma.hex.comma.unsigned-10.ca", "before": ["‸a1b2"], "keys": "10<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-bin.comma.hex.comma.unsigned-ll.cx", "before": ["‸a1b2"], "keys": "ll<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-blank-dollar.ca", "before": ["‸a1b2"], "keys": "$<C-a>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-alpha.comma.hex-cx", "before": ["‸a1b2"], "keys": "<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-alpha.comma.hex-5.ca", "before": ["‸a1b2"], "keys": "5<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-alpha.comma.hex-10.ca", "before": ["‸a1b2"], "keys": "10<C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-alpha.comma.hex-16.cx", "before": ["‸a1b2"], "keys": "16<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "a1b2-alpha.comma.hex-ca.ca", "before": ["‸a1b2"], "keys": "<C-a><C-a>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "z-default-ca", "before": ["‸z"], "keys": "<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "z-none-16.cx", "before": ["‸z"], "keys": "16<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "z-hex-5.ca", "before": ["‸z"], "keys": "5<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "z-hex-100.ca", "before": ["‸z"], "keys": "100<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "z-bin-ca.dot", "before": ["‸z"], "keys": "<C-a>.", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "z-alpha-16.cx", "before": ["‸z"], "keys": "16<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "z-octal.comma.hex.comma.bin.comma.alpha-5.ca", "before": ["‸z"], "keys": "5<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "z-octal.comma.hex.comma.bin.comma.alpha-ll.cx", "before": ["‸z"], "keys": "ll<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "z-bin.comma.hex.comma.unsigned-ca", "before": ["‸z"], "keys": "<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "z-blank-ll.cx", "before": ["‸z"], "keys": "ll<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "Z.sp.y-none-10.ca", "before": ["‸Z y"], "keys": "10<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "Z.sp.y-none-dollar.cx", "before": ["‸Z y"], "keys": "$<C-x>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "Z.sp.y-hex-ca.dot", "before": ["‸Z y"], "keys": "<C-a>.", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "Z.sp.y-hex-l.ca", "before": ["‸Z y"], "keys": "l<C-a>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "Z.sp.y-bin.comma.hex.comma.unsigned-ca", "before": ["‸Z y"], "keys": "<C-a>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "Z.sp.y-blank-3.ca.dot", "before": ["‸Z y"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "0b1.sp.2-bin-dollar.ca", "before": ["‸0b1 2"], "keys": "$<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b1.sp.2-alpha-cx.u", "before": ["‸0b1 2"], "keys": "<C-x>u", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b1.sp.2-alpha-dollar.ca", "before": ["‸0b1 2"], "keys": "$<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b1.sp.2-octal.comma.hex.comma.bin.comma.alpha-ca", "before": ["‸0b1 2"], "keys": "<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "0b1.sp.2-octal.comma.hex.comma.bin.comma.alpha-dollar.cx", "before": ["‸0b1 2"], "keys": "$<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-octal-ca", "before": ["‸9 -1"], "keys": "<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-octal-100.ca", "before": ["‸9 -1"], "keys": "100<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-alpha-3.ca.dot", "before": ["‸9 -1"], "keys": "3<C-a>.", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-alpha-cx.u", "before": ["‸9 -1"], "keys": "<C-x>u", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-alpha-dollar.cx", "before": ["‸9 -1"], "keys": "$<C-x>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-blank-5.cx", "before": ["‸9 -1"], "keys": "5<C-x>", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-blank-ca.dot", "before": ["‸9 -1"], "keys": "<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-alpha.comma.hex-5.cx", "before": ["‸9 -1"], "keys": "5<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "9.sp.minus.1-alpha.comma.hex-cx.u", "before": ["‸9 -1"], "keys": "<C-x>u", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "uff11.uff12-default-ca", "before": ["‸１２"], "keys": "<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "uff11.uff12-none-l.ca", "before": ["‸１２"], "keys": "l<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "uff11.uff12-bin-100.ca", "before": ["‸１２"], "keys": "100<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "uff11.uff12-octal.comma.hex.comma.bin.comma.alpha-l.ca", "before": ["‸１２"], "keys": "l<C-a>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "uff11.uff12-bin.comma.hex.comma.unsigned-ca.dot", "before": ["‸１２"], "keys": "<C-a>.", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "uff11.uff12-bin.comma.hex.comma.unsigned-cx.u", "before": ["‸１２"], "keys": "<C-x>u", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "uff11.uff12-bin.comma.hex.comma.unsigned-dollar.cx", "before": ["‸１２"], "keys": "$<C-x>", "options": ["nrformats=bin,hex,unsigned"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "uff11.uff12-alpha.comma.hex-3.ca.dot", "before": ["‸１２"], "keys": "3<C-a>.", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option", "expect-fail"]}
+{"id": "ue9.5-none-100.ca", "before": ["‸é5"], "keys": "100<C-a>", "options": ["nrformats="], "tags": ["increment", "nrformats", "option"]}
+{"id": "ue9.5-hex-16.cx", "before": ["‸é5"], "keys": "16<C-x>", "options": ["nrformats=hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "ue9.5-bin-10.ca", "before": ["‸é5"], "keys": "10<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "ue9.5-octal.comma.hex.comma.bin.comma.alpha-16.cx", "before": ["‸é5"], "keys": "16<C-x>", "options": ["nrformats=octal,hex,bin,alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "ue9.5-blank-3.ca.dot", "before": ["‸é5"], "keys": "3<C-a>.", "options": ["nrformats=blank"], "tags": ["increment", "nrformats", "option"]}
+{"id": "ue9.5-alpha.comma.hex-16.cx", "before": ["‸é5"], "keys": "16<C-x>", "options": ["nrformats=alpha,hex"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-octal-5.cx", "before": ["‸\t42"], "keys": "5<C-x>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-octal-100.ca", "before": ["‸\t42"], "keys": "100<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-bin-10.ca", "before": ["‸\t42"], "keys": "10<C-a>", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-bin-3.ca.dot", "before": ["‸\t42"], "keys": "3<C-a>.", "options": ["nrformats=bin"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-alpha-10.ca", "before": ["‸\t42"], "keys": "10<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-alpha-3.ca.dot", "before": ["‸\t42"], "keys": "3<C-a>.", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "u9.42-alpha-cx.u", "before": ["‸\t42"], "keys": "<C-x>u", "options": ["nrformats=alpha"], "tags": ["increment", "nrformats", "option"]}
+{"id": "visual-V.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "V<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-Vjj.cx", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "Vjj<C-x>", "tags": ["increment", "visual"]}
+{"id": "visual-VGg.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "VGg<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-VG2g.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "VG2g<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-VGg.cx", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "VGg<C-x>", "tags": ["increment", "visual"]}
+{"id": "visual-VG3.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "VG3<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-vj.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "vj<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-dollar.cv.jj.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "$<C-v>jj<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-dollar.cv.jjg.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "$<C-v>jjg<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-wvl.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "wvl<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-VGg.ca.u", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "VGg<C-a>u", "tags": ["increment", "visual"]}
+{"id": "visual-Vj.ca.gv.cx", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "Vj<C-a>gv<C-x>", "tags": ["increment", "visual"]}
+{"id": "visual-ve.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "ve<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-vip.ca", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "vip<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-VG.ca.gv", "before": ["‸a 1 b 2", "c 3 d 4", "e 5", "no number", "g 7"], "keys": "VG<C-a>gv", "tags": ["increment", "visual"]}
+{"id": "cursor-ends-on-last-digit", "before": ["‸x 99 y"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "number-shrinks", "before": ["‸x 100 y"], "keys": "<C-x>", "tags": ["increment"]}
+{"id": "cursor-in-middle-of-number", "before": ["x 1‸23 y"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "cursor-after-number-fails", "before": ["x 123 ‸y"], "keys": "<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "crosses-zero-down", "before": ["‸1"], "keys": "3<C-x>", "tags": ["increment"]}
+{"id": "crosses-zero-up", "before": ["‸-2"], "keys": "5<C-a>", "tags": ["increment"]}
+{"id": "minus-as-word-separator", "before": ["foo-‸1"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "minus-after-space", "before": ["foo -‸1"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "hex-keeps-lowercase", "before": ["‸0xfa"], "keys": "3<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-keeps-uppercase", "before": ["‸0xFA"], "keys": "3<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-mixed-case", "before": ["‸0xaF"], "keys": "<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-prefix-case", "before": ["‸0XaF"], "keys": "<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-keeps-width", "before": ["‸0x00ff"], "keys": "<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-wraps", "before": ["‸0xffffffffffffffff"], "keys": "<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-below-zero-wraps", "before": ["‸0x0"], "keys": "<C-x>", "tags": ["increment", "hex"]}
+{"id": "hex-cursor-on-x", "before": ["0‸x0f"], "keys": "<C-a>", "tags": ["increment", "hex"]}
+{"id": "hex-digit-without-prefix-is-decimal", "before": ["‸ff 9"], "keys": "<C-a>", "tags": ["increment", "hex"]}
+{"id": "octal-carry", "before": ["‸0077"], "keys": "<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "octal"]}
+{"id": "octal-invalid-digit-is-decimal", "before": ["‸0079"], "keys": "<C-a>", "options": ["nrformats=octal"], "tags": ["increment", "octal"]}
+{"id": "invalid-octal-is-decimal-and-drops-zeros", "before": ["‸0079"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "leading-zeros-dropped-when-not-octal", "before": ["‸0099"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "leading-zero-is-octal-by-default", "before": ["‸0100"], "keys": "<C-x>", "tags": ["increment"]}
+{"id": "leading-zeros-negative", "before": ["‸-0005"], "keys": "10<C-a>", "tags": ["increment"]}
+{"id": "bin-keeps-width", "before": ["‸0b0011"], "keys": "<C-a>", "tags": ["increment", "bin"]}
+{"id": "bin-grows", "before": ["‸0b11"], "keys": "<C-a>", "tags": ["increment", "bin"]}
+{"id": "alpha-count", "before": ["‸a"], "keys": "5<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "alpha"]}
+{"id": "alpha-uppercase", "before": ["‸A"], "keys": "25<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "alpha"]}
+{"id": "alpha-under-cursor-wins-over-later-number", "before": ["‸a 5"], "keys": "<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "alpha"]}
+{"id": "alpha-in-word", "before": ["wo‸rd"], "keys": "<C-a>", "options": ["nrformats=alpha"], "tags": ["increment", "alpha"]}
+{"id": "unsigned-ignores-minus", "before": ["‸-5"], "keys": "<C-a>", "options": ["nrformats=unsigned"], "tags": ["increment", "unsigned"]}
+{"id": "unsigned-stops-at-zero", "before": ["‸2"], "keys": "5<C-x>", "options": ["nrformats=unsigned"], "tags": ["increment", "unsigned"]}
+{"id": "blank-minus-needs-blank", "before": ["a-‸5 b -5"], "keys": "<C-a>", "options": ["nrformats=blank"], "tags": ["increment", "blank"]}
+{"id": "decimal-int64-max-plus-one", "before": ["‸9223372036854775807"], "keys": "<C-a>", "tags": ["increment", "overflow"]}
+{"id": "no-number-fails", "before": ["‸abc def"], "keys": "<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "finds-number-later-on-line", "before": ["‸abc def 5"], "keys": "<C-a>", "tags": ["increment"]}
+{"id": "does-not-search-next-line", "before": ["‸abc", "5"], "keys": "<C-a>", "tags": ["increment", "expect-fail"]}
+{"id": "visual-only-first-number-per-line", "before": ["‸1 1 1", "1 1 1"], "keys": "Vj<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-block-column-restricts", "before": ["‸1 1 1", "1 1 1"], "keys": "ll<C-v>j$<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-partial-number", "before": ["‸12345"], "keys": "lvl<C-a>", "tags": ["increment", "visual"]}
+{"id": "visual-minus-outside-selection", "before": ["‸-5"], "keys": "lv<C-a>", "tags": ["increment", "visual"]}
+{"id": "g-ctrl-a-progressive", "before": ["‸0", "0", "0", "0"], "keys": "VGg<C-a>", "tags": ["increment", "visual"]}
+{"id": "g-ctrl-a-count-step", "before": ["‸0", "0", "0", "0"], "keys": "VG3g<C-a>", "tags": ["increment", "visual"]}
+{"id": "g-ctrl-x-progressive", "before": ["‸9", "9", "9"], "keys": "VGg<C-x>", "tags": ["increment", "visual"]}
+{"id": "g-ctrl-a-skips-lines-without-number", "before": ["‸0", "x", "0"], "keys": "VGg<C-a>", "tags": ["increment", "visual"]}
+{"id": "dot-repeat-visual-increment", "before": ["‸1", "1", "1", "1"], "keys": "Vj<C-a>jj.", "tags": ["increment", "visual", "repeat"]}
+{"id": "registers-untouched", "before": ["‸x 7"], "keys": "<C-a>", "tags": ["increment", "register"]}

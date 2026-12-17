@@ -1,0 +1,1 @@
+{"id": "bad-nomarker", "before": ["abc"], "keys": "x", "reason": "'before' must contain exactly one cursor marker"}

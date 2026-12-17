@@ -1,0 +1,891 @@
+{"id": "i.co.dwz.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "i<C-o>dwz<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "Ax.bs.bs-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "Ax<BS><BS>", "tags": ["insert", "enter-A"]}
+{"id": "A.cu.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "A<C-u><Esc>", "tags": ["insert", "enter-A"]}
+{"id": "A.co.dollar.z.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "A<C-o>$z<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "gIxy-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "gIxy", "tags": ["insert", "enter-gI"]}
+{"id": "gI.cu.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "gI<C-u><Esc>", "tags": ["insert", "enter-gI", "expect-fail"]}
+{"id": "ox.bs.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "ox<BS><Esc>", "tags": ["insert", "enter-o"]}
+{"id": "ox.left.y.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "ox<Left>y<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.co.dollar.z.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "o<C-o>$z<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.tab.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "o<Tab>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "ox.co.u-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "ox<C-o>u", "tags": ["insert", "enter-o"]}
+{"id": "O.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "O<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "Oxy-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "Oxy", "tags": ["insert", "enter-O"]}
+{"id": "O.co.x-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "O<C-o>x", "tags": ["insert", "enter-O"]}
+{"id": "O.sright.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "O<S-Right>x<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "3i.left.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3i<Left>x<Esc>", "tags": ["insert", "enter-3i", "expect-fail"]}
+{"id": "3i.up.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3i<Up>x<Esc>", "tags": ["insert", "enter-3i", "expect-fail"]}
+{"id": "3ix.cc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3ix<C-c>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.sleft.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3i<S-Left>x<Esc>", "tags": ["insert", "enter-3i", "expect-fail"]}
+{"id": "3i.cright.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3i<C-Right>x<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "2ax.bs.bs-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2ax<BS><BS>", "tags": ["insert", "enter-2a", "expect-fail"]}
+{"id": "2ax.cc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2ax<C-c>", "tags": ["insert", "enter-2a"]}
+{"id": "2I.cw.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2I<C-w><Esc>", "tags": ["insert", "enter-2I", "expect-fail"]}
+{"id": "2I.down.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2I<Down>x<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "2I.co.dwz.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2I<C-o>dwz<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "3A.bs-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3A<BS>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.down.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3A<Down>x<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.home.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3A<Home>x<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.end.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3A<End>x<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "2ox.cr.y.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2ox<CR>y<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "3Ox.cr.y.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3Ox<CR>y<Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "3O.sleft.x.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "3O<S-Left>x<Esc>", "tags": ["insert", "enter-3O", "expect-fail"]}
+{"id": "2gI.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2gI<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gIx.bs.bs-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2gIx<BS><BS>", "tags": ["insert", "enter-2gI", "expect-fail"]}
+{"id": "2gI.del.esc-1.1", "before": ["‸foo bar baz", "  indented text", "", "last"], "keys": "2gI<Del><Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "iab.sp.cd.cw.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "iab cd<C-w><Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.down.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "i<Down>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.co.x-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "i<C-o>x", "tags": ["insert", "enter-i"]}
+{"id": "ix.cc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "ix<C-c>", "tags": ["insert", "enter-i"]}
+{"id": "i.sright.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "i<S-Right>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "a.cright.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "a<C-Right>x<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "I.del.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "I<Del><Esc>", "tags": ["insert", "enter-I"]}
+{"id": "I.sleft.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "I<S-Left>x<Esc>", "tags": ["insert", "enter-I", "expect-fail"]}
+{"id": "A.co.dwz.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "A<C-o>dwz<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "gI.cu.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "gI<C-u><Esc>", "tags": ["insert", "enter-gI", "expect-fail"]}
+{"id": "gI.sleft.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "gI<S-Left>x<Esc>", "tags": ["insert", "enter-gI", "expect-fail"]}
+{"id": "gI.cleft.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "gI<C-Left>x<Esc>", "tags": ["insert", "enter-gI", "expect-fail"]}
+{"id": "ox.bs.bs-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "ox<BS><BS>", "tags": ["insert", "enter-o"]}
+{"id": "o.del.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "o<Del><Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.down.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "o<Down>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.home.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "o<Home>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.end.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "o<End>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "ox.left.y.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "ox<Left>y<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "O.co.dollar.z.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "O<C-o>$z<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "3ix.bs.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "3ix<BS><Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3iab.cg.ucd.esc.u-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "3iab<C-g>ucd<Esc>u", "tags": ["insert", "enter-3i"]}
+{"id": "2a.tab.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2a<Tab>x<Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2I.home.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2I<Home>x<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "2Ix.left.y.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2Ix<Left>y<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "2I.co.0z.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2I<C-o>0z<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "2o.right.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2o<Right>x<Esc>", "tags": ["insert", "enter-2o", "expect-fail"]}
+{"id": "2o.down.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2o<Down>x<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2ox.cc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2ox<C-c>", "tags": ["insert", "enter-2o"]}
+{"id": "3Ox.cc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "3Ox<C-c>", "tags": ["insert", "enter-3O"]}
+{"id": "3O.sleft.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "3O<S-Left>x<Esc>", "tags": ["insert", "enter-3O", "expect-fail"]}
+{"id": "2gIxy.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2gIxy<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gI.home.x.esc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2gI<Home>x<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gIx.cc-1.5", "before": ["foo ‸bar baz", "  indented text", "", "last"], "keys": "2gIx<C-c>", "tags": ["insert", "enter-2gI"]}
+{"id": "ixy.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "ixy<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.left.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "i<Left>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.up.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "i<Up>x<Esc>", "tags": ["insert", "enter-i", "expect-fail"]}
+{"id": "i.tab.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "i<Tab>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "a.bs-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "a<BS>", "tags": ["insert", "enter-a"]}
+{"id": "I.sleft.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "I<S-Left>x<Esc>", "tags": ["insert", "enter-I", "expect-fail"]}
+{"id": "Axy-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "Axy", "tags": ["insert", "enter-A"]}
+{"id": "Aab.sp.cd.cu.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "Aab cd<C-u><Esc>", "tags": ["insert", "enter-A"]}
+{"id": "A.up.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "A<Up>x<Esc>", "tags": ["insert", "enter-A", "expect-fail"]}
+{"id": "A.home.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "A<Home>x<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "A.co.dwz.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "A<C-o>dwz<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "A.sleft.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "A<S-Left>x<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "gI.bs-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "gI<BS>", "tags": ["insert", "enter-gI", "expect-fail"]}
+{"id": "gI.left.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "gI<Left>x<Esc>", "tags": ["insert", "enter-gI", "expect-fail"]}
+{"id": "gI.cright.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "gI<C-Right>x<Esc>", "tags": ["insert", "enter-gI"]}
+{"id": "oab.sp.cd.cu.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "oab cd<C-u><Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.down.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "o<Down>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.sleft.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "o<S-Left>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.cright.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "o<C-Right>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "3ix.bs.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "3ix<BS><Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3ix.left.y.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "3ix<Left>y<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "2ax.bs.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2ax<BS><Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2a.right.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2a<Right>x<Esc>", "tags": ["insert", "enter-2a", "expect-fail"]}
+{"id": "2a.co.0z.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2a<C-o>0z<Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2I.cu.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2I<C-u><Esc>", "tags": ["insert", "enter-2I", "expect-fail"]}
+{"id": "2I.end.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2I<End>x<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "3Aab.sp.cd.cu.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "3Aab cd<C-u><Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3Ax.co.u-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "3Ax<C-o>u", "tags": ["insert", "enter-3A"]}
+{"id": "2o.bs-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2o<BS>", "tags": ["insert", "enter-2o"]}
+{"id": "2o.left.x.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2o<Left>x<Esc>", "tags": ["insert", "enter-2o", "expect-fail"]}
+{"id": "2o.co.dollar.z.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2o<C-o>$z<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "3O.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "3O<Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "2gIx.left.y.esc-1.11", "before": ["foo bar ba‸z", "  indented text", "", "last"], "keys": "2gIx<Left>y<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "i.home.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "i<Home>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "ax.cc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "ax<C-c>", "tags": ["insert", "enter-a"]}
+{"id": "a.sleft.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "a<S-Left>x<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "Ix.co.u-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "Ix<C-o>u", "tags": ["insert", "enter-I"]}
+{"id": "Ax.bs.bs-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "Ax<BS><BS>", "tags": ["insert", "enter-A"]}
+{"id": "A.left.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "A<Left>x<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "gIx.co.u-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "gIx<C-o>u", "tags": ["insert", "enter-gI"]}
+{"id": "oxy.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "oxy<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.del.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "o<Del><Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.end.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "o<End>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.sright.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "o<S-Right>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "Ox.cr.y.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "Ox<CR>y<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.cw.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "O<C-w><Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.co.0z.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "O<C-o>0z<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.sleft.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "O<S-Left>x<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "3i.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3i<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.del.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3i<Del><Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.cw.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3i<C-w><Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.co.dwz.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3i<C-o>dwz<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.co.dollar.z.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3i<C-o>$z<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.cleft.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3i<C-Left>x<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "2Iab.sp.cd.cu.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "2Iab cd<C-u><Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "3Axy.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3Axy<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.bs-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3A<BS>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.right.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3A<Right>x<Esc>", "tags": ["insert", "enter-3A", "expect-fail"]}
+{"id": "3A.co.x-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3A<C-o>x", "tags": ["insert", "enter-3A"]}
+{"id": "3A.co.0z.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3A<C-o>0z<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.cleft.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3A<C-Left>x<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "2ox.bs.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "2ox<BS><Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2oab.sp.cd.cu.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "2oab cd<C-u><Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2o.co.dwz.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "2o<C-o>dwz<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2o.sright.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "2o<S-Right>x<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2oab.cg.ucd.esc.u-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "2oab<C-g>ucd<Esc>u", "tags": ["insert", "enter-2o"]}
+{"id": "3O.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3O<Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "3Oxy-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3Oxy", "tags": ["insert", "enter-3O"]}
+{"id": "3O.tab.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3O<Tab>x<Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "3O.sright.x.esc-2.3", "before": ["foo bar baz", "  ‸indented text", "", "last"], "keys": "3O<S-Right>x<Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "ix.cr.y.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "ix<CR>y<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "ixy-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "ixy", "tags": ["insert", "enter-i"]}
+{"id": "i.cu.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "i<C-u><Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.co.dollar.z.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "i<C-o>$z<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.cleft.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "i<C-Left>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "ax.cr.y.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "ax<CR>y<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "a.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "a<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "a.left.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "a<Left>x<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "I.up.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "I<Up>x<Esc>", "tags": ["insert", "enter-I"]}
+{"id": "Ax.bs.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "Ax<BS><Esc>", "tags": ["insert", "enter-A"]}
+{"id": "Aab.sp.cd.cu.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "Aab cd<C-u><Esc>", "tags": ["insert", "enter-A"]}
+{"id": "Ax.cc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "Ax<C-c>", "tags": ["insert", "enter-A"]}
+{"id": "Ax.co.u-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "Ax<C-o>u", "tags": ["insert", "enter-A"]}
+{"id": "gI.right.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "gI<Right>x<Esc>", "tags": ["insert", "enter-gI"]}
+{"id": "gI.sright.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "gI<S-Right>x<Esc>", "tags": ["insert", "enter-gI"]}
+{"id": "o.home.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "o<Home>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "Oab.sp.cd.cw.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "Oab cd<C-w><Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.up.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "O<Up>x<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "3i.cu.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "3i<C-u><Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.home.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "3i<Home>x<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.cleft.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "3i<C-Left>x<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "2a.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2a<Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2a.bs-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2a<BS>", "tags": ["insert", "enter-2a"]}
+{"id": "2Ixy.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2Ixy<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "2Ix.co.u-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2Ix<C-o>u", "tags": ["insert", "enter-2I"]}
+{"id": "2Iab.cg.ucd.esc.u-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2Iab<C-g>ucd<Esc>u", "tags": ["insert", "enter-2I"]}
+{"id": "3A.right.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "3A<Right>x<Esc>", "tags": ["insert", "enter-3A", "expect-fail"]}
+{"id": "2o.home.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2o<Home>x<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2o.tab.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2o<Tab>x<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2oab.cg.ucd.esc.u-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2oab<C-g>ucd<Esc>u", "tags": ["insert", "enter-2o"]}
+{"id": "2gIx.bs.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2gIx<BS><Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gI.left.x.esc-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2gI<Left>x<Esc>", "tags": ["insert", "enter-2gI", "expect-fail"]}
+{"id": "2gIx.co.u-2.10", "before": ["foo bar baz", "  indente‸d text", "", "last"], "keys": "2gIx<C-o>u", "tags": ["insert", "enter-2gI"]}
+{"id": "ixy-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "ixy", "tags": ["insert", "enter-i"]}
+{"id": "i.co.dwz.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "i<C-o>dwz<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "ix.cc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "ix<C-c>", "tags": ["insert", "enter-i"]}
+{"id": "a.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "a<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "ax.bs.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "ax<BS><Esc>", "tags": ["insert", "enter-a"]}
+{"id": "a.left.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "a<Left>x<Esc>", "tags": ["insert", "enter-a", "expect-fail"]}
+{"id": "a.co.x-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "a<C-o>x", "tags": ["insert", "enter-a"]}
+{"id": "a.tab.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "a<Tab>x<Esc>", "tags": ["insert", "enter-a"]}
+{"id": "I.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "I<Esc>", "tags": ["insert", "enter-I"]}
+{"id": "Iab.sp.cd.cw.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "Iab cd<C-w><Esc>", "tags": ["insert", "enter-I"]}
+{"id": "A.cleft.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "A<C-Left>x<Esc>", "tags": ["insert", "enter-A"]}
+{"id": "gI.down.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "gI<Down>x<Esc>", "tags": ["insert", "enter-gI"]}
+{"id": "oxy.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "oxy<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.left.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "o<Left>x<Esc>", "tags": ["insert", "enter-o", "expect-fail"]}
+{"id": "o.up.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "o<Up>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.sright.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "o<S-Right>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.cright.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "o<C-Right>x<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "oab.cg.ucd.esc.u-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "oab<C-g>ucd<Esc>u", "tags": ["insert", "enter-o"]}
+{"id": "Oab.sp.cd.cw.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "Oab cd<C-w><Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.sright.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "O<S-Right>x<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "3i.co.0z.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "3i<C-o>0z<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3i.sleft.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "3i<S-Left>x<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "2ax.bs.bs-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2ax<BS><BS>", "tags": ["insert", "enter-2a"]}
+{"id": "2a.bs-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2a<BS>", "tags": ["insert", "enter-2a"]}
+{"id": "2a.cu.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2a<C-u><Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2a.cleft.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2a<C-Left>x<Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2I.bs-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2I<BS>", "tags": ["insert", "enter-2I"]}
+{"id": "2Ix.co.u-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2Ix<C-o>u", "tags": ["insert", "enter-2I"]}
+{"id": "3Axy.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "3Axy<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "3A<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.end.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "3A<End>x<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "2oab.sp.cd.cu.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2oab cd<C-u><Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "3Ox.cr.y.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "3Ox<CR>y<Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "2gI.home.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2gI<Home>x<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gI.tab.x.esc-3.1", "before": ["foo bar baz", "  indented text", "‸", "last"], "keys": "2gI<Tab>x<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "ixy.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "ixy<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "i.end.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "i<End>x<Esc>", "tags": ["insert", "enter-i"]}
+{"id": "ax.bs.bs-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "ax<BS><BS>", "tags": ["insert", "enter-a"]}
+{"id": "a.del.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "a<Del><Esc>", "tags": ["insert", "enter-a", "expect-fail"]}
+{"id": "aab.cg.ucd.esc.u-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "aab<C-g>ucd<Esc>u", "tags": ["insert", "enter-a"]}
+{"id": "I.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "I<Esc>", "tags": ["insert", "enter-I"]}
+{"id": "Iab.sp.cd.cw.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "Iab cd<C-w><Esc>", "tags": ["insert", "enter-I"]}
+{"id": "Iab.sp.cd.cu.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "Iab cd<C-u><Esc>", "tags": ["insert", "enter-I"]}
+{"id": "gIxy.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "gIxy<Esc>", "tags": ["insert", "enter-gI"]}
+{"id": "gI.bs-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "gI<BS>", "tags": ["insert", "enter-gI"]}
+{"id": "o.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "o<Esc>", "tags": ["insert", "enter-o"]}
+{"id": "o.del.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "o<Del><Esc>", "tags": ["insert", "enter-o", "expect-fail"]}
+{"id": "Oxy.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "Oxy<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "O<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "Ox.bs.bs-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "Ox<BS><BS>", "tags": ["insert", "enter-O"]}
+{"id": "O.cu.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "O<C-u><Esc>", "tags": ["insert", "enter-O"]}
+{"id": "Oab.sp.cd.cu.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "Oab cd<C-u><Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.co.0z.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "O<C-o>0z<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "O.sleft.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "O<S-Left>x<Esc>", "tags": ["insert", "enter-O"]}
+{"id": "3i.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3i<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "3ix.left.y.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3ix<Left>y<Esc>", "tags": ["insert", "enter-3i"]}
+{"id": "2a.right.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2a<Right>x<Esc>", "tags": ["insert", "enter-2a", "expect-fail"]}
+{"id": "2a.co.dollar.z.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2a<C-o>$z<Esc>", "tags": ["insert", "enter-2a"]}
+{"id": "2a.sright.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2a<S-Right>x<Esc>", "tags": ["insert", "enter-2a", "expect-fail"]}
+{"id": "2ax.co.u-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2ax<C-o>u", "tags": ["insert", "enter-2a"]}
+{"id": "2I.right.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2I<Right>x<Esc>", "tags": ["insert", "enter-2I"]}
+{"id": "3Aab.sp.cd.cu.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3Aab cd<C-u><Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "3A.left.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3A<Left>x<Esc>", "tags": ["insert", "enter-3A"]}
+{"id": "2o.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2o<Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2oxy-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2oxy", "tags": ["insert", "enter-2o"]}
+{"id": "2o.del.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2o<Del><Esc>", "tags": ["insert", "enter-2o", "expect-fail"]}
+{"id": "2o.cu.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2o<C-u><Esc>", "tags": ["insert", "enter-2o"]}
+{"id": "2o.left.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2o<Left>x<Esc>", "tags": ["insert", "enter-2o", "expect-fail"]}
+{"id": "2o.right.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2o<Right>x<Esc>", "tags": ["insert", "enter-2o", "expect-fail"]}
+{"id": "2ox.co.u-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2ox<C-o>u", "tags": ["insert", "enter-2o"]}
+{"id": "3O.cw.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3O<C-w><Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "3O.cu.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3O<C-u><Esc>", "tags": ["insert", "enter-3O"]}
+{"id": "3O.right.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3O<Right>x<Esc>", "tags": ["insert", "enter-3O", "expect-fail"]}
+{"id": "3Ox.co.u-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3Ox<C-o>u", "tags": ["insert", "enter-3O"]}
+{"id": "3Oab.cg.ucd.esc.u-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "3Oab<C-g>ucd<Esc>u", "tags": ["insert", "enter-3O"]}
+{"id": "2gIx.bs.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2gIx<BS><Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gI.tab.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2gI<Tab>x<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "2gI.cleft.x.esc-4.4", "before": ["foo bar baz", "  indented text", "", "las‸t"], "keys": "2gI<C-Left>x<Esc>", "tags": ["insert", "enter-2gI"]}
+{"id": "count-i-newline", "before": ["‸x"], "keys": "3ia<CR><Esc>", "tags": ["insert", "count"]}
+{"id": "count-o-multiline", "before": ["‸x"], "keys": "2oa<CR>b<Esc>", "tags": ["insert", "count"]}
+{"id": "count-A-dot", "before": ["‸x", "y"], "keys": "2Aab<Esc>j.", "tags": ["insert", "count", "repeat"]}
+{"id": "count-i-dot-newcount", "before": ["‸x"], "keys": "2iab<Esc>3.", "tags": ["insert", "count", "repeat"]}
+{"id": "count-i-left-arrow-drops-count", "before": ["‸x"], "keys": "3ia<Left>b<Esc>", "tags": ["insert", "count"]}
+{"id": "count-i-ctrl-c-no-repeat", "before": ["‸x"], "keys": "3ia<C-c>", "tags": ["insert", "count"]}
+{"id": "count-i-ctrl-o-drops-count", "before": ["‸x y"], "keys": "3ia<C-o>lb<Esc>", "tags": ["insert", "count"]}
+{"id": "esc-moves-left", "before": ["ab‸c"], "keys": "i<Esc>", "tags": ["insert"]}
+{"id": "esc-at-col1-stays", "before": ["‸abc"], "keys": "i<Esc>", "tags": ["insert"]}
+{"id": "a-at-eol-esc", "before": ["ab‸c"], "keys": "a<Esc>", "tags": ["insert"]}
+{"id": "a-on-empty-line", "before": ["‸"], "keys": "ax<Esc>", "tags": ["insert"]}
+{"id": "I-skips-indent", "before": ["   a‸bc"], "keys": "Ix<Esc>", "tags": ["insert"]}
+{"id": "gI-column-one", "before": ["   a‸bc"], "keys": "gIx<Esc>", "tags": ["insert"]}
+{"id": "I-on-blank-only-line", "before": [" ‸  "], "keys": "Ix<Esc>", "tags": ["insert"]}
+{"id": "bs-indent.comma.eol.comma.start-i.bs.bs.bs.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<BS><BS><BS><BS><BS><BS><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-ixy.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<BS><BS><BS><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-i.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "i<C-w><C-w><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-ixy.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-ixy.cu.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><C-u><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-caret.i.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<BS><BS><BS><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-caret.i.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<C-w><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-caret.i.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<C-u><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-0i.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-u><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-a.cr.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "a<CR><BS><BS><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.start-ox.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ox<BS><BS><Esc>", "options": ["backspace=indent,eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-none-i.bs.bs.bs.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<BS><BS><BS><BS><BS><BS><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-none-ix.sp.y.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "ix y<C-w><C-w><C-w><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-none-ixy.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-none-ixy.cu.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><C-u><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-none-0i.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<BS><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-none-A.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "A<C-w><C-w><C-w><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-none-o.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "o<BS><Esc>", "options": ["backspace="], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-ix.sp.y.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "ix y<C-w><C-w><C-w><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-ixy.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol-A.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "A<C-w><C-w><C-w><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-A.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "A<C-u><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-0i.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-w><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-a.cr.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "a<CR><BS><BS><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-i.left.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Left><BS><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol-o.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "o<BS><Esc>", "options": ["backspace=eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-start-i.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "i<C-w><C-w><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-ix.sp.y.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "ix y<C-w><C-w><C-w><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-i.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "i<C-u><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-ixy.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-ixy.cu.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<C-u><C-u><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-caret.i.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<BS><BS><BS><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-start-Ax.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "Ax<C-u><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-i.del.del.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Del><Del><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-start-A.del.esc", "before": ["first", "  sec‸ond word"], "keys": "A<Del><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-start-a.cr.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "a<CR><BS><BS><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-start-ia.sp.b.esc.a.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ia b<Esc>a<BS><BS><Esc>", "options": ["backspace=start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent-i.bs.bs.bs.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<BS><BS><BS><BS><BS><BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-ixy.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<BS><BS><BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-i.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "i<C-w><C-w><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-0i.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-caret.i.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<BS><BS><BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-Ax.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "Ax<C-u><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent-A.del.esc", "before": ["first", "  sec‸ond word"], "keys": "A<Del><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-0i.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-w><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-i.left.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Left><BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-o.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "o<BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent-ox.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ox<BS><BS><Esc>", "options": ["backspace=indent"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-ixy.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<BS><BS><BS><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-A.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "A<C-w><C-w><C-w><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-A.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "A<C-u><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-i.del.del.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Del><Del><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol-A.del.esc", "before": ["first", "  sec‸ond word"], "keys": "A<Del><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-0i.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-u><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-ia.sp.b.esc.a.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ia b<Esc>a<BS><BS><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-indent.comma.eol-o.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "o<BS><Esc>", "options": ["backspace=indent,eol"], "tags": ["insert", "backspace", "option", "expect-fail"]}
+{"id": "bs-eol.comma.start-ixy.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ixy<BS><BS><BS><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-ix.sp.y.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "ix y<C-w><C-w><C-w><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-caret.i.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<BS><BS><BS><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-caret.i.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<C-w><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-caret.i.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "^i<C-u><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-Ax.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "Ax<C-u><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-i.del.del.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Del><Del><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-0i.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-w><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-0i.cu.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-u><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-a.cr.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "a<CR><BS><BS><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-i.left.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Left><BS><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-eol.comma.start-ox.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ox<BS><BS><Esc>", "options": ["backspace=eol,start"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-i.bs.bs.bs.bs.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<BS><BS><BS><BS><BS><BS><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-i.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "i<C-w><C-w><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-A.cw.cw.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "A<C-w><C-w><C-w><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-i.del.del.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Del><Del><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-0i.cw.esc", "before": ["first", "  sec‸ond word"], "keys": "0i<C-w><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-a.cr.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "a<CR><BS><BS><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-i.left.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "i<Left><BS><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-ia.sp.b.esc.a.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ia b<Esc>a<BS><BS><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "bs-indent.comma.eol.comma.nostop-ox.bs.bs.esc", "before": ["first", "  sec‸ond word"], "keys": "ox<BS><BS><Esc>", "options": ["backspace=indent,eol,nostop"], "tags": ["insert", "backspace", "option"]}
+{"id": "ind-ai-ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-o.esc.ix.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Esc>ix<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-ox.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<CR>y<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-i.cr.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<CR><Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-A.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<CR><CR>x<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-ox.ct.ct.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-t><C-t>y<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-o0.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o0<C-d>x<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-A.ct.ct.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<C-t><C-t><C-d><Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-Sx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Sx<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-ccx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ccx<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-jox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jox<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-jOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jOx<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-kox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kox<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-ggOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ggOx<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-o.sp.sp.x.cr.bs.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o  x<CR><BS>y<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-3ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "3ox<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai-A.sp.lbrace.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A {<CR>y<Esc>", "options": ["autoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Ox<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-o.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-A.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<CR><CR>x<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-o.caret.cd.x.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o^<C-d>x<CR>y<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-i.cd.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><C-d><Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-A.ct.ct.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<C-t><C-t><C-d><Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-S.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "S<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-Sx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Sx<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-jOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jOx<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-ko.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko}<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-ox.esc.jo.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>jo<Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-0i.tab.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-noai-0i.tab.bs.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><BS><Esc>", "options": ["noautoindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-o.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-i.cr.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<CR><Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-o.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-d>x<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-o0.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o0<C-d>x<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-i.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-i.cd.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><C-d><Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-S.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "S<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-Go.tab.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Go<Tab>x<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-o.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<CR><CR>x<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-3ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "3ox<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-2Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "2Ox<Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.si-0i.tab.bs.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><BS><Esc>", "options": ["autoindent", "smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-ox.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<CR>y<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-A.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<CR><CR>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-o0.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o0<C-d>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-i.ct.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-t><Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-S.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "S<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-Sx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Sx<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-jOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jOx<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-kox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kox<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-ko.hash.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko#x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-Go.tab.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Go<Tab>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-o.tab.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Tab><BS>x<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-ox.esc.jo.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>jo<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-3ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "3ox<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-2Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "2Ox<Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-si-0i.tab.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><Esc>", "options": ["smartindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Ox<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-o.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<CR>x<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-A.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<CR><CR>x<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-o.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-d>x<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-ox.ct.ct.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-t><C-t>y<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-i.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-Sx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Sx<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-ccx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ccx<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-ko.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko}<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-ggOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ggOx<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-o.tab.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Tab><BS>x<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-2Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "2Ox<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-A.sp.lbrace.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A {<CR>y<Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-0i.tab.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.et.comma.sw.eq.4-0i.tab.bs.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><BS><Esc>", "options": ["autoindent", "expandtab", "shiftwidth=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-ox.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<CR>y<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-o.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<CR>x<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-i.cr.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<CR><Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-A.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<CR><CR>x<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-o.caret.cd.x.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o^<C-d>x<CR>y<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-i.ct.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-t><Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-i.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-kox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kox<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-ko.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko}<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-ox.esc.jo.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>jo<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.4.comma.ts.eq.8-2Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "2Ox<Esc>", "options": ["autoindent", "shiftwidth=4", "tabstop=8", "noexpandtab"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-o.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<CR>x<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-i.cr.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<CR><Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-o0.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o0<C-d>x<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-i.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-A.ct.ct.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<C-t><C-t><C-d><Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-Sx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Sx<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-ccx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ccx<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-jOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jOx<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-kox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kox<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-ko.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko}<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-ko.hash.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko#x<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-o.sp.sp.x.cr.bs.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o  x<CR><BS>y<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.3.comma.shiftro-2Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "2Ox<Esc>", "options": ["autoindent", "shiftwidth=3", "shiftround"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-ox.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<CR>y<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-A.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<CR><CR>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-d>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-ox.cd.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-d>y<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.caret.cd.x.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o^<C-d>x<CR>y<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-A.ct.ct.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A<C-t><C-t><C-d><Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-S.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "S<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-ccx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ccx<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-jox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jox<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-Go.tab.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Go<Tab>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<BS>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.tab.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Tab><BS>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.sp.sp.x.cr.bs.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o  x<CR><BS>y<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-o.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<CR><CR>x<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.sw.eq.0.comma.ts.eq.4-3ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "3ox<Esc>", "options": ["autoindent", "shiftwidth=0", "tabstop=4"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-Ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Ox<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-ox.ct.ct.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-t><C-t>y<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-i.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-i.cd.cd.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-d><C-d><Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-S.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "S<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-o.tab.bs.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Tab><BS>x<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-o.cr.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<CR><CR>x<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-ox.esc.jo.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>jo<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-3ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "3ox<Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-ai.comma.copyindent-0i.tab.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><Esc>", "options": ["autoindent", "copyindent"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-o.esc.ix.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<Esc>ix<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-a.cr.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "a<CR>x<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-i.cr.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<CR><Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-o.ct.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-t>x<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-o.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o<C-d>x<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-ox.ct.ct.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<C-t><C-t>y<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-o0.cd.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o0<C-d>x<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-i.ct.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "i<C-t><Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-S.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "S<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-ccx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ccx<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-jox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jox<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-jOx.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "jOx<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-kA.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "kA<CR>}<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-ko.hash.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ko#x<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-o.lbrace.cr.x.cr.rbrace.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "o{<CR>x<CR>}<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-Go.tab.x.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "Go<Tab>x<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-ox.esc.jo.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "ox<Esc>jo<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-3ox.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "3ox<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-A.sp.lbrace.cr.y.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "A {<CR>y<Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "ind-cindent.comma.sw.eq.2-0i.tab.esc", "before": ["if (x) {", "    foo‸bar", "\tbaz", "}"], "keys": "0i<Tab><Esc>", "options": ["cindent", "shiftwidth=2"], "tags": ["insert", "indent", "option"]}
+{"id": "tab-ts.eq.8-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-jA.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jA<Tab>q<Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-3jA.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jA<BS><BS><Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-2jI.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<Tab><Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-Vjj.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjj>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-ts.eq.8-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["tabstop=8"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-a.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Esc>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j>>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-lt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": "<lt>3j", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-jA.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jA<Tab>q<Esc>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-3jI.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<BS><Esc>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-Vjj.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjj>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et-3j.colon.gt.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:>><CR>", "options": ["expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-a.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><BS><Esc>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-i.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<C-t><Esc>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-3jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-d><Esc>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j<lt><lt>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-2j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j<lt><lt>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-2ja.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2ja<BS><Esc>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-a.sp.sp.sp.sp.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a    <BS><Esc>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-colon.gt.2.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":>2<CR>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-et.comma.ts.eq.4-3j.colon.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:><CR>", "options": ["expandtab", "tabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-a.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><BS><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-A.sp.sp.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "A  <Tab>q<Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-3jA.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jA<BS><BS><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-a.sp.sp.sp.sp.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a    <BS><Esc>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4-3j.colon.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:><CR>", "options": ["softtabstop=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-3jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-d><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-3jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-t><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-2jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<C-t><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-2jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<C-d><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-2j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j>>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-lt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": "<lt>3j", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-ja.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ja<Tab>q<Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-2jI.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<Tab><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-a.sp.sp.sp.sp.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a    <BS><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.et-ia.tab.b.tab.c.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ia<Tab>b<Tab>c<Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-a.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><BS><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-3jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-d><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j<lt><lt>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-2j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j<lt><lt>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-lt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": "<lt>3j", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-jA.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jA<Tab>q<Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-3jA.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jA<BS><BS><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-2ja.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2ja<BS><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-2jI.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<Tab><Esc>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-Vjj.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjj>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.4.comma.ts.eq.4.comma.s-3j.colon.gt.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:>><CR>", "options": ["softtabstop=4", "tabstop=4", "shiftwidth=4"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-a.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-A.sp.sp.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "A  <Tab>q<Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-i.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<C-t><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-2jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<C-t><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-2j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j<lt><lt>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-lt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": "<lt>3j", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-ja.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ja<Tab>q<Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-3jA.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jA<BS><BS><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-3j0i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j0i<Tab><Esc>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-colon.gt.2.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":>2<CR>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.minus.1.comma.sw.eq.2-3j.colon.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:><CR>", "options": ["softtabstop=-1", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-a.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><BS><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-3jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-d><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j<lt><lt>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-2j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j<lt><lt>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-3j2.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j2>>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option", "expect-fail"]}
+{"id": "tab-smarttab.comma.sw.eq.2-2ja.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2ja<BS><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-2jI.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<Tab><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-Vjj.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjj>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-3j0i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j0i<Tab><Esc>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-smarttab.comma.sw.eq.2-3j.colon.gt.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:>><CR>", "options": ["smarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-a.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-A.sp.sp.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "A  <Tab>q<Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j>>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3j2.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j2>>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option", "expect-fail"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3jA.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jA<BS><BS><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3jI.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<BS><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-a.sp.sp.sp.sp.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a    <BS><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3j0i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j0i<Tab><Esc>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-colon.gt.2.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":>2<CR>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-nosmarttab.comma.sw.eq.2-3j.colon.gt.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:>><CR>", "options": ["nosmarttab", "shiftwidth=2"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-a.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-a.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><BS><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-A.sp.sp.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "A  <Tab>q<Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-2jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<C-t><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j>>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j<lt><lt>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-3jI.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<BS><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-2jI.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<Tab><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-colon.gt.2.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":>2<CR>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.shiftround-3j.colon.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:><CR>", "options": ["shiftwidth=4", "shiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-a.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-a.tab.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-A.sp.sp.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "A  <Tab>q<Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j>>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "j<lt><lt>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-ja.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ja<Tab>q<Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-3jI.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<BS><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-3j0i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j0i<Tab><Esc>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.noshiftround-3j.colon.gt.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:>><CR>", "options": ["shiftwidth=4", "noshiftround"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-i.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<C-t><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-t><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-3jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-t><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-2jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<C-t><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-3j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j>>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-2j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j<lt><lt>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-jA.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jA<Tab>q<Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-ja.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ja<Tab>q<Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-3jI.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<BS><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-2jI.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<Tab><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-a.sp.sp.sp.sp.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a    <BS><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-ia.tab.b.tab.c.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ia<Tab>b<Tab>c<Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-3j0i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j0i<Tab><Esc>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.3.comma.ts.eq.5.comma.st-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["shiftwidth=3", "tabstop=5", "softtabstop=3"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-a.tab.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-A.sp.sp.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "A  <Tab>q<Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-a.sp.tab.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a <Tab><BS><BS><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3jI.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-t><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j<lt><lt>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-2j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j>>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3j2.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j2>>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option", "expect-fail"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-ja.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ja<Tab>q<Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3jA.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jA<BS><BS><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3jI.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<BS><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-2ja.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2ja<BS><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-a.sp.sp.sp.sp.sp.sp.bs.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a      <BS><BS><Esc>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-colon.pct.lt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":%<lt><CR>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3j.colon.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:><CR>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sts.eq.2.comma.et.comma.sw.eq.-3j.colon.gt.gt.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3j:>><CR>", "options": ["softtabstop=2", "expandtab", "shiftwidth=2", "smarttab"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-i.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<Tab><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-a.tab.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-a.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><BS><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-a.tab.tab.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a<Tab><Tab><BS><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-i.ct.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "i<C-t><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jI<C-d><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-3jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "3jI<C-d><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-2jI.cd.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2jI<C-d><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-2j.gt.gt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j>>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-2j.lt.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "2j<lt><lt>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-gt.3j", "before": ["‸x", "  y", "\tz", "   w"], "keys": ">3j", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-jA.tab.q.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "jA<Tab>q<Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-a.sp.sp.sp.sp.bs.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "a    <BS><Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-ia.tab.b.tab.c.esc", "before": ["‸x", "  y", "\tz", "   w"], "keys": "ia<Tab>b<Tab>c<Esc>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-Vjjj.lt", "before": ["‸x", "  y", "\tz", "   w"], "keys": "Vjjj<lt>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tab-sw.eq.4.comma.varts.eq.2.comma-colon.gt.2.cr", "before": ["‸x", "  y", "\tz", "   w"], "keys": ":>2<CR>", "options": ["shiftwidth=4", "vartabstop=2,6", "softtabstop=0"], "tags": ["insert", "tab", "option"]}
+{"id": "tw-tw.eq.10-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-wi.sp.x.sp.y.sp.z.sp.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "wi x y z <Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-0iq.sp.w.sp.e.sp.r.sp.t.sp.y.sp.u.sp.i.s", "before": ["‸aaa bbb ccc ddd"], "keys": "0iq w e r t y u i o p <Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-A.sp.e.esc.dot", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>.", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-A.sp.sp.eee.sp.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A  eee  fff<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-otwelve.sp.chars.sp.thirteen.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "otwelve chars thirteen<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-Reee.sp.fff.sp.ggg.sp.hhh.sp.iii.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "Reee fff ggg hhh iii<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-A.sp.u65e5.u672c.u8a9e.sp.u30c6.u30b9.u3", "before": ["‸aaa bbb ccc ddd"], "keys": "A 日本語 テスト 文字 列<Esc>", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-A.sp.e.esc.gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>gqq", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10-J", "before": ["‸aaa bbb ccc ddd"], "keys": "J", "options": ["textwidth=10"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.sp.eeeeeeeeeeeeeeeee.sp.f.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eeeeeeeeeeeeeeeee f<Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.sp.e", "before": ["‸aaa bbb ccc ddd"], "keys": "A e", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.cr.one.sp.two.sp.three.sp.four.sp.five", "before": ["‸aaa bbb ccc ddd"], "keys": "A<CR>one two three four five<Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-0iq.sp.w.sp.e.sp.r.sp.t.sp.y.sp.u.sp.i.s", "before": ["‸aaa bbb ccc ddd"], "keys": "0iq w e r t y u i o p <Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-I.sp.sp.sp.esc.A.sp.eee.sp.fff.sp.ggg.es", "before": ["‸aaa bbb ccc ddd"], "keys": "I   <Esc>A eee fff ggg<Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.sp.sp.eee.sp.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A  eee  fff<Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.autoindent-A.sp.e.esc.gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>gqq", "options": ["textwidth=10", "autoindent"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-A.sp.eeeeeeeeeeeeeeeee.sp.f.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eeeeeeeeeeeeeeeee f<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-A.sp.e", "before": ["‸aaa bbb ccc ddd"], "keys": "A e", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-A.cr.one.sp.two.sp.three.sp.four.sp.five", "before": ["‸aaa bbb ccc ddd"], "keys": "A<CR>one two three four five<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-0iq.sp.w.sp.e.sp.r.sp.t.sp.y.sp.u.sp.i.s", "before": ["‸aaa bbb ccc ddd"], "keys": "0iq w e r t y u i o p <Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-I.sp.sp.sp.esc.A.sp.eee.sp.fff.sp.ggg.es", "before": ["‸aaa bbb ccc ddd"], "keys": "I   <Esc>A eee fff ggg<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-dollar.a.sp.eee.esc.u", "before": ["‸aaa bbb ccc ddd"], "keys": "$a eee<Esc>u", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-A.sp.sp.eee.sp.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A  eee  fff<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-ccone.sp.two.sp.three.sp.four.sp.five.sp", "before": ["‸aaa bbb ccc ddd"], "keys": "ccone two three four five six<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-otwelve.sp.chars.sp.thirteen.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "otwelve chars thirteen<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-A.sp.u65e5.u672c.u8a9e.sp.u30c6.u30b9.u3", "before": ["‸aaa bbb ccc ddd"], "keys": "A 日本語 テスト 文字 列<Esc>", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.20-gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "gqq", "options": ["textwidth=20"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.eeeeeeeeeeeeeeeee.sp.f.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eeeeeeeeeeeeeeeee f<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-I.sp.sp.sp.esc.A.sp.eee.sp.fff.sp.ggg.es", "before": ["‸aaa bbb ccc ddd"], "keys": "I   <Esc>A eee fff ggg<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-dollar.a.sp.eee.esc.u", "before": ["‸aaa bbb ccc ddd"], "keys": "$a eee<Esc>u", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.sp.eee.sp.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A  eee  fff<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.u65e5.u672c.u8a9e.sp.u30c6.u30b9.u3", "before": ["‸aaa bbb ccc ddd"], "keys": "A 日本語 テスト 文字 列<Esc>", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "gqq", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq-A.sp.eee.sp.fff.esc.uu", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>uu", "options": ["textwidth=10", "formatoptions="], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-A.sp.e", "before": ["‸aaa bbb ccc ddd"], "keys": "A e", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-A.cr.one.sp.two.sp.three.sp.four.sp.five", "before": ["‸aaa bbb ccc ddd"], "keys": "A<CR>one two three four five<Esc>", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-I.sp.sp.sp.esc.A.sp.eee.sp.fff.sp.ggg.es", "before": ["‸aaa bbb ccc ddd"], "keys": "I   <Esc>A eee fff ggg<Esc>", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-dollar.a.sp.eee.esc.u", "before": ["‸aaa bbb ccc ddd"], "keys": "$a eee<Esc>u", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-A.sp.u65e5.u672c.u8a9e.sp.u30c6.u30b9.u3", "before": ["‸aaa bbb ccc ddd"], "keys": "A 日本語 テスト 文字 列<Esc>", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.eq.tcq1-A.sp.e.esc.gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>gqq", "options": ["textwidth=10", "formatoptions=tcq1"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.l-wi.sp.x.sp.y.sp.z.sp.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "wi x y z <Esc>", "options": ["textwidth=10", "formatoptions+=l"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.l-dollar.a.sp.eee.esc.u", "before": ["‸aaa bbb ccc ddd"], "keys": "$a eee<Esc>u", "options": ["textwidth=10", "formatoptions+=l"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.l-ccone.sp.two.sp.three.sp.four.sp.five.sp", "before": ["‸aaa bbb ccc ddd"], "keys": "ccone two three four five six<Esc>", "options": ["textwidth=10", "formatoptions+=l"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.l-otwelve.sp.chars.sp.thirteen.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "otwelve chars thirteen<Esc>", "options": ["textwidth=10", "formatoptions+=l"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.l-gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "gqq", "options": ["textwidth=10", "formatoptions+=l"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.l-A.sp.eee.sp.fff.esc.uu", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>uu", "options": ["textwidth=10", "formatoptions+=l"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.eeeeeeeeeeeeeeeee.sp.f.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eeeeeeeeeeeeeeeee f<Esc>", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.e", "before": ["‸aaa bbb ccc ddd"], "keys": "A e", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-wi.sp.x.sp.y.sp.z.sp.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "wi x y z <Esc>", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-I.sp.sp.sp.esc.A.sp.eee.sp.fff.sp.ggg.es", "before": ["‸aaa bbb ccc ddd"], "keys": "I   <Esc>A eee fff ggg<Esc>", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.e.esc.dot", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>.", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-wrapmargin.eq.30-J", "before": ["‸aaa bbb ccc ddd"], "keys": "J", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-wrapmargin.eq.30-A.sp.eee.sp.fff.esc.kJ", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>kJ", "options": ["wrapmargin=30"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-0iq.sp.w.sp.e.sp.r.sp.t.sp.y.sp.u.sp.i.s", "before": ["‸aaa bbb ccc ddd"], "keys": "0iq w e r t y u i o p <Esc>", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-A.sp.sp.eee.sp.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A  eee  fff<Esc>", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-otwelve.sp.chars.sp.thirteen.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "otwelve chars thirteen<Esc>", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-Reee.sp.fff.sp.ggg.sp.hhh.sp.iii.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "Reee fff ggg hhh iii<Esc>", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-J", "before": ["‸aaa bbb ccc ddd"], "keys": "J", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-tw.eq.10.comma.fo.plus.eq.a-A.sp.eee.sp.fff.esc.kJ", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>kJ", "options": ["textwidth=10", "formatoptions+=a"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.eeeeeeeeeeeeeeeee.sp.f.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eeeeeeeeeeeeeeeee f<Esc>", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.e.esc.dot", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>.", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-ccone.sp.two.sp.three.sp.four.sp.five.sp", "before": ["‸aaa bbb ccc ddd"], "keys": "ccone two three four five six<Esc>", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.eee.bs.bs.bs.fff.sp.ggg.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee<BS><BS><BS>fff ggg<Esc>", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.u65e5.u672c.u8a9e.sp.u30c6.u30b9.u3", "before": ["‸aaa bbb ccc ddd"], "keys": "A 日本語 テスト 文字 列<Esc>", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.e.esc.gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>gqq", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.eee.sp.fff.esc.uu", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>uu", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-tw.eq.10.comma.fo.minus.eq.t-A.sp.eee.sp.fff.esc.kJ", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>kJ", "options": ["textwidth=10", "formatoptions-=t"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "tw-tw.eq.10.comma.linebreak-A.sp.eee.sp.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-wi.sp.x.sp.y.sp.z.sp.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "wi x y z <Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-A.cr.one.sp.two.sp.three.sp.four.sp.five", "before": ["‸aaa bbb ccc ddd"], "keys": "A<CR>one two three four five<Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-0iq.sp.w.sp.e.sp.r.sp.t.sp.y.sp.u.sp.i.s", "before": ["‸aaa bbb ccc ddd"], "keys": "0iq w e r t y u i o p <Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-I.sp.sp.sp.esc.A.sp.eee.sp.fff.sp.ggg.es", "before": ["‸aaa bbb ccc ddd"], "keys": "I   <Esc>A eee fff ggg<Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-A.sp.e.sp.f.sp.g.sp.h.sp.i.sp.j.sp.k.sp.", "before": ["‸aaa bbb ccc ddd"], "keys": "A e f g h i j k l m n<Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-ccone.sp.two.sp.three.sp.four.sp.five.sp", "before": ["‸aaa bbb ccc ddd"], "keys": "ccone two three four five six<Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-A.u9.eee.u9.fff.esc", "before": ["‸aaa bbb ccc ddd"], "keys": "A\teee\tfff<Esc>", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "gqq", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-A.sp.e.esc.gqq", "before": ["‸aaa bbb ccc ddd"], "keys": "A e<Esc>gqq", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option"]}
+{"id": "tw-tw.eq.10.comma.linebreak-A.sp.eee.sp.fff.esc.uu", "before": ["‸aaa bbb ccc ddd"], "keys": "A eee fff<Esc>uu", "options": ["textwidth=10", "linebreak"], "size": [10, 40], "tags": ["insert", "textwidth", "option", "expect-fail"]}
+{"id": "ctrl-r-i.cr.b.esc", "before": ["‸one two", "three"], "keys": "i<C-r>b<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-A.cr.b.esc", "before": ["‸one two", "three"], "keys": "A<C-r>b<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-i.cr.a.cr.a.esc", "before": ["‸one two", "three"], "keys": "i<C-r>a<C-r>a<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-i.cr.cp.b.esc", "before": ["‸one two", "three"], "keys": "i<C-r><C-p>b<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-i.cr.d.esc", "before": ["‸one two", "three"], "keys": "i<C-r>d<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-yiwA.sp.cr.quote.esc", "before": ["‸one two", "three"], "keys": "yiwA <C-r>\"<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-yiwA.sp.cr.0.esc", "before": ["‸one two", "three"], "keys": "yiwA <C-r>0<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-ccx.cr.ay.esc", "before": ["‸one two", "three"], "keys": "ccx<C-r>ay<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-o.cr.b.esc", "before": ["‸one two", "three"], "keys": "o<C-r>b<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-A.cr.a.cw.esc", "before": ["‸one two", "three"], "keys": "A<C-r>a<C-w><Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "ctrl-r-R.cr.a.esc", "before": ["‸one two", "three"], "keys": "R<C-r>a<Esc>", "registers": {"a": {"text": ["REG"], "type": "v"}, "b": {"text": ["L1", "L2"], "type": "V"}, "c": {"text": ["B1", "B2"], "type": "b"}, "d": {"text": ["x\ty  z"], "type": "v"}}, "tags": ["insert", "ctrl-r", "register"]}
+{"id": "misc-ifoo.esc.o.ca.esc", "before": ["‸one two", "three four five", "six"], "keys": "ifoo<Esc>o<C-a><Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-ifoo.esc.jA.ca.ca.esc", "before": ["‸one two", "three four five", "six"], "keys": "ifoo<Esc>jA<C-a><C-a><Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-a.ce.ce.esc", "before": ["‸one two", "three four five", "six"], "keys": "a<C-e><C-e><Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-ja.cy.cy.esc.dot", "before": ["‸one two", "three four five", "six"], "keys": "ja<C-y><C-y><Esc>.", "tags": ["insert", "misc"]}
+{"id": "misc-i.ck.e.colon.esc", "before": ["‸one two", "three four five", "six"], "keys": "i<C-k>e:<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-R.insert.xy.esc", "before": ["‸one two", "three four five", "six"], "keys": "R<Insert>xy<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-A.co.iX.esc", "before": ["‸one two", "three four five", "six"], "keys": "A<C-o>iX<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-A.co.colon.s.slash.o.slash.0.slash.g.cr.", "before": ["‸one two", "three four five", "six"], "keys": "A<C-o>:s/o/0/g<CR>X<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-wi.co.D.esc", "before": ["‸one two", "three four five", "six"], "keys": "wi<C-o>D<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-A.co", "before": ["‸one two", "three four five", "six"], "keys": "A<C-o>", "tags": ["insert", "misc"]}
+{"id": "misc-i.co.d", "before": ["‸one two", "three four five", "six"], "keys": "i<C-o>d", "tags": ["insert", "misc"]}
+{"id": "misc-i.co.colon", "before": ["‸one two", "three four five", "six"], "keys": "i<C-o>:", "tags": ["insert", "misc"]}
+{"id": "misc-A.co.AX.esc", "before": ["‸one two", "three four five", "six"], "keys": "A<C-o>AX<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-i.co.dot", "before": ["‸one two", "three four five", "six"], "keys": "i<C-o>.", "tags": ["insert", "misc", "expect-fail"]}
+{"id": "misc-ia.cg.jb.esc", "before": ["‸one two", "three four five", "six"], "keys": "ia<C-g>jb<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-ja.cg.kb.esc", "before": ["‸one two", "three four five", "six"], "keys": "ja<C-g>kb<Esc>", "tags": ["insert", "misc"]}
+{"id": "misc-i.cg.ua.cg.ub.esc.u", "before": ["‸one two", "three four five", "six"], "keys": "i<C-g>ua<C-g>ub<Esc>u", "tags": ["insert", "misc"]}
+{"id": "misc-ia.left.b.esc.u", "before": ["‸one two", "three four five", "six"], "keys": "ia<Left>b<Esc>u", "tags": ["insert", "misc"]}
+{"id": "misc-ia.up.b.esc.u", "before": ["‸one two", "three four five", "six"], "keys": "ia<Up>b<Esc>u", "tags": ["insert", "misc", "expect-fail"]}
+{"id": "misc-ia.cr.b.esc.u", "before": ["‸one two", "three four five", "six"], "keys": "ia<CR>b<Esc>u", "tags": ["insert", "misc"]}
+{"id": "dot-register-holds-insert", "before": ["‸x"], "keys": "ihello<Esc>", "tags": ["insert", "register-dot"]}
+{"id": "dot-register-with-bs", "before": ["‸x"], "keys": "ihel<BS>p<Esc>", "tags": ["insert", "register-dot"]}
+{"id": "dot-register-after-o", "before": ["‸x"], "keys": "ofoo<CR>bar<Esc>", "tags": ["insert", "register-dot"]}
+{"id": "caret-mark-and-gi", "before": ["‸one two", "three"], "keys": "wia<Esc>jgib<Esc>", "tags": ["insert", "gi"]}
+{"id": "gi-after-line-deleted", "before": ["‸one", "two", "three"], "keys": "jia<Esc>ddgib<Esc>", "tags": ["insert", "gi"]}
+{"id": "gi-count", "before": ["‸one two"], "keys": "wia<Esc>02gib<Esc>", "tags": ["insert", "gi"]}
+{"id": "gi-past-eol", "before": ["‸one"], "keys": "Aa<Esc>0gib<Esc>", "tags": ["insert", "gi"]}
+{"id": "backtick-caret-jump", "before": ["‸one two", "three"], "keys": "wia<Esc>j`^", "tags": ["insert", "marks"]}
+{"id": "bracket-marks-after-insert", "before": ["‸one two"], "keys": "wiab cd<Esc>`[", "tags": ["insert", "marks"]}
+{"id": "bracket-end-mark-after-insert", "before": ["‸one two"], "keys": "wiab cd<Esc>0`]", "tags": ["insert", "marks"]}
+{"id": "insert-ctrl-v-free-tab-literal", "before": ["‸x"], "keys": "i<Tab><Esc>", "options": ["expandtab", "shiftwidth=2", "softtabstop=2"], "tags": ["insert", "tab"]}
+{"id": "o-count-autoindent", "before": ["  ‸x"], "keys": "3oy<Esc>", "options": ["autoindent"], "tags": ["insert", "count", "autoindent"]}
+{"id": "O-first-line", "before": ["‸x"], "keys": "Oy<Esc>", "tags": ["insert"]}
+{"id": "o-last-line", "before": ["x", "‸y"], "keys": "oz<Esc>", "tags": ["insert"]}
+{"id": "o-empty-autoindent-removed", "before": ["  ‸x"], "keys": "o<Esc>", "options": ["autoindent"], "tags": ["insert", "autoindent"]}
+{"id": "o-empty-autoindent-kept-after-typing", "before": ["  ‸x"], "keys": "oy<BS><Esc>", "options": ["autoindent"], "tags": ["insert", "autoindent"]}
+{"id": "autoindent-removed-on-cr", "before": ["  ‸x"], "keys": "o<CR>y<Esc>", "options": ["autoindent"], "tags": ["insert", "autoindent"]}
+{"id": "autoindent-removed-on-cursor-move", "before": ["  ‸x", "y"], "keys": "o<Down><Esc>", "options": ["autoindent"], "tags": ["insert", "autoindent"]}
+{"id": "ends-in-insert-after-o", "before": ["‸x"], "keys": "oab", "tags": ["insert"]}
+{"id": "ends-in-insert-ctrl-o-pending", "before": ["‸x y"], "keys": "A<C-o>", "tags": ["insert"]}
+{"id": "insert-multibyte", "before": ["‸x"], "keys": "i日本語 é→<Esc>", "tags": ["insert", "multibyte"]}
+{"id": "insert-bs-multibyte", "before": ["‸x"], "keys": "i日本語<BS>é<BS><BS>z<Esc>", "tags": ["insert", "multibyte"]}
+{"id": "ctrl-w-multibyte-classes", "before": ["‸x"], "keys": "iabc日本語<C-w>!<Esc>", "tags": ["insert", "multibyte"]}
+{"id": "ctrl-w-punct", "before": ["‸x"], "keys": "ifoo.bar<C-w><C-w>!<Esc>", "tags": ["insert"]}
+{"id": "ctrl-w-trailing-space", "before": ["‸x"], "keys": "ifoo bar   <C-w>!<Esc>", "tags": ["insert"]}
+{"id": "ctrl-u-twice-joins", "before": ["a", "b‸c"], "keys": "ixy<C-u><C-u><C-u><Esc>", "tags": ["insert"]}
+{"id": "ctrl-h-same-as-bs", "before": ["ab‸c"], "keys": "i<C-h><C-h><Esc>", "tags": ["insert"]}
+{"id": "ctrl-j-newline", "before": ["a‸b"], "keys": "i<C-j>x<Esc>", "tags": ["insert"]}
+{"id": "ctrl-m-newline", "before": ["a‸b"], "keys": "i<C-m>x<Esc>", "tags": ["insert"]}
+{"id": "ctrl-i-tab", "before": ["a‸b"], "keys": "i<C-i>x<Esc>", "tags": ["insert"]}
+{"id": "ctrl-bracket-escape", "before": ["a‸b"], "keys": "ix<C-[>", "tags": ["insert"]}
+{"id": "home-end-in-insert", "before": ["  a‸bc"], "keys": "i<End>x<Home>y<Esc>", "tags": ["insert"]}
+{"id": "page-keys-in-insert", "before": ["1", "2", "3", "‸4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"], "keys": "i<PageDown>x<PageUp>y<Esc>", "size": [10, 40], "tags": ["insert", "scroll"]}

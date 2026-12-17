@@ -1,0 +1,1 @@
+{"why": "oracle: Vim(edit):E992: Not allowed in a modelin", "fn": "Test_insecure_flag_copied_to_new_buffer_indentexpr", "lnum": 3255, "keys": "i<C-n><Esc>", "pre": ["vim: set complete=FXindentexprpwn :", "body"], "precur": [2, 1, 0, 1], "want": ["vim: set complete=FXindentexprpwn :", "body"], "wantcur": [2, 1], "got": null}

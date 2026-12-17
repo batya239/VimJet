@@ -1,0 +1,248 @@
+{"id": "RXYZW.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "RXYZW<Esc>", "tags": ["replace"]}
+{"id": "Rxy.bs.bs.bs.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxy<BS><BS><BS><Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "R.bs.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "R<BS><Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "Rxy.esc.j.dot-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxy<Esc>j.", "tags": ["replace"]}
+{"id": "R.del.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "R<Del><Esc>", "tags": ["replace"]}
+{"id": "Rxyz.cu.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxyz<C-u><Esc>", "tags": ["replace"]}
+{"id": "R.u65e5.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "R日<Esc>", "tags": ["replace"]}
+{"id": "Rx.insert.y.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "Rx<Insert>y<Esc>", "tags": ["replace"]}
+{"id": "Rx.co.ly.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "Rx<C-o>ly<Esc>", "tags": ["replace"]}
+{"id": "R.right.x.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "R<Right>x<Esc>", "tags": ["replace"]}
+{"id": "gR.tab.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "gR<Tab><Esc>", "tags": ["replace"]}
+{"id": "gRxyzw.bs.bs.esc-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "gRxyzw<BS><BS><Esc>", "tags": ["replace"]}
+{"id": "gRxy-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "gRxy", "tags": ["replace"]}
+{"id": "rx-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "rx", "tags": ["replace"]}
+{"id": "20rx-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "20rx", "tags": ["replace", "expect-fail"]}
+{"id": "r.cr-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "r<CR>", "tags": ["replace"]}
+{"id": "r.tab-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "r<Tab>", "tags": ["replace"]}
+{"id": "r.space-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "r<Space>", "tags": ["replace"]}
+{"id": "r.u65e5-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "r日", "tags": ["replace"]}
+{"id": "2r.u65e5-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "2r日", "tags": ["replace"]}
+{"id": "3rxw.dot-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "3rxw.", "tags": ["replace"]}
+{"id": "Vrx-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "Vrx", "tags": ["replace"]}
+{"id": "cv.jrx-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "<C-v>jrx", "tags": ["replace"]}
+{"id": "r.ck.e.colon-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "r<C-k>e:", "tags": ["replace"]}
+{"id": "3grx-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "3grx", "tags": ["replace"]}
+{"id": "gr.tab-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "gr<Tab>", "tags": ["replace"]}
+{"id": "r.lt-1.1", "before": ["‸abc def ghi", "\tx\ty", "", "日本語 é"], "keys": "r<lt>", "tags": ["replace"]}
+{"id": "Rxy.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxy<Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "R.cr.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "R<CR><Esc>", "tags": ["replace"]}
+{"id": "3Rx.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "3Rx<Esc>", "tags": ["replace"]}
+{"id": "Rxy.esc.u-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxy<Esc>u", "tags": ["replace"]}
+{"id": "Rxy.esc.j.dot-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxy<Esc>j.", "tags": ["replace"]}
+{"id": "Rxyz.cu.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rxyz<C-u><Esc>", "tags": ["replace"]}
+{"id": "Rx.insert.y.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rx<Insert>y<Esc>", "tags": ["replace"]}
+{"id": "Rx.co.ly.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "Rx<C-o>ly<Esc>", "tags": ["replace"]}
+{"id": "R.right.x.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "R<Right>x<Esc>", "tags": ["replace"]}
+{"id": "gRxy-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "gRxy", "tags": ["replace"]}
+{"id": "rx-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "rx", "tags": ["replace"]}
+{"id": "r.cr-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "r<CR>", "tags": ["replace"]}
+{"id": "2r.cr-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "2r<CR>", "tags": ["replace"]}
+{"id": "r.space-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "r<Space>", "tags": ["replace"]}
+{"id": "2r.u65e5-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "2r日", "tags": ["replace"]}
+{"id": "3r.esc.x-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "3r<Esc>x", "tags": ["replace"]}
+{"id": "rx2.dot-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "rx2.", "tags": ["replace"]}
+{"id": "vlrx-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "vlrx", "tags": ["replace"]}
+{"id": "veru-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "veru", "tags": ["replace"]}
+{"id": "r.cy-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "r<C-y>", "tags": ["replace", "expect-fail"]}
+{"id": "grx.esc-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "grx<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "r.lt-1.6", "before": ["abc d‸ef ghi", "\tx\ty", "", "日本語 é"], "keys": "r<lt>", "tags": ["replace"]}
+{"id": "Rxy.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "Rxy<Esc>", "tags": ["replace"]}
+{"id": "2Rxy.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "2Rxy<Esc>", "tags": ["replace"]}
+{"id": "3Rx.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "3Rx<Esc>", "tags": ["replace"]}
+{"id": "R.del.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "R<Del><Esc>", "tags": ["replace"]}
+{"id": "Rx.cw.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "Rx<C-w><Esc>", "tags": ["replace"]}
+{"id": "Rxyz.cu.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "Rxyz<C-u><Esc>", "tags": ["replace"]}
+{"id": "R.u65e5.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "R日<Esc>", "tags": ["replace"]}
+{"id": "Rx.insert.y.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "Rx<Insert>y<Esc>", "tags": ["replace"]}
+{"id": "Rx.co.ly.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "Rx<C-o>ly<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "R.right.x.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "R<Right>x<Esc>", "tags": ["replace"]}
+{"id": "gRx.cr.y.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "gRx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "2gRxy.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "2gRxy<Esc>", "tags": ["replace"]}
+{"id": "gRxy-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "gRxy", "tags": ["replace"]}
+{"id": "r.cr-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "r<CR>", "tags": ["replace"]}
+{"id": "2r.cr-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "2r<CR>", "tags": ["replace", "expect-fail"]}
+{"id": "rx.dot-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "rx.", "tags": ["replace"]}
+{"id": "rxu-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "rxu", "tags": ["replace"]}
+{"id": "3r.esc.x-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "3r<Esc>x", "tags": ["replace"]}
+{"id": "cv.jrx-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "<C-v>jrx", "tags": ["replace"]}
+{"id": "vjr.cr-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "vjr<CR>", "tags": ["replace"]}
+{"id": "veru-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "veru", "tags": ["replace"]}
+{"id": "grx.esc-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "grx<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "gr.tab-1.11", "before": ["abc def gh‸i", "\tx\ty", "", "日本語 é"], "keys": "gr<Tab>", "tags": ["replace"]}
+{"id": "RXYZW.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "RXYZW<Esc>", "tags": ["replace"]}
+{"id": "Rxy.bs.bs.bs.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "Rxy<BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "Rx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "Rxy-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "Rxy", "tags": ["replace"]}
+{"id": "Rx.insert.y.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "Rx<Insert>y<Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.bs.bs.bs.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "Rx<CR>y<BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "gRxy.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "gRxy<Esc>", "tags": ["replace"]}
+{"id": "gR.tab.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "gR<Tab><Esc>", "tags": ["replace"]}
+{"id": "2gRxy.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "2gRxy<Esc>", "tags": ["replace"]}
+{"id": "gRxy-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "gRxy", "tags": ["replace"]}
+{"id": "2r.cr-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "2r<CR>", "tags": ["replace"]}
+{"id": "r.tab-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "r<Tab>", "tags": ["replace"]}
+{"id": "rxl.dot-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "rxl.", "tags": ["replace"]}
+{"id": "3r.esc.x-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "3r<Esc>x", "tags": ["replace"]}
+{"id": "rx2.dot-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "rx2.", "tags": ["replace"]}
+{"id": "cv.jrx-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "<C-v>jrx", "tags": ["replace"]}
+{"id": "vjr.cr-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "vjr<CR>", "tags": ["replace"]}
+{"id": "r.cy-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "r<C-y>", "tags": ["replace"]}
+{"id": "grx.esc-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "grx<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "r.tilde-2.1", "before": ["abc def ghi", "‸\tx\ty", "", "日本語 é"], "keys": "r~", "tags": ["replace"]}
+{"id": "Rxy.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rxy<Esc>", "tags": ["replace"]}
+{"id": "Rxy.bs.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rxy<BS><Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "R.cr.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "R<CR><Esc>", "tags": ["replace"]}
+{"id": "R.tab.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "R<Tab><Esc>", "tags": ["replace"]}
+{"id": "Rxy.esc.dot-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rxy<Esc>.", "tags": ["replace"]}
+{"id": "Rxy.esc.u-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rxy<Esc>u", "tags": ["replace"]}
+{"id": "Rx.cw.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rx<C-w><Esc>", "tags": ["replace"]}
+{"id": "Rxy-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rxy", "tags": ["replace"]}
+{"id": "R.right.x.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "R<Right>x<Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.bs.bs.bs.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "Rx<CR>y<BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "gRxy-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "gRxy", "tags": ["replace"]}
+{"id": "r.space-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "r<Space>", "tags": ["replace"]}
+{"id": "r.u65e5-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "r日", "tags": ["replace"]}
+{"id": "3rxw.dot-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "3rxw.", "tags": ["replace", "expect-fail"]}
+{"id": "r.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "r<Esc>", "tags": ["replace"]}
+{"id": "rx2.dot-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "rx2.", "tags": ["replace"]}
+{"id": "vjr.cr-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "vjr<CR>", "tags": ["replace"]}
+{"id": "r.cy-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "r<C-y>", "tags": ["replace"]}
+{"id": "grx.esc-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "grx<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "gr.tab-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "gr<Tab>", "tags": ["replace"]}
+{"id": "r.lt-2.2", "before": ["abc def ghi", "\t‸x\ty", "", "日本語 é"], "keys": "r<lt>", "tags": ["replace"]}
+{"id": "Rxy.bs.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "Rxy<BS><Esc>", "tags": ["replace"]}
+{"id": "Rxy.bs.bs.bs.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "Rxy<BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "Rx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "R.cr.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "R<CR><Esc>", "tags": ["replace"]}
+{"id": "R.bs.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "R<BS><Esc>", "tags": ["replace"]}
+{"id": "3Rx.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "3Rx<Esc>", "tags": ["replace"]}
+{"id": "Rx.left.y.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "Rx<Left>y<Esc>", "tags": ["replace"]}
+{"id": "Rx.co.ly.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "Rx<C-o>ly<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "R.right.x.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "R<Right>x<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "Rx.cr.y.bs.bs.bs.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "Rx<CR>y<BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "gRxyzw.bs.bs.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "gRxyzw<BS><BS><Esc>", "tags": ["replace"]}
+{"id": "rx-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "rx", "tags": ["replace", "expect-fail"]}
+{"id": "3rx-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "3rx", "tags": ["replace", "expect-fail"]}
+{"id": "20rx-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "20rx", "tags": ["replace", "expect-fail"]}
+{"id": "r.cr-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "r<CR>", "tags": ["replace", "expect-fail"]}
+{"id": "r.tab-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "r<Tab>", "tags": ["replace", "expect-fail"]}
+{"id": "rx.dot-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "rx.", "tags": ["replace", "expect-fail"]}
+{"id": "r.esc-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "r<Esc>", "tags": ["replace"]}
+{"id": "vlrx-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "vlrx", "tags": ["replace", "expect-fail"]}
+{"id": "cv.jrx-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "<C-v>jrx", "tags": ["replace"]}
+{"id": "veru-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "veru", "tags": ["replace"]}
+{"id": "r.ce-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "r<C-e>", "tags": ["replace", "expect-fail"]}
+{"id": "gr.tab-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "gr<Tab>", "tags": ["replace"]}
+{"id": "r.lt-3.1", "before": ["abc def ghi", "\tx\ty", "‸", "日本語 é"], "keys": "r<lt>", "tags": ["replace", "expect-fail"]}
+{"id": "Rxy.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rxy<Esc>", "tags": ["replace"]}
+{"id": "Rxy.bs.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rxy<BS><Esc>", "tags": ["replace"]}
+{"id": "Rxy.bs.bs.bs.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rxy<BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "Rx.cr.y.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "R.cr.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "R<CR><Esc>", "tags": ["replace"]}
+{"id": "2Rxy.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "2Rxy<Esc>", "tags": ["replace"]}
+{"id": "Rxy.esc.dot-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rxy<Esc>.", "tags": ["replace"]}
+{"id": "Rxy-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rxy", "tags": ["replace"]}
+{"id": "Rx.insert.y.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Rx<Insert>y<Esc>", "tags": ["replace"]}
+{"id": "gR.tab.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "gR<Tab><Esc>", "tags": ["replace"]}
+{"id": "gRxyzw.bs.bs.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "gRxyzw<BS><BS><Esc>", "tags": ["replace"]}
+{"id": "gRx.cr.y.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "gRx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "2gRxy.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "2gRxy<Esc>", "tags": ["replace"]}
+{"id": "gRxy.esc.dot-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "gRxy<Esc>.", "tags": ["replace"]}
+{"id": "20rx-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "20rx", "tags": ["replace", "expect-fail"]}
+{"id": "r.u65e5-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "r日", "tags": ["replace"]}
+{"id": "rx.dot-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "rx.", "tags": ["replace"]}
+{"id": "rxl.dot-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "rxl.", "tags": ["replace"]}
+{"id": "3rxw.dot-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "3rxw.", "tags": ["replace", "expect-fail"]}
+{"id": "Vrx-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "Vrx", "tags": ["replace"]}
+{"id": "r.ce-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "r<C-e>", "tags": ["replace", "expect-fail"]}
+{"id": "r.cy-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "r<C-y>", "tags": ["replace", "expect-fail"]}
+{"id": "r.ck.e.colon-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "r<C-k>e:", "tags": ["replace"]}
+{"id": "grx.esc-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "grx<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "r.lt-4.2", "before": ["abc def ghi", "\tx\ty", "", "日‸本語 é"], "keys": "r<lt>", "tags": ["replace"]}
+{"id": "Rxy.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "Rxy<Esc>", "tags": ["replace"]}
+{"id": "R.cr.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "R<CR><Esc>", "tags": ["replace"]}
+{"id": "2Rxy.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "2Rxy<Esc>", "tags": ["replace"]}
+{"id": "Rxy.esc.u-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "Rxy<Esc>u", "tags": ["replace"]}
+{"id": "Rxy.esc.j.dot-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "Rxy<Esc>j.", "tags": ["replace", "expect-fail"]}
+{"id": "R.del.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "R<Del><Esc>", "tags": ["replace"]}
+{"id": "Rx.cw.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "Rx<C-w><Esc>", "tags": ["replace"]}
+{"id": "Rx.co.ly.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "Rx<C-o>ly<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "R.right.x.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "R<Right>x<Esc>", "tags": ["replace"]}
+{"id": "gRx.cr.y.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "gRx<CR>y<Esc>", "tags": ["replace"]}
+{"id": "gRxy.esc.dot-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "gRxy<Esc>.", "tags": ["replace"]}
+{"id": "gRxy-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "gRxy", "tags": ["replace"]}
+{"id": "r.cr-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r<CR>", "tags": ["replace"]}
+{"id": "2r.cr-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "2r<CR>", "tags": ["replace", "expect-fail"]}
+{"id": "r.space-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r<Space>", "tags": ["replace"]}
+{"id": "r.u65e5-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r日", "tags": ["replace"]}
+{"id": "rx.dot-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "rx.", "tags": ["replace"]}
+{"id": "3rxw.dot-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "3rxw.", "tags": ["replace", "expect-fail"]}
+{"id": "r.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r<Esc>", "tags": ["replace"]}
+{"id": "Vrx-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "Vrx", "tags": ["replace"]}
+{"id": "cv.jrx-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "<C-v>jrx", "tags": ["replace", "expect-fail"]}
+{"id": "veru-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "veru", "tags": ["replace", "expect-fail"]}
+{"id": "r.ck.e.colon-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r<C-k>e:", "tags": ["replace"]}
+{"id": "grx.esc-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "grx<Esc>", "tags": ["replace", "expect-fail"]}
+{"id": "r.tilde-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r~", "tags": ["replace"]}
+{"id": "r.lt-4.5", "before": ["abc def ghi", "\tx\ty", "", "日本語 ‸é"], "keys": "r<lt>", "tags": ["replace"]}
+{"id": "opt-expandtab-r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<Tab>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-3r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "3r<Tab>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-R.tab.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><Tab><Esc>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-gR.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gR<Tab><Esc>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-R.tab.bs.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><BS><Esc>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-r.cr", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<CR>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-wr.cr", "before": ["  ‸abc def ghi", "\tx"], "keys": "wr<CR>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-expandtab-gRab.cr.c.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gRab<CR>c<Esc>", "options": ["expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<Tab>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-3r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "3r<Tab>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-R.tab.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><Tab><Esc>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-gR.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gR<Tab><Esc>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-R.tab.bs.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><BS><Esc>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-r.cr", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<CR>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-wr.cr", "before": ["  ‸abc def ghi", "\tx"], "keys": "wr<CR>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-tabstop.eq.4-gRab.cr.c.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gRab<CR>c<Esc>", "options": ["tabstop=4"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<Tab>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-3r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "3r<Tab>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-R.tab.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><Tab><Esc>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-gR.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gR<Tab><Esc>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-R.tab.bs.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><BS><Esc>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-r.cr", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<CR>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-autoindent-gRab.cr.c.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gRab<CR>c<Esc>", "options": ["autoindent"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "r<Tab>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-3r.tab", "before": ["  ‸abc def ghi", "\tx"], "keys": "3r<Tab>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-R.tab.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><Tab><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-gR.tab.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gR<Tab><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-R.tab.bs.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "R<Tab><BS><Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-wr.cr", "before": ["  ‸abc def ghi", "\tx"], "keys": "wr<CR>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "opt-softtabstop.eq.4.comma.expandtab-gRab.cr.c.esc", "before": ["  ‸abc def ghi", "\tx"], "keys": "gRab<CR>c<Esc>", "options": ["softtabstop=4", "expandtab"], "tags": ["replace", "option"]}
+{"id": "R-bs-stops-at-start", "before": ["ab‸cdef"], "keys": "Rxy<BS><BS><BS><BS><Esc>", "tags": ["replace"]}
+{"id": "R-bs-restores-original", "before": ["‸abcdef"], "keys": "Rxyz<BS><BS><Esc>", "tags": ["replace"]}
+{"id": "R-past-eol-appends", "before": ["a‸b"], "keys": "Rxyz<Esc>", "tags": ["replace"]}
+{"id": "R-count-past-eol", "before": ["a‸b"], "keys": "3Rxy<Esc>", "tags": ["replace"]}
+{"id": "R-count-inside-line", "before": ["‸abcdefghij"], "keys": "3Rxy<Esc>", "tags": ["replace"]}
+{"id": "R-cr-does-not-replace", "before": ["a‸bcd"], "keys": "R<CR>x<Esc>", "tags": ["replace"]}
+{"id": "R-tab-replaces-one-char", "before": ["a‸bcd"], "keys": "R<Tab><Esc>", "tags": ["replace"]}
+{"id": "gR-tab-keeps-layout", "before": ["a‸\tb"], "keys": "gRxy<Esc>", "tags": ["replace", "gR"]}
+{"id": "gR-over-tab-wide", "before": ["‸\tb"], "keys": "gRxyzwvuts<Esc>", "tags": ["replace", "gR"]}
+{"id": "gR-bs-restores", "before": ["‸\tb"], "keys": "gRxy<BS><BS><Esc>", "tags": ["replace", "gR"]}
+{"id": "R-wide-char-over-narrow", "before": ["‸abcd"], "keys": "R日本<Esc>", "tags": ["replace", "multibyte"]}
+{"id": "R-narrow-over-wide", "before": ["‸日本語"], "keys": "Rab<Esc>", "tags": ["replace", "multibyte"]}
+{"id": "gR-narrow-over-wide", "before": ["‸日本語"], "keys": "gRa<Esc>", "tags": ["replace", "multibyte", "gR"]}
+{"id": "R-registers-dot", "before": ["‸abcdef"], "keys": "Rxy<Esc>", "tags": ["replace", "register-dot"]}
+{"id": "R-then-undo-all", "before": ["‸abcdef"], "keys": "Rxy<Esc>u", "tags": ["replace", "undo"]}
+{"id": "R-mode-recorded", "before": ["‸abcdef"], "keys": "Rx", "tags": ["replace"]}
+{"id": "gR-mode-recorded", "before": ["‸abcdef"], "keys": "gRx", "tags": ["replace"]}
+{"id": "R-ctrl-o-mode", "before": ["‸abcdef"], "keys": "Rx<C-o>", "tags": ["replace"]}
+{"id": "r-count-too-big-fails", "before": ["ab‸cd"], "keys": "3rx", "tags": ["replace", "expect-fail"]}
+{"id": "r-count-exact", "before": ["ab‸cd"], "keys": "2rx", "tags": ["replace"]}
+{"id": "r-cr-count-replaces-n-with-one-break", "before": ["a‸bcde"], "keys": "3r<CR>", "tags": ["replace"]}
+{"id": "r-cr-autoindent", "before": ["  a‸bcde"], "keys": "r<CR>", "options": ["autoindent"], "tags": ["replace", "autoindent"]}
+{"id": "r-cursor-on-last-replaced", "before": ["‸abcde"], "keys": "3rx", "tags": ["replace"]}
+{"id": "r-empty-line-fails", "before": ["‸"], "keys": "rx", "tags": ["replace", "expect-fail"]}
+{"id": "r-digraph", "before": ["‸abc"], "keys": "r<C-k>a:", "tags": ["replace", "digraph"]}
+{"id": "r-visual-block-short-line", "before": ["‸abcd", "a", "abcd"], "keys": "l<C-v>jjlrx", "tags": ["replace", "visual"]}
+{"id": "r-visual-multibyte", "before": ["‸日本語"], "keys": "vlré", "tags": ["replace", "visual", "multibyte"]}
+{"id": "r-visual-linewise-keeps-empty", "before": ["‸ab", "", "cd"], "keys": "Vjjrx", "tags": ["replace", "visual"]}

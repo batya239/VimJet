@@ -1,0 +1,614 @@
+scenario                                                                           reps  median us     p99 us     max us   total ms  status
+---- motion
+motion/h@1k                                                                        2000       1.17       6.71       88.0       3.57  ok
+motion/j@1k                                                                        2000       0.88       1.92       26.4       1.99  ok
+motion/k@1k                                                                        2000       0.88       1.46       39.9       1.64  ok
+motion/l@1k                                                                        2000       0.92       5.38       48.4       2.22  ok
+motion/w@1k                                                                        2000       0.67       2.25       38.4       1.78  ok
+motion/b@1k                                                                        2000       0.79       1.79       13.4       1.71  ok
+motion/e@1k                                                                        2000       0.79       2.04       16.0       1.86  ok
+motion/0@1k                                                                        2000       0.63       0.88       14.7       1.30  ok
+motion/$@1k                                                                        2000       0.58       1.17       9.46       1.33  ok
+motion/G gg@1k                                                                      300       3.38       12.2       67.1       1.18  ok
+motion/<C-d>@1k                                                                     500       1.13       3.58       17.8       0.58  ok
+motion/<C-f>@1k                                                                     500       0.67       3.00       13.3       0.39  ok
+motion/fe@1k                                                                       1000       1.79       3.67       26.8       1.94  ok
+motion/ta ;@1k                                                                     1000       0.92       1.83       12.3       0.97  ok
+motion/% near@1k                                                                   1000       5.79       11.3       24.0       5.96  ok
+motion/h@100k                                                                      2000       1.13       2.38       47.4       2.31  ok
+motion/j@100k                                                                      2000       1.13       1.92       37.4       2.34  ok
+motion/k@100k                                                                      2000       0.13       0.63       10.1       0.28  ok
+motion/l@100k                                                                      2000       0.96       2.17       11.0       1.96  ok
+motion/w@100k                                                                      2000       0.88       2.08       19.0       2.07  ok
+motion/b@100k                                                                      2000       0.79       1.50       6.96       1.60  ok
+motion/e@100k                                                                      2000       0.88       2.08       11.4       2.26  ok
+motion/0@100k                                                                      2000       0.75       0.88       2.25       1.49  ok
+motion/$@100k                                                                      2000       1.42       1.67       34.5       2.80  ok
+motion/G gg@100k                                                                    300       4.58       6.58       10.7       1.35  ok
+motion/<C-d>@100k                                                                   500       1.29       2.79       21.8       0.77  ok
+motion/<C-f>@100k                                                                   500       1.33       2.17       5.08       0.80  ok
+motion/fe@100k                                                                     1000       2.42       4.42       25.0       2.53  ok
+motion/ta ;@100k                                                                   1000       1.46       1.83       16.4       1.43  ok
+motion/% near@100k                                                                 1000       1.71       3.67       36.1       1.87  ok
+motion/h@1M                                                                        2000       0.75       1.96       17.7       1.81  ok
+motion/j@1M                                                                        2000       1.46       1.75       49.0       2.99  ok
+motion/k@1M                                                                        2000       0.04       0.63       21.7       0.18  ok
+motion/l@1M                                                                        2000       0.79       1.79       26.8       1.69  ok
+motion/w@1M                                                                        2000       0.71       1.46       88.0       1.68  ok
+motion/b@1M                                                                        2000       0.71       0.92       30.0       1.36  ok
+motion/e@1M                                                                        2000       0.71       1.46       21.6       1.63  ok
+motion/0@1M                                                                        2000       0.63       0.75       31.6       1.26  ok
+motion/$@1M                                                                        2000       0.63       0.75       30.8       1.31  ok
+motion/G gg@1M                                                                      300       3.33       16.6       41.7       1.12  ok
+motion/<C-d>@1M                                                                     500       1.13       1.33       56.5       0.61  ok
+motion/<C-f>@1M                                                                     500       1.00       1.29       22.6       0.53  ok
+motion/fe@1M                                                                       1000       1.67       1.79       6.92       1.67  ok
+motion/ta ;@1M                                                                     1000       0.71       0.92       4.13       0.74  ok
+motion/% near@1M                                                                   1000       1.79       2.50       54.2       1.93  ok
+motion/h@mb100k                                                                    2000       3.46       3.71       15.5       6.96  ok
+motion/j@mb100k                                                                    2000       6.63       16.1       50.3       13.8  ok
+motion/k@mb100k                                                                    2000       0.13       3.33       70.7       0.45  ok
+motion/l@mb100k                                                                    2000       4.29       4.50       21.2       8.27  ok
+motion/w@mb100k                                                                    2000       4.08       11.6       75.4       9.33  ok
+motion/b@mb100k                                                                    2000       3.92       4.29       20.1       7.44  ok
+motion/e@mb100k                                                                    2000       3.96       7.29       45.7       8.45  ok
+motion/0@mb100k                                                                    2000       3.75       3.96       22.0       7.58  ok
+motion/$@mb100k                                                                    2000       3.83       3.96       40.0       7.71  ok
+motion/G gg@mb100k                                                                  300       17.0       20.8       30.3       5.17  ok
+motion/<C-d>@mb100k                                                                 500       6.88       7.67       27.8       3.47  ok
+motion/<C-f>@mb100k                                                                 500       6.88       11.7       16.9       3.55  ok
+motion/fe@mb100k                                                                   1000       7.96       11.2       36.7       8.12  ok
+motion/ta ;@mb100k                                                                 1000       3.88       4.04       4.29       3.88  ok
+motion/% near@mb100k                                                               1000       5.38       10.5       64.9       5.95  ok
+motion/h@tabs100k                                                                  2000       0.63       1.00       16.0       1.41  ok
+motion/j@tabs100k                                                                  2000       0.71       1.58       37.4       1.77  ok
+motion/k@tabs100k                                                                  2000       0.04       0.33       12.3       0.17  ok
+motion/l@tabs100k                                                                  2000       0.67       1.00       20.6       1.53  ok
+motion/w@tabs100k                                                                  2000       0.50       1.38       31.1       1.29  ok
+motion/b@tabs100k                                                                  2000       0.88       1.00       8.42       1.63  ok
+motion/e@tabs100k                                                                  2000       0.92       1.25       17.9       1.91  ok
+motion/0@tabs100k                                                                  2000       0.79       0.88       5.88       1.57  ok
+motion/$@tabs100k                                                                  2000       0.79       0.88       3.38       1.59  ok
+motion/G gg@tabs100k                                                                300       3.42       4.92       12.0       1.05  ok
+motion/<C-d>@tabs100k                                                               500       1.25       2.13       11.0       0.64  ok
+motion/<C-f>@tabs100k                                                               500       1.00       1.42       4.13       0.51  ok
+motion/fe@tabs100k                                                                 1000       1.83       2.21        232       2.10  ok
+motion/ta ;@tabs100k                                                               1000       0.92       1.04       12.2       0.93  ok
+motion/% near@tabs100k                                                             1000       1.92       2.13       13.8       1.94  ok
+motion/h@one1M                                                                     2000       1012       1361       1822       2042  ok
+motion/j@one1M                                                                     2000        697        715        758       1377  ok
+motion/k@one1M                                                                     1690       1962       2028       2077       3000  ok
+motion/l@one1M                                                                     1287       2330       2452       2501       3001  ok
+motion/w@one1M                                                                     1300       2307       2492       2569       3000  ok
+motion/b@one1M                                                                     1303       2305       2383       2524       3001  ok
+motion/e@one1M                                                                     1292       2315       2451       3004       3001  ok
+motion/0@one1M                                                                     1518       1969       2053       3381       3002  ok
+motion/$@one1M                                                                     1526       1963       2027       2144       3002  ok
+motion/G gg@one1M                                                                   300       7019       7064       7076       2087  ok
+motion/<C-d>@one1M                                                                  500       2329       2360       2371       1165  ok
+motion/<C-f>@one1M                                                                  500       2344       2379       2404       1173  ok
+motion/fe@one1M                                                                     594       5047       5380       6291       3005  ok
+motion/ta ;@one1M                                                                  1000       2682       2716       2756       2678  ok
+motion/% near@one1M                                                                 813       3674       3924       3950       3003  ok
+motion/h@one10M                                                                     112      26867      28140      28158       3006  ok
+motion/j@one10M                                                                     128      23437      23548      23590       3001  ok
+motion/k@one10M                                                                     129      23430      23615      23725       3023  ok
+motion/l@one10M                                                                     112      26905      28179      28212       3018  ok
+motion/w@one10M                                                                     112      26901      27594      28221       3012  ok
+motion/b@one10M                                                                     112      26899      28244      29725       3014  ok
+motion/e@one10M                                                                     112      26892      28146      28245       3008  ok
+motion/0@one10M                                                                     128      23431      25783      26771       3007  ok
+motion/$@one10M                                                                     129      23421      23561      23591       3022  ok
+motion/G gg@one10M                                                                   43      70284      70551      70551       3023  ok
+motion/<C-d>@one10M                                                                 128      23428      24404      24423       3004  ok
+motion/<C-f>@one10M                                                                 129      23403      23534      23542       3019  ok
+motion/fe@one10M                                                                     60      50398      51618      51618       3028  ok
+motion/ta ;@one10M                                                                  111      26984      28203      28219       3003  ok
+motion/% near@one10M                                                                 83      36456      38000      38000       3035  ok
+motion/fZ nomatch@one10M                                                             20      47193      47340      47340        944  ok
+motion/% far@block100k                                                               20       8565       9664       9664        174  ok
+motion/% far@one1M                                                                   20       5901       5967       5967        114  ok
+motion/% far@one10M                                                                   5      59416      59638      59638        288  ok
+motion/} paragraph@100k                                                            2000       3.29       6.29       17.3       6.87  ok
+motion/H M L@1M                                                                     500       12.3       19.6       25.3       6.38  ok
+motion/zz zt zb@1M                                                                  500       17.1       18.5       23.7       8.59  ok
+motion/50%@1M                                                                       300       7.21       8.13       12.5       2.17  ok
+motion/j wrap long lines@wide100k                                                  2000       4.83       5.42       11.2       9.70  ok
+---- edit
+edit/x@1k                                                                          1000       1.83       7.88       58.5       2.24  ok
+edit/dw@1k                                                                         1000       2.63       14.1       63.0       3.52  ok
+edit/cw@1k                                                                         1000       17.3       31.0        100       18.0  ok
+edit/yy@1k                                                                         1000       4.21       6.25       20.8       4.36  ok
+edit/yw@1k                                                                         1000       4.21       8.08       24.9       4.33  ok
+edit/. (x)@1k                                                                      1000       3.83       7.71       17.1       3.95  ok
+edit/u (x)@1k                                                                      1000       2.13       3.54       27.7       2.27  ok
+edit/<C-r> (x)@1k                                                                  1000       1.96       3.25       14.2       2.03  ok
+edit/~@1k                                                                          1000       2.17       6.79       21.8       2.38  ok
+edit/rX@1k                                                                         1000       6.50       11.0       33.5       6.82  ok
+edit/p (word)@1k                                                                   1000       18.9       35.4        105       19.3  ok
+---- insert
+insert/type char@1k                                                                1000       3.38       5.54       20.3       3.43  ok
+insert/type 1000 + <Esc>@1k                                                           3       6133       8916       8916       18.3  ok
+insert/<Esc> after 1000@1k                                                            5       30.7       36.0       36.0       0.15  ok
+insert/1000ix<Esc>@1k                                                                 5       2160       3827       3827       11.0  ok
+insert/<BS>@1k                                                                      500       3.67       7.67       12.1       1.89  ok
+---- edit
+edit/x@100k                                                                        1000       1.88       3.13       17.3       1.97  ok
+edit/dw@100k                                                                       1000       3.83       21.8       86.0       5.44  ok
+edit/cw@100k                                                                       1000       15.9       24.4       31.8       16.1  ok
+edit/yy@100k                                                                       1000       3.96       4.96       99.9       4.10  ok
+edit/yw@100k                                                                       1000       3.96       5.00       9.08       4.00  ok
+edit/. (x)@100k                                                                    1000       3.75       7.79       11.1       3.89  ok
+edit/u (x)@100k                                                                    1000       1.96       3.08       20.1       2.03  ok
+edit/<C-r> (x)@100k                                                                1000       1.92       2.88       19.0       1.99  ok
+edit/~@100k                                                                        1000       2.08       4.33       54.5       2.23  ok
+edit/rX@100k                                                                       1000       6.42       11.2       60.1       6.70  ok
+edit/p (word)@100k                                                                 1000       11.1       21.8       24.5       11.2  ok
+---- insert
+insert/type char@100k                                                              1000       3.29       7.88       25.7       3.43  ok
+insert/type 1000 + <Esc>@100k                                                         3       5983       8595       8595       17.9  ok
+insert/<Esc> after 1000@100k                                                          5       20.1       33.7       33.7       0.10  ok
+insert/1000ix<Esc>@100k                                                               5       1782       3280       3280       9.06  ok
+insert/<BS>@100k                                                                    500       2.88       3.71       9.46       1.47  ok
+---- edit
+edit/x@1M                                                                          1000       2.33       2.54       9.42       2.37  ok
+edit/dw@1M                                                                         1000       4.75        164        219       17.8  ok
+edit/cw@1M                                                                         1000       15.5       18.4       31.2       15.8  ok
+edit/yy@1M                                                                         1000       5.13       5.38       7.38       5.11  ok
+edit/yw@1M                                                                         1000       5.17       5.38       13.0       5.16  ok
+edit/. (x)@1M                                                                      1000       4.75       5.04       9.25       4.78  ok
+edit/u (x)@1M                                                                      1000       2.54       2.67       21.3       2.54  ok
+edit/<C-r> (x)@1M                                                                  1000       2.46       2.71       8.88       2.47  ok
+edit/~@1M                                                                          1000       2.63       3.38       22.0       2.69  ok
+edit/rX@1M                                                                         1000       7.96       8.21       13.5       7.97  ok
+edit/p (word)@1M                                                                   1000       10.9       19.6       29.7       11.0  ok
+---- insert
+insert/type char@1M                                                                1000       3.50       4.88       5.46       3.64  ok
+insert/type 1000 + <Esc>@1M                                                           3       6032       8810       8810       18.5  ok
+insert/<Esc> after 1000@1M                                                            5       20.6       31.9       31.9       0.10  ok
+insert/1000ix<Esc>@1M                                                                 5       2128       3298       3298       10.2  ok
+insert/<BS>@1M                                                                      500       3.33       4.21       18.9       1.69  ok
+---- edit
+edit/x@mb100k                                                                      1000       3.63       5.67       29.6       3.79  ok
+edit/dw@mb100k                                                                     1000       7.71       25.0        106       8.75  ok
+edit/cw@mb100k                                                                     1000       29.3       36.1       59.8       29.4  ok
+edit/yy@mb100k                                                                     1000       8.25       8.67       17.1       8.30  ok
+edit/yw@mb100k                                                                     1000       7.88       8.13       13.8       7.89  ok
+edit/. (x)@mb100k                                                                  1000       7.29       8.04       19.0       7.35  ok
+edit/u (x)@mb100k                                                                  1000       4.00       10.3       47.9       4.27  ok
+edit/<C-r> (x)@mb100k                                                              1000       3.75       4.08       13.9       3.77  ok
+edit/~@mb100k                                                                      1000       5.29       13.1       17.8       5.48  ok
+edit/rX@mb100k                                                                     1000       11.9       14.3       28.2       11.9  ok
+edit/p (word)@mb100k                                                               1000       44.5       85.1       95.3       44.8  ok
+---- insert
+insert/type char@mb100k                                                            1000       4.96       6.25       10.8       5.04  ok
+insert/type 1000 + <Esc>@mb100k                                                       3       7378       9983       9983       22.4  ok
+insert/<Esc> after 1000@mb100k                                                        5       25.4       38.6       38.6       0.13  ok
+insert/1000ix<Esc>@mb100k                                                             5       2644       4681       4681       13.2  ok
+insert/<BS>@mb100k                                                                  500       4.79       8.50       17.2       2.41  ok
+---- edit
+edit/x@tabs100k                                                                    1000       0.75       1.00       11.5       0.78  ok
+edit/dw@tabs100k                                                                   1000       1.63       8.50       56.1       2.44  ok
+edit/cw@tabs100k                                                                   1000       11.9       13.2       23.5       11.3  ok
+edit/yy@tabs100k                                                                   1000       1.71       1.79       3.58       1.69  ok
+edit/yw@tabs100k                                                                   1000       1.71       1.88       9.08       1.71  ok
+edit/. (x)@tabs100k                                                                1000       1.58       1.79       25.4       1.61  ok
+edit/u (x)@tabs100k                                                                1000       0.83       0.88       11.2       0.84  ok
+edit/<C-r> (x)@tabs100k                                                            1000       0.79       0.88       6.54       0.82  ok
+edit/~@tabs100k                                                                    1000       0.92       1.67       16.6       0.96  ok
+edit/rX@tabs100k                                                                   1000       2.79       3.00       10.9       2.83  ok
+edit/p (word)@tabs100k                                                             1000       9.58       18.1       26.0       9.76  ok
+---- insert
+insert/type char@tabs100k                                                          1000       2.25       3.75       3.88       2.29  ok
+insert/type 1000 + <Esc>@tabs100k                                                     3       5176       7934       7934       15.4  ok
+insert/<Esc> after 1000@tabs100k                                                      5       20.3       29.0       29.0       0.10  ok
+insert/1000ix<Esc>@tabs100k                                                           5       1839       3133       3133       8.97  ok
+insert/<BS>@tabs100k                                                                500       1.92       2.67       3.13       0.96  ok
+---- edit
+edit/x@one1M                                                                        200       3387       3551       3564        682  ok
+edit/dw@one1M                                                                       200       5833       5927       6018       1164  ok
+edit/cw@one1M                                                                       149      20108      21250      21785       3005  ok
+edit/yy@one1M                                                                       200       5275       5401       5430       1057  ok
+edit/yw@one1M                                                                       200       5259       5327       5368       1052  ok
+edit/. (x)@one1M                                                                    200       5714       5760       5767       1143  ok
+edit/u (x)@one1M                                                                    200       3120       3237       3240        624  ok
+edit/<C-r> (x)@one1M                                                                200       3116       3310       3810        624  ok
+edit/~@one1M                                                                        200       3218      13354      20858        694  ok
+edit/rX@one1M                                                                       200       8281       8508       8528       1658  ok
+edit/p (word)@one1M                                                                 200       3207       3360       3971        644  ok
+---- insert
+insert/type char@one1M                                                             1000       2782       2850       3303       2760  ok
+insert/type 1000 + <Esc>@one1M                                                        2    2764857    2764857    2764857       5495  ok
+insert/<Esc> after 1000@one1M                                                         2       3524       3524       3524       6.93  ok
+insert/1000ix<Esc>@one1M                                                              5     438993     468229     468229       2174  ok
+insert/<BS>@one1M                                                                   500       2728       3020       3853       1367  ok
+---- edit
+edit/x@one10M                                                                        30      33718      35795      35795       1015  ok
+edit/dw@one10M                                                                       30      57095      58248      58248       1709  ok
+edit/cw@one10M                                                                       15     200555     203850     203850       3015  ok
+edit/yy@one10M                                                                       30      52608      53295      53295       1579  ok
+edit/yw@one10M                                                                       30      52706      52885      52885       1580  ok
+edit/. (x)@one10M                                                                    30      57099      58490      58490       1708  ok
+edit/u (x)@one10M                                                                    30      31282      33281      33281        939  ok
+edit/<C-r> (x)@one10M                                                                30      31259      32313      32313        938  ok
+edit/~@one10M                                                                        30      35081      37094      37094       1023  ok
+edit/rX@one10M                                                                       30      82727      85032      85032       2486  ok
+edit/p (word)@one10M                                                                 30      32503      34576      34576        979  ok
+---- insert
+insert/type char@one10M                                                             109      27796      29886      30087       3019  ok
+insert/type 1000 + <Esc>@one10M                                                       1   27438467   27438467   27438467      27438  ok
+insert/<Esc> after 1000@one10M                                                        1      35774      35774      35774       35.8  ok
+insert/1000ix<Esc>@one10M                                                             1    4063728    4063728    4063728       4064  ok
+insert/<BS>@one10M                                                                  110      27270      28587      28613       3013  ok
+---- edit
+edit/dd@1k                                                                         1000       3.38       7.17       11.4       3.12  ok
+edit/p (line)@1k                                                                   1000       4.29       14.0       68.6       6.01  ok
+edit/P (line)@1k                                                                   1000       1.96       2.17       2.42       1.95  ok
+edit/J@1k                                                                           300       7.46       17.8        129       2.38  ok
+edit/>>@1k                                                                         1000       2.83       7.58       26.5       3.28  ok
+edit/o line<Esc>@1k                                                                1000       2.08       7.54       16.8       2.28  ok
+---- insert
+insert/<CR>@1k                                                                     1000       1.17       2.42       10.9       1.14  ok
+---- edit
+edit/<C-a>@1k                                                                      1000       4.58       7.25       42.2       4.57  ok
+edit/dd@100k                                                                       1000       10.0       13.2       22.0       10.1  ok
+edit/p (line)@100k                                                                 1000       6.38       10.7       43.9       6.56  ok
+edit/P (line)@100k                                                                 1000       7.54       14.1       56.9       7.90  ok
+edit/J@100k                                                                         300       16.1       35.3       53.4       4.89  ok
+edit/>>@100k                                                                       1000       7.79       8.83       25.7       7.79  ok
+edit/o line<Esc>@100k                                                              1000       7.54       16.3       38.8       7.86  ok
+---- insert
+insert/<CR>@100k                                                                   1000       6.46       8.21       24.8       6.58  ok
+---- edit
+edit/<C-a>@100k                                                                    1000       4.79       33.0        320       6.95  ok
+edit/dd@1M                                                                         1000       72.2       79.8        135       72.4  ok
+edit/p (line)@1M                                                                   1000       73.7       83.7        179       74.1  ok
+edit/P (line)@1M                                                                   1000       70.8       73.7        169       71.1  ok
+edit/J@1M                                                                           300       78.0        127        144       23.6  ok
+edit/>>@1M                                                                         1000       7.54       8.42       37.0       7.61  ok
+edit/o line<Esc>@1M                                                                1000       67.9       80.1        192       68.4  ok
+---- insert
+insert/<CR>@1M                                                                     1000       66.9       72.5        173       67.2  ok
+---- edit
+edit/<C-a>@1M                                                                      1000       4.75       11.2       82.0       5.20  ok
+edit/dd@mb100k                                                                     1000       13.6       14.3       21.2       13.6  ok
+edit/p (line)@mb100k                                                               1000       23.4       24.5       37.0       23.2  ok
+edit/P (line)@mb100k                                                               1000       12.5       13.5       25.9       12.6  ok
+edit/J@mb100k                                                                       300       27.3       38.2        110       8.27  ok
+edit/>>@mb100k                                                                     1000       15.1       16.1       34.6       15.2  ok
+edit/o line<Esc>@mb100k                                                            1000       6.71       23.5       42.3       7.25  ok
+---- insert
+insert/<CR>@mb100k                                                                 1000       6.00       9.00       21.8       6.13  ok
+---- edit
+edit/<C-a>@mb100k                                                                  1000       4.79       9.92       72.7       5.00  ok
+edit/dd@tabs100k                                                                   1000       7.38       7.75       21.3       7.39  ok
+edit/p (line)@tabs100k                                                             1000       6.04       6.38       17.1       6.07  ok
+edit/P (line)@tabs100k                                                             1000       6.21       6.42       16.8       6.22  ok
+edit/J@tabs100k                                                                     300       18.7       33.3       51.0       5.56  ok
+edit/>>@tabs100k                                                                   1000       4.71       4.96       16.5       4.70  ok
+edit/o line<Esc>@tabs100k                                                          1000       6.71       9.67       23.2       6.82  ok
+---- insert
+insert/<CR>@tabs100k                                                               1000       5.75       6.29       18.0       5.79  ok
+---- edit
+edit/<C-a>@tabs100k                                                                1000       1.46       2.96       31.8       1.58  ok
+---- insert
+insert/type char autowrap tw=78@100k                                               1000       31.0       50.0        144       28.7  ok
+insert/100000ix<Esc>@100k                                                             1    3775322    3775322    3775322       3775  ok
+---- undo
+undo/1000 x then 1000u@100k                                                           3       18.1       34.3       34.3       0.07  ok
+undo/1000 x,u then 1000<C-r>@100k                                                     3       13.8       13.8       13.8       0.04  ok
+undo/20000 (xj) then 20000u@100k                                                      1        158        158        158       0.16  ok
+undo/u of dd@1M                                                                     500       69.0       96.0        229       35.0  ok
+undo/u of :%s (100k lines)@100k                                                       3       7671       8548       8548       22.7  ok
+undo/<C-r> of :%s (100k lines)@100k                                                   3       7013       9614       9614       21.1  ok
+undo/u of dG (1M lines)@1M                                                            3      18748      55639      55639       92.2  ok
+undo/U@100k                                                                         300       0.75       7.13       10.3       0.27  ok
+undo/heap: 100k x edits@100k                                                     100000       4.75       5.17       58.8        476  ok  heap/rep=51 B
+undo/heap: 100k inserts ia<Esc>@100k                                             100000       11.3       11.8       70.4       1105  ok  heap/rep=-21 B
+undo/heap: 2k x edits on a 1 MB line@one1M                                         2000       3326       3440       4924       6674  ok  heap/rep=-502 B
+undo/heap: 100k x edits, 26 marks set@100k                                       100000       4.96       5.88       84.9        497  ok  heap/rep=-21 B
+undo/heap: 100k dd on 1M lines@1M                                                100000        133        144        185      13289  ok  heap/rep=-282 B
+---- visual
+visual/v + j extend@100k                                                           5000       2.71       2.96       12.8       13.7  ok
+visual/V + j extend@100k                                                           5000       2.79       3.08       24.7       14.1  ok
+visual/<C-v> + j extend@100k                                                       5000       2.75       3.00       18.3       13.9  ok
+visual/<C-v> + l extend (5000 lines tall)@100k                                       30       2.21       8.58       8.58       0.07  ok
+visual/v + j extend@1M                                                             5000       2.71       2.92       14.3       13.7  ok
+visual/V + j extend@1M                                                             5000       2.67       2.83       11.0       13.4  ok
+visual/<C-v> + j extend@1M                                                         5000       2.67       2.88       19.4       13.4  ok
+visual/<C-v> + l extend (5000 lines tall)@1M                                         30       2.04       16.8       16.8       0.08  ok
+visual/v + j extend@mb100k                                                         5000       6.83       7.25       24.0       34.3  ok
+visual/V + j extend@mb100k                                                         5000       6.67       7.00       12.5       33.4  ok
+visual/<C-v> + j extend@mb100k                                                     5000       6.71       7.04       18.7       33.5  ok
+visual/<C-v> + l extend (5000 lines tall)@mb100k                                     30       3.96       4.58       4.58       0.12  ok
+visual/v + j extend@tabs100k                                                       5000       1.00       1.13       1.50       5.01  ok
+visual/V + j extend@tabs100k                                                       5000       1.00       1.13       1.42       4.98  ok
+visual/<C-v> + j extend@tabs100k                                                   5000       1.00       1.04       5.54       4.93  ok
+visual/<C-v> + l extend (5000 lines tall)@tabs100k                                   30       0.79       16.9       16.9       0.04  ok
+visual/ggVGd@100k                                                                     1        669        669        669       0.67  ok
+visual/ggVGy@100k                                                                     3        150        151        151       0.45  ok
+visual/ggvGd@100k                                                                     1       1771       1771       1771       1.77  ok
+visual/ggVG>@100k                                                                     1      37827      37827      37827       37.8  ok
+visual/ggVG=@100k                                                                     1      32620      32620      32620       32.6  ok
+visual/ggVGJ@100k                                                                     1   34141481   34141481   34141481      34141  ok
+visual/ggVG~@100k                                                                     1      23953      23953      23953       24.0  ok
+visual/ggVGgq@100k                                                                    1     713280     713280     713280        713  ok
+visual/<C-v>G$A;<Esc>@100k                                                            1      11931      11931      11931       11.9  ok
+visual/<C-v>GI//<Esc>@100k                                                            1      16468      16468      16468       16.5  ok
+visual/<C-v>Glld@100k                                                                 1      22875      22875      22875       22.9  ok
+visual/<C-v>Gllc__<Esc>@100k                                                          1      19152      19152      19152       19.2  ok
+visual/<C-v>Gllrx@100k                                                                1      13061      13061      13061       13.1  ok
+visual/<C-v>Glly then P@100k                                                          1      13308      13308      13308       13.3  ok
+visual/gv@100k                                                                      300       6.50       8.38       16.5       1.96  ok
+visual/ggVGd@1M                                                                       1      22145      22145      22145       22.1  ok
+visual/ggVGy@1M                                                                       3       1404       3557       3557       6.33  ok
+visual/ggvGd@1M                                                                       1      55782      55782      55782       55.8  ok
+visual/ggVG>@1M                                                                       1      78734      78734      78734       78.7  ok
+visual/ggVG=@1M                                                                       1      49122      49122      49122       49.1  ok
+visual/ggVGJ@1M                                                                       0         -1         -1   40000000      40000  TIMEOUT
+visual/ggVG~@1M                                                                       1     163563     163563     163563        164  ok
+visual/ggVGgq@1M                                                                      0         -1         -1   40000000      40000  TIMEOUT
+visual/<C-v>G$A;<Esc>@1M                                                              1      53314      53314      53314       53.3  ok
+visual/<C-v>GI//<Esc>@1M                                                              1      82183      82183      82183       82.2  ok
+visual/<C-v>Glld@1M                                                                   1      57476      57476      57476       57.5  ok
+visual/<C-v>Gllc__<Esc>@1M                                                            1     104515     104515     104515        105  ok
+visual/<C-v>Gllrx@1M                                                                  1      66694      66694      66694       66.7  ok
+visual/<C-v>Glly then P@1M                                                            1     105829     105829     105829        106  ok
+visual/gv@1M                                                                        300       4.13       12.6       14.8       1.25  ok
+visual/v$ on long line + d@one1M                                                      1       3900       3900       3900       3.90  ok
+visual/v$ on long line + d@one10M                                                     1      23562      23562      23562       23.6  ok
+visual/v + l extend@one10M                                                          480       6241       6569       8034       3000  ok
+visual/v + w extend@one1M                                                          1000        622        641        647        624  ok
+---- search
+search/incsearch type compute99992 key by key + <CR>@100k                             3       6203      12255      12255       24.6  ok
+search/incsearch key #1 'c' of compute99992@100k                                      5       15.4       38.6       38.6       0.09  ok
+search/incsearch key #7 'e' of compute99992@100k                                      5       4.13       4.25       4.25       0.02  ok
+search/incsearch key #8 '9' of compute99992@100k                                      5       5.75       9.71       9.71       0.03  ok
+search/incsearch key #12 '2' of compute99992@100k                                     5       2236       2975       2975       11.4  ok
+search//far<CR> (no incsearch)@100k                                                   3       1957       2000       2000       5.91  ok
+search/?far<CR> backward@100k                                                         3        561        597        597       1.71  ok
+search/n@100k                                                                      2000       2.29       3.13       11.8       4.67  ok
+search/N@100k                                                                      2000       1.13       1.67       16.8       2.40  ok
+search/*@100k                                                                      1000       5.67       19.5       76.6       6.10  ok
+search/#@100k                                                                      1000       2.67       10.1       20.8       2.93  ok
+search//nomatch wrapscan@100k                                                         3       3236       3389       3389       9.77  ok
+search//multi-line pat near@100k                                                    200       8.71       42.2       1226       3.08  ok
+search/?multi-line pat backward@100k                                                 20       3635       6716       6716       78.5  ok
+search//multi-line nomatch@100k                                                       3       3280       3698       3698       10.3  ok
+search/n after edit (multi-line pat)@100k                                            20        540        567        567       10.0  ok
+search//\<word\> regex@100k                                                        1000       14.0       25.8        211       14.6  ok
+search/incsearch type compute999992 key by key + <CR>@1M                              3      98008     109051     109051        273  ok
+search/incsearch key #1 'c' of compute999992@1M                                       5       0.83       1.83       1.83       0.01  ok
+search/incsearch key #7 'e' of compute999992@1M                                       5       0.88       1.00       1.00       0.00  ok
+search/incsearch key #8 '9' of compute999992@1M                                       5       3.75       3.92       3.92       0.02  ok
+search/incsearch key #13 '2' of compute999992@1M                                      5      19791      20274      20274       98.8  ok
+search//far<CR> (no incsearch)@1M                                                     3      20341      20737      20737       61.3  ok
+search/?far<CR> backward@1M                                                           3       2972       3055       3055       8.75  ok
+search/n@1M                                                                        2000       1.54       1.92       17.3       3.15  ok
+search/N@1M                                                                        2000       0.33       0.46       8.00       0.71  ok
+search/*@1M                                                                        1000       3.42       3.88       11.8       3.48  ok
+search/#@1M                                                                        1000       1.67       2.42       11.3       1.73  ok
+search//nomatch wrapscan@1M                                                           3      21562      22012      22012       64.8  ok
+search//multi-line pat near@1M                                                      200       9.58       31.2      11158       13.1  ok
+search/?multi-line pat backward@1M                                                   20      33777      46298      46298        690  ok
+search//multi-line nomatch@1M                                                         3      32726      45748      45748        111  ok
+search/n after edit (multi-line pat)@1M                                              20       4871      20093      20093        116  ok
+search//\<word\> regex@1M                                                          1000       16.2       24.3       36.8       16.9  ok
+search/n@one1M                                                                     1000        547        685        953        549  ok
+search/n@one10M                                                                     186      16030      19077      19253       3012  ok
+search/N@one10M                                                                     187      16052      17951      20585       3012  ok
+search/*@one10M                                                                      29     106629     114655     114655       3104  ok
+search/incsearch key by key@one10M                                                    3      63199      63718      63718        190  ok
+search//nomatch@one10M                                                                3      69204      69211      69211        208  ok
+---- ex
+ex/:%s/a/b/g@1k                                                                       1        685        685        685       0.68  ok
+ex/:%s/\<\w\+\>/[&]/g@1k                                                              1       3041       3041       3041       3.04  ok
+ex/:%s/result/r/ (1 per line)@1k                                                      1        419        419        419       0.42  ok
+ex/:%s/nomatch/x/@1k                                                                  1       90.5       90.5       90.5       0.09  ok
+ex/:g/result/d@1k                                                                     1       3495       3495       3495       3.50  ok
+ex/:v/result/d@1k                                                                     1       2884       2884       2884       2.88  ok
+ex/:g/return/normal Ax@1k                                                             1       1041       1041       1041       1.04  ok
+ex/:g/result/s/a/b/@1k                                                                1       1190       1190       1190       1.19  ok
+ex/:%normal Ax@1k                                                                     1       2733       2733       2733       2.73  ok
+ex/:sort@1k                                                                           1        926        926        926       0.93  ok
+ex/:sort n@1k                                                                         1       1673       1673       1673       1.67  ok
+ex/:%d@1k                                                                             1       57.1       57.1       57.1       0.06  ok
+ex/:%>@1k                                                                             1        651        651        651       0.65  ok
+ex/:%j@1k                                                                             1       6244       6244       6244       6.24  ok
+ex/:%y@1k                                                                             3       29.5       31.8       31.8       0.09  ok
+ex/:g/^/m0 (reverse)@1k                                                               1       7176       7176       7176       7.18  ok
+ex/:%t$ (copy all)@1k                                                                 1       85.1       85.1       85.1       0.09  ok
+ex/gqG@1k                                                                             1       4323       4323       4323       4.32  ok
+ex/gqG tw=40 long lines@wide1k                                                        1      26318      26318      26318       26.3  ok
+ex/:N goto@1k                                                                       300       7.75       9.54       14.9       2.33  ok
+ex/:%s/a/b/g@100k                                                                     1      25344      25344      25344       25.3  ok
+ex/:%s/\<\w\+\>/[&]/g@100k                                                            1      93701      93701      93701       93.7  ok
+ex/:%s/result/r/ (1 per line)@100k                                                    1       9986       9986       9986       9.99  ok
+ex/:%s/nomatch/x/@100k                                                                1       2619       2619       2619       2.62  ok
+ex/:g/result/d@100k                                                                   1    2132906    2132906    2132906       2133  ok
+ex/:v/result/d@100k                                                                   1    2122278    2122278    2122278       2122  ok
+ex/:g/return/normal Ax@100k                                                           1      43258      43258      43258       43.3  ok
+ex/:g/result/s/a/b/@100k                                                              1      27350      27350      27350       27.4  ok
+ex/:%normal Ax@100k                                                                   1     347801     347801     347801        348  ok
+ex/:sort@100k                                                                         1      21659      21659      21659       21.7  ok
+ex/:sort n@100k                                                                       1      57119      57119      57119       57.1  ok
+ex/:%d@100k                                                                           1        749        749        749       0.75  ok
+ex/:%>@100k                                                                           1      13603      13603      13603       13.6  ok
+ex/:%j@100k                                                                           1   17079946   17079946   17079946      17080  ok
+ex/:%y@100k                                                                           3        138        140        140       0.42  ok
+ex/:g/^/m0 (reverse)@100k                                                             1   13446201   13446201   13446201      13446  ok
+ex/:%t$ (copy all)@100k                                                               1       2102       2102       2102       2.10  ok
+ex/gqG@100k                                                                           1     669790     669790     669790        670  ok
+ex/gqG tw=40 long lines@wide100k                                                      1    4970105    4970105    4970105       4970  ok
+ex/:N goto@100k                                                                     300       6.79       8.13       12.5       2.05  ok
+ex/:%s/a/b/g@1M                                                                       1     257160     257160     257160        257  ok
+ex/:%s/\<\w\+\>/[&]/g@1M                                                              1     941306     941306     941306        941  ok
+ex/:%s/result/r/ (1 per line)@1M                                                      1      95266      95266      95266       95.3  ok
+ex/:%s/nomatch/x/@1M                                                                  1      25007      25007      25007       25.0  ok
+ex/:g/result/d@1M                                                                     0         -1         -1   40000000      40000  TIMEOUT
+ex/:v/result/d@1M                                                                     0         -1         -1   40000000      40000  TIMEOUT
+ex/:g/return/normal Ax@1M                                                             1     348901     348901     348901        349  ok
+ex/:g/result/s/a/b/@1M                                                                1     284644     284644     284644        285  ok
+ex/:%normal Ax@1M                                                                     1    2014565    2014565    2014565       2015  ok
+ex/:sort@1M                                                                           1     150665     150665     150665        151  ok
+ex/:sort n@1M                                                                         1     306336     306336     306336        306  ok
+ex/:%d@1M                                                                             1      13917      13917      13917       13.9  ok
+ex/:%>@1M                                                                             1      97668      97668      97668       97.7  ok
+ex/:%j@1M                                                                             0         -1         -1   40000000      40000  TIMEOUT
+ex/:%y@1M                                                                             3       4345       6558       6558       12.8  ok
+ex/:g/^/m0 (reverse)@1M                                                               0         -1         -1   40000000      40000  TIMEOUT
+ex/:%t$ (copy all)@1M                                                                 1      64522      64522      64522       64.5  ok
+ex/gqG@1M                                                                             0         -1         -1   40000000      40000  TIMEOUT
+ex/gqG tw=40 long lines@wide100k                                                      1    4678961    4678961    4678961       4679  ok
+ex/:N goto@1M                                                                       300       6.38       16.7        116       2.07  ok
+ex/:s/a/b/g on long line@one1M                                                        1      16498      16498      16498       16.5  ok
+ex/:s/a/b/g on long line@one10M                                                       1      93655      93655      93655       93.7  ok
+ex/gqq giant line@aline1M                                                             1     443166     443166     443166        443  ok
+ex/gqq giant line@one1M                                                               1     391083     391083     391083        391  ok
+ex/gww giant line tw=78@aline1M                                                       1     297306     297306     297306        297  ok
+ex/type char at end, tw=78, giant line@aline1M                                        1     309666     309666     309666        310  ok
+---- macro
+macro/10000@a (a=xj)@100k                                                             1      26317      26317      26317       26.3  ok
+macro/10000@a (a=A;<Esc>j)@100k                                                       1      34125      34125      34125       34.1  ok
+macro/10000@a (a=0f(dwj)@100k                                                         1      45901      45901      45901       45.9  ok
+macro/recursive @a to end of file (a=xj@a)@100k                                       1       1213       1213       1213       1.21  ok
+macro/10000. (dot repeat of x)@100k                                                   1       23.5       23.5       23.5       0.02  ok
+macro/@@ single@100k                                                               2000       3.58       16.8       42.0       8.64  ok
+macro/10000@a (a=xj)@1M                                                               1      20546      20546      20546       20.5  ok
+macro/10000@a (a=A;<Esc>j)@1M                                                         1      41494      41494      41494       41.5  ok
+macro/10000@a (a=0f(dwj)@1M                                                           1     249895     249895     249895        250  ok
+macro/recursive @a to end of file (a=xj@a)@1M                                         1        703        703        703       0.70  ok
+macro/10000. (dot repeat of x)@1M                                                     1       12.9       12.9       12.9       0.01  ok
+macro/@@ single@1M                                                                 2000       4.08       7.13       20.5       8.95  ok
+macro/recursive @a to end of file (a=xj@a), via q@100k                                1        753        753        753       0.75  ok
+---- big
+big/yank 100k lines (ggyG)@100k                                                       3        849       2227       2227       3.92  ok
+big/paste 100k lines (P)@100k                                                         1       9113       9113       9113       9.11  ok
+big/paste 100k lines (p) into 1M@1M                                                   1       3099       3099       3099       3.10  ok
+big/paste 100k lines 10x (10p) into 100k@100k                                         1       6384       6384       6384       6.38  ok
+big/delete 100k lines (dG)@100k                                                       1       3261       3261       3261       3.26  ok
+big/delete 100k lines (100000dd) in 1M@1M                                             1       1231       1231       1231       1.23  ok
+big/delete 100k lines charwise (d100000j via v)@1M                                    1       1973       1973       1973       1.97  ok
+big/paste charwise 1 MB (p)@100k                                                      1       7299       7299       7299       7.30  ok
+big/1000p of a word@100k                                                              3       67.6       83.3       83.3       0.22  ok
+big/paste 1 MB into one line@one10M                                                   1      21774      21774      21774       21.8  ok
+---- textobj
+textobj/yi{ inside 100k-line block@block100k                                         20       2645      10838      10838       63.5  ok
+textobj/ya{ inside 100k-line block@block100k                                         20       3802       6192       6192       77.9  ok
+textobj/vi{<Esc> inside 100k-line block@block100k                                    20       6.83       4834       4834       5.01  ok
+textobj/yiw inside 100k-line block@block100k                                         20       5.04       25.0       25.0       0.12  ok
+textobj/yip inside 100k-line block@block100k                                         20       4.50       20.9       20.9       0.12  ok
+textobj/yap inside 100k-line block@block100k                                         20       5.04       11.3       11.3       0.11  ok
+textobj/yi( inside 100k-line block@block100k                                         20       5.33       1786       1786       1.90  ok
+textobj/yi" inside 100k-line block@block100k                                         20       4.38       9.54       9.54       0.09  ok
+textobj/yis inside 100k-line block@block100k                                         20      26778      29011      29011        534  ok
+textobj/yit inside 100k-line block@block100k                                         20       4619       9091       9091       95.7  ok
+textobj/vi{o<Esc> inside 100k-line block@block100k                                   20       2473       4859       4859       51.9  ok
+textobj/di{ 100k-line block@block100k                                                 1       5494       5494       5494       5.49  ok
+textobj/>i{ 100k-line block@block100k                                                 1      22275      22275      22275       22.3  ok
+textobj/[{ and ]}@block100k                                                          20       4868       5711       5711       97.3  ok
+textobj/[( nomatch@block100k                                                         20       1202       1222       1222       24.1  ok
+textobj/yi[ on long line@one1M                                                       50       1914       2137       2137       95.9  ok
+textobj/yi( on long line@one1M                                                       50       1922       2126       2126       95.5  ok
+textobj/yi{ on long line@one1M                                                       50       1837       2061       2061       92.6  ok
+textobj/yi" on long line@one1M                                                       50       1835       2128       2128       92.4  ok
+textobj/yiw on long line@one1M                                                       50       1920       2304       2304       96.1  ok
+textobj/yaw on long line@one1M                                                       50       1854       1943       1943       92.5  ok
+textobj/yis on long line@one1M                                                       50       8657       9409       9409        427  ok
+textobj/yi< on long line@one1M                                                       50       2095       2463       2463        106  ok
+textobj/ci( on long line@one1M                                                       50       6186       7681       7681        318  ok
+textobj/yi[ on long line@one10M                                                      10      28153      35874      35874        289  ok
+textobj/yi( on long line@one10M                                                      10      25251      25536      25536        246  ok
+textobj/yi{ on long line@one10M                                                      10      23641      27848      27848        240  ok
+textobj/yi" on long line@one10M                                                      10      22956      24759      24759        232  ok
+textobj/yiw on long line@one10M                                                      10      23771      23974      23974        237  ok
+textobj/yaw on long line@one10M                                                      10      22881      24635      24635        232  ok
+textobj/yis on long line@one10M                                                      10      93322     100250     100250        938  ok
+textobj/yi< on long line@one10M                                                      10      26122      27917      27917        263  ok
+textobj/ci( on long line@one10M                                                      10      70052      74756      74756        698  ok
+---- marks
+marks/ma@one1M                                                                      500       1331       1551       1835        670  ok
+marks/`a@one1M                                                                      500       2481       2992       3323       1271  ok
+marks/'a@one1M                                                                      500       1634       1831       2116        813  ok
+marks/``@one1M                                                                      500       1819       2206       2275        832  ok
+marks/x with 26 marks + full jump/change lists@one1M                                500       1549       1808       1882        777  ok
+marks/l with 26 marks@one1M                                                         500        954       1134       1161        482  ok
+marks/g; g,@one1M                                                                   500       2662       2937       3167       1335  ok
+marks/gi<Esc>@one1M                                                                 500       4756       5302       5996       2373  ok
+marks/`[ `]@one1M                                                                   500       3993       4598       4990       2010  ok
+marks/gv<Esc>@one1M                                                                 500       3157       3614       3861       1602  ok
+marks/<C-o> <C-i>@one1M                                                             500       1377       1459       1506        688  ok
+marks/ma@one10M                                                                     100      13758      14983      14983       1371  ok
+marks/`a@one10M                                                                     100      25164      29591      29591       2523  ok
+marks/'a@one10M                                                                     100      14711      18407      18407       1478  ok
+marks/``@one10M                                                                     100      17873      20413      20413       1764  ok
+marks/x with 26 marks + full jump/change lists@one10M                               100      15535      18265      18265       1550  ok
+marks/l with 26 marks@one10M                                                        100       9283      10550      10550        942  ok
+marks/g; g,@one10M                                                                  100      25058      33527      33527       2543  ok
+marks/gi<Esc>@one10M                                                                 64      47367      50467      50467       3019  ok
+marks/`[ `]@one10M                                                                   68      44557      47479      47479       3038  ok
+marks/gv<Esc>@one10M                                                                 95      31706      35001      35001       3030  ok
+marks/<C-o> <C-i>@one10M                                                            100      12721      16511      16511       1283  ok
+marks/dd with 26 marks + 100 jumps@100k                                            1000       9.00       17.6       64.3       9.63  ok
+marks/o<Esc> with 26 marks + 100 jumps@100k                                        1000       7.96       18.1       77.5       10.5  ok
+marks/<C-o>@100k                                                                     90       0.04       1.42       1.42       0.01  ok
+marks/'a@100k                                                                      1000       4.67       4.92       11.0       4.70  ok
+marks/:marks-free: ma on long file@100k                                            1000       2.83       3.08       3.50       2.85  ok
+marks/dd with 26 marks + 100 jumps@1M                                              1000       69.7       81.6        113       70.8  ok
+marks/o<Esc> with 26 marks + 100 jumps@1M                                          1000       68.2       74.3        175       68.5  ok
+marks/<C-o>@1M                                                                       90       0.08       1.33       1.33       0.01  ok
+marks/'a@1M                                                                        1000       5.21       5.83       24.5       5.28  ok
+marks/:marks-free: ma on long file@1M                                              1000       3.50       3.75       9.88       3.51  ok
+marks/x on wide lines, 26 marks@long100k                                           1000       2.63       4.38       20.7       2.95  ok
+---- freeze
+freeze/999999999@a (a=xj... never fails: a=ix<Esc>)@1k                                1    2004277    2004277    2004277       2004  ok
+freeze/100000000ix<Esc>@1k                                                            1    2004296    2004296    2004296       2004  ok
+freeze/100000000ofoo<Esc>@1k                                                          1    2001728    2001728    2001728       2002  ok
+freeze/999999999.@1k                                                                  1    2008064    2008064    2008064       2008  ok
+freeze/999999999p@1k                                                                  0         -1         -1         -1         -1  EXCEPTION java.lang.OutOfMemoryError: Required array length 2147483642 + 45 is too large
+freeze/999999999x@one10M                                                              1      98007      98007      98007       98.0  ok
+freeze/999999999J@1M                                                                  0         -1         -1   40000000      40000  TIMEOUT
+freeze/999999999>>@1M                                                                 1     138453     138453     138453        138  ok
+freeze/999999999<C-a>@1k                                                              1       2335       2335       2335       2.33  ok
+freeze/999999999~@one10M                                                              1     128980     128980     128980        129  ok
+freeze/999999999u (after 100 edits)@1k                                                1        368        368        368       0.37  ok
+freeze/recursive macro that never fails (a=gg@a)@1k                                   1       3180       3180       3180       3.18  ok
+freeze/mutually recursive macros (a=@b b=@a)@1k                                       1       3.46       3.46       3.46       0.00  ok
+freeze/catastrophic regex /\(x\+x\+\)\+y@xs40                                         1       4874       4874       4874       4.87  ok
+freeze/catastrophic regex incsearch typing@xs40                                       1       2699       2699       2699       2.70  ok
+freeze/catastrophic regex :s@xs40                                                     1        657        657        657       0.66  ok
+freeze/catastrophic regex :g@xs40                                                     1        596        596        596       0.60  ok
+freeze/catastrophic regex on 1 MB line /\(\w\+\s*\)\+Q@aline1M                        0         -1         -1         -1         -1  EXCEPTION java.lang.StackOverflowError
+freeze/quadratic regex /.*.*.*=.*Q on 10 MB line@one10M                               0         -1         -1   40000000      40000  TIMEOUT
+freeze//nomatch wrapscan@1M                                                           1      40795      40795      40795       40.8  ok
+freeze//multi-line nomatch \_.*zzqq@1M                                                0         -1         -1         -1         -1  EXCEPTION java.lang.StackOverflowError
+freeze/?multi-line backward \_.@1M                                                    1     788244     788244     788244        788  ok
+freeze/:g/^/normal 99999999ix@1M                                                      0         -1         -1   40000000      40000  TIMEOUT
+freeze/:g/^/s/\w/&&/g@1M                                                              1    1512332    1512332    1512332       1512  ok
+freeze/:%s/\w/&&/g@1M                                                                 1    1100772    1100772    1100772       1101  ok
+freeze/:%s/$/ + 2 KB/ (grows without bound)@1M                                        1    2640934    2640934    2640934       2641  OVER_BUDGET
+freeze/:g/^/m0@1M                                                                     1    2054228    2054228    2054228       2054  ok
+freeze/:g/^/t.@1M                                                                     1    2213113    2213113    2213113       2213  ok
+freeze/:%normal 99999A;@1M                                                            1    3560453    3560453    3560453       3560  OVER_BUDGET
+freeze/:sort@1M                                                                       1     190163     190163     190163        190  ok
+freeze/:sort /regex/ r@1M                                                             1     242515     242515     242515        243  ok
+freeze/gqq giant line@one10M                                                          1    2161896    2161896    2161896       2162  ok
+freeze/gqG@1M                                                                         1    2044908    2044908    2044908       2045  ok
+freeze/ggVG=@1M                                                                       1     116407     116407     116407        116  ok
+freeze/ggVGJ@1M                                                                       0         -1         -1   40000000      40000  TIMEOUT
+freeze/ggVG>@1M                                                                       1     156133     156133     156133        156  ok
+freeze/ggVGg?@1M                                                                      1     135016     135016     135016        135  ok
+freeze/<C-v>G$A;<Esc>@1M                                                              1      61375      61375      61375       61.4  ok
+freeze/<C-v>GI//<Esc>@1M                                                              1      55017      55017      55017       55.0  ok
+freeze/999999999@: (:s)@1k                                                            1        348        348        348       0.35  ok
+freeze/:normal 999999999@a@1k                                                         1    2011460    2011460    2011460       2011  ok
+freeze/999999999gJ@1M                                                                 0         -1         -1   40000000      40000  TIMEOUT
+freeze/999999999w@1M                                                                  1     191205     191205     191205        191  ok
+freeze/999999999n@1M                                                                  1   12134329   12134329   12134329      12134  OVER_BUDGET
+freeze/999999999fa@one10M                                                             1     108338     108338     108338        108  ok
+freeze/999999999%@1k                                                                  1       89.5       89.5       89.5       0.09  ok
+freeze/999999999i<CR><Esc>@1k                                                         1    2005316    2005316    2005316       2005  ok
+freeze/999999999rx@one10M                                                             1      77097      77097      77097       77.1  ok
+freeze/999999999|@one10M                                                              1      89937      89937      89937       89.9  ok
+freeze/v999999999wd@1M                                                                1     257599     257599     257599        258  ok
+freeze/%% unmatched ( on 10 MB line@one10M                                            1     124906     124906     124906        125  ok

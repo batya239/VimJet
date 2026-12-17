@@ -1,0 +1,1 @@
+{"why": "text differs from test", "fn": "Test_terminal_make_change", "lnum": 75, "keys": ":undo<CR>", "pre": ["exit", "sh-3.2$ exitxxx"], "precur": [2, 15, 0, 15], "want": ["exit", "sh-3.2$ exit"], "wantcur": [2, 12], "got": {"keys": ":undo<CR>", "opts": [], "after": ["exit", "sh-3.2$ exitxx‸x"], "mode": "n", "aborted": null, "error": ""}}

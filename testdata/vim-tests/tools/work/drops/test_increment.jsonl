@@ -1,0 +1,1 @@
+{"why": "start: cursor past end", "fn": "Test_normal_increment_with_virtualedit", "lnum": 926, "keys": "0w30l<C-a>", "pre": ["\t1"], "precur": [1, 3, 0, 3], "want": ["\t1"], "wantcur": [1, 3], "got": null}

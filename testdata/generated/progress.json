@@ -1,0 +1,469 @@
+{
+ "suites": [
+  {
+   "suite": "change-misc",
+   "area": "change",
+   "cases": 450,
+   "gold": 450,
+   "rejected": 0,
+   "aborted": 1,
+   "errors": 0,
+   "beeps": 40,
+   "expect_fail": 40,
+   "unexpected": 0,
+   "notes": "J gJ :j with counts and all whitespace/comment rules (joinspaces, formatoptions j/M/B, nojoinspaces, trailing space, leading ')'), ~ with/without tildeop and whichwrap, g~ gu gU g?? on multi-byte, r, :le :ri :ce, :retab, x/X/D/C/s/S/Y aliases"
+  },
+  {
+   "suite": "increment",
+   "area": "change",
+   "cases": 355,
+   "gold": 355,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 43,
+   "expect_fail": 43,
+   "unexpected": 0,
+   "notes": "<C-a> <C-x> with counts on decimal, negative, hex, octal, binary, alpha, unsigned, blank; cursor before/in/after the number; nrformats matrix; Visual and g<C-a> sequences; case of hex digits; leading zeros; overflow"
+  },
+  {
+   "suite": "ex-commands",
+   "area": "ex",
+   "cases": 537,
+   "gold": 537,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 77,
+   "beeps": 9,
+   "expect_fail": 86,
+   "unexpected": 0,
+   "notes": ":d :y :pu :m :t :co :j :> :< :norm :g :v :sort (flags n x o b f i r u !, /pat/), :k, :=-free, :{range} forms (. $ % 'a /pat/ ?pat? \\/ \\? \\& +n -n ; , counts, :N, :+, :-), | chaining, :undo/:redo, :set forms (inv, !, &, +=, -=, ^=), command-line editing keys; cursor line/column after each"
+  },
+  {
+   "suite": "ex-substitute",
+   "area": "ex",
+   "cases": 432,
+   "gold": 432,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 77,
+   "beeps": 1,
+   "expect_fail": 77,
+   "unexpected": 0,
+   "notes": ":s with flags g i I n & r e p-free c-free, counts, ranges, special replacement chars (& ~ \\0-\\9 \\n \\r \\t \\u \\U \\l \\L \\e \\E \\\\ \\& \\/ <CR> literal), alternate delimiters, empty pattern, gdefault, magic/nomagic, multi-line matches, cursor position and marks after :s, :s repeat forms (:s :& :&& :~ & g&), :sno :sm, register / and state"
+  },
+  {
+   "suite": "format",
+   "area": "format",
+   "cases": 358,
+   "gold": 358,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 11,
+   "expect_fail": 11,
+   "unexpected": 0,
+   "notes": "gq gw gqq gqip gqap with textwidth and formatoptions (t c q n 2 1 j l a w), comments, autoindent, joinspaces; = with cindent/autoindent/lisp-free; > < with shiftwidth/shiftround/expandtab/tabstop and counts; cursor position after gq vs gw"
+  },
+  {
+   "suite": "insert",
+   "area": "insert",
+   "cases": 891,
+   "gold": 891,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 81,
+   "expect_fail": 81,
+   "unexpected": 0,
+   "notes": "i a I A gI o O with counts; <BS> <C-h> <C-w> <C-u> <Del> arrows <Home> <End> word-arrows <C-r>x <C-o>cmd <C-t> <C-d> 0<C-d> ^<C-d> <C-a> <C-e> <C-y> <C-k> <C-g>u/j/k <Insert> <C-c>; backspace/autoindent/smartindent/expandtab/softtabstop/shiftround/smarttab/textwidth option matrices; register . and marks ^ [ ]"
+  },
+  {
+   "suite": "replace",
+   "area": "insert",
+   "cases": 248,
+   "gold": 248,
+   "rejected": 0,
+   "aborted": 15,
+   "errors": 0,
+   "beeps": 36,
+   "expect_fail": 36,
+   "unexpected": 0,
+   "notes": "R with <BS> restoring text, counts, past end of line, <CR>, tabs, multi-byte; gR virtual replace; r with counts, r<CR>, r<Tab>, r on multi-byte, r in Visual; dot repeat"
+  },
+  {
+   "suite": "marks-jumps",
+   "area": "marks",
+   "cases": 325,
+   "gold": 325,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 35,
+   "beeps": 16,
+   "expect_fail": 50,
+   "unexpected": 0,
+   "notes": "m{a-z} ` ' with operators, mark adjustment after inserting/deleting lines and text, `[ `] `< `> `^ `. `` '' ; jump list <C-o> <C-i> <Tab> with which commands are jumps; g; g, change list; :marks-free, :k, :delmarks; state.jumps/state.changes captured"
+  },
+  {
+   "suite": "motion-find",
+   "area": "motion",
+   "cases": 359,
+   "gold": 359,
+   "rejected": 0,
+   "aborted": 138,
+   "errors": 0,
+   "beeps": 194,
+   "expect_fail": 194,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 50% by id hash) f F t T ; , x counts; adjacent targets (t then ; skips), multi-byte targets, operators with f/t, failed finds"
+  },
+  {
+   "suite": "motion-line",
+   "area": "motion",
+   "cases": 577,
+   "gold": 577,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 99,
+   "expect_fail": 99,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 45% by id hash) h l 0 ^ $ g_ | <Space> <BS> j k + - _ <CR> G gg go-free, N%; curswant chains; whichwrap; startofline; tabs and multi-byte"
+  },
+  {
+   "suite": "motion-object",
+   "area": "motion",
+   "cases": 436,
+   "gold": 436,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 92,
+   "expect_fail": 92,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 50% by id hash) ( ) { } [[ ]] [] ][ % [( [{ ]) ]} [# -free, N%, go-free; sentences with various terminators; paragraphs with blank/whitespace-only lines; matchpairs"
+  },
+  {
+   "suite": "motion-word",
+   "area": "motion",
+   "cases": 652,
+   "gold": 652,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 85,
+   "expect_fail": 85,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 62% by id hash) w W b B e E ge gE x counts x every cursor position; words, punctuation, blank lines, tabs, multi-byte; iskeyword variants"
+  },
+  {
+   "suite": "op-motion",
+   "area": "operator",
+   "cases": 788,
+   "gold": 788,
+   "rejected": 0,
+   "aborted": 8,
+   "errors": 0,
+   "beeps": 65,
+   "expect_fail": 65,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 50% by id hash) d c y > < g~ gu gU g? = gq gw gJ-free x ~45 motions/text objects x 5 cursor positions; marks and last search preset through the harness; forced motion types v V CTRL-V"
+  },
+  {
+   "suite": "op-special",
+   "area": "operator",
+   "cases": 638,
+   "gold": 638,
+   "rejected": 0,
+   "aborted": 1,
+   "errors": 1,
+   "beeps": 33,
+   "expect_fail": 33,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 55% by id hash) cw/cW like ce, dw on last word, exclusive->inclusive and ->linewise adjustments (o_v rules), dd/cc/yy/>>/<</==/g~~/guu/gUU/g?? doubled forms with counts, counts on operator and motion, x X D C S s Y, register side effects"
+  },
+  {
+   "suite": "options-matrix",
+   "area": "options",
+   "cases": 663,
+   "gold": 663,
+   "rejected": 0,
+   "aborted": 1,
+   "errors": 1,
+   "beeps": 64,
+   "expect_fail": 65,
+   "unexpected": 0,
+   "notes": "~90 generic key sequences x ~60 option settings (autoindent smartindent shiftwidth tabstop softtabstop expandtab shiftround textwidth ignorecase smartcase wrapscan magic iskeyword virtualedit selection whichwrap startofline tildeop joinspaces nrformats backspace matchpairs, plus cpoptions-free extras: gdefault, scrolloff, smarttab, formatoptions, quoteescape) on one buffer; reveals cross-effects of options on unrelated commands"
+  },
+  {
+   "suite": "random-ex-s4",
+   "area": "random",
+   "cases": 497,
+   "gold": 497,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 15,
+   "beeps": 18,
+   "expect_fail": 31,
+   "unexpected": 0,
+   "notes": "randgen.py --seed 4 --count 500 --profile ex --minlen 2 --maxlen 6 --keep-fail 0.12"
+  },
+  {
+   "suite": "random-insert-s2",
+   "area": "random",
+   "cases": 600,
+   "gold": 600,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 3,
+   "beeps": 22,
+   "expect_fail": 24,
+   "unexpected": 0,
+   "notes": "randgen.py --seed 2 --count 600 --profile insert --minlen 2 --maxlen 6 --keep-fail 0.12"
+  },
+  {
+   "suite": "random-mixed-cp-s6",
+   "area": "random",
+   "cases": 598,
+   "gold": 598,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 6,
+   "beeps": 29,
+   "expect_fail": 34,
+   "unexpected": 0,
+   "notes": "randgen.py --seed 6 --count 600 --profile mixed --minlen 2 --maxlen 8 --checkpoints --keep-fail 0.12"
+  },
+  {
+   "suite": "random-mixed-s5",
+   "area": "random",
+   "cases": 795,
+   "gold": 795,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 5,
+   "beeps": 40,
+   "expect_fail": 44,
+   "unexpected": 0,
+   "notes": "randgen.py --seed 5 --count 800 --profile mixed --minlen 2 --maxlen 6 --keep-fail 0.12"
+  },
+  {
+   "suite": "random-normal-s1",
+   "area": "random",
+   "cases": 889,
+   "gold": 889,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 4,
+   "beeps": 53,
+   "expect_fail": 57,
+   "unexpected": 0,
+   "notes": "randgen.py --seed 1 --count 900 --profile normal --minlen 2 --maxlen 6 --keep-fail 0.12"
+  },
+  {
+   "suite": "random-visual-s3",
+   "area": "random",
+   "cases": 597,
+   "gold": 597,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 2,
+   "beeps": 38,
+   "expect_fail": 39,
+   "unexpected": 0,
+   "notes": "randgen.py --seed 3 --count 600 --profile visual --minlen 2 --maxlen 6 --keep-fail 0.12"
+  },
+  {
+   "suite": "registers",
+   "area": "register",
+   "cases": 392,
+   "gold": 392,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 3,
+   "beeps": 17,
+   "expect_fail": 19,
+   "unexpected": 0,
+   "notes": "p P gp gP ]p [p with counts x characterwise/linewise/blockwise registers (preset through the harness) x cursor positions; numbered shift, small delete, named/append, black hole, read-only registers, \"0, yank vs delete rules, put + undo/dot, :pu, :y, :d with registers"
+  },
+  {
+   "suite": "repeat-macro",
+   "area": "repeat",
+   "cases": 463,
+   "gold": 463,
+   "rejected": 0,
+   "aborted": 6,
+   "errors": 5,
+   "beeps": 59,
+   "expect_fail": 63,
+   "unexpected": 0,
+   "notes": ". after every kind of change, with counts (count replaces, not multiplies), with registers; . after Visual-mode operators; . and text objects/search motions; q/@/@@/@: macros, recursive and aborted macros, counts, appending, macro + dot; & g& :&& :~"
+  },
+  {
+   "suite": "scroll",
+   "area": "scroll",
+   "cases": 717,
+   "gold": 717,
+   "rejected": 0,
+   "aborted": 3,
+   "errors": 0,
+   "beeps": 51,
+   "expect_fail": 51,
+   "unexpected": 0,
+   "notes": "H M L, <C-f> <C-b> <C-d> <C-u> <C-e> <C-y> with counts, zt zz zb z<CR> z. z- z+ z^, scrolloff/scroll/startofline; wrapped lines: gj gk g0 g^ g$ gm gM; nowrap: zl zh zL zH zs ze sidescroll sidescrolloff; state.topline and state.view recorded. Cursor always starts on line 1 so that the initial topline is 1 for any implementation"
+  },
+  {
+   "suite": "search",
+   "area": "search",
+   "cases": 695,
+   "gold": 695,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 107,
+   "beeps": 7,
+   "expect_fail": 109,
+   "unexpected": 0,
+   "notes": "/ ? with offsets (e s b +n -n ;), n N with counts and direction memory, * # g* g#, wrapscan, ignorecase/smartcase, magic/nomagic/\\v/\\V/\\m/\\M, regex atoms (classes, multis, anchors, \\zs \\ze, lookaround, branches, backrefs, \\c \\C, \\%V-free, \\%[], \\n), search as operator motion with offsets, gn gN dgn cgn, search history-free; state.searchforward recorded"
+  },
+  {
+   "suite": "sequences",
+   "area": "sequence",
+   "cases": 199,
+   "gold": 199,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 0,
+   "expect_fail": 0,
+   "unexpected": 0,
+   "notes": "2-6 command sequences crossing features: curswant, last f/t, last search and direction, last substitute, last insert, last Visual area, registers, dot, undo, marks, jump list; many with <CP> checkpoints so each intermediate state is recorded"
+  },
+  {
+   "suite": "textobj",
+   "area": "textobject",
+   "cases": 691,
+   "gold": 691,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 0,
+   "beeps": 196,
+   "expect_fail": 196,
+   "unexpected": 0,
+   "notes": "(matrix thinned to 30% by id hash) iw aw iW aW is as ip ap, quotes, brackets (all aliases), it at; every cursor position on small buffers; counts; nesting; Visual-mode extension; empty and multi-line objects; escaped quotes"
+  },
+  {
+   "suite": "undo",
+   "area": "undo",
+   "cases": 388,
+   "gold": 388,
+   "rejected": 0,
+   "aborted": 0,
+   "errors": 2,
+   "beeps": 117,
+   "expect_fail": 119,
+   "unexpected": 0,
+   "notes": "u CTRL-R U with counts; undo blocks around Insert (arrow keys, <C-g>u, <C-o>), cursor position after undo/redo, undo of each kind of change, branches (g- g+ :undo N :earlier :later by count), undolevels; state.undo (seq_cur/seq_last) and checkpoints"
+  },
+  {
+   "suite": "visual",
+   "area": "visual",
+   "cases": 878,
+   "gold": 878,
+   "rejected": 0,
+   "aborted": 2,
+   "errors": 10,
+   "beeps": 189,
+   "expect_fail": 189,
+   "unexpected": 0,
+   "notes": "v V CTRL-V x motions x operators (d c y > < ~ u U J gJ r p P x X D C S R Y s o O gv gq = g? I A $ aw/ip objects); mode switching; counts (1v, 3v-free); selection=exclusive/old; virtualedit=block/all; block with short lines, tabs, wide chars; '< '> marks and gv after edits"
+  }
+ ],
+ "totals_by_area": {
+  "change": {
+   "suites": 2,
+   "cases": 805,
+   "gold": 805
+  },
+  "ex": {
+   "suites": 2,
+   "cases": 969,
+   "gold": 969
+  },
+  "format": {
+   "suites": 1,
+   "cases": 358,
+   "gold": 358
+  },
+  "insert": {
+   "suites": 2,
+   "cases": 1139,
+   "gold": 1139
+  },
+  "marks": {
+   "suites": 1,
+   "cases": 325,
+   "gold": 325
+  },
+  "motion": {
+   "suites": 4,
+   "cases": 2024,
+   "gold": 2024
+  },
+  "operator": {
+   "suites": 2,
+   "cases": 1426,
+   "gold": 1426
+  },
+  "options": {
+   "suites": 1,
+   "cases": 663,
+   "gold": 663
+  },
+  "random": {
+   "suites": 6,
+   "cases": 3976,
+   "gold": 3976
+  },
+  "register": {
+   "suites": 1,
+   "cases": 392,
+   "gold": 392
+  },
+  "repeat": {
+   "suites": 1,
+   "cases": 463,
+   "gold": 463
+  },
+  "scroll": {
+   "suites": 1,
+   "cases": 717,
+   "gold": 717
+  },
+  "search": {
+   "suites": 1,
+   "cases": 695,
+   "gold": 695
+  },
+  "sequence": {
+   "suites": 1,
+   "cases": 199,
+   "gold": 199
+  },
+  "textobject": {
+   "suites": 1,
+   "cases": 691,
+   "gold": 691
+  },
+  "undo": {
+   "suites": 1,
+   "cases": 388,
+   "gold": 388
+  },
+  "visual": {
+   "suites": 1,
+   "cases": 878,
+   "gold": 878
+  }
+ },
+ "total_gold": 16108
+}

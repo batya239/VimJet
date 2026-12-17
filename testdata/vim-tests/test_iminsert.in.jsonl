@@ -1,0 +1,1 @@
+{"id": "lmap-in-insert-mode-l126", "before": ["‸wbc"], "keys": "$r{", "options": ["iminsert=2"], "size": [11, 80], "source": "test_iminsert.vim:Test_lmap_in_insert_mode", "tags": ["iminsert", "normal-keys", "options"], "vim_test_expect": ["wb{"], "vim_test_cursor": [1, 3], "vim_test_lines": [126]}

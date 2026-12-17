@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#43B552"/>
+      <stop offset="1" stop-color="#1F8A37"/>
+    </linearGradient>
+  </defs>
+  <!-- a green diamond with a bevelled lower edge and a bold V: Vim-styled, not the Vim logo -->
+  <path d="M20 4 36 20 20 36 4 20Z" fill="url(#g)" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M4 20 20 36 36 20 20 31.5Z" fill="#0B4A1B" fill-opacity=".32"/>
+  <path d="M11.2 13h5.3L20 23.6 23.5 13h5.3l-6 16h-5.6Z" fill="#fff"/>
+</svg>

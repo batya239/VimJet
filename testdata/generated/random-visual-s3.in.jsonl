@@ -1,0 +1,597 @@
+{"id": "visual-s3-00000", "before": ["    two", "  x.y", "key: valu‸e", "x = \"a \\\" b\";"], "keys": "[[v_4<BS>>^", "tags": ["random", "visual"]}
+{"id": "visual-s3-00001", "before": ["alpha BAR if alpha one", "a = ‸b + c;"], "keys": "<C-v>l#eIx<Esc>yiw.vggL11|<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00002", "before": ["> ß three ω foo x.y", "alpha ‸a1 | y qux foo", "BAR two alpha", "a-b < end a = b + c;"], "keys": "V>vy/end<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00003", "before": ["two‸ ", "12 foo_bar", "two a y qux a qux"], "keys": "/two/+1<CR>sif<Esc>o endthe<C-w><Esc>v_iwsthe<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00004", "before": ["  ", "end 007 ", "key: value", "qux } 007 日本", "", "f(a, b‸)"], "keys": "yiwddp4B<C-v>cé<C-w><Esc>2.<C-v>``~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00005", "before": ["; x = \"a \\\" b\";", "three f(x) Foo a1 ‸x", "end y", "    x = \"a \\\" b\"; 12 007"], "keys": "vy/three<CR>bvu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00006", "before": ["}", "‸! a-b", "<a>t</a> Foo foo_bar 12"], "keys": "<C-v><BS>Aab<Esc>1Gyiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00007", "before": ["‸"], "keys": "g_vuvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00008", "before": ["  -3 → a", "end‸.", "= -3 : a1 Foo the"], "keys": "VWc<C-w><Esc>2i12a→<C-w><Esc>w", "tags": ["random", "visual"]}
+{"id": "visual-s3-00009", "before": ["      qux two item2 if 7 1 + 22 - 333", "      bar", "  ‸: y Foo", "12 > f(x) :"], "keys": "v$[[jctwoa<C-w><C-w><Esc>Vl4lcß<Esc>4G4|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00010", "before": ["    007", "o‸ne", "", "\tFoo f(x)"], "keys": "o0x1f-3y<Esc>cwω <Esc>v^p^VO<Space><Space>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00011", "before": ["a a one", " ‸   foo", "( )", "BAR two"], "keys": "''yiwdisu<C-v>D", "tags": ["random", "visual"]}
+{"id": "visual-s3-00012", "before": ["‸  ?  one  end  <a>t</a>  bar", "100 foo x x if", "12 1 + 22 - 333 über a = b + c; beta a"], "keys": "o<BS>word<Esc>V<Space>Tb>yiwV3wOr-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00013", "before": ["‸"], "keys": "o<Tab>a-btwo7<Esc>H\"Byas2w]]", "tags": ["random", "visual"]}
+{"id": "visual-s3-00014", "before": ["foo key: value 007 -3 BAR", "‸a-b 12 one"], "keys": "v9|<Esc><C-v>Iab<Esc>vt-x", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00015", "before": ["", "", "‸", "/ two f(x) > && three", "y"], "keys": "O; <CR><C-w><Esc>Vca1<BS><Esc>V_l1Gcf(x)<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00016", "before": ["end.", "| beta baz end two", "a  b  ‸ c", "-- note"], "keys": "vFad-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00017", "before": ["    #tag @user", "", "B‸AR", " "], "keys": "<C-v>ygvdg*Vo0~<C-v>Og*geIab<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00018", "before": ["      y word * beta f(x)", "end a-b x.y foo‸ bar", "é three #tag @user Foo", "", "threeテストthree0x1f)", "12  Foo", ") the y =", "==\ttwo\tend\t7\t[1, 2, 3]"], "keys": "/three<CR>i<C-d> baz.<Esc>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00019", "before": ["three 100 && !", "      a + y a1 !", "-3 x + three a1 baz", "a-b 7 0x1f }", "<‸a>t</a>", "#tag @user"], "keys": "<C-v>osbetafoobaz<Esc>vh>v$y<C-v><CR>#geAab<Esc><C-v>2ge3ged4r<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00020", "before": ["# ω on‸e", ""], "keys": "WcW<C-t> a1<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00021", "before": ["  a", "\"quoted text\"", "<a>t</a>", "foo_bar", "日本 a = b + c; Foo foo", "| ω テスト three bar", "<a>t</a>", "word‸ ß 日本 two qux"], "keys": "a→ 007word<Esc>2i<C-w>two<Esc>uVG$ucip 日本<BS><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00022", "before": ["quxxa  b   c=y", "alpha * foo", "‸}"], "keys": "12|<C-v>bFxC<CR><Del>;alpha<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00023", "before": ["} foo‸_bar → Foo  ", "beta f(x) bar a1 the foo_bar", "      |"], "keys": "<C-v>1GO\"cdgI日本Foo <Home><Esc>2.\"bdv<Space>dd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00024", "before": ["  y /* c */ the end", "end.", "    x = \"a \\\" b\";", "0x1f  1 + 22 - 333  007", "100", "", "BAR a1 foo item2 0x1f 100", "0x‸1f end."], "keys": "v*n<lt>2|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00025", "before": ["0x1f a-b", "[1, 2, 3]", "Foo baz foo_bar bar 0x1f beta", "‸", "one one if  ", " "], "keys": "]]vo=VGc<C-t>テストalphax<Esc><C-v>''b$d<C-v>A# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00026", "before": ["‸\t", "three one y qux x =", "100 100 if a = b + c; naïve 0x1f", "one beta Foo", "foo.bar(baz)"], "keys": "<C-v>8|Aé<Esc>5GYvOoed3.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00027", "before": ["\ta f(x‸)", "end ] bar", "\tend !"], "keys": "v$Eca1the<Esc>v12|$O\"cd/end/e<CR>afoo<Esc>vU<C-v>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00028", "before": ["  ", "    Foo‸  "], "keys": "qqothequx)<Esc>yeq3@qv-$>ma<C-v>s<CR>f(x)word<Esc>y7|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00029", "before": ["1 + 22 - 333", "1 + 22 - 333", "x.y\tword\tfoo‸_bar\tf(x)\té\titem2"], "keys": "Vc <Tab><BS><Esc>oone<BS><Tab>100<Esc>c3isa<Esc>VyvSendx.y<Tab><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00030", "before": ["   ‸ a y the ?"], "keys": "qsyiwq3@s7|v2|WP", "tags": ["random", "visual"]}
+{"id": "visual-s3-00031", "before": ["x = \"a \\\" b\"; : foo_bar", "7 12", "a1 1 + 22 - 333 foo qux ‸100 word"], "keys": "<C-v>(``Sbeta<Esc>c}007<Esc>8|.V3gEg*$rXv>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00032", "before": ["f(a,‸ b)", ""], "keys": "?b<CR>qrS12<BS>a1<C-o>b<Esc>q@rg~~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00033", "before": ["100 a-b 12 a-b <a>t</a> 007", "foo_bar\t==\t100\tx.y\tüber\tfoo", "‸\t", "  ( alpha end"], "keys": "ithexa1<Esc>.0<C-v>+F<Space>I# <Esc>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00034", "before": ["\t(x [y]‸ {z})", "12 007 a-b f(x) über BAR"], "keys": "vhWc)ybaza1<Esc>\"cc2aW<Del><Tab>if<Esc>tfA<BS> a1<Esc>v``sthree<Esc>2.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00035", "before": ["foo Foo { the :", "   ‸ end a1 12"], "keys": "<C-v>>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00036", "before": ["  ‸  7,", "alpha \"quoted text\" [ 7 12 )"], "keys": "V12|UOf(x)two<BS><Esc><C-v>4hAx<Esc><C-v>1|eIx<Esc>4evWj<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00037", "before": ["é  word  baz  f(x)  a  b   c", "\tkey: va‸lue"], "keys": "y8|<C-v>D<C-v>oA# <Esc>anaïve<Esc>``", "tags": ["random", "visual"]}
+{"id": "visual-s3-00038", "before": ["alpha > y", "bar alpha", "a1", "12 f(x) ==", "alpha bar a-b One. Two!  Three?", "word ]‸ →"], "keys": "V\"byvoPvaWely.<Space>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00039", "before": ["  end. bar -- note  ", "0x1faal‸pha"], "keys": "vOodddpyypa0x1fqux<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00040", "before": ["0x1f item2 [ word", "a1 ) baz Foo é a", "qux &‸& ("], "keys": "daW.<C-v>4|Aé<Esc>V\"bd3Ia-bword<BS><CR><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00041", "before": ["‸", "      /* c */", "\tqux the naïve two -3", "three]", "TODO: fix"], "keys": "vx)v3<BS>*d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00042", "before": ["y", "\ta1 && beta \" 1‸00 foo", "→ . word x", "  qux 0x1f foo_bar naïve"], "keys": "/qux/e<CR>1GdNVas3iwd", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00043", "before": ["a1 |‸ beta"], "keys": "vfaox.V$yvg?gUU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00044", "before": ["one ! →", "f(x)", "word One. Two!  Three? y", "", "      (x‸ [y] {z})", ""], "keys": "viWWgJ5|/y<CR>Nvsω<CR><C-o>D-3<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00045", "before": ["y one x.y '", "    7 ω 00‸7"], "keys": "I <Esc><C-v>YV<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00046", "before": ["‸\t"], "keys": "vU.<C-v>Y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00047", "before": ["-- note", "bar qux x ( x.y <", "two Foo x.‸y y foo_bar alpha", "word 100 über } foo_bar"], "keys": "v)''c<CR><BS>f(x)a-b<Esc>/über<CR>VGge7|P<Space>e0", "tags": ["random", "visual"]}
+{"id": "visual-s3-00048", "before": ["if (x) { ) é item2 a 7", "  7 [ 100 007", "      three ' x.y baz x.y a = b + c;", "12 a-b x = \"a \\\" b\"; alpha = baz", "(x [y] {z}) y item2", "‸"], "keys": "yiwd{v<lt>''", "tags": ["random", "visual"]}
+{"id": "visual-s3-00049", "before": ["    al‸pha BAR f(x) the if qux", "", "x.y bar naïve  "], "keys": "a100<Esc><C-v>Ec =three<Esc>Vpobar<BS><C-w><Esc>v<Space>1GPV1GOy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00050", "before": ["ke‸y: value", "< ω two", "", "é 007 007 naïve"], "keys": "qrC <Esc>Xq@rvU5Gv$~4J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00051", "before": ["f‸oo"], "keys": "v1G$sbarthe)<Esc>mcvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00052", "before": ["qux", "\t-> ‸bar bar if 100", "baz", "  the beta -- note 007 word 007"], "keys": "DgUiwd<CR>3<BS>g_", "tags": ["random", "visual"]}
+{"id": "visual-s3-00053", "before": ["\"quoted text\"", " ‸ ", " "], "keys": "\"Cc6|100wordbeta<Esc>vo}d<C-v>~<C-v>1G<C-a>]]<BS>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00054", "before": ["‸"], "keys": "qq<C-a>q2@q<C-v><C-a>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00055", "before": ["<a>t</a>", "      ß x 007 item2", "‸"], "keys": "ithree<Esc>[[I <Esc>i0x1f <Tab><Esc><C-v>4wx<C-v>M]]ge<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00056", "before": ["\tß / foo one foo_bar", "日本", "f(a, b)", "      the Foo if", "\tfoo → item2", "\"quoted text\" 7 |", "      a beta", "word‸ f(x)"], "keys": "<C-v>)u<C-v>rXvhY\"cc12|baz→ a<Esc>4G", "tags": ["random", "visual"]}
+{"id": "visual-s3-00057", "before": ["  foo_bar x.y", "", "‸'q'", "1 + 22 - 333", "é\tüber\t7\t7\tbaz", "x.y"], "keys": "{2c1|three<Esc>VcBAR übera-b<Esc>gUUUa <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00058", "before": ["the‸ ", "One. Two!  Three?", "\t"], "keys": "v[[<Esc><C-v>g*WA# <Esc>vc0x1fFoo<Esc>vWEp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00059", "before": ["/* ‸c */", "1 + 22 - 333"], "keys": "vdvoDgUU<C-v>O$1GIé<Esc>vgg4|hp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00060", "before": ["foo word ; foo y", "qux\t0x1f‸\ta1\talpha\tfoo", "    \"quoted text\""], "keys": "v((y{i\" <CR>word<Esc>(", "tags": ["random", "visual"]}
+{"id": "visual-s3-00061", "before": ["end word", "[ foo_bar :", "‸"], "keys": "3bVgg%}U", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00062", "before": ["two ‸a1 a", "| qux", "  {\tx.y\tbeta\tFoo", ""], "keys": "<C-v>>3j<C-v>ggO0cqux <Esc>10|<C-v>A# <Esc>Vjd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00063", "before": ["100 two foo_bar", "‸"], "keys": "mbVG2|U'bma", "tags": ["random", "visual"]}
+{"id": "visual-s3-00064", "before": ["\"quoted text\"", "", "a  b  ‸ c", ")  "], "keys": "VWxV]]ggD.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00065", "before": ["(x [y] {z})", "‸7"], "keys": "vols <Esc>Gg;vodv$''E>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00066", "before": ["‸", "      # a1 0x1f naïve f(x) a = b + c;"], "keys": "\"Bca(foo_barbetaFoo <Esc>mc", "tags": ["random", "visual"]}
+{"id": "visual-s3-00067", "before": ["a1 end word beta tw‸o 007", "alpha\t<\titem2"], "keys": "X<C-v>1Gd?item2<CR>W", "tags": ["random", "visual"]}
+{"id": "visual-s3-00068", "before": ["", "  y th‸ree", "    key: value foo_bar item2 "], "keys": "(yiwV3<Space>E(<Esc>`<lt>Rßthree<BS><Esc>y5|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00069", "before": ["-- note", "bar baz if‸ alpha foo テスト", "    x ", "item2 if Foo", "if  ω  -3  word  007  a = b + c;", "foo_bar 7 0x1f", "bar baz", "  ] 12"], "keys": "o<BS><Esc>v``J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00070", "before": ["t‸hree end"], "keys": "<C-v>uug*<C-r>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00071", "before": ["100", "one foo_bar ω", "", "a BAR 007 if (‸x) { &&"], "keys": "vDv_UgI0x1fbazfoo<Esc>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00072", "before": ["  ‸  = the naïve", "f(x) end x [1, 2, 3] f(x)", "word naïve x.y a } beta"], "keys": "maqq~Aa <Esc>q@q3E", "tags": ["random", "visual"]}
+{"id": "visual-s3-00073", "before": ["‸", "( bar -> 100"], "keys": "vcitem2テストfooa-b<Esc>VBg*<lt>g,VGc=oneend<Esc>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00074", "before": ["the ß -3 alpha f‸oo.bar(baz)", "alpha ' y qux y ω", "/* c */", "item2 one", "7 end if a  b   c )", "  foo_bar a = b + c; a-b the end word"], "keys": "v<Esc>?foo<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00075", "before": ["  ", "   ‸   7 'q'"], "keys": "<C-v>A# <Esc>u<C-r>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00076", "before": ["", "7 f(x) x.y é foo_bar ", "7 qux  ", "three if baz ! ‸BAR beta", "→ qux foo_bar ? three 7", "-3  a = b + c;"], "keys": "yiw<C-v>GgJmaia17y<Esc>2u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00077", "before": ["  the 100 ω one > 12", "end‸.", "-- note", ". # foo ? a1"], "keys": "<C-v>j3gEjY3dgg?one<CR>V2jc alpha <Esc>4G<C-v>x", "tags": ["random", "visual"]}
+{"id": "visual-s3-00078", "before": ["'q'", "beta if", "/* c ‸*/"], "keys": "vgesa1 <Esc>`[Vy<C-v>bPv<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00079", "before": ["", "#‸ über → 007 && bar", "0x1f three TODO: fix", "\t( beta ? TODO: fix", "item2 12", "?\t1 + 22 - 333\tword"], "keys": ")VasyV]]3kgJvc<BS>item2f(x)<Esc>mc4Y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00080", "before": ["\ty if the F‸oo"], "keys": "3Ibeta<BS>=<Esc><C-v>Iab<Esc><C-v>$D..", "tags": ["random", "visual"]}
+{"id": "visual-s3-00081", "before": ["alpha Foo ‸7", "x.y the ->", "+", "foo_bar bar foo -3"], "keys": "yiw<C-v>[[y`<lt>A\"007item2<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00082", "before": ["a  ‸b   c", "ω if"], "keys": "?if<CR><C-v>oOA-- <Esc>-<C-v>11|Ax<Esc>Awordend <Esc>vjY", "tags": ["random", "visual"]}
+{"id": "visual-s3-00083", "before": ["baz テスト", "f(a, b)", "foo.bar(baz) two f(‸x) 007"], "keys": "DP11|hVg*w~E", "tags": ["random", "visual"]}
+{"id": "visual-s3-00084", "before": [": two -3", "‸\tx", "one 0x1f", ": bar x three", "-3 007 alpha", "      foo two"], "keys": "<C-v>Aab<Esc>v<BS>7G3<BS>cfooword<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00085", "before": ["end", "‸="], "keys": "vo=<C-v>y/end<CR>/end<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00086", "before": ["one x 100 a", "‸ω"], "keys": "<C-v>gq3A a-b<CR>12<Esc>mbY", "tags": ["random", "visual"]}
+{"id": "visual-s3-00087", "before": ["TODO‸: fix"], "keys": "<C-v>tfo><C-v>TTA-- <Esc>v>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00088", "before": ["TODO: fix", "}", "  foo #tag @user x.y a1", "\ta-bif0x‸1ftwo", "\t"], "keys": "3y3y<C-v>E(A-- <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00089", "before": ["12 über beta 0x1f", "\t", "\t<", "  f(a, b)", "‸"], "keys": "v)}uY0", "tags": ["random", "visual"]}
+{"id": "visual-s3-00090", "before": ["end.", "über", "\tfoo qux if (x) { baz f(x) the", "bar word <a>t</a> ", "beta alpha qux 日本 f(x)", "BAR", "x.y == 7 ] naïve 'q'", "    two über item2‸ x = \"a \\\" b\";"], "keys": "vyci\"7beta<Esc>.uuo7bazx.y<Esc>V<C-a>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00091", "before": ["x.y a1", "1 +‸ 22 - 333 007"], "keys": "vO>v\"ad", "tags": ["random", "visual"]}
+{"id": "visual-s3-00092", "before": ["ß", "", "‸a-b"], "keys": "<C-v>>g*oqux<C-w>über<Esc>.k", "tags": ["random", "visual"]}
+{"id": "visual-s3-00093", "before": ["foo item2 ‸a1 foo"], "keys": "v''#Nyg~~<C-v>lx<C-v>ggA-- <Esc><C-a>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00094", "before": ["(x [y] {z‸}) y", "baz bar the"], "keys": "qscaWquxquxbaz<Esc>Yq2@sdap", "tags": ["random", "visual"]}
+{"id": "visual-s3-00095", "before": ["007", "    { en‸d end 7 12"], "keys": "<C-v>gqv*fd><C-v><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00096", "before": ["", "12 007 ", "-- notethr‸eeüber", "über"], "keys": "vJV4bbU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00097", "before": ["  a x 0x‸1f 7", "0x1f #tag @user 7", "", "== the foo_bar #tag @user ω"], "keys": "ge<C-v>Ogedma", "tags": ["random", "visual"]}
+{"id": "visual-s3-00098", "before": ["'q' > foo the", "\"quoted text\"", "    }", "a‸1", "7\tword\tthree\t007"], "keys": "yiw<C-v>g*1|gEyv4ge~Ithree<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00099", "before": ["‸    foo_bar", "a  b   c"], "keys": "g*<C-v>``4lfbIé<Esc><C-v>2|ymb", "tags": ["random", "visual"]}
+{"id": "visual-s3-00100", "before": ["‸", "      y + 100 a1 テスト"], "keys": "qsgw10|q2@s/a1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00101", "before": ["‸y", "      BAR f(a, b) two", "&&", "      x.y x.y word if x.y", "\t. f(x)", "qux word # a-b 007 three"], "keys": "<C-v>Iab<Esc>e", "tags": ["random", "visual"]}
+{"id": "visual-s3-00102", "before": ["end", "a‸lphaafoo_bar/* c */fooω", "", "a = b + c;", "foo if", "item2twoßonetwonaïve", "-3", "\tüber if a1 three alpha"], "keys": "j<C-v>geyo7a<Esc><C-v>g*x", "tags": ["random", "visual"]}
+{"id": "visual-s3-00103", "before": ["‸", "", "beta ! word foo_bar ;", "ω 0x1f -3 a-b the", "key: value"], "keys": "gUUV)}$dx<C-v>Iab<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00104", "before": ["", "foo‸ < ω bar"], "keys": "V10|ge\"Aygv<Esc>r9", "tags": ["random", "visual"]}
+{"id": "visual-s3-00105", "before": ["BAR", "beta -> a1 0x1f baz -3", "two a-b qux a = b + c; * über", "f‸oo_bar:", ""], "keys": "<CR>qsI <Esc>q3@s/b<CR>Y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00106", "before": ["bar . > -3 end", "      x.y", "three-3", "b‸ar one naïve", "      one ["], "keys": "v$\"Cdv)geyVOo<Esc>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00107", "before": ["      BARa-bitem2", "12 bar Foo", "12 end", "‸", "    BAR \"quoted text\" Foo ", "foo 007", "", "\ttwo two ["], "keys": "v2EOOdVO3wL\"byv<Esc>mcV4jiwr-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00109", "before": ["\tone item2 f‸(a, b) baz a 12", "key: value", "", "beta the 0x1f two bar "], "keys": "<C-v>O$MI# <Esc>v``YV''s.<Esc>a12<Del><Esc>hgqg*", "tags": ["random", "visual"]}
+{"id": "visual-s3-00110", "before": ["two + テスト", "end", "foo \" 12 007", "x = \"a‸ \\\" b\";", "a = b + c;", "/* c */", "alpha | ", "qux ) a-b word ) >"], "keys": "Bv\"by", "tags": ["random", "visual"]}
+{"id": "visual-s3-00111", "before": ["\t(x [y] {z})", "; < bar three über a-b", "‸foo", "  one ! BAR three word baz"], "keys": "<C-v>gEOcthree007<Esc>k", "tags": ["random", "visual"]}
+{"id": "visual-s3-00112", "before": ["BAR 100 qux 0x1f‸ }"], "keys": "i<C-w>.<BS>two<Esc>Anaïve<Esc>mc>'c)3>11|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00113", "before": ["", "word beta 12 beta x", "f(x)", "beta  beta  /  f(x)", "‸", "one word item2 7 ;", "  a = b + c;  ", "\tbeta 0x1f 12 one"], "keys": "qqyiwq@q<C-v>wIx<Esc><C-v>$2|Cbetaend<Esc>guu<C-v>0A# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00114", "before": ["1 + 2‸2 - 333", "", "a = b + c; é"], "keys": "?333<CR>qriworda-b<Esc>yiwq@r", "tags": ["random", "visual"]}
+{"id": "visual-s3-00115", "before": ["\t>  /* c */  foo  ?  foo_bar", "} ", "item2one日本three", "x ‸= \"a \\\" b\";", "the x = \"a \\\" b\";", "", "beta", "テスト ; a-b foo_bar"], "keys": "8Gi7<Tab>beta<C-d><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00116", "before": ["  ", "‸", "    the x.y word 7 a1"], "keys": "\"A3xV>k/x/s+1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00117", "before": ["7 ) x テスト beta", "‸foo ", "if über foo x"], "keys": "V2Gu<C-v>l<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00118", "before": ["‸", "100 x.y x = \"a \\\" b\"; &&", "", "[1, 2, 3] 12 alpha three a = b + c;", "One. Two!  Three?"], "keys": "yiw2<C-x>/12/+1<CR>yyp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00119", "before": ["\t‸the", "# word if three end", "alpha a1 é", "the foo_bar : three end"], "keys": "gqBvc7<BS><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00120", "before": ["7  ", "  \"quoted text\"", "100 three 12 if ω", " ‸   0x1f Foo beta one ( BAR", "-- note"], "keys": "O<CR><BS>\"f(x)<Esc>voc<BS>foo<Esc>V\"Cy<C-v>8|d?12<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00121", "before": ["    bar ‸100", "", "007 y 007  ", "12 bar end"], "keys": "^<C-v>I-- <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00122", "before": ["   ‸   alpha foo x.y a-b", "the y 日本"], "keys": "Wo<Down>-3alphaß<Esc><C-v>$3GyRthree12BAR=<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00123", "before": ["two * f(a, b) Foo x.y", "ω\ta-b\t\"quoted t‸ext\"\ta-b\tfoo_bar", "  (x [y] {z})"], "keys": "V~Iqux<Esc>VgeBxvyV$d4|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00124", "before": ["12", "#tag @user", "", "‸\tif (x) {"], "keys": "oa1<BS>x<Esc><C-v>>V<BS>oBU4Jvh0~)", "tags": ["random", "visual"]}
+{"id": "visual-s3-00125", "before": ["TODO: fix", "", "      beta one foo‸_bar if foo 0x1f"], "keys": "ma/one<CR>yiwVpv11|gex<C-v>I# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00126", "before": ["beta  y  テスト  two  th‸ree", "x.y foo_bar", ""], "keys": "EyyVo<Esc><C-v>pV$<BS>dvla]y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00127", "before": ["->", "‸\t", "", "\t7beta<-30x1fbar"], "keys": "yyc-y.a1<Esc>geo<Tab>12the<Esc>``vx", "tags": ["random", "visual"]}
+{"id": "visual-s3-00128", "before": ["‸", "12 'q' if Foo x.y (", "(x [y] {z}) f(x)", "      x.y x", ""], "keys": "d3GV\"ayu<C-v>]]5Gis<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00129", "before": ["100 x‸ ] foo_bar -3", "    100 word 0x1f"], "keys": "}/100/e-1<CR>Vw<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00130", "before": ["one\tthe", "[1, 2, 3]", "\t", "e‸nd"], "keys": "qsiqux7a1<Esc>q@sv[{bu", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00131", "before": ["  ", "foo.bar(baz) ", "a1 y 00‸7 qux"], "keys": "gUU8|V$8|}r-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00132", "before": ["bar", "      a a-b 12 bar thre‸e", "\tx item2 if a  b   c 007 a-b", "foo", "", "foo x = \"a \\\" b\";", "    x = \"a \\\" b\";", "100"], "keys": "Vuvkd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00133", "before": ["  three One. Two!  Three?", "  ", "baz one alpha 100 three a", "  0x1f über qux alpha y", "foo_bar ->", "‸ß", "    テスト : three foo", "end three : alpha ß"], "keys": "g~~.viWo>2.2.<C-v>aWE*J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00134", "before": ["‸"], "keys": "<C-v>10|Aab<Esc>dap1|u`[", "tags": ["random", "visual"]}
+{"id": "visual-s3-00135", "before": ["    x = \"a‸ \\\" b\";"], "keys": "hqsyiw3gpq2@smav(<Space>u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00136", "before": ["en‸d."], "keys": "Vc<CR><Esc>sテスト<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00137", "before": ["      a\ta", "key: value", "007 foo key: value", "if -3 0x1f BAR baz beta", "->  &&  bar", "the 12 Fo‸o } bar", "if (x [y] {z}) { alpha = <  ", "  "], "keys": "<C-v>FelA-- <Esc>Vo+l~5|vd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00138", "before": ["Foo if (x) { a x é end", "on‸e f(x)", "if (x) {", "foo", "      beta if a key: value bar BAR", "y"], "keys": "2i <C-w>Foo<Esc><Space>vo<Esc>v``y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00139", "before": ["‸", "foo_bar Foo テスト 007 qux word"], "keys": "vdvo{awdVd<C-v>I# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00140", "before": ["one‸ one y"], "keys": "2y``v*y2G", "tags": ["random", "visual"]}
+{"id": "visual-s3-00141", "before": ["\t/* c */ * item2 Foo ω a1", "a 日本 item2 end qux / ", "bar -> 007 f(x) beta", "‸", "  :a1fooax.y("], "keys": "vo\"CyV<Esc>?日本?-1<CR>VO<Space>+<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00142", "before": ["bar BAR && 7 ‸x", "bar a1 12 y Foo", "end", "'q'", "    qux foo_bar if baz < ω"], "keys": "Vgg>VB``C100<BS><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00143", "before": ["[1, 2‸, 3] two beta two", "-3", "bar BAR a = b + c;", "if (x) {", "", " "], "keys": "itwoword→a1<Esc>Vy<C-v>1GyV=VU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00144", "before": ["  0x1f * word the [1, 2, 3] a-b", "\tx x beta TODO:‸ fix"], "keys": "a.12x <Esc>yE<C-v>Po<End>foo_bartwo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00145", "before": ["item2 item2‸ item2", "+ 100 007", "x >"], "keys": "<C-v>><C-v>I# <Esc>g;", "tags": ["random", "visual"]}
+{"id": "visual-s3-00146", "before": ["\ta = b + c;", "", "", "&&", "‸  baz"], "keys": "vd2Atwofoo<Esc>Vo\"bd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00147", "before": ["[1, 2, 3]", "→‸ \""], "keys": "4geh", "tags": ["random", "visual"]}
+{"id": "visual-s3-00148", "before": ["0x1f", "end.", " ", "    ‸one  &&  100  baz  three  x", "é foo item2 ;", ""], "keys": "Aend<Esc><C-v>A-- <Esc>D4w", "tags": ["random", "visual"]}
+{"id": "visual-s3-00149", "before": ["      bar\t0x1f\ta1\tüber", "", "    \" baz + x if if", "    007 if 0x1f", "qux | ! a1 foo_b‸ar", "7 three { if qux"], "keys": "2l<C-v>k)dV2WgEuV8|~I日本)<Del>)<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00150", "before": ["x.y [1, 2, 3]", "", "(x [y] {z})", "baz a-b foo_bar BAR foo", "  one\t:\tif\tthree\t‸ß\ta1  ", "  100\tword\tx\ta\titem2"], "keys": "]]<C-v>Aab<Esc>Vumb<C-v>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00151", "before": ["‸\t", "end # über , x.y", "\talpha ' 0x1f", "] ω x.y 7 テスト"], "keys": "yiw3o<C-w>oneifthree<Esc>.u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00152", "before": [" ‸   y y 007", "  ", "\"quoted text\" two 7 foo", "f(x) a1"], "keys": "A a1<Esc>iif<Esc>cc <Esc><C-v>Ix<Esc>VOd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00153", "before": ["foo < item2 two", " ‸ "], "keys": "v>vFeF2\"Cd", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00154", "before": ["a-b 7 }", "(x ‸[y] {z})"], "keys": "DVo''d.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00155", "before": ["‸a1 three"], "keys": "<C-v>Iab<Esc><C-v>g_2G<Esc>u<C-v>1|c7item2word<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00156", "before": [". BAR a-b item2 ?", "", "f(x)  12  ‸one  日本  end"], "keys": "4Xv*=/日本/+1<CR><C-a>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00157", "before": ["\tbaz", "\tFoo foo thre‸e"], "keys": "qrO100<Esc>q@r<C-v><lt>.<C-v>B<BS>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00158", "before": ["-3 baz ) x = \"a \\\" b\"; end", "if", "", "beta ‸#", "x one baz beta one"], "keys": "<C-v>1|\"Ax]]`<lt>gg<C-v>Yvp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00159", "before": ["beta foo the one", "‸BAR", "alpha 12 ! -3 Foo BAR"], "keys": "d3dg~10|a.the<Esc>gevw4EYVELasy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00160", "before": ["i‸f (x) {", "7 日本 naïve item2", "  -> foo", "    x = \"a \\\" b\";"], "keys": "v^ip~vJc5|<End> <Esc><C-v>o''Ax<Esc><C-v>g_l)dw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00161", "before": [" ", "  ‸if } alpha word foo_bar"], "keys": "<C-v>>geibaz yif<Esc>/\\v<lt>alpha><CR>vrX", "tags": ["random", "visual"]}
+{"id": "visual-s3-00162", "before": ["(x‸ [y] {z})", "x.y foo_bar BAR key: value item2"], "keys": "qqSx.y<Esc>q@qa,0077two<Esc><C-v>wyM", "tags": ["random", "visual"]}
+{"id": "visual-s3-00163", "before": ["‸\t}", ""], "keys": "qqIx.yifa<Esc>c2|12<Esc>q@qmai7<Esc>s12bar<Esc>mb", "tags": ["random", "visual"]}
+{"id": "visual-s3-00164", "before": ["[1, 2, 3] ‸alpha : a Foo", "<a>t</a>"], "keys": "<C-v>Iab<Esc>ré", "tags": ["random", "visual"]}
+{"id": "visual-s3-00165", "before": ["foo.bar(ba‸z)", "/* c */ "], "keys": "vd.<C-v><BS>d3|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00166", "before": ["      TODO: fix", "foo foo_bar x.y", "beta", "-- note x if", "x.y f(x) ‸BAR", "  two three", "two  100  if  item2", "(x [y] {z})"], "keys": "4<Space>mb/if<CR><C-o>v3hk<C-a>J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00167", "before": ["BAR a-b == BA‸R", "", "} end 007 end Foo |", "foo.bar(baz)", "naïve two", "", "# ! baz 0x1f", "a = b + c;"], "keys": "o-3a1Foo<Esc>v3gel)r-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00168", "before": [" ", "key: value", "    [", "7 BAR alpha ", "  foo } ‸BAR }", " ", "if (x) {", "    qux if foo_bar a"], "keys": "qsyiwq@sVatFu])cthree <C-o>D<Up><Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00169", "before": [" ‸   ß 007 12 qux f(x)"], "keys": "?x<CR>ge", "tags": ["random", "visual"]}
+{"id": "visual-s3-00170", "before": ["qux x.y  ", "&&", "‸>", "  ", "BAR ]", "  /* c */ "], "keys": "v8|ggUu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00171", "before": ["‸bar", "    baz if qux -> qux >", "f(a, b)", "y ω two"], "keys": "/f<CR><C-v>y\"aYIbara1<Esc>v0OS-3 ;<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00172", "before": ["‸x", "      Foo 1 + 22 - 333 7 007", "{ y #tag @user", "end.", "  ", "qux\tFoo ", "  end.", "\t"], "keys": "qss<Tab><Esc>A<C-w><Esc>q@suuu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00173", "before": ["1 ‸+ 22 - 333\tfoo_bar", "", "\ttwo item2 baz if (x) { f(x)", "  <a>t</a> #", "  ", "item2 baz alpha f(x)", "bar ] 007 Foo foo", "beta bar x.y foo"], "keys": "v2hc<Del><Esc>/bar/+1<CR>)3dd2.VBMd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00174", "before": ["One. Two!  Three?", "      a  b   c", "      One. Two!  Three?", "      a‸  b   c", ", baz 日本 :", "TODO: fix x item2 == beta"], "keys": "vapo<Esc>AiftwoBAR<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00175", "before": ["‸  ", "one 007 word alpha if (x) { end"], "keys": "<C-v>u3othree<Esc>V]]-ou", "tags": ["random", "visual"]}
+{"id": "visual-s3-00176", "before": ["!", "  ß x.y 100", "}", "< if ‸(x) { x", "if (x) {", "7 word beta end ω a"], "keys": "v2GréV''J``xp<C-v>}hu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00177", "before": ["aa-‸b", "", "foo.bar(baz) ω baz 007 | naïve"], "keys": "<CR>vo<Esc><C-v>B3G>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00178", "before": ["alphaf‸oofoo_barx7"], "keys": "r<Space><C-v>c<C-d><Left><Esc>qrd<C-v>Mq@r.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00179", "before": [") a-b end.", "y x.y x.y , word", "end.", "  x.y  ", "  Foo‸ if x.y"], "keys": "V``dv$g?<C-v>11|>..u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00180", "before": ["x } bar qux key: value", "‸", "foo 12 x.y 7 007"], "keys": "yiw<C-v>OaWBd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00181", "before": ["! BAR One. Two!  Three? a", "‸", "テスト", "", "x = \"a \\\" b\";", "one a a bar +", "foo x.y ==", "if (x) {"], "keys": "<C-v>Iab<Esc><C-v><Esc><C-v>]]aw)Yvo<Esc>gJ", "tags": ["random", "visual"]}
+{"id": "visual-s3-00182", "before": ["‸if", "\"quoted text\"", "", "  foo.bar(baz)", "foo_bar über end * if (x) { bar", "foo.bar(baz) word 日本 alpha x item2"], "keys": "]]``V+bcfoo_barfoonaïveone<Esc>3e<C-v>2|OAab<Esc>vBO\"bd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00183", "before": ["    (", "‸one 007 }"], "keys": "V''<Esc>yiwvg*$2G~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00184", "before": ["‸x a", "      a 7 x one", "  Foo two baz (x [y] {z}) 007"], "keys": "<C-v>>dd2l<C-v>Ax<Esc>`^<C-v>a(x", "tags": ["random", "visual"]}
+{"id": "visual-s3-00185", "before": ["wor‸d x.y"], "keys": "vEo<Esc>g??wV<Esc>yiwge", "tags": ["random", "visual"]}
+{"id": "visual-s3-00186", "before": ["/ ", "‸", "<a>t</a>"], "keys": "vgg[[s,three<Esc>vymavdvMy<C-v>I# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00188", "before": ["\tüber 100 Foo / 12", "a1 qux foo x bar", "‸", "item2\tFoo\tBAR\t-3\ttwo\tone ", "", "f(a, b) alpha end ß ,"], "keys": "v<Esc><C-v>Lx", "tags": ["random", "visual"]}
+{"id": "visual-s3-00189", "before": ["0x1f a foo_bar foo_bar foo", "two‸-3if→", "if a ( x one a-b"], "keys": "x=awvyVJP", "tags": ["random", "visual"]}
+{"id": "visual-s3-00190", "before": [" ‸ }  ", "-> word if word ω", "\tnaïve\tthe\tω", "foo_bar -> 7"], "keys": "5Gqrc(Foo<CR>footwo<Esc>A <Esc>q3@rxp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00191", "before": ["→ +", "bar , qux foo_bar two", "  日本0x1f", "‸\t"], "keys": "V<Esc>?日本0x1f<CR>vOfx<C-a>yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00192", "before": ["alpha two", "if (x) {", "0x1f if‸ two baz -3 qux"], "keys": "<C-v>OMEdkg_", "tags": ["random", "visual"]}
+{"id": "visual-s3-00193", "before": ["end alpha x 007", "a-b qux", "    <a>‸t</a>", "", "      the f(x) + } beta", "      BAR naïve 100 foo_bar the"], "keys": "Vb~.v3Gy<C-v>''Pi<C-w><Esc>/the/+1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00194", "before": ["b‸ar -- note y 100 |  ", "", "-3 item2 [ 100"], "keys": "qqi=<Esc>Süber)<BS>f(x)<Esc>q@qV''^<C-a>.)<C-v>gJyy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00195", "before": ["\tif (x) {", "if", "  é end", "‸", "\"quoted text\"", "( 日本 /* c */ y ("], "keys": "+11|v8|Di <C-o>b<Esc>v><C-v>c100<Tab><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00196", "before": ["‸007", "x = \"a \\\" b\";", "alpha baz 12 'q' 100 x", ""], "keys": "yiw5Gd<Space>V0O[[cx.y日本f(x)f(x)<Esc>#", "tags": ["random", "visual"]}
+{"id": "visual-s3-00197", "before": ["foo word", "foo.b‸ar(baz)", ""], "keys": "\"ay2jqsXq3@s<C-v>-\"by<C-v>10|4EEIx<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00198", "before": ["      foo_bar", "if ‸}"], "keys": "?if?e<CR>//e<CR>v{OyABARa-bquxone<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00199", "before": ["two foo_bar y", "-‸3 foo beta && 0x1f"], "keys": "2a BAR7 <Esc>aend100<C-w><C-w><Esc>O100<C-t><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00200", "before": ["", "if 0x1f 12 two foo a ", "end. f(x) f(x) word", "‸"], "keys": "1GyiwgIBAR<BS>12<Esc>c11|テストthe<Esc>/f/;/word<CR><C-v>``U", "tags": ["random", "visual"]}
+{"id": "visual-s3-00201", "before": ["one", "‸  "], "keys": "D<C-v>\"ad<C-v>Ix<Esc>9|V3<BS>ibd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00202", "before": ["; TODO: fix .", "y word a1 0x1f a = b +‸ c;", "\tbeta x.y = one 007 a1", "[1, 2, 3]"], "keys": "v$>VooaWygujvge_d/y/e<CR>ge", "tags": ["random", "visual"]}
+{"id": "visual-s3-00203", "before": ["x = \"a \\\" b\"; it‸em2 007"], "keys": "mcvb11|#cthequxalpha<Esc>12|V<Esc>)", "tags": ["random", "visual"]}
+{"id": "visual-s3-00204", "before": ["foo.bar(baz)  ", "foo naïve a1 ) 12 über", ") One. Two!  Three? 0x1f", "the end > two item2 if", "\t‸end."], "keys": "Abar<C-d>twoBAR<Esc>afoo_bar<Esc>/0x1f<CR>txv=vt!ctwo<Tab><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00205", "before": ["f(a, b)", "one qux / ß a1 the", "qux the + key: value a beta  ", " ‸   end bar word", " "], "keys": "qsCa-b end<Esc>xpq@sv(p2|l", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00206", "before": ["alpha =", "y qux", "", "  1 + 2‸2 - 333"], "keys": "gIbar<Esc>iitem27<Home><Esc>ddp/333/;/333<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00207", "before": ["\tx three", "‸", "\tthe", "0x1f 007 } y 12", "<a>t</a>"], "keys": "aalpha<Esc>.R7<Esc>gqiW", "tags": ["random", "visual"]}
+{"id": "visual-s3-00208", "before": ["‸\t", "→ if f(a, b) 12 f(x) if  "], "keys": "Vyibetaif<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00209", "before": ["x.y‸  ", "== 12", "1 + 22 - 333", "f(x) alpha a1", "", "(x [y] {z})"], "keys": "vcbaz<Esc>vrX", "tags": ["random", "visual"]}
+{"id": "visual-s3-00210", "before": ["if && ß", "‸  )"], "keys": "vY<C-v>g*2GNAx<Esc>Eu\"Cx", "tags": ["random", "visual"]}
+{"id": "visual-s3-00211", "before": ["naïve bar one > ", "      #tag @use‸r one two end word a1", "é ω [1, 2, 3] a1 &&", "a1 (x [y] {z})"], "keys": "yiwvpbc3<BS><BS><Esc>\"Byy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00212", "before": [" ‸ two two BAR word", "y == \" a Foo", "  bar \" é foo"], "keys": "1|?Foo?-1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00213", "before": ["the if (x) { foo", "(x [y] ‸{z})"], "keys": "<C-v>eOU8|<C-v>Iab<Esc>`^", "tags": ["random", "visual"]}
+{"id": "visual-s3-00214", "before": ["end , word one y -3", "word [ → ω 7 12", "three word three", "baz\t‸x\tx\t=="], "keys": "<C-v><BS>DVoD4|l2a<BS><Esc><C-v>hc-3barone<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00215", "before": ["end Foo", "end. 12 -3 qux a1", "[1, 2, 3‸]"], "keys": "<C-v>5|Ié<Esc><C-v>F<Space>I-- <Esc>~/a1<CR>`>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00216", "before": ["    a-b ", "<a‸>t</a>"], "keys": "v2W<Esc>gvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00217", "before": ["\tthree wo‸rd ", "f(x) && 7 f(x) x 7"], "keys": "yiwV$J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00218", "before": ["a‸lpha 7"], "keys": "gE?alpha<CR><C-v>{gqAifbaz<BS>ω<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00219", "before": ["  x.y -3 baz -> 0x1f", "one‸ a [1, 2, 3] x One. Two!  Three? y", "", "  if (x) {  "], "keys": "d_3G[[", "tags": ["random", "visual"]}
+{"id": "visual-s3-00220", "before": ["100 → a <a>t</a>", "word + } テスト BA‸R", "x = \"a \\\" b\"; ) alpha ?"], "keys": "yiw4B<C-v>M_b<lt>u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00221", "before": ["qux\ttwo\t<a>t</a>\t100\tend\tword", "7", "    é . two two 7 7", "item2 bar ß", "Foo t‸wo", "", "x.y | (x [y] {z}) -3 y", "[ 12 three"], "keys": "maqsc$ baza1<Esc>iüber, <Esc>q2@s?x?e<CR>6|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00222", "before": ["ke‸y: value"], "keys": "=Bvoc日本<Esc><C-v>edB", "tags": ["random", "visual"]}
+{"id": "visual-s3-00223", "before": [" ", "", "-3 qux two f(a, b)", "x.y ‸the 12", "'q' "], "keys": "vg*9|yvrég;ma", "tags": ["random", "visual"]}
+{"id": "visual-s3-00224", "before": ["qux‸\talpha"], "keys": "<BS>R<C-o>~<Esc>>vl", "tags": ["random", "visual"]}
+{"id": "visual-s3-00225", "before": ["‸", "  \"quoted text\"", "  -> #tag @user", "  end."], "keys": "vDmc0ciWyFoo<Esc><C-v><BS>cbar<Esc><C-v>e(y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00226", "before": ["→ テスト beta", "‸", "    + <a>t</a> ' x", "[ ? -3 naïve alpha ==", "word a beta naïve qux", ""], "keys": "<C-v>dA <Tab><Esc><C-v>12|y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00227", "before": ["-3", "‸\t", "", "a1 a-b naïve", "BAR y = ω 12 foo_bar", "      (x [y] {z})"], "keys": "k(veO\"Ad", "tags": ["random", "visual"]}
+{"id": "visual-s3-00228", "before": ["end ω‸ ' beta if 1 + 22 - 333"], "keys": "(V0d..", "tags": ["random", "visual"]}
+{"id": "visual-s3-00229", "before": ["", "‸\t&&"], "keys": "ggvis>Gvh>voy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00230", "before": ["    ‸  qux +", ""], "keys": "voEaWd.v<BS>2|12|yV<C-a><C-v>H3<BS>A# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00231", "before": ["      TODO: fix", "f(x)  ‸baz  a  Foo  f(x)"], "keys": "ddpU", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00232", "before": ["  über bar a baz end && ", "\t007 three : BAR a1 three", "-3 three qux ‸: if"], "keys": "mc/a1/e<CR>o;<C-t><Esc>v4j$g?v10|~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00233", "before": [": one -> foo ! bar", "", "y i‸f one"], "keys": "<C-v>``Jvc日本<Esc><C-v>dvD", "tags": ["random", "visual"]}
+{"id": "visual-s3-00234", "before": ["  baz 7 -3", "‸", "f(x)  foo  a-b  0x1f  (  ß"], "keys": "2i100<BS>é<Esc>v4Eoy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00235", "before": ["‸7 foo_bar"], "keys": "/7<CR>v10|gEO>Gvw2b<lt>Vn``ld", "tags": ["random", "visual"]}
+{"id": "visual-s3-00236", "before": ["end word .‸ foo_bar ß", "key: value", "    007 a"], "keys": "''V}$\"Bd<C-v>4bkcalphaqux<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00237", "before": ["\t+  qux  BAR  x  x", "      baz the bar two alpha naï‸ve"], "keys": "V2gEO\"ad/x/e<CR>v]]5|}d<C-v>$d<C-v>c,a-b  <Esc>b", "tags": ["random", "visual"]}
+{"id": "visual-s3-00238", "before": ["", "F‸oo two 日本 beta 7", "1 + 22 - 333", "three -3 item2 # a"], "keys": "o<C-o>D<CR>if<Esc>ma/333/e<CR><C-v>Iab<Esc>v~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00239", "before": ["# > alpha a1 alpha if", "foo.bar(‸baz) >", "'q'", "-- note"], "keys": "?note?e<CR>ddp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00240", "before": ["  one / word { [1,‸ 2, 3] beta"], "keys": "yiwgUUVOF<Space>,pr_.U", "tags": ["random", "visual"]}
+{"id": "visual-s3-00241", "before": ["end テスト bar", "      ‸-- note"], "keys": "yiw1|ox.y<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00242", "before": ["‸'q'", "é 12 y x word", "", "      -3 the über foo bar qux", "<a>t</a>", "}"], "keys": ")0?y<CR>vN<BS>\"CyV3geug*", "tags": ["random", "visual"]}
+{"id": "visual-s3-00243", "before": ["One. Two!  Three?", "BAR a  b   ‸c 7 a-b a-b (", "", "\t/* c */", "    / x.y a1 ω item2 y", "foo_bar", "    y", "< two"], "keys": "a<C-u><BS><Esc>Vg*Oy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00244", "before": [">", "(x [y] {z}) a-b -3 } y qux", "‸", "12 a1 f(x) word {", "\t'naïve", ""], "keys": "yiw<Space>4|?x?e<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00245", "before": ["'q'", "qu‸x"], "keys": "yiwv<Space>dqq2gPq@q", "tags": ["random", "visual"]}
+{"id": "visual-s3-00246", "before": ["    foo y naïve one Foo", "th‸ree if"], "keys": "''v<Esc>`><C-v><lt><C-v>*D", "tags": ["random", "visual"]}
+{"id": "visual-s3-00247", "before": ["bar three bar a alpha", "", "‸if (x) {"], "keys": "V<lt>I(.a<CR><Esc>V04|isd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00248", "before": ["foo.bar(baz)", "", "the‸ BAR"], "keys": "Vyev$g?v4lLda0x1f) <Esc>.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00249", "before": ["? 0x1f bar -3 x.y baz", "-3  Foo  é  q‸ux", "0x1f one 100 baz", "\t/* c */", "one Foo"], "keys": "<C-v><lt>yiw<C-v>r-O<CR> the <Esc>v$3t3c7ω.<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00250", "before": ["two one a1 (x [y] {z‸})", "f(x) naïve Foo naïve"], "keys": "<C-v>}oI# <Esc>\"ac$<CR>,100<Esc><C-v>x<C-v>[{Aab<Esc>?a1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00251", "before": ["(x [y‸] {z})", "BAR foo_bar 12 two end item2"], "keys": "<C-v>$H<Esc><C-v>=3.yiwAf(x)<C-r>\"x<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00252", "before": ["qux a-b x.y foo_bar +", "‸"], "keys": "yiwvygIfoo_bar<Esc>vdvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00253", "before": ["x baz 7 one foo_bar", "", "Foo foo.bar(baz) foo_bar alpha two the", "  ‸    a-b"], "keys": "<C-v>4|<C-a>10|\"bcl<C-w>, bar<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00254", "before": ["12 ω y", "1 + 22 - 333", "  qux beta end", "\tß x.y x.y baz", "a1/aBARtwoif (x) {", "Foo two item2 if", "\tx.y fo‸o_bar one Foo", "< [ foo"], "keys": "<C-v>5|asconebeta <End><Esc>guuV4|d3.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00255", "before": ["    beta baz one foo ;", "(x [y] {z})", "", "/‸* c */"], "keys": "yiwG<C-v>>?foo?-1<CR>3A<BS><C-t><Esc>vO11|3Gca1-3<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00256", "before": ["item2 100 baz word q‸ux ;", "} qux bar", "", "word baz a = b + c; beta a1", "<a>t</a> ", "foo bar"], "keys": "vwxV]}gJ", "tags": ["random", "visual"]}
+{"id": "visual-s3-00257", "before": ["|\ta-b", "      Fo‸o the", "0x1f", "key: value", " ", "a1\tend\tx\tbaz"], "keys": "<C-v>``Aab<Esc>v~g*", "tags": ["random", "visual"]}
+{"id": "visual-s3-00258", "before": ["three key: value テスト BAR ==", "→ naïve <a>t</a> → ‸. foo_bar", "a-b three three a-b = \"quoted text\"", "one <a>t</a> é x", "12 12 qux a1 f(x)"], "keys": "o(<Esc><C-v>Ix<Esc>gI(Foo0x1f<Esc>3Bv3gE<lt>u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00259", "before": ["    BAR beta two", "x end qux a1", "foo -> 007 y if (x) { beta", "foo foo", "O‸ne. Two!  Three?", "| bar 0x1f 12 7 100", "    beta bar 100", "a  b   c"], "keys": "VB>v3|{<BS>réf<Space>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00260", "before": ["\t→  ", "‸"], "keys": "c]]0x1f 007beta<Esc>v10|oD", "tags": ["random", "visual"]}
+{"id": "visual-s3-00261", "before": ["two 100 = one baz bar", "if ‸(x) {", "\titem2 → 7 end a-b", "foo_bar ' -3"], "keys": "?one?e<CR><C-v>Ojdmbgvy/100/s+1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00262", "before": ["if  the  a-b  über  qux", "‸über a"], "keys": "yiw\"BDu[[", "tags": ["random", "visual"]}
+{"id": "visual-s3-00263", "before": ["  if (x) { #tag @user beta 7 'q'", "x‸ beta the foo_bar end", "a y", "  ) One. Two!  Three? beta", "! -3 baz", ": 日本 bar é 7 1 + 22 - 333"], "keys": "<C-v>A# <Esc>8|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00264", "before": ["a = b + c; foo.bar(baz) 7", "foo_bar F‸oo", "    beta -3 one baz é ;"], "keys": ")4<BS>ge", "tags": ["random", "visual"]}
+{"id": "visual-s3-00265", "before": ["qux a /* c */ x.y > qux", "\" qux‸ x.y the BAR word"], "keys": "11|qr3cha1<C-w>two<Esc>3Jq@ro item2007word<Esc>v``oC\"<Esc>{vu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00266", "before": ["beta bar beta über x.y", " ‸ qux BAR end a x.y 100", "[1, 2, 3]"], "keys": "vy11|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00267", "before": ["the x end qux 007‸ *", "", "end y foo_bar #tag @user x", "7 naïve"], "keys": "vyVu<C-v>gEAx<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00268", "before": ["} x.y a-b‸ + f(a, b)", "BAR ! beta", "\ta1 { 7"], "keys": "+kd{V2|cone<Esc>Lgp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00269", "before": ["7 x ] 100", "end ω ? qux", " ", "baz bar * ‸a1"], "keys": "ddpVd<C-v>gq", "tags": ["random", "visual"]}
+{"id": "visual-s3-00270", "before": ["<a>t</a‸>"], "keys": "<C-v>Oo~$", "tags": ["random", "visual"]}
+{"id": "visual-s3-00271", "before": ["\t# 0x1f foo_ba‸r )", "x a1"], "keys": "3gEyiw2G<C-v>OU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00272", "before": ["qux", "", "  BAR qux 12", "100 one = beta qux", "naïve ‸) the [ 12 a", "Foo 7 bar"], "keys": "A7y<Esc><C-v>$iwOs<End>)<Esc>v>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00273", "before": ["", "&& beta . ß alpha", "two foo / ( if‸ (x) {", "    key: value"], "keys": "vOsFooa-bthree<Esc><C-v>Aé<Esc>WWV3|[(~V]}>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00274", "before": ["three ) 12 a1 12", "", "‸ω"], "keys": "gev$[[d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00275", "before": ["f(a, b)", "", "f(x‸) foo", "x = \"a \\\" b\";", "end if (x) { | end foo_bar #", "a-b f(x) One. Two!  Three? the über"], "keys": "-v=v4ge*3lo<Esc>V<Esc>V_Uuu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00276", "before": ["#tag @user", " ‸ if", "    a  b   c", "  ", "  [1, 2, 3]"], "keys": "g_c-über=wordf(x)<Esc>2|<C-v>y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00277", "before": ["end.", "", "‸}"], "keys": "/end/+1<CR><C-v>kAé<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00278", "before": ["100 ‸} qux", "    -- note", "three the", "+ テスト Foo TODO: fix"], "keys": "wvhys bazüber<BS><Esc>2j<C-v>``p4]p", "tags": ["random", "visual"]}
+{"id": "visual-s3-00279", "before": ["\tOne. Two!  Three?", "", "    ω ‸/"], "keys": "qrdgggUUq@rmb^", "tags": ["random", "visual"]}
+{"id": "visual-s3-00280", "before": ["", "‸", "#tag @user the", "    é TODO: fix item2 ? item2 é"], "keys": "v$Umb`b", "tags": ["random", "visual"]}
+{"id": "visual-s3-00281", "before": ["BAR if qux‸ 007 BAR qux"], "keys": "qr3oword<C-w><BS><Esc>q@rv3|<C-a>)vHH~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00282", "before": ["-3 -3 qux qux one", "three = } \"quoted text\" -- note →", "ß  ", "", "     ‸ qux if a-b ?"], "keys": "4khD<C-v>A# <Esc>3A über<C-t><CR><Esc>vW-Bd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00283", "before": ["f(x) item2 -3 é", "\t‸}", "a  b   c", "  0x1f"], "keys": "y3hqqA<BS>if<BS><Esc>Oif<C-w>f(x)<Esc>q@qqsi0x1f<Tab>beta0x1f<Esc>q@s2<Space>yl", "tags": ["random", "visual"]}
+{"id": "visual-s3-00284", "before": ["テスト !", "", "\t1 + ‸22 - 333"], "keys": "<C-v><Esc>y3k/1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00285", "before": ["bar\tif\ttwo", "f(x) -> one", "x.y end <a>t</a> two three", "-3 qux y", "beta (x [y] {z}) naïve f(x) a1", "beta ω ?", "    BAR‸ 0x1f if", "      a  b   c  "], "keys": "ibaz<CR> beta<Esc>/beta<CR>Vg_r-yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00286", "before": ["one 7 x ‸f(x)", "1 + 22 - 333", "end a-b ω baz a :", "    -3 ' BAR", "[1, 2, 3]", "if (x) {"], "keys": "gE/x<CR>da(", "tags": ["random", "visual"]}
+{"id": "visual-s3-00287", "before": ["      <a>t</a‸>", "BAR if the Foo", "beta if x.y qux 0x1f if", "]", "qux f(x) one"], "keys": "mcqqCx.y<Esc>q@q4gPionealpha<Tab><BS><Esc>/Foo/s+1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00288", "before": ["key: value", "    {‸ x = \"a \\\" b\";", "f(x)+", "foo.bar(baz) naïve → 100"], "keys": "hdis4|<C-v>g_$x<C-v>\"Ax", "tags": ["random", "visual"]}
+{"id": "visual-s3-00289", "before": ["\tf(x) word x x = \"a \\\" b\"; +", "foo . a-b -3 alpha ;", "", "100 item‸2 !"], "keys": "qqAfoo;<Esc>ABARéword<Home><Esc>q@q3<lt>H<C-v>2wY<Space>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00290", "before": ["  ‸==", "    item2ßbar-3 "], "keys": "<C-v>10|<C-a>2hgIone<Esc>yiwgpma", "tags": ["random", "visual"]}
+{"id": "visual-s3-00291", "before": ["  a1 if (x) { , 12‸ BAR foo_bar", "  end. "], "keys": "qsyiwq@sqr2c2G7onealpha<Esc>q@r.V*g?.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00292", "before": ["", "ß ; bar word if x", "qux ‸BAR foo -3", "      12 a-b / Foo 7"], "keys": "v$Wb<C-a>vw4<BS>B>lVkc100日本x.y<Esc><C-v>sone=<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00293", "before": ["naïve o‸ne alpha the foo", "7 Foo foo three "], "keys": "+yiwv-1|cthreequx<Esc>U", "tags": ["random", "visual"]}
+{"id": "visual-s3-00294", "before": ["{", "=  a = b + c;  +  BAR  ω  a", "‸"], "keys": "3bv<Space>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00295", "before": ["naïve ‸a word", "foo 007 one 7", "x . 0x1f qux 7 the"], "keys": "VBuAx<Tab><Esc><C-v>geI-- <Esc><C-v>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00296", "before": ["beta ‸beta qux", "baz", "\t"], "keys": "yiw_<C-v><Space>$d<C-v>M*Iab<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00297", "before": ["\t\"quoted text\"", "the", "naïve # y qux", "", "\t-3 if foo_bar", "baz‸ one", "\t007 alpha : 007 two a1", "100 end three beta foo"], "keys": "vUyiwv<Esc><C-v>1|\"byVP", "tags": ["random", "visual"]}
+{"id": "visual-s3-00298", "before": ["\tend foo_bar /", "BAR ' foo | x.y", "‸! foo_bar if if 12", "  a  b   c"], "keys": "mav`aD<BS>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00299", "before": ["7", "\t-- n‸ote", "", "#tag @user  "], "keys": "vc<Left>end<C-t>end<Esc><BS>.P", "tags": ["random", "visual"]}
+{"id": "visual-s3-00300", "before": ["\t-3 two a1 ; e‸nd 1 + 22 - 333"], "keys": "eg_A<Left>alpha, <Esc>2Gyypdge", "tags": ["random", "visual"]}
+{"id": "visual-s3-00301", "before": ["      the ; > 007 the two", "  ? if word alpha BAR", "TODO: fix", "  BAR beta =", "[1, 2, 3]", "", "<a>‸t</a>", "a beta alpha foo_bar three key: value"], "keys": "Vo8|g_gJ{<CR>/007<CR>{yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00302", "before": ["w‸ord if ) three one", "7 テスト foo_bar beta", "ß beta"], "keys": "<C-v>g*eI-- <Esc>3ddp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00303", "before": ["‸one alpha", "", "TODO: fix"], "keys": "/alpha<CR>guE", "tags": ["random", "visual"]}
+{"id": "visual-s3-00304", "before": ["f(x) } the two ( é", "foo.bar(baz)", "qu‸x f(x) 007 -3 →", "word ' x x"], "keys": "\"cc``.<Esc>y4<Space>3<Space>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00305", "before": [":twoé日本->", "a  b ‸  c"], "keys": "qqyiwq@qqqr9yg*q@q<C-v>is{1GIx<Esc>o<C-t>→<C-w><Esc>W", "tags": ["random", "visual"]}
+{"id": "visual-s3-00306", "before": ["a-b\tif\tBAR\t#\tend", "0x1f end BAR 0x1f 0x1f", "if end al‸pha end", "a alpha bar two 100 "], "keys": "qrDo<Tab>.<Esc>q@r2I日本<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00307", "before": ["      + a-b 0x1f } *", ": if", "      && f(x) item2 qux end  ", "‸", "ß baz baz", "12"], "keys": "10|v4<Space>[[d<C-v>$d<C-v>W~Ione.<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00308", "before": ["a x.y \"quoted text\" one if beta", "/ . naïve foo_bar", "\ty a1", "k‸ey: value"], "keys": "oend<C-w>日本<Esc>Yvu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00309", "before": ["007 three qux", "    00‸7"], "keys": "4|v$10|\"bd<C-v>Sonealpha<Esc>V=u<C-r>cVLfoo_barFoo 7<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00310", "before": ["foo.bar(baz)", "    w‸ord \"quoted text\" alpha one item2 /"], "keys": "V$dGG", "tags": ["random", "visual"]}
+{"id": "visual-s3-00311", "before": ["\tbar foo BAR item2 12 7", "x 007 item2 7 テ‸スト", "", "\t} -3 BAR", "", "a two item2 < end {"], "keys": "<C-v>jj<Esc>C<C-w><Esc>vU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00312", "before": ["über if two baz /* c */", "‸ ", "      f(x) foo_bar | <a>t</a>", "\"quoted text\""], "keys": "2a7<Esc>/f<CR>mc<C-v>^%e\"bdifoo_bar<BS>0x1fitem2<Esc>vh5G'ccbar; <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00313", "before": ["    # two < foo über if", "\"quoted text\"", " ‸ BAR beta (x [y] {z}) alpha baz", "(x [y] {z})"], "keys": "i100<Esc>sy(<Esc>/\\calpha<CR><C-v>4EIab<Esc>e", "tags": ["random", "visual"]}
+{"id": "visual-s3-00314", "before": ["100 a-b end foo_bar 0x1f ,", "foo (x [y] {z}) qux テ‸スト BAR foo"], "keys": "VUmcVdViWlL><C-v>g**Ix<Esc>\"bY", "tags": ["random", "visual"]}
+{"id": "visual-s3-00315", "before": ["      -3 BAR one foo if", "one -3‸ < 100 qux", "\tfoo.bar(baz) word one f(x) naïve"], "keys": "i(;-3(<Esc>WvgeY3Ibaz<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00316", "before": ["\tf(a, b)", "-3 naïve }", "    end -3", "  one", "1 + 22 - 333", "/*‸ c */"], "keys": "<C-v>Ix<Esc>qsyiwq3@sv$ld", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00317", "before": [" ", "", "‸end"], "keys": "V]]Ca0x1f.<Esc>vgq", "tags": ["random", "visual"]}
+{"id": "visual-s3-00318", "before": ["‸  ", "\tthe  über", "      qux", "BAR 007", "two foo", "a 100 end"], "keys": "<C-v>$Ix<Esc>v<lt>Vcy<Esc>v3<Space>4l2B>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00319", "before": ["0x1f 100 end baz wor‸d three", "key: value"], "keys": "2GqqgUlq@q<C-v>4l$o<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00320", "before": ["‸", "-- note", "word word a-b end 12 x.y"], "keys": "<C-v>9|r-2a→<Esc>cipthe<Esc>vPo)<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00321", "before": ["‸end.", "1 + 22 - 333 0x1f -3 qux", "end."], "keys": "v3W<lt>yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00322", "before": ["→ the x.y a # -3", "BAR beta item2 one o‸ne bar"], "keys": "qsi<CR><BS>word100<Esc>q@sI fooFoo<Esc><C-v>t→oc<BS><Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00323", "before": ["! foo_bar", ". # a ω ‸( two"], "keys": "vd<C-v>awgEbd.gE", "tags": ["random", "visual"]}
+{"id": "visual-s3-00324", "before": ["-3", "if (x) {", ">", "‸", "  [1, 2, 3]"], "keys": "yiw<C-v>oe2EIab<Esc>c}naïve<Esc>v''7|od2.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00325", "before": ["", "\t", "\ttwo BAR qux 7 word f(a, b)", "one TODO: fix → two y 0x1f", "word 0x1f f‸oo", "alpha beta a1  "], "keys": "<C-v>gEAab<Esc>vb{d<C-v>xAone<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00326", "before": ["y y item2 007", "‸"], "keys": "VYV<lt><C-v>OA# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00327", "before": ["0x1f ‸x.y x.y \"", "end bar a-b alpha Foo"], "keys": "<C-v>or-v~W", "tags": ["random", "visual"]}
+{"id": "visual-s3-00328", "before": ["      a BAR", "007 # テスト a 12 a-b", "ω", "7\t[\tnaïve", "(x [y] {z})", "      one alpha 007 f(a, b) if  ", "0x1f : it‸em2 a", "the x.y ; f(a, b) ß 100"], "keys": "/0x1f<CR>VtmNrX<C-v>O<Space>uione<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00329", "before": ["a-b ‸the"], "keys": "qs~R<BS>f(x)\"<Esc>q@sVc\"<C-w>-3a1<Esc>1G]p<lt>[[", "tags": ["random", "visual"]}
+{"id": "visual-s3-00330", "before": ["", "< two th‸e"], "keys": "V010|Th>yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00331", "before": ["baz", "th‸e <", "", "Foo foo_bar"], "keys": "vM3bdvx/Foo<CR>vc <Esc><C-v>I# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00332", "before": ["  ", "\t007 a-‸b 0x1f"], "keys": "Aax<C-w><Esc>VCfoo<Tab><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00333", "before": ["key: value", "    beta", "‸\t"], "keys": "yhH", "tags": ["random", "visual"]}
+{"id": "visual-s3-00334", "before": ["‸<a>t</a>", "three two"], "keys": "RBARbar<Esc>\"AygEh", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00335", "before": ["  foo.bar(baz)", "      baz 007 7 100", " ", "x  three", "é ? 12 one 100 y", "日本 key: value + ß #tag @user if", "#tag @user", "‸-3 f(x)  "], "keys": "vdv1|pv]]c100 <Esc>4B<C-v>h^<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00336", "before": ["-- note on‸e two x.y 12", "      if -3 テスト x.y 007"], "keys": "mbV$2<Space>xvOy.dip", "tags": ["random", "visual"]}
+{"id": "visual-s3-00337", "before": ["+", "    a [ 12 two bet‸a"], "keys": "/a/;/a<CR>v3N<Esc><C-v>3|11|<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00338", "before": ["x.y qu‸x ", "foo.bar(baz)"], "keys": "V3gE<BS>2<Space>réVb}BDmbV0$^y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00339", "before": ["bar -3", "    ‸  baz"], "keys": "V]]<BS>aw>/baz<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00340", "before": ["end ! x.y wor‸d", "    key: value word item2 0x1f 'q' (", "", "if } x.y x.y"], "keys": "Calpha →)<Esc>yBvboT<Space>~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00341", "before": ["<a>t<‸/a>"], "keys": "VL>v09|2lré", "tags": ["random", "visual"]}
+{"id": "visual-s3-00342", "before": ["‸"], "keys": "<C-v><lt>[[A <Esc><C-v><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00343", "before": ["two f(x) foo > 00‸7 a1", "x.y a"], "keys": "oa17x.y<Esc>u<C-v>Bi<lt>I-- <Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00344", "before": ["", "if (x) {", "ω ; 100 if  ", "( ‸100"], "keys": "3|Ofoo_bar→)<Esc><C-v>geyEguu<C-v>ipy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00345", "before": ["foo.bar(baz) 7", "y alpha 0x1f 007 two", "a\tend", "‸}", "12 -> 7", "{ テスト > <a>t</a> a-b end", "\tfoo beta 100 key: value", "über -> / a1"], "keys": "V<Esc>vS(<Esc>o alphaω<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00346", "before": ["7 /* c */", "f(x) w‸ord three foo", "= end -3 y word bar", "a1  word  *  a-b  BAR"], "keys": "<C-v>ge>3Aüber<Esc>4j", "tags": ["random", "visual"]}
+{"id": "visual-s3-00347", "before": ["    x.y x foo -> 7 100", "    if ‸ ", "[ qux 100 ;", "  end.", "7  -- note  bar  !  foo"], "keys": "k?100<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00348", "before": ["one\tübe‸r\ta = b + c; ", "item2"], "keys": "ABAR<C-u><Esc>vc naïve<CR><Esc>mbk", "tags": ["random", "visual"]}
+{"id": "visual-s3-00349", "before": ["  #tag‸ @user", "", ""], "keys": "yiwi-3<Esc>VG``at>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00350", "before": ["\tbeta", "    BAR 0x1f a", "end.", "      -> alpha foo y", "\tthe 7", "Foo‸  ", "[1, 2, 3]", "One. Two!  Three?"], "keys": "yiwqsAßBAR<C-o>dwthe<Esc>gu<Space>q2@s<C-v>11|asuvapawcthe<Home> <C-w><Esc>mcv[[\"Cy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00351", "before": ["  the -3 if", "two\tif‸ (x) {\t==", "      -- note", ";  qux  foo_bar  qux"], "keys": "#qrgIy threea<Esc>q@r<C-v>A-- <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00352", "before": ["== 100", "      | ‸item2"], "keys": "v-ctwo007 007<Esc>ifoo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00353", "before": ["foo x.y 0x1f ß /* c */", "      if (x) {", "/* c */ . alpha beta bar alpha", "three a1 f(x) } BAR", "foo BAR (x [y] {z}) three -- note ", "", "テスト bar } the", "über  ‸ß"], "keys": "V<BS>bw~v<lt><C-v>7|*=D", "tags": ["random", "visual"]}
+{"id": "visual-s3-00354", "before": ["word foo‸_bar", "naïve"], "keys": "2S<Tab>betaone<Esc><C-v>1Gd10|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00355", "before": ["007‸  two"], "keys": "qsXq3@s/two<CR>E", "tags": ["random", "visual"]}
+{"id": "visual-s3-00356", "before": ["\t1 + 22 - 333", ". one three qux it‸em2", "", "ß two 12", "beta", "alpha end x.y foo", "[1, 2, 3]", "item2 { a-b x.y a1"], "keys": "s<BS><C-d>BARbar<Esc>gP.2gJ<C-v>3aw3eI-- <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00357", "before": ["‸}", "  two → three one "], "keys": ">ap<C-v>x", "tags": ["random", "visual"]}
+{"id": "visual-s3-00358", "before": ["alpha 7 ", "  f(a, b)", ">\tbeta‸\tone\tBAR\tqux", "    x = \"a \\\" b\";"], "keys": "Vw<Esc><C-v>T>Aab<Esc>Vcy<BS><Esc>aifbetawordbar<Esc>/f<CR>vMca1<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00359", "before": ["y", "}‸ , 7 word", "    bar x é"], "keys": "<C-v>Ié<Esc>vr-gv<Esc>/x<CR>/y/e<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00360", "before": ["-> a", "    end F‸oo"], "keys": "?Foo?-1<CR>g~Ndi<lt>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00361", "before": ["bar item2 end. end end", "", "|\ta1\t‸}"], "keys": "qsaBAR7end <Esc>q3@sYv2ge<C-a>Aone<Esc>>0", "tags": ["random", "visual"]}
+{"id": "visual-s3-00362", "before": ["\t100 word : foo f(x)", "item2 qux item2 *", "oneFoo1 + 22 - 333--‸ note"], "keys": "9|yiwVx", "tags": ["random", "visual"]}
+{"id": "visual-s3-00363", "before": ["word", "(x [y] {z})", "007 foo_bar 12 the -3 12", "end.", "beta x.‸y a", "      f(x) alpha"], "keys": "{yiwV2<BS>~\"adiWj", "tags": ["random", "visual"]}
+{"id": "visual-s3-00364", "before": ["    a naïve ‸three"], "keys": "v)cif<C-w>,<Esc>2|2|<C-v>Ohd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00365", "before": ["three ", "Foo qux", "", "  ( f(x) if (x) {", "two Foo", "# a-b ‸* 12"], "keys": "Oω<Tab>テスト<Esc>u5Gmb", "tags": ["random", "visual"]}
+{"id": "visual-s3-00366", "before": ["  a-b", "    テスト\t&&\ty\tx.y", "f(a, b‸)", "x.y → ω"], "keys": "<C-v><BS>$c <Esc>1|v#B<Space>dvC)fooalphatwo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00367", "before": ["‸"], "keys": "mcvosonealpha<Home><Esc>vu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00368", "before": ["‸BAR → ] \" if", "naïve", " ", "100 0x1f word foo One. Two!  Three? a-b", "the"], "keys": "yiwVggyv<Esc>obetaa-b\"beta<Esc>V3Wxv2|\"cd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00369", "before": ["007 if x end end", "", "<a>‸t</a> : alpha word foo_bar x"], "keys": "-qrYOtwo<C-r>\" a<Esc>q@r", "tags": ["random", "visual"]}
+{"id": "visual-s3-00370", "before": ["three 0x1f y a1 | word", "", "‸\t"], "keys": "vor-V~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00371", "before": ["Foo -3 12 bar baz", "+  f(x)  0x1f  ‸12  f(x)"], "keys": "\"Ad}]pvge(p", "tags": ["random", "visual"]}
+{"id": "visual-s3-00372", "before": ["    über } → y * end", "‸", "one\t12\tFoo\tqux\tbaz", "ß テスト end."], "keys": "vdccfoo_barBAR)<Esc>B7|.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00373", "before": ["", "‸ "], "keys": "v1GxV$y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00374", "before": ["foo_bar ' bar y BAR foo_bar", "key: value", "    a  b   c", "", "  item2 one alpha‸ if alpha x"], "keys": "10|gU4WvO[[ox", "tags": ["random", "visual"]}
+{"id": "visual-s3-00375", "before": ["#tag @user", "    0x1f a-b 7 item‸2 "], "keys": "/0x1f/;/0x1f<CR>l", "tags": ["random", "visual"]}
+{"id": "visual-s3-00376", "before": ["      f‸oo_bar if", "\tfoo.bar(baz)", "", "  a-b foo f(x) a1 word two"], "keys": "1|0yiwV<Space>1|J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00377", "before": ["    (x [y‸] {z}) #"], "keys": "LqsdW2o0x1ff(x)foo_bar<Esc>q@s.\"aD<C-v>$y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00378", "before": ["  100 Foo a baz", "‸"], "keys": "<C-v>Oiw*<lt><C-v>^0#cbeta<Tab> <Esc>v^cthealpha<Esc>2itwo<Esc>.ge", "tags": ["random", "visual"]}
+{"id": "visual-s3-00379", "before": ["", "baz a‸1 the"], "keys": "<C-v>$Uma<C-v>$o<Esc>Rf(x)<C-d><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00380", "before": ["a\tif (x) {\tkey: valu‸e"], "keys": "yiwvg?<C-v>Tf12|<BS>d1Go7<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00381", "before": ["one qux a-b 0x1f one", "", "key:‸ value"], "keys": "<C-v>OLdv4gEd)", "tags": ["random", "visual"]}
+{"id": "visual-s3-00382", "before": ["two\tbeta\tOne. Tw‸o!  Three?\tbeta\tfoo.bar(baz)", "", "\t7 BAR if 100  "], "keys": "``D?two<CR>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00383", "before": ["      foo.b‸ar(baz)", "", "baz end"], "keys": "$2aonefoo_bar<Tab><Esc>0vw%$g?", "tags": ["random", "visual"]}
+{"id": "visual-s3-00384", "before": ["      /* c‸ */", "", "? foo_bar three two baz a-b"], "keys": "2xpUd)3o-312<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00385", "before": ["= y three foo", "", "two ‸ :  one  }", "three  if (x) {  if  naïve"], "keys": "<C-v>\"Bd/if/+1<CR>g_<C-v>oA# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00386", "before": ["      007 three | beta item2", "One. Two!  Three?", "‸ "], "keys": "bvgqJ?item2<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00387", "before": ["end‸.  ", "", ""], "keys": "Vg_$CFoo<Esc>mc", "tags": ["random", "visual"]}
+{"id": "visual-s3-00388", "before": ["a = b + c‸;"], "keys": "O \"a-balpha<Esc><C-v>r-dipmb", "tags": ["random", "visual"]}
+{"id": "visual-s3-00389", "before": ["é", "    foo > 12 two (x [y] {z}) -3", "-- note", "100 12 foo 日本", "ω 100 007 y [1, 2, 3]", "x.y # ‸two"], "keys": "<C-v>d/y<CR>VB9|oyvEOo\"bxv9|~v$rX", "tags": ["random", "visual"]}
+{"id": "visual-s3-00390", "before": ["word ‸x bar 007 beta", "+ end → ) bar", "      a bar", "  x.y f(x) 100 a1", "foo_bar two alpha", "-- note", "", "alpha"], "keys": "qrofoo_bar<Esc>O <Esc>q@r?beta?-1<CR>u<C-v>ogg<CR>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00391", "before": ["    foo_bar ‸Foo 12", "\t<a>t</a>", "→ the a"], "keys": "<C-v>l2eI# <Esc>gvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00392", "before": ["      foo_bar alpha -> 007", "(\t/* c */\tbaz‸\t7\t7\t0x1f", " "], "keys": "v#awcytwoqux<Esc>9|Vd7|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00393", "before": ["TODO: fix", "    one\t‸foo_bar\tx = \"a \\\" b\";\tbaz"], "keys": "V4Wcitem20x1f<Esc>g*\"Ay''`[gg", "tags": ["random", "visual"]}
+{"id": "visual-s3-00394", "before": ["x alpha 0x1f a-b", "→ y ! word 100", "      item2 wo‸rd f(x) 12", "] -3 bar one"], "keys": "yiwc2Eß <BS>three<Esc>V3b$oc127three<Esc>/0x1f/s+1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00395", "before": ["", "naïve y", "      f(a, b)", "if (x) { ß", "ω  end.  the‸  foo_bar  \"", "a1"], "keys": "gE<C-v>4bapd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00396", "before": ["", "<a>t‸</a>", "bar"], "keys": "4~V<lt>yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00397", "before": ["/* c */", "    BAR Foo word item2 x", "'", "テスト a = b + c; ] →", "item2", "beta‸ über y"], "keys": "<C-v>uY<C-v>$~Vwi<lt>u", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00398", "before": ["", "\ta  b   c", "      baz BAR y foo_bar a-b bar", "x.y  \"  12", "foo.bar(baz)", "1 + 22 - 333", "if bar foo_bar if foo_bar テスト ", "fo‸o.bar(baz)"], "keys": "vi(y${", "tags": ["random", "visual"]}
+{"id": "visual-s3-00399", "before": ["", "\t0x1f1‸00überé", "three bar item2 x.y one"], "keys": "Vap2GyABAR<Esc>vyS\"<BS>three100<Esc><C-v>L<Space>y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00400", "before": ["    ] ‸0x1f foo"], "keys": "a,<Esc>yiw<C-v>lD", "tags": ["random", "visual"]}
+{"id": "visual-s3-00401", "before": ["日本 a1 BAR a  b   c w‸ord ;", "", "7 word x", "qux foo_bar"], "keys": "VWcaBAR<Esc>u<C-r>gqqma", "tags": ["random", "visual"]}
+{"id": "visual-s3-00402", "before": ["‸"], "keys": "oy<Esc>v''J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00403", "before": ["beta", "x = \"a \\\" b\";", "three bar 7 a1 the", "b‸eta item2 y a1 three one"], "keys": "A<C-t>;one<Tab><Esc>2.v3kU.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00404", "before": ["\"quoted text\" f(x) foo_bar ] one end", "/ f(x) be‸ta", "BAR (x [y] {z}) alpha", "\t"], "keys": "gUUveiscalphaa1-3Foo<Esc>v2bdV5|dPV3<Space>o<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00405", "before": ["foo.b‸ar(baz)", "7 one BAR über", "  ; two 12 foo_bar baz", "the bar a1 , 12", "y ß baz", "word 100 * alpha #tag @user", "BAR BAR BAR y , beta", "<a>t</a>"], "keys": "Vdoωbazalpha<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00406", "before": ["beta x.y 7 beta", "f(a, b)", "    [‸\tend\tfoo\ta1", "end"], "keys": "v<Space>cif; <Esc>V<Esc>\"Ac''-3wordFoo;<Esc>V}g_<C-a>aif<Esc><C-v>$$gEU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00407", "before": ["      --‸ note two"], "keys": "yiwgI<CR>qux<Esc>ve12|2G<Esc>ggg_", "tags": ["random", "visual"]}
+{"id": "visual-s3-00408", "before": ["  ", "One. Two!  Three?", "\ty x", "x‸ x"], "keys": "$ve3i(gey", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00409", "before": ["‸!", "a  b   c x = \"a \\\" b\";", "BAR Foo naïve # f(x) über", "      #tag @user", ""], "keys": "<C-v>oIab<Esc><C-v>a(eIé<Esc><C-v>i(4wc.<BS><Esc>-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00410", "before": ["BAR", "  ‸x", "' a-b word 100 one"], "keys": "gwVg*?100?e<CR>/word<CR>{3N", "tags": ["random", "visual"]}
+{"id": "visual-s3-00411", "before": ["‸ ", "  foo_bar  one  BAR  f(x)", "\t7", "  one 007 -3 [1, 2, 3] 12 the", "12if", "0x1f -3 &&"], "keys": "<C-v>x2Gbox.y<C-o>0Foo<Esc>VpV>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00412", "before": ["‸", "word\t→\ta1", ""], "keys": "yiw4Stwo<Esc>yypmcw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00413", "before": ["‸", ""], "keys": "v``<BS>g?VFaFa$ca-b<Up>x.y<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00414", "before": ["qux if", "foo_bar‸fooy", "    a-b two three ß"], "keys": "V+>i007100<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00415", "before": ["'q'", "BAR if end f(x) y qux ", "‸x 100 a1 ) 7", "\t"], "keys": "V[[])k>u<C-v>Hw<Esc>v0x#", "tags": ["random", "visual"]}
+{"id": "visual-s3-00416", "before": ["x\t0x1f\tFoo\t‸foo_bar\ttwo  ", "", "}"], "keys": "/x/+1<CR>voBc BARf(x)<C-t><Esc><C-v>itAé<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00417", "before": ["é Foo three 12 ;", "  x = \"a \\\" b\";", "foo.bar(baz) x.y über 007", "", "<a>‸t</a>", "One. Two!  Three?", "ß ω -3 ω baz 100", "f(x)\"wordqux"], "keys": "qsA<C-w>0x1f<CR><Esc>q@s[[VJ", "tags": ["random", "visual"]}
+{"id": "visual-s3-00418", "before": ["12\t0x‸1f\t100", "", "    end. a-b two item2 qux"], "keys": "4gEqrgI0x1f<Esc>q@rv$y<C-v>WpO,foo_bar<C-u><Esc>gUU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00419", "before": ["BAR f(x)", "th‸ree", "テスト über BAR x naïve", "      \"quoted text\""], "keys": "vu<C-v>lYVy<C-v>9|ge-p", "tags": ["random", "visual"]}
+{"id": "visual-s3-00420", "before": ["item2 0x1f 007", "\t<a>t</a>", "\t--‸ note"], "keys": "Wdasmc", "tags": ["random", "visual"]}
+{"id": "visual-s3-00421", "before": ["00‸7", "qux"], "keys": "11|Vjo^rX<C-v>ydd<C-v>$yve\"cd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00422", "before": ["beta  über  a-b  foo  a-b  }", "(‸x [y] {z})", "y  7", "  ", "0x1fbaza-b\"f(x)a-b"], "keys": "v<lt><C-v>3bo<Esc>VwyVJgvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00423", "before": ["baz * a 007 a = b + c; 007", "f(x‸)", "the beta über"], "keys": "vg_law<Esc>gvd<Space>veO3G<Esc>V~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00424", "before": ["x = \"a \\\" b\";", "     ‸ 12"], "keys": "<C-v>c007beta  <Esc>''", "tags": ["random", "visual"]}
+{"id": "visual-s3-00425", "before": ["  if‸ (x) {", "    three x.y key: value 1 + 22 - 333"], "keys": "V0\"Ayv$d/y<CR>/1/;/333<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00426", "before": ["the‸ Foo", "  end.", "] end. a-b"], "keys": "vb$[[x<C-v>$D<Space>^v%2kd", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00427", "before": ["      a1 -- note BAR the Foo th‸e", "a :"], "keys": "vu<C-v>{d11|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00428", "before": ["‸Foobeta", "[1, 2, 3]"], "keys": "V4|2|$D1G``]p2G<C-v>geo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00429", "before": ["      one -3 12 x", "foo_bar a1 beta -> bar end", "a Foo", "word BAR -3", "      12 beta BAR", "  it‸em2 12 x -3 alpha 007"], "keys": "vcif <Esc>/\\v<lt>Foo><CR>`<lt>V\"CymbVc<CR>quxthree<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00430", "before": ["three Foo |", "    é\t100\tkey: value\tf(x)", "‸"], "keys": "<C-v>0as<lt>.vOol<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00431", "before": ["\tx.y foo_bar x a", "foo foo_bar", "100 one two x.y a1", "One. T‸wo!  Three?  ", "TODO: fix", "0x1f > x = \"a \\\" b\"; BAR alpha naïve"], "keys": "<C-v>d<C-v>+Ue", "tags": ["random", "visual"]}
+{"id": "visual-s3-00432", "before": ["word f(x) ‸7", "    beta alpha qux", "  [1, 2, 3]"], "keys": "Aif-3<End>baz<Esc>Vjk>3disvu(vd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00433", "before": ["if (x) {", "\t007 a-b baz ß  ", "baz 1 + 22 - 333 (x [y] {z}) y", "‸12 a }", "  x.y two ' foo_bar x.y", "a-b | } y x.y"], "keys": "<C-v>uvec<Right><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00434", "before": [") baz Foo", "end ] three [1, 2, 3] naïve", "-3 -3 x.y", "y é  ", "end‸ a1", "y"], "keys": "?Foo<CR>1|yiw/\\v<lt>x><CR>vWya12über<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00435", "before": ["‸naïve", "one über -3", "naïveé"], "keys": "vy<C-v>oD<C-v>''Aé<Esc>4|gpVy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00436", "before": ["end.", "x.y\tqux\t007", "Foo ‸12", ""], "keys": "2Oword<C-d>\"<Esc>''#.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00437", "before": ["      ‸word end  "], "keys": "Vy/end/e-1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00438", "before": ["  a  b   ‸c", "", "#tag @user", "foo_baralpha", "f(x) alpha 7 alpha \"quoted text\" foo", "{ ", "item2 a-b", "the*\"x.ythreeBAR"], "keys": "O<CR><Esc><C-v>EA-- <Esc><C-v>rée3>])", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00439", "before": ["&& y テスト", "‸'q'", "", "bar baz"], "keys": "iyß<Esc>qqo→two<Esc>q2@q", "tags": ["random", "visual"]}
+{"id": "visual-s3-00440", "before": ["‸12"], "keys": "o <C-t>100beta<Esc>4B", "tags": ["random", "visual"]}
+{"id": "visual-s3-00441", "before": ["TODO: fi‸x", "", "qux foo | 日本"], "keys": "gJmbV4G<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00442", "before": ["    ‸  a = b + c;", "", "\t<a>t</a>", "(x [y] {z}) end } , the"], "keys": "vWl~gqq$", "tags": ["random", "visual"]}
+{"id": "visual-s3-00443", "before": ["t‸he  naïve  '", "", "ω } | 0x1f ß  "], "keys": "Xe\"ByVL3iFooquxfoo_bar <Esc>.o<BS>the<C-o>x<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00444", "before": ["\ty", "  if (x) {", "    f(a, b‸)"], "keys": "<C-v>Ix<Esc>VOdu2g~iwb<C-v>e4|y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00445", "before": ["the the three three ω Foo", "", "    a-b 7 &‸&"], "keys": "d<Space>v10|[[1Gd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00446", "before": ["BAR foo qux bar 0x1f &&", "}", "‸}", "\t0x1f  if  one  0x1f  ω", "→ foo"], "keys": "qsA<C-w>baz<Esc>\"ayiWq@s4gJ_V-s(<Esc>)sテスト<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00447", "before": ["0x1f alpha ? '", "‸", "alpha"], "keys": "yiw$", "tags": ["random", "visual"]}
+{"id": "visual-s3-00448", "before": ["ß a ω f(a, b)", "    One. Two!  Three? end 007 x", "  the 7 two baz wo‸rd"], "keys": "V4b~2I<Tab><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00449", "before": ["  alpha", "", "{", "\" foo_bar ω", "x = \"a \\‸\" b\";"], "keys": "mbvF\"awlrég_", "tags": ["random", "visual"]}
+{"id": "visual-s3-00450", "before": ["\t/* c */", "threea-bßxテストbeta", "", "a-b ‸a1"], "keys": "vuv``O)dofoo.if<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00451", "before": ["[1, 2, 3]", "f(x) item2 + ; '", "テスト", "x = \"a \\\" b‸\";"], "keys": "<C-v>y<C-v>>.<C-v>*is><lt>G", "tags": ["random", "visual"]}
+{"id": "visual-s3-00452", "before": ["# a1 a  b   c ,", "  item2a1007foo_barüber→", "", "[ > == beta", " ‸     100 x.y über"], "keys": "x<C-v>h6G<Esc>.<C-v>ishgEsbaz;7<Esc>Bvd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00453", "before": ["bar  beta  word  a-b  qux  y", "", "100", "‸&&"], "keys": "<BS>vxvGrX<C-v>~>a]", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00454", "before": ["\t", "", "12 12", "    7 0x1f 12 [1, 2, 3]", "‸ "], "keys": "_2o<BS><C-w><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00455", "before": ["foo\ty\t0x1f\t‸one\t007\t,", "yiftwo", "日本 7"], "keys": "mcvl''Uyiw4G<C-v>A-- <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00456", "before": ["BAR beta 7", "item2 é foo_bar 日本 ,", "\"quo‸ted text\" f(a, b) a-b the a-b"], "keys": "VM~]]yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00457", "before": ["One. Two!  Three?", "x.y", "item2 a-b it‸em2 100", "foo.bar(baz)", "", "alpha if qux a -> bar"], "keys": "yiwv^g?v$2|]]x", "tags": ["random", "visual"]}
+{"id": "visual-s3-00458", "before": ["a = b ‸+ c;", "12 beta", "end == one -> foo_bar"], "keys": "3G\"adl", "tags": ["random", "visual"]}
+{"id": "visual-s3-00459", "before": ["BAR x.‸y f(x) word"], "keys": "v=Vc<C-d><Esc>Oa<Home>three<Esc>Vw><C-v>]]d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00460", "before": ["      beta {", "", "One. Two!  Three?", "0x1f && f‸oo_bar"], "keys": "<C-v>A-- <Esc><lt>is3a100,bara-b<Esc>gvyyiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00461", "before": ["", "      two", "7 a", "    ‸y item2 one", "a1 a BAR", "\" end word"], "keys": "ge<C-v>W12|I-- <Esc><C-v>MiplI# <Esc><C-v>OgeI-- <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00462", "before": ["‸  ", ""], "keys": "inaïve<Esc>Vj[{O\"By", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00463", "before": ["\t", "", "\t→ two", "‸a"], "keys": "vb1G\"Cyqrxq@rAy0x1fbetafoo_bar<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00464", "before": ["x a-b‸ ( Foo", "\tthe", "key: value"], "keys": "wxgeV*ca<BS><Esc>1|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00465", "before": ["‸ "], "keys": "<C-v>0Ix<Esc>g~~i(<Esc>v=<C-v>\"Cd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00466", "before": ["‸\t", "007", "f(a, b)"], "keys": "Vr-<C-v>Ié<Esc>jgeyiwv``''<Space>x", "tags": ["random", "visual"]}
+{"id": "visual-s3-00467", "before": ["!  naïve", "one 7", "", "  ‸    foo_bar one == word /* c */", "if x if item2"], "keys": "qrgw<C-v>Gq3@ruv7|ofiY<C-v>bI# <Esc><C-v>jIab<Esc>va]3itcqux<Esc>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00468", "before": ["f(x) end", "‸", "if -> . baz foo.bar(baz) 100"], "keys": "?end<CR>>>gEv><C-v>nIab<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00469", "before": ["item2 -3 a-b", "‸#", "über"], "keys": "<C-v>I# <Esc>_t<Space>?item2?e<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00470", "before": ["      12", "", "  a = b + c;", "über ‸)"], "keys": "qsyiwq@sV\"Cd?b?e<CR><C-v>}4l3By", "tags": ["random", "visual"]}
+{"id": "visual-s3-00471", "before": ["a = b + ‸c; "], "keys": "dV1|gIß <Esc><C-v>Oy<C-v>Ax<Esc><C-v>E#U", "tags": ["random", "visual"]}
+{"id": "visual-s3-00472", "before": ["&& * baz three", "‸", "key: value"], "keys": "<C-v>Iab<Esc>`]", "tags": ["random", "visual"]}
+{"id": "visual-s3-00473", "before": ["Foo bar a = b + c; item2 .", "  foo.bar(baz) (x [y] {z}) über ‸[ beta a1", "[ -3 beta a }", "\t, y * { end. -3", "alpha foo_bar |", "  x = \"a \\\" b\";"], "keys": "ge<C-v>gE4lo~<C-v>aw2E10|Ax<Esc>.a <CR>alpha <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00474", "before": ["      th‸e baz ω", "\ta = b + c;"], "keys": "<BS>gIa-b<Esc>.H", "tags": ["random", "visual"]}
+{"id": "visual-s3-00475", "before": ["‸ ", "  three\tx\t#\tbeta"], "keys": "<C-v>}k>guuyiwVoo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00476", "before": ["item2 12 a-b 7 100", "qux BAR", "  On‸e. Two!  Three?"], "keys": "vO2BWyvexmb", "tags": ["random", "visual"]}
+{"id": "visual-s3-00477", "before": ["‸word a1 (x [y] {z}) x →", "    x", "", ", && 0x1f"], "keys": "wyiw<C-v><Esc><C-v><Space>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00478", "before": ["    foo the item2 BAR a baz", "=‸= y two", "three  if", "TODO: fix"], "keys": "Vlya-3<BS><Esc>v~u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00479", "before": ["  a-b \" ( 12 baz", "a = b + c; ‸the : three", "", "      foo.bar(baz) end one foo bar y", "x.y two 7 x = \"a \\\" b\";"], "keys": "A<CR>007qux<Esc>3.eVo4|y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00480", "before": ["      [1, 2, 3]", "", "f(x) → ? y x.y f(x)", "\"quoted text\"", "y #tag @user = TODO: fix Foo", "‸end.bazbetaa1"], "keys": "oa1<Esc>/x<CR>vT?%6|g?", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00481", "before": [" ", "a-b 7", "\tqux one Foo 'q' :", "‸", "naïve y ß alpha 0x1f =="], "keys": "gI-3<BS><Esc>yiw/naïve/;/Foo<CR>v)no<Esc>V2lwO<lt>Vu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00482", "before": ["qux テスト two two x if", "a-b ba‸r a-b", "→ one a1 two (x [y] {z})", "100 { x.y 100 x.y", "日本  a  →", " ", "# end baz 100 1 + 22 - 333", "if (x) {"], "keys": "4gEA<BS> <BS>a<Esc>yiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00483", "before": ["  if (x) {", "", "", "12 BAR ‸x.y"], "keys": "gEqribaznaïve007<Esc>q3@r9|E\"Ad<C-v>h", "tags": ["random", "visual"]}
+{"id": "visual-s3-00484", "before": ["--‸ note", "→ a-b item2 f(x) qux", "a-b 12 beta a1 100 a-b", "", "bar", "      x ; item2", "end x.y word a foo 12", ""], "keys": "/item2/s+1<CR>qs=V<Space>q@s3d-4|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00485", "before": ["end > item2 12 12 über", "‸"], "keys": "Vd<C-v>gqvs 7<Del> <Esc>''", "tags": ["random", "visual"]}
+{"id": "visual-s3-00486", "before": ["‸< ", "    foo.bar(baz)", "the y ) x Foo", "a"], "keys": "<C-v>I# <Esc>v])Od", "tags": ["random", "visual"]}
+{"id": "visual-s3-00487", "before": ["a‸1", "qux 12 beta ( 7", "      #tag @user", "> : 12 -3 ]", "\t→ ! x && word end"], "keys": "4G?12?-1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00488", "before": ["‸x * :", "qux"], "keys": "VOy<C-v>pa<BS><BS><Esc>{", "tags": ["random", "visual"]}
+{"id": "visual-s3-00489", "before": ["      TODO: fix  ", "a  ‸b   c"], "keys": "<C-v>Iab<Esc><C-v>l>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00490", "before": ["  ", "0x1f word 1‸00 12 é"], "keys": "10|g_/100/e<CR>4b``", "tags": ["random", "visual"]}
+{"id": "visual-s3-00491", "before": ["] a  b   c 7 one item2 alpha", "naïve → item2 baz item2", "", "      x = \"a \\\"‸ b\";"], "keys": "gE0ve<Space>3WU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00492", "before": ["One. Two!  Three?", "a = b + ‸c; BAR . three", "#tag @user"], "keys": "JV~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00493", "before": ["x = \"a \\\" b\";", "foot‸he-3", "", "\tword #tag @user"], "keys": "<C-v>G~v4G2G12|u<C-v>7|oUuu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00494", "before": ["x‸.y 12 100 a-b \"quoted text\"", "\t7", ". ->"], "keys": "vcfoo<Esc>gU3w5|]]", "tags": ["random", "visual"]}
+{"id": "visual-s3-00495", "before": ["alpha x .", "100-3; ", "    th‸e "], "keys": "yiwVyvcBAR100<Esc>d0gE<C-v>WAab<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00496", "before": ["end.\tfoo_bar\t7\tüber ", "    x = \"a \\‸\" b\";", "bar", "quxnaïveitem2betaif"], "keys": "qqXywq@q<C-v><Esc>)uu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00498", "before": ["‸    a = b + c;", "-- note", "-3 100 ]", "", "      7  the  a  qux", "", "", "bar three if x ] 100"], "keys": "Vd3.OFoofoo <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00499", "before": ["  ‸  foo_bar\t? "], "keys": "yiwvtfy<C-v>U/foo<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00500", "before": ["‸}", "Foo one"], "keys": "<C-v>$G7|Aé<Esc>dd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00501", "before": ["", "item2 BAR", "TODO‸: fix", "One. Two!  Three?"], "keys": "qrgqqi<C-w><CR><Tab>x.y<Esc>q@rV<Esc>`><C-v>kGc baz<Esc><C-v>2<BS>$y/\\cBAR<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00502", "before": ["a TODO: fix BAR", "e‸nd."], "keys": "V2<BS>c<BS><Esc>vr-g_", "tags": ["random", "visual"]}
+{"id": "visual-s3-00503", "before": ["\ten‸d.", "[1, 2, 3]", "f(a, b)", "\tbeta foo_bar (x [y] {z}) / f(x) beta", "\ty -3 ? word ?", "f(x)"], "keys": "qq2Jq@qVF<Space>}y<C-x>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00504", "before": ["<a>‸t</a>", "", "}"], "keys": "gww<C-v>Oy\"Bcaw<BS>foo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00505", "before": ["one alpha qux", "", "| one . foo_bar 0x1f é", "foo ; i‸tem2", "\t/ if (x) {", "| == : a"], "keys": "vdoone-3a-b<Esc>^Vlymc", "tags": ["random", "visual"]}
+{"id": "visual-s3-00506", "before": ["y the one \" one", "/* c ‸*/"], "keys": "#2h3xyypoy<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00507", "before": ["  f‸(a, b)"], "keys": "3afoo<Esc>o)two<Esc>.?b<CR>VJ", "tags": ["random", "visual"]}
+{"id": "visual-s3-00508", "before": ["    007 qux", "\tBA‸R", "    naïve a-b über"], "keys": "<C-v>8|g_ctwonaïve<Esc>v0}$sx.y12.ω<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00509", "before": ["'q'", "y word TODO: fix two BAR bar", "\"qu‸oted text\""], "keys": "vg?vc100BARnaïve日本<Esc>2.ciw<BS>bazbar<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00510", "before": [") foo", "      BAR key: v‸alue -3 baz three", ""], "keys": "/value<CR>TRvYvfB2w$y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00511", "before": ["one", "‸", "", "日本", ""], "keys": "/\\cone<CR>\"Cc<CR>betathreeend <Esc>gUh3.Vbc <Esc>vo<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00512", "before": ["}", "‸", "", "1 + 22 - 333"], "keys": "/1<CR>Voy<C-v>o$~mc", "tags": ["random", "visual"]}
+{"id": "visual-s3-00513", "before": ["qux", "# x.y -3", "    [ == t‸he", "Foo\t)\tbaz\t1 + 22 - 333\tbeta", "\tf(x)"], "keys": "qrc2cthreex.y<Esc>R Fooqux<Esc>q@rddVd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00514", "before": ["    baz テスト the 'q'", " ‸ "], "keys": "<C-v>B[[wA# <Esc>Atwo127two<Esc>vip~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00515", "before": ["  foo one x.y bar baz  ", "  baz Foo f(x) : three", "=", "      word word )", "\"quoted text\"", "the if 007 Foo one word", "", "‸a = b + c;"], "keys": "vEeS<BS><C-u>one<Esc>C<Tab>baz<Esc>V<lt>Vc foo_barx<Esc>\"cdd", "tags": ["random", "visual"]}
+{"id": "visual-s3-00516", "before": ["‸", "\tBAR : é"], "keys": "<C-v>oAé<Esc><C-v>A-- <Esc>A<BS><Esc>.v11|W[[Jv1Gg*$gq", "tags": ["random", "visual"]}
+{"id": "visual-s3-00517", "before": ["10‸0", "alpha"], "keys": "V(uyiw<C-v>Opmb", "tags": ["random", "visual"]}
+{"id": "visual-s3-00518", "before": ["    ( >", "      ßa‸-b007", "alpha7twofoo_bar", "one テスト end y word three", "  #tag @userfoo_barone"], "keys": "o<C-d><C-w>two<Esc>aone<C-o>~<C-t><Esc>v3|o<Esc><C-v>at2kg*y", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00519", "before": ["x.y item2", "\t#", "\t'q'", "", "  a-b /* c */ 0x1f", "‸'q' word end"], "keys": "<C-v>11|``A-- <Esc>vyvO$OJma", "tags": ["random", "visual"]}
+{"id": "visual-s3-00520", "before": ["  BAR é", "\tbaz qux x ‸f(x) 0x1f 100", "the naïve foo_bar ) -3 007", "BAR\t'q'"], "keys": "/100<CR><Space>VWy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00521", "before": ["テスト end ‸baz", "a-b y key: value a1"], "keys": "<C-v>4hyV>3a<C-w>a-b7<Esc>gE", "tags": ["random", "visual"]}
+{"id": "visual-s3-00522", "before": ["alpha 7", "‸", "      a"], "keys": "/a<CR>mcvo2<BS>a]rX?alpha<CR>vatf<Space>c;quxω<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00523", "before": ["    'q'", "one a1 x.y alpha < über", "‸", "if ω bar qux bar bar", "", "end 7 alpha baz if ==", "  bar .  ", "→ ß BAR three"], "keys": "vec<Tab>y<Esc><C-v>cbeta12<Esc>a; <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00524", "before": ["alpha ß a1 x beta foo_bar", "the 12 0x1f end word", "-3one<a>t</‸a>Foo", "", "      a-b | x.y alpha", "\" three f(x) end the"], "keys": "dwe", "tags": ["random", "visual"]}
+{"id": "visual-s3-00525", "before": ["‸", "foo_bar = == 12 ] beta", "    y ω", "the a-b テスト / a = b + c;"], "keys": "2|4e<C-v>geas2<BS>djVy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00526", "before": ["\tTODO: fix two ", "\tB‸AR  "], "keys": "<C-v>oymcv6|uqqgU3<Space>q3@q", "tags": ["random", "visual"]}
+{"id": "visual-s3-00527", "before": ["\t→ th‸e 7 one", "\tif\t/\t007\t-3\t*", "", "ω >", "bar && BAR foo y  "], "keys": "lvOg_{s12 <C-w>y<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00528", "before": ["‸ "], "keys": "vO5|révf<Space>y", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00529", "before": ["}", "end the ‸beta foo_bar"], "keys": "v-9|Dv6|0o<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00530", "before": ["‸      100", "/* c */ foo_bar 'q'"], "keys": "Vdmatqc<Space>BAR<Esc>.athreea-b<BS>three<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00531", "before": ["‸\t"], "keys": "gI;a1<Esc>yiwv2G{<BS>~vy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00532", "before": ["item2 ‸ ="], "keys": "<C-v>Aé<Esc>vawc<BS><Esc>(", "tags": ["random", "visual"]}
+{"id": "visual-s3-00533", "before": ["    -3 ‸word ,", "key: value", "(x [y] {z}) : 12 x.y 100", "one #tag @user , one x.y qux", ":\t7"], "keys": "/y/;/y<CR>}3bv-d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00534", "before": ["\"quoted t‸ext\""], "keys": "<C-v>]]ymcvy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00535", "before": ["1‸2 a1 the 日本 y a1", "}", "100 item2", "three alpha"], "keys": "qrddpq2@rmcVg_$p", "tags": ["random", "visual"]}
+{"id": "visual-s3-00536", "before": ["\t, x [ a1", "alpha bar f(x)", "", "if  -‸3", "three a1 7", "", "\"quoted text\" Foo qux", "    the ) ? beta"], "keys": "qqsa-b<Esc>q@qEbvolb<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00537", "before": ["'q'\t0x1‸f", "\tFoo ! foo_bar foo_bar | foo", "if (x) {  "], "keys": "yiw<C-v>bOc-3<BS>a-b<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00538", "before": ["\tbetathefoo", "\ttwo 0x1f f(x) a1", "[ ite‸m2 100 x a1", "naïve TODO: fix foo.bar(baz) y two a1", "12 word BAR ) über"], "keys": "<C-v>aWbWIab<Esc>JVBy~/a1<CR>4j", "tags": ["random", "visual"]}
+{"id": "visual-s3-00539", "before": ["\t007", "‸"], "keys": "V2b#y<C-v>nOBAab<Esc>vpNPp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00540", "before": ["‸ω", "    foo_bar 7 "], "keys": "ma2c2|テストa<Esc>vcbar<CR><C-u><Esc>V<CR>$g_uqrddp\"ccw <Esc>q@ra beta<C-w><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00541", "before": ["ω (x [y] {z}) x.y x three", "007 )", "‸"], "keys": "<C-v>=3G", "tags": ["random", "visual"]}
+{"id": "visual-s3-00542", "before": ["\t", "‸", "bazOne. Two!  Three?aitem2foo_bar", "foo_bar a1 y x.y ? end", "100  ->  é  -3  item2  foo  "], "keys": "mbVU1|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00543", "before": ["x.y end a1 the beta -3", "  0x1f‸ && 007 three 100"], "keys": "<C-v>[[}g?/007<CR><C-v>L<Esc>v3<Space><lt>2uyW", "tags": ["random", "visual"]}
+{"id": "visual-s3-00544", "before": ["", "\t: -‸3", "  BAR  a-b  a  b   c  beta  007  one"], "keys": "*eyiwVh<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00545", "before": ["if <a>t</a> } a", "", "‸", "a one é"], "keys": "vO4|~<C-v>^$Oy<C-v>E[{y", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00546", "before": ["two 100", "  , ‸end 100 a  b   c (", "the } baz qux"], "keys": "4wgu4l5|", "tags": ["random", "visual"]}
+{"id": "visual-s3-00547", "before": ["      /* c ‸*/", "BAR 7 : <", "-- note"], "keys": "?7<CR>3|yiwV+J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00548", "before": ["", "", "\tfoo 100 a‸-b", "a  b   c"], "keys": "<C-v>uyiw", "tags": ["random", "visual"]}
+{"id": "visual-s3-00549", "before": ["> # 007", "  a é foo_bar =", "Fo‸o 7"], "keys": "<C-v>~])", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00550", "before": ["\tx : 100 ‸テスト word"], "keys": "yypv11|gE>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00551", "before": ["   ‸   qux x.y the 'q' -3", "  three  x.y  key: value  baz"], "keys": "<C-v>gEw6|Ix<Esc>DvgE12|o<Esc><C-v>J", "tags": ["random", "visual"]}
+{"id": "visual-s3-00552", "before": ["(x‸ [y] {z}) "], "keys": "\"Bc<C-v>3|)<Esc>VOdp", "tags": ["random", "visual"]}
+{"id": "visual-s3-00553", "before": ["alpha a Foo the x", "テスト", "\t'‸q'"], "keys": "ggyiwv$awY<C-v>ygv~gv~", "tags": ["random", "visual"]}
+{"id": "visual-s3-00554", "before": ["", "\ta-bwordbeta\"a1", "      item2 日本 0‸x1f"], "keys": "H3guu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00555", "before": ["alpha", "Foo a x.y item2 foo_bar", "", "qux  beta  key: value  0x1‸f  foo  /"], "keys": "gIalpha<End>a-b<Esc>v$(<lt>a<BS>y<Tab><Esc>u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00556", "before": [". beta item2", "One. Two!  Three?", "a  \"  alpha", "word bar foo_bar three", "item2 && テスト", "word #tag @user thr‸ee", "a", "BAR [1, 2, 3] foo_bar 日本 a1"], "keys": "VS(beta <Esc>v\"Cd`^2Aword<BS><CR><CR><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00557", "before": ["‸}", "bar", "    0x1f foo_bar -3 qux über", "item2 end foo.bar(baz) baz a end "], "keys": "A<BS>;<Esc>ddp<C-v>aW=", "tags": ["random", "visual"]}
+{"id": "visual-s3-00558", "before": ["word 100 x.y", "Foo テスト if", "‸"], "keys": "]]VM11|d2.", "tags": ["random", "visual"]}
+{"id": "visual-s3-00559", "before": ["\tTODO: fi‸x", "007 'q' word a-b x.y Foo", "", ">"], "keys": "mayyh<C-v>$c  <BS> <Esc>?y<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00560", "before": ["    e‸nd the if one", "word 007"], "keys": "<C-v>A-- <Esc>hG8|?one<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00561", "before": ["    'q'", "  ", "", "one foo one / qux", "‸  ", "", "", ""], "keys": "/one<CR>v2Wc12quxf(x)x.y<Esc>caW\"<Esc><C-v>ge}HA# <Esc><C-v>ocone<Down><C-w><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00562", "before": ["", "<a>t</‸a>", "  end BAR naïve"], "keys": "/naïve/;/naïve<CR>yiw<C-v>Ncfoo_bar<CR>7<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00563", "before": ["", "      y qux y end", "foo_bar foo_bar x.y a-b", "end # foo", "", "\tfoo 12 ‸if"], "keys": "Y<C-v>$>e<C-x>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00564", "before": ["    ‸-3 a 12 12 !", "/* c */", "f(a, b)", "end end. x.y x"], "keys": "<C-v>^''c7<Tab>x<Esc>gevi(yg_vy", "tags": ["random", "visual"]}
+{"id": "visual-s3-00565", "before": ["if‸ #tag @user bar #tag @user item2", " "], "keys": "?bar?-1<CR><C-v>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00566", "before": ["i‸tem2 qux 007", "] end -> a-b 1 + 22 - 333 end"], "keys": "?end?e<CR>xp/qux/+1<CR>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00567", "before": ["      a-b 7 bar f(x)", "‸\t", "    x : three # 007 a  b   c", "\t'q'"], "keys": "Ox.yfoo<Esc>12|vh(diitem2two<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00568", "before": ["\tß key‸: value f(x)"], "keys": "yiwv[{``M<C-a>", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00569", "before": ["", "日本‸ x", "", "One. Two!  Three?", "\t", "1 + 22 - 333"], "keys": "vapocßifß<Esc>.v<Esc>VDaω<C-w><Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00570", "before": ["BAR 100 a1", "", "  three\ttwo\tüber\tword\tbeta\tite‸m2"], "keys": "3|<Space>Vsa-b007<BS>a1<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00571", "before": ["<a>t</a>", "      <a>t</a>", "-3 f(x) two BAR 日本 wo‸rd"], "keys": "<C-v>E)dU?x<CR>gEVg*d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00572", "before": ["  foo_b‸ar über -3", "  TODO: fix"], "keys": "v3|O<C-a>das<C-v>(2<BS>A-- <Esc>V\"Byiitem2<Esc>ax.ynaïve100<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00573", "before": ["‸a", "", "    one"], "keys": "<C-v>''9|4|<C-a>Gv<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00574", "before": ["a1\tfoo", "TODO:‸ fix", "x.y", "x = \"a \\\" b\";", "", "qux (x [y] {z}) f(x) }"], "keys": "v1|<Space>a]<Esc>v<lt>.<lt>^.<C-v>d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00575", "before": ["‸{", "", "f(a, b)"], "keys": "ixω\"foo<Esc>O the100<Esc>4GViwM10|u", "tags": ["random", "visual"]}
+{"id": "visual-s3-00576", "before": ["      bar  x‸  bar  foo", "", ">  beta  f(a, b)", "\t'q' two 7 foo_bar word ="], "keys": "yiwvap11|(<Esc>vjH<lt>Uvog_}r-", "tags": ["random", "visual"]}
+{"id": "visual-s3-00577", "before": ["One. Two!  Three?", "} a-b x.y", "en‸d", "", "three the < beta item2"], "keys": "gevggg?", "tags": ["random", "visual"]}
+{"id": "visual-s3-00578", "before": ["a  b   c the", "", "q‸ux 0x1f 7"], "keys": "xpvU", "tags": ["random", "visual"]}
+{"id": "visual-s3-00579", "before": ["key: value", "TODO: ‸fix", "      日本 two item2"], "keys": "<C-v>hb<Esc>v4GO4Gxv>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00580", "before": ["", "y three beta foo_bar 7", "[1, 2, 3] f(x) 日本 a-b bar alpha", "x‸.y | foo_bar beta"], "keys": "<C-v>O*Uvc  barfoo<Esc>nvWeN\"ad9|<C-v>g*_I# <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00581", "before": ["ß", "word 1 + 22 - 333 -- note ] { foo", "alpha foo_bar beta the", ":", "word word 007 [", "the two ‸テスト Foo"], "keys": "$<C-v>3gE<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00582", "before": ["\t.\talpha\talpha\tfoo", "  foo 007 baz > ß f(a, b)", "‸TODO: fix", "foo_bar a 100"], "keys": "2i( <Esc>u<C-r>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00583", "before": ["0x1f über 12 TODO: fi‸x", "foo_bar", "qux über word '", "\t#tag @user "], "keys": "vy)v$<Esc><C-v>_y<C-v>]]y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00584", "before": ["  ", "baz 7 / → the item2", "‸\t\"quoted text\"x", "TODO: fix", "alpha 日本 f(a, b) 007 qux TODO: fix"], "keys": "Aqux<Esc>Eyiw<C-v>j\"CdVWgEJE", "tags": ["random", "visual"]}
+{"id": "visual-s3-00585", "before": ["\tBAR ( 10‸0 == if", "", "-3 a"], "keys": "v]]y2|vu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00586", "before": ["three", "‸", "BAR foo_bar the == , word"], "keys": "I<BS>;foo_barword<Esc>?the<CR>v$=", "tags": ["random", "visual"]}
+{"id": "visual-s3-00587", "before": ["On‸e. Two!  Three?", "\t"], "keys": "VgEgJgv<Esc>VggGsnaïvea1 <Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00588", "before": ["two ‸qux", "x end y \" 100 x", "\"quoted text\""], "keys": "yiw/x<CR>9|VYn", "tags": ["random", "visual"]}
+{"id": "visual-s3-00589", "before": ["    7 -- note baz f(x)", "\tx.y word a-b über BAR", "a one x.y item2", ": ‸é 7"], "keys": "qqgUUq@q<C-v>2|d", "tags": ["random", "visual"]}
+{"id": "visual-s3-00590", "before": ["      x\t]\t{\tif", "      Foo '", "‸", "f(x) word BAR BAR ] a1"], "keys": "mbvd3.vx", "tags": ["random", "visual"]}
+{"id": "visual-s3-00591", "before": ["if ‸(x) {", "", "  key: value", "! foo_bar x", "f(x)f(x)the|ω", ""], "keys": "7G(Vld<C-v>y", "tags": ["random", "visual"]}
+{"id": "visual-s3-00592", "before": ["a BAR baz‸ two baz"], "keys": "/baz/e<CR><C-v>HyV$D", "tags": ["random", "visual"]}
+{"id": "visual-s3-00593", "before": ["end ‸→ y 100", ""], "keys": "v<Esc>1G`<lt>yiwithe)foo_bar<Esc>v<lt>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00594", "before": ["1 + 22 - 33‸3"], "keys": "Vc日本item2f(x)<C-w><Esc>V2Gdothree<Tab>=<Esc>dHv2|rX", "tags": ["random", "visual"]}
+{"id": "visual-s3-00595", "before": ["", " ", "qux  alpha  if", "One. Two! ‸ Three?"], "keys": "``vFh''hJ", "tags": ["random", "visual", "expect-fail"]}
+{"id": "visual-s3-00596", "before": ["key: value", "\"quot‸ed text\"", "      One. Two!  Three?  "], "keys": "4<BS>v>''", "tags": ["random", "visual"]}
+{"id": "visual-s3-00597", "before": ["-3  12", "One. Two! ‸ Three?  ", "item2 a1 Foo", ""], "keys": "qqyiW\"cd<CR>q@qAone<Esc>vcBAR bazitem2<Esc>a0x1fword 12<Esc><C-v><Space>6|<Esc>", "tags": ["random", "visual"]}
+{"id": "visual-s3-00598", "before": ["‸", "\tbar\tBAR\tend.\tBAR\t0x1f\t12", "\tbeta two if alpha Foo ß"], "keys": "3Xguu", "tags": ["random", "visual"]}
+{"id": "visual-s3-00599", "before": ["} 日本 007", "", "a  b  ‸ c"], "keys": "iFoo<Esc>v0-iW~.V{c )a1a<Esc>3.", "tags": ["random", "visual"]}

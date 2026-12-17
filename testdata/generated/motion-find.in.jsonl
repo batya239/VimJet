@@ -1,0 +1,359 @@
+{"id": "3f.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "3f.", "tags": ["motion", "find"]}
+{"id": "2F.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "2F.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3t.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "3t.", "tags": ["motion", "find"]}
+{"id": "3T.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "3T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fa-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Ta-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fx-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "2fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3fx-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "3fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fx-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2f.dot-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "2f.", "tags": ["motion", "find"]}
+{"id": "F.dot-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "F.", "tags": ["motion", "find"]}
+{"id": "2t.dot-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "2t.", "tags": ["motion", "find"]}
+{"id": "2T.dot-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "2T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fa-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "2fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fa-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "3Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2Ta-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "2Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fx-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "3Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "tx-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2tx-abc-1.3", "before": ["a.‸b.c..d.e", "xaxxaxa a"], "keys": "2tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "f.", "tags": ["motion", "find"]}
+{"id": "ta-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3ta-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "3ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2Ta-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "2Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Ta-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "2fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2Fx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "2Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "3Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "tx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2tx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "2tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3tx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "3tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2Tx-abc-1.5", "before": ["a.b.‸c..d.e", "xaxxaxa a"], "keys": "2Tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2f.dot-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "2f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.dot-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "F.", "tags": ["motion", "find"]}
+{"id": "2F.dot-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "2F.", "tags": ["motion", "find"]}
+{"id": "3F.dot-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "3F.", "tags": ["motion", "find"]}
+{"id": "3t.dot-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "3t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3T.dot-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "3T.", "tags": ["motion", "find"]}
+{"id": "Fa-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "Fa", "tags": ["motion", "find"]}
+{"id": "ta-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Ta-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "Ta", "tags": ["motion", "find"]}
+{"id": "3Ta-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "fx-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3fx-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "3fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Tx-abc-1.7", "before": ["a.b.c.‸.d.e", "xaxxaxa a"], "keys": "Tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2f.dot-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "2f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3F.dot-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "3F.", "tags": ["motion", "find"]}
+{"id": "t.dot-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3t.dot-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "3t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "T.", "tags": ["motion", "find"]}
+{"id": "2T.dot-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "2T.", "tags": ["motion", "find"]}
+{"id": "2ta-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "2ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Ta-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "Ta", "tags": ["motion", "find"]}
+{"id": "3Fx-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "3Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "tx-abc-1.9", "before": ["a.b.c..d‸.e", "xaxxaxa a"], "keys": "tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3f.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "3f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2t.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "2t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "T.", "tags": ["motion", "find"]}
+{"id": "fa-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fa-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "Fa", "tags": ["motion", "find"]}
+{"id": "ta-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3ta-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "3ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "fx-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fx-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "2fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fx-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "3Fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2tx-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "2tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3tx-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "3tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3F.dot-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "3F.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2t.dot-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "2t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3fa-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "3fa", "tags": ["motion", "find"]}
+{"id": "Fa-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2ta-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "2ta", "tags": ["motion", "find"]}
+{"id": "2Ta-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "2Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "tx-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "tx", "tags": ["motion", "find"]}
+{"id": "3tx-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "3tx", "tags": ["motion", "find"]}
+{"id": "2Tx-abc-2.1", "before": ["a.b.c..d.e", "‸xaxxaxa a"], "keys": "2Tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2f.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "F.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2F.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2F.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3F.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "3F.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2T.dot-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fa-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2fa", "tags": ["motion", "find"]}
+{"id": "3fa-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "3fa", "tags": ["motion", "find"]}
+{"id": "2Fa-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fa-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "3Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2ta-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2ta", "tags": ["motion", "find"]}
+{"id": "fx-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "fx", "tags": ["motion", "find"]}
+{"id": "2tx-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2tx", "tags": ["motion", "find"]}
+{"id": "2Tx-abc-2.3", "before": ["a.b.c..d.e", "xa‸xxaxa a"], "keys": "2Tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3f.dot-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "3f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3F.dot-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "3F.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fa-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "2fa", "tags": ["motion", "find"]}
+{"id": "Fa-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "Fa", "tags": ["motion", "find"]}
+{"id": "2Fa-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "2Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2ta-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "2ta", "tags": ["motion", "find"]}
+{"id": "3ta-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "3ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Ta-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "Ta", "tags": ["motion", "find"]}
+{"id": "3Ta-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fx-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "2fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2Fx-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "2Fx", "tags": ["motion", "find"]}
+{"id": "3Fx-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "3Fx", "tags": ["motion", "find"]}
+{"id": "tx-abc-2.5", "before": ["a.b.c..d.e", "xaxx‸axa a"], "keys": "tx", "tags": ["motion", "find"]}
+{"id": "3f.dot-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "3f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2T.dot-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "2T.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3fa-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "3fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fa-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "Fa", "tags": ["motion", "find"]}
+{"id": "Ta-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "Ta", "tags": ["motion", "find"]}
+{"id": "2Ta-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "2Ta", "tags": ["motion", "find"]}
+{"id": "3Ta-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fx-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "2fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fx-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "Fx", "tags": ["motion", "find"]}
+{"id": "3Fx-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "3Fx", "tags": ["motion", "find"]}
+{"id": "tx-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2tx-abc-2.7", "before": ["a.b.c..d.e", "xaxxax‸a a"], "keys": "2tx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2f.dot-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "2f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3f.dot-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "3f.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2t.dot-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "2t.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fa-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "3Fa", "tags": ["motion", "find"]}
+{"id": "3ta-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "3ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2fx-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "2fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fx-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "Fx", "tags": ["motion", "find"]}
+{"id": "Tx-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "Tx", "tags": ["motion", "find"]}
+{"id": "2Tx-abc-2.9", "before": ["a.b.c..d.e", "xaxxaxa ‸a"], "keys": "2Tx", "tags": ["motion", "find"]}
+{"id": "f.dot.semi.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "f.;,", "tags": ["motion", "find"]}
+{"id": "f.dot.2.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "f.2,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot.comma.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "f.,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "df.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "df.", "tags": ["motion", "find"]}
+{"id": "yf.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "yf.", "tags": ["motion", "find"]}
+{"id": "f.dot.d.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "f.d,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot.y.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "f.y,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.dot.2.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "F.2;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.dot.comma.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "F.,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "dF.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "dF.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2dF.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "2dF.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.dot.d.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "F.d,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.dot.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "t.;", "tags": ["motion", "find"]}
+{"id": "t.dot.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "t.,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.dot.semi.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "t.;;", "tags": ["motion", "find"]}
+{"id": "yt.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "yt.", "tags": ["motion", "find"]}
+{"id": "d2t.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "d2t.", "tags": ["motion", "find"]}
+{"id": "t.dot.d.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "t.d;", "tags": ["motion", "find"]}
+{"id": "t.dot.y.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "t.y,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "vt.dot.semi.d-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "vt.;d", "tags": ["motion", "find"]}
+{"id": "T.dot.comma-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "T.,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot.comma.semi-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "T.,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "yT.dot-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "yT.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "vT.dot.semi.d-abc-1.1", "before": ["‸a.b.c..d.e", "xaxxaxa a"], "keys": "vT.;d", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot.2.semi-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "f.2;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot.c.semi.X.esc-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "f.c;X<Esc>", "tags": ["motion", "find"]}
+{"id": "vf.dot.semi.d-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "vf.;d", "tags": ["motion", "find"]}
+{"id": "F.dot.comma.comma-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "F.,,", "tags": ["motion", "find"]}
+{"id": "cF.dot.X.esc-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "cF.X<Esc>", "tags": ["motion", "find"]}
+{"id": "2dF.dot-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "2dF.", "tags": ["motion", "find"]}
+{"id": "F.dot.c.semi.X.esc-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "F.c;X<Esc>", "tags": ["motion", "find"]}
+{"id": "dF.dot.dot-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "dF..", "tags": ["motion", "find"]}
+{"id": "F.dot.y.comma-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "F.y,", "tags": ["motion", "find"]}
+{"id": "t.dot.semi-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "t.;", "tags": ["motion", "find"]}
+{"id": "t.dot.comma-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "t.,", "tags": ["motion", "find"]}
+{"id": "t.dot.semi.comma-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "t.;,", "tags": ["motion", "find"]}
+{"id": "t.dot.2.semi-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "t.2;", "tags": ["motion", "find"]}
+{"id": "yt.dot-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "yt.", "tags": ["motion", "find"]}
+{"id": "t.dot.d.comma-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "t.d,", "tags": ["motion", "find"]}
+{"id": "T.dot.semi-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "T.;", "tags": ["motion", "find"]}
+{"id": "T.dot.2.semi-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "T.2;", "tags": ["motion", "find"]}
+{"id": "T.dot.d.semi-abc-1.6", "before": ["a.b.c‸..d.e", "xaxxaxa a"], "keys": "T.d;", "tags": ["motion", "find"]}
+{"id": "f.dot.semi-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "f.;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot.comma.comma-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "f.,,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.dot.comma.semi-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "f.,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "df.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "df.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "yf.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "yf.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "df.dot.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "df..", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.dot.semi.comma-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "F.;,", "tags": ["motion", "find"]}
+{"id": "F.dot.2.semi-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "F.2;", "tags": ["motion", "find"]}
+{"id": "d2F.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "d2F.", "tags": ["motion", "find"]}
+{"id": "2dF.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "2dF.", "tags": ["motion", "find"]}
+{"id": "F.dot.y.comma-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "F.y,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.dot.comma.comma-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "t.,,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.dot.c.semi.X.esc-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "t.c;X<Esc>", "tags": ["motion", "find", "expect-fail"]}
+{"id": "vt.dot.semi.d-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "vt.;d", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.dot.semi.semi-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "T.;;", "tags": ["motion", "find"]}
+{"id": "yT.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "yT.", "tags": ["motion", "find"]}
+{"id": "2dT.dot-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "2dT.", "tags": ["motion", "find"]}
+{"id": "vT.dot.semi.d-abc-1.10", "before": ["a.b.c..d.‸e", "xaxxaxa a"], "keys": "vT.;d", "tags": ["motion", "find"]}
+{"id": "f.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "fé", "tags": ["motion", "find"]}
+{"id": "3f.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "3fé", "tags": ["motion", "find"]}
+{"id": "T.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3T.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "3Té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.u2192-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "f→", "tags": ["motion", "find"]}
+{"id": "F.u2192-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "F→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2F.u2192-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "2F→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3F.u2192-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "3F→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3t.u2192-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "3t→", "tags": ["motion", "find"]}
+{"id": "T.u2192-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "T→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3fa-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "3fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Ta-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "fé", "tags": ["motion", "find"]}
+{"id": "2f.ue9-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "2fé", "tags": ["motion", "find"]}
+{"id": "2F.ue9-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "2Fé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3t.ue9-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "3té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.u2192-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "T→", "tags": ["motion", "find"]}
+{"id": "2fa-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "2fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Fa-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Ta-mb-1.3", "before": ["é→‸é a→é→→b é"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "fé", "tags": ["motion", "find"]}
+{"id": "2f.ue9-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "2fé", "tags": ["motion", "find"]}
+{"id": "2F.ue9-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "2Fé", "tags": ["motion", "find"]}
+{"id": "t.ue9-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "té", "tags": ["motion", "find"]}
+{"id": "3t.ue9-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "3té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2f.u2192-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "2f→", "tags": ["motion", "find"]}
+{"id": "3f.u2192-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "3f→", "tags": ["motion", "find"]}
+{"id": "3F.u2192-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "3F→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3T.u2192-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "3T→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fa-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "3Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2Ta-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "2Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Ta-mb-1.5", "before": ["é→é ‸a→é→→b é"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "fé", "tags": ["motion", "find"]}
+{"id": "3f.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "3fé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Té", "tags": ["motion", "find"]}
+{"id": "3T.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "3Té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3t.u2192-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "3t→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.u2192-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "T→", "tags": ["motion", "find"]}
+{"id": "3Fa-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "3Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Ta-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Ta", "tags": ["motion", "find"]}
+{"id": "2F.ue9-mb-1.9", "before": ["é→é a→é→‸→b é"], "keys": "2Fé", "tags": ["motion", "find"]}
+{"id": "t.ue9-mb-1.9", "before": ["é→é a→é→‸→b é"], "keys": "té", "tags": ["motion", "find"]}
+{"id": "2F.u2192-mb-1.9", "before": ["é→é a→é→‸→b é"], "keys": "2F→", "tags": ["motion", "find"]}
+{"id": "3F.u2192-mb-1.9", "before": ["é→é a→é→‸→b é"], "keys": "3F→", "tags": ["motion", "find"]}
+{"id": "T.u2192-mb-1.9", "before": ["é→é a→é→‸→b é"], "keys": "T→", "tags": ["motion", "find"]}
+{"id": "f.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "fé", "tags": ["motion", "find"]}
+{"id": "2f.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "2fé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "Fé", "tags": ["motion", "find"]}
+{"id": "2F.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "2Fé", "tags": ["motion", "find"]}
+{"id": "t.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "té", "tags": ["motion", "find"]}
+{"id": "2t.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "2té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "Té", "tags": ["motion", "find"]}
+{"id": "2f.u2192-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "2f→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3F.u2192-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "3F→", "tags": ["motion", "find"]}
+{"id": "2t.u2192-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "2t→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.u2192-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "T→", "tags": ["motion", "find"]}
+{"id": "3T.u2192-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "3T→", "tags": ["motion", "find"]}
+{"id": "2Fa-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "2Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Ta-mb-1.11", "before": ["é→é a→é→→b‸ é"], "keys": "3Ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "fé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3f.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "3fé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2F.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "2Fé", "tags": ["motion", "find"]}
+{"id": "3F.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "3Fé", "tags": ["motion", "find"]}
+{"id": "3T.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "3Té", "tags": ["motion", "find"]}
+{"id": "2F.u2192-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "2F→", "tags": ["motion", "find"]}
+{"id": "2t.u2192-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "2t→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3t.u2192-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "3t→", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2T.u2192-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "2T→", "tags": ["motion", "find"]}
+{"id": "3fa-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "3fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "3Fa-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "3Fa", "tags": ["motion", "find", "expect-fail"]}
+{"id": "ta-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2ta-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "2ta", "tags": ["motion", "find", "expect-fail"]}
+{"id": "Ta-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "Ta", "tags": ["motion", "find"]}
+{"id": "f.ue9.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "fé,", "tags": ["motion", "find"]}
+{"id": "f.ue9.semi.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "fé;;", "tags": ["motion", "find"]}
+{"id": "df.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "dfé", "tags": ["motion", "find"]}
+{"id": "vf.ue9.semi.d-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "vfé;d", "tags": ["motion", "find"]}
+{"id": "F.ue9.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Fé,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.semi.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Fé;,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.2.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Fé2;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.2.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Fé2,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2dF.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "2dFé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.d.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Féd;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "dF.ue9.dot-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "dFé.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.y.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Féy,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "vF.ue9.semi.d-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "vFé;d", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.ue9.semi.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "té;;", "tags": ["motion", "find"]}
+{"id": "t.ue9.semi.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "té;,", "tags": ["motion", "find"]}
+{"id": "t.ue9.2.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "té2,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.ue9.comma.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "té,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "dt.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "dté", "tags": ["motion", "find"]}
+{"id": "2dt.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "2dté", "tags": ["motion", "find"]}
+{"id": "t.ue9.d.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "téd;", "tags": ["motion", "find"]}
+{"id": "t.ue9.c.semi.X.esc-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "téc;X<Esc>", "tags": ["motion", "find"]}
+{"id": "T.ue9.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Té;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.2.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Té2,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.comma.comma-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Té,,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.comma.semi-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Té,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "cT.ue9.X.esc-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "cTéX<Esc>", "tags": ["motion", "find", "expect-fail"]}
+{"id": "d2T.ue9-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "d2Té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.c.semi.X.esc-mb-1.1", "before": ["‸é→é a→é→→b é"], "keys": "Téc;X<Esc>", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "fé;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.semi.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "fé;;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.semi.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "fé;,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.comma.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "fé,;", "tags": ["motion", "find"]}
+{"id": "yf.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "yfé", "tags": ["motion", "find"]}
+{"id": "f.ue9.d.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "féd;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "df.ue9.dot-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "dfé.", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Fé;", "tags": ["motion", "find"]}
+{"id": "F.ue9.2.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Fé2;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.2.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Fé2,", "tags": ["motion", "find"]}
+{"id": "cF.ue9.X.esc-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "cFéX<Esc>", "tags": ["motion", "find"]}
+{"id": "yF.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "yFé", "tags": ["motion", "find"]}
+{"id": "d2F.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "d2Fé", "tags": ["motion", "find"]}
+{"id": "F.ue9.d.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Féd;", "tags": ["motion", "find"]}
+{"id": "F.ue9.d.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Féd,", "tags": ["motion", "find"]}
+{"id": "dF.ue9.dot-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "dFé.", "tags": ["motion", "find"]}
+{"id": "F.ue9.y.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Féy,", "tags": ["motion", "find"]}
+{"id": "t.ue9.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "té;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.ue9.semi.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "té;;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.ue9.comma.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "té,,", "tags": ["motion", "find"]}
+{"id": "dt.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "dté", "tags": ["motion", "find"]}
+{"id": "yt.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "yté", "tags": ["motion", "find"]}
+{"id": "d2t.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "d2té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "2dt.ue9-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "2dté", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.ue9.d.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "téd,", "tags": ["motion", "find"]}
+{"id": "vt.ue9.semi.d-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "vté;d", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.comma-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Té,", "tags": ["motion", "find"]}
+{"id": "T.ue9.semi.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Té;;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.2.semi-mb-1.7", "before": ["é→é a→‸é→→b é"], "keys": "Té2;", "tags": ["motion", "find"]}
+{"id": "f.ue9.semi.semi-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "fé;;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.semi.comma-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "fé;,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.comma.semi-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "fé,;", "tags": ["motion", "find", "expect-fail"]}
+{"id": "d2f.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "d2fé", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.d.comma-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "féd,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.c.semi.X.esc-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "féc;X<Esc>", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f.ue9.y.comma-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "féy,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "F.ue9.semi.semi-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "Fé;;", "tags": ["motion", "find"]}
+{"id": "F.ue9.comma.semi-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "Fé,;", "tags": ["motion", "find"]}
+{"id": "dF.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "dFé", "tags": ["motion", "find"]}
+{"id": "yF.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "yFé", "tags": ["motion", "find"]}
+{"id": "dF.ue9.dot-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "dFé.", "tags": ["motion", "find"]}
+{"id": "ct.ue9.X.esc-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "ctéX<Esc>", "tags": ["motion", "find", "expect-fail"]}
+{"id": "d2t.ue9-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "d2té", "tags": ["motion", "find", "expect-fail"]}
+{"id": "t.ue9.d.comma-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "téd,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "T.ue9.semi.comma-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "Té;,", "tags": ["motion", "find"]}
+{"id": "T.ue9.c.semi.X.esc-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "Téc;X<Esc>", "tags": ["motion", "find"]}
+{"id": "vT.ue9.semi.d-mb-1.12", "before": ["é→é a→é→→b ‸é"], "keys": "vTé;d", "tags": ["motion", "find"]}
+{"id": "t-semi-adjacent", "before": ["‸a,b,c,d"], "keys": "t,;;", "tags": ["motion", "find", "charsearch"]}
+{"id": "T-semi-adjacent", "before": ["a,b,c,‸d"], "keys": "T,;;", "tags": ["motion", "find", "charsearch"]}
+{"id": "t-comma-adjacent", "before": ["a,b‸,c,d"], "keys": "t,,", "tags": ["motion", "find", "charsearch"]}
+{"id": "t-count-semi", "before": ["‸a,b,c,d,e"], "keys": "t,2;", "tags": ["motion", "find", "charsearch"]}
+{"id": "f-other-line-keeps-state", "before": ["‸a,b", "c,d,e"], "keys": "f,j0;;", "tags": ["motion", "find", "charsearch"]}
+{"id": "f-after-failed-keeps-old", "before": ["‸a,b,c"], "keys": "f,", "tags": ["motion", "find", "charsearch"]}
+{"id": "f-tab", "before": ["‸a\tb\tc"], "keys": "f<Tab>;", "tags": ["motion", "find", "tab"]}
+{"id": "f-space", "before": ["‸a b c d"], "keys": "2f<Space>", "tags": ["motion", "find"]}
+{"id": "f-lt", "before": ["‸a <b> c"], "keys": "f<lt>f>", "tags": ["motion", "find"]}
+{"id": "f-bar", "before": ["‸a | b | c"], "keys": "f|;", "tags": ["motion", "find"]}
+{"id": "f-backslash", "before": ["‸a\\b\\c"], "keys": "f\\;", "tags": ["motion", "find"]}
+{"id": "f-quote", "before": ["‸say \"hi\" now"], "keys": "f\"dt\"", "tags": ["motion", "find"]}
+{"id": "f-digit-count", "before": ["‸a1b1c1d"], "keys": "2f1", "tags": ["motion", "find"]}
+{"id": "df-then-dot-next", "before": ["‸a,b,c,d"], "keys": "df,..", "tags": ["motion", "find", "repeat"]}
+{"id": "ct-dot", "before": ["‸a,b,c,d"], "keys": "ct,X<Esc>f,l.", "tags": ["motion", "find", "repeat"]}
+{"id": "semi-in-visual", "before": ["‸a,b,c,d"], "keys": "vf,;;", "tags": ["motion", "find", "visual"]}
+{"id": "comma-count-visual", "before": ["a,b,c,‸d"], "keys": "vF,2;", "tags": ["motion", "find", "visual"]}
+{"id": "f-notfound-count", "before": ["‸a,b,c"], "keys": "3f,", "tags": ["motion", "find", "expect-fail"]}
+{"id": "semi-without-find", "before": ["‸a,b,c"], "keys": ";", "tags": ["motion", "find", "expect-fail"]}
+{"id": "comma-without-find", "before": ["a,b,‸c"], "keys": ",", "tags": ["motion", "find", "expect-fail"]}
+{"id": "f-not-on-next-line", "before": ["‸abc", "xyz"], "keys": "fx", "tags": ["motion", "find", "expect-fail"]}
+{"id": "df-notfound-keeps-text", "before": ["‸abc"], "keys": "dfz", "tags": ["motion", "find", "operator", "expect-fail"]}

@@ -1,0 +1,577 @@
+{"id":"motion/h@1k","status":"ok","reps":2000,"medianUs":1.17,"p99Us":6.71,"maxUs":88.0,"totalMs":3.57}
+{"id":"motion/j@1k","status":"ok","reps":2000,"medianUs":0.88,"p99Us":1.92,"maxUs":26.4,"totalMs":1.99}
+{"id":"motion/k@1k","status":"ok","reps":2000,"medianUs":0.88,"p99Us":1.46,"maxUs":39.9,"totalMs":1.64}
+{"id":"motion/l@1k","status":"ok","reps":2000,"medianUs":0.92,"p99Us":5.38,"maxUs":48.4,"totalMs":2.22}
+{"id":"motion/w@1k","status":"ok","reps":2000,"medianUs":0.67,"p99Us":2.25,"maxUs":38.4,"totalMs":1.78}
+{"id":"motion/b@1k","status":"ok","reps":2000,"medianUs":0.79,"p99Us":1.79,"maxUs":13.4,"totalMs":1.71}
+{"id":"motion/e@1k","status":"ok","reps":2000,"medianUs":0.79,"p99Us":2.04,"maxUs":16.0,"totalMs":1.86}
+{"id":"motion/0@1k","status":"ok","reps":2000,"medianUs":0.63,"p99Us":0.88,"maxUs":14.7,"totalMs":1.30}
+{"id":"motion/$@1k","status":"ok","reps":2000,"medianUs":0.58,"p99Us":1.17,"maxUs":9.46,"totalMs":1.33}
+{"id":"motion/G gg@1k","status":"ok","reps":300,"medianUs":3.38,"p99Us":12.2,"maxUs":67.1,"totalMs":1.18}
+{"id":"motion/<C-d>@1k","status":"ok","reps":500,"medianUs":1.13,"p99Us":3.58,"maxUs":17.8,"totalMs":0.58}
+{"id":"motion/<C-f>@1k","status":"ok","reps":500,"medianUs":0.67,"p99Us":3.00,"maxUs":13.3,"totalMs":0.39}
+{"id":"motion/fe@1k","status":"ok","reps":1000,"medianUs":1.79,"p99Us":3.67,"maxUs":26.8,"totalMs":1.94}
+{"id":"motion/ta ;@1k","status":"ok","reps":1000,"medianUs":0.92,"p99Us":1.83,"maxUs":12.3,"totalMs":0.97}
+{"id":"motion/% near@1k","status":"ok","reps":1000,"medianUs":5.79,"p99Us":11.3,"maxUs":24.0,"totalMs":5.96}
+{"id":"motion/h@100k","status":"ok","reps":2000,"medianUs":1.13,"p99Us":2.38,"maxUs":47.4,"totalMs":2.31}
+{"id":"motion/j@100k","status":"ok","reps":2000,"medianUs":1.13,"p99Us":1.92,"maxUs":37.4,"totalMs":2.34}
+{"id":"motion/k@100k","status":"ok","reps":2000,"medianUs":0.13,"p99Us":0.63,"maxUs":10.1,"totalMs":0.28}
+{"id":"motion/l@100k","status":"ok","reps":2000,"medianUs":0.96,"p99Us":2.17,"maxUs":11.0,"totalMs":1.96}
+{"id":"motion/w@100k","status":"ok","reps":2000,"medianUs":0.88,"p99Us":2.08,"maxUs":19.0,"totalMs":2.07}
+{"id":"motion/b@100k","status":"ok","reps":2000,"medianUs":0.79,"p99Us":1.50,"maxUs":6.96,"totalMs":1.60}
+{"id":"motion/e@100k","status":"ok","reps":2000,"medianUs":0.88,"p99Us":2.08,"maxUs":11.4,"totalMs":2.26}
+{"id":"motion/0@100k","status":"ok","reps":2000,"medianUs":0.75,"p99Us":0.88,"maxUs":2.25,"totalMs":1.49}
+{"id":"motion/$@100k","status":"ok","reps":2000,"medianUs":1.42,"p99Us":1.67,"maxUs":34.5,"totalMs":2.80}
+{"id":"motion/G gg@100k","status":"ok","reps":300,"medianUs":4.58,"p99Us":6.58,"maxUs":10.7,"totalMs":1.35}
+{"id":"motion/<C-d>@100k","status":"ok","reps":500,"medianUs":1.29,"p99Us":2.79,"maxUs":21.8,"totalMs":0.77}
+{"id":"motion/<C-f>@100k","status":"ok","reps":500,"medianUs":1.33,"p99Us":2.17,"maxUs":5.08,"totalMs":0.80}
+{"id":"motion/fe@100k","status":"ok","reps":1000,"medianUs":2.42,"p99Us":4.42,"maxUs":25.0,"totalMs":2.53}
+{"id":"motion/ta ;@100k","status":"ok","reps":1000,"medianUs":1.46,"p99Us":1.83,"maxUs":16.4,"totalMs":1.43}
+{"id":"motion/% near@100k","status":"ok","reps":1000,"medianUs":1.71,"p99Us":3.67,"maxUs":36.1,"totalMs":1.87}
+{"id":"motion/h@1M","status":"ok","reps":2000,"medianUs":0.75,"p99Us":1.96,"maxUs":17.7,"totalMs":1.81}
+{"id":"motion/j@1M","status":"ok","reps":2000,"medianUs":1.46,"p99Us":1.75,"maxUs":49.0,"totalMs":2.99}
+{"id":"motion/k@1M","status":"ok","reps":2000,"medianUs":0.04,"p99Us":0.63,"maxUs":21.7,"totalMs":0.18}
+{"id":"motion/l@1M","status":"ok","reps":2000,"medianUs":0.79,"p99Us":1.79,"maxUs":26.8,"totalMs":1.69}
+{"id":"motion/w@1M","status":"ok","reps":2000,"medianUs":0.71,"p99Us":1.46,"maxUs":88.0,"totalMs":1.68}
+{"id":"motion/b@1M","status":"ok","reps":2000,"medianUs":0.71,"p99Us":0.92,"maxUs":30.0,"totalMs":1.36}
+{"id":"motion/e@1M","status":"ok","reps":2000,"medianUs":0.71,"p99Us":1.46,"maxUs":21.6,"totalMs":1.63}
+{"id":"motion/0@1M","status":"ok","reps":2000,"medianUs":0.63,"p99Us":0.75,"maxUs":31.6,"totalMs":1.26}
+{"id":"motion/$@1M","status":"ok","reps":2000,"medianUs":0.63,"p99Us":0.75,"maxUs":30.8,"totalMs":1.31}
+{"id":"motion/G gg@1M","status":"ok","reps":300,"medianUs":3.33,"p99Us":16.6,"maxUs":41.7,"totalMs":1.12}
+{"id":"motion/<C-d>@1M","status":"ok","reps":500,"medianUs":1.13,"p99Us":1.33,"maxUs":56.5,"totalMs":0.61}
+{"id":"motion/<C-f>@1M","status":"ok","reps":500,"medianUs":1.00,"p99Us":1.29,"maxUs":22.6,"totalMs":0.53}
+{"id":"motion/fe@1M","status":"ok","reps":1000,"medianUs":1.67,"p99Us":1.79,"maxUs":6.92,"totalMs":1.67}
+{"id":"motion/ta ;@1M","status":"ok","reps":1000,"medianUs":0.71,"p99Us":0.92,"maxUs":4.13,"totalMs":0.74}
+{"id":"motion/% near@1M","status":"ok","reps":1000,"medianUs":1.79,"p99Us":2.50,"maxUs":54.2,"totalMs":1.93}
+{"id":"motion/h@mb100k","status":"ok","reps":2000,"medianUs":3.46,"p99Us":3.71,"maxUs":15.5,"totalMs":6.96}
+{"id":"motion/j@mb100k","status":"ok","reps":2000,"medianUs":6.63,"p99Us":16.1,"maxUs":50.3,"totalMs":13.8}
+{"id":"motion/k@mb100k","status":"ok","reps":2000,"medianUs":0.13,"p99Us":3.33,"maxUs":70.7,"totalMs":0.45}
+{"id":"motion/l@mb100k","status":"ok","reps":2000,"medianUs":4.29,"p99Us":4.50,"maxUs":21.2,"totalMs":8.27}
+{"id":"motion/w@mb100k","status":"ok","reps":2000,"medianUs":4.08,"p99Us":11.6,"maxUs":75.4,"totalMs":9.33}
+{"id":"motion/b@mb100k","status":"ok","reps":2000,"medianUs":3.92,"p99Us":4.29,"maxUs":20.1,"totalMs":7.44}
+{"id":"motion/e@mb100k","status":"ok","reps":2000,"medianUs":3.96,"p99Us":7.29,"maxUs":45.7,"totalMs":8.45}
+{"id":"motion/0@mb100k","status":"ok","reps":2000,"medianUs":3.75,"p99Us":3.96,"maxUs":22.0,"totalMs":7.58}
+{"id":"motion/$@mb100k","status":"ok","reps":2000,"medianUs":3.83,"p99Us":3.96,"maxUs":40.0,"totalMs":7.71}
+{"id":"motion/G gg@mb100k","status":"ok","reps":300,"medianUs":17.0,"p99Us":20.8,"maxUs":30.3,"totalMs":5.17}
+{"id":"motion/<C-d>@mb100k","status":"ok","reps":500,"medianUs":6.88,"p99Us":7.67,"maxUs":27.8,"totalMs":3.47}
+{"id":"motion/<C-f>@mb100k","status":"ok","reps":500,"medianUs":6.88,"p99Us":11.7,"maxUs":16.9,"totalMs":3.55}
+{"id":"motion/fe@mb100k","status":"ok","reps":1000,"medianUs":7.96,"p99Us":11.2,"maxUs":36.7,"totalMs":8.12}
+{"id":"motion/ta ;@mb100k","status":"ok","reps":1000,"medianUs":3.88,"p99Us":4.04,"maxUs":4.29,"totalMs":3.88}
+{"id":"motion/% near@mb100k","status":"ok","reps":1000,"medianUs":5.38,"p99Us":10.5,"maxUs":64.9,"totalMs":5.95}
+{"id":"motion/h@tabs100k","status":"ok","reps":2000,"medianUs":0.63,"p99Us":1.00,"maxUs":16.0,"totalMs":1.41}
+{"id":"motion/j@tabs100k","status":"ok","reps":2000,"medianUs":0.71,"p99Us":1.58,"maxUs":37.4,"totalMs":1.77}
+{"id":"motion/k@tabs100k","status":"ok","reps":2000,"medianUs":0.04,"p99Us":0.33,"maxUs":12.3,"totalMs":0.17}
+{"id":"motion/l@tabs100k","status":"ok","reps":2000,"medianUs":0.67,"p99Us":1.00,"maxUs":20.6,"totalMs":1.53}
+{"id":"motion/w@tabs100k","status":"ok","reps":2000,"medianUs":0.50,"p99Us":1.38,"maxUs":31.1,"totalMs":1.29}
+{"id":"motion/b@tabs100k","status":"ok","reps":2000,"medianUs":0.88,"p99Us":1.00,"maxUs":8.42,"totalMs":1.63}
+{"id":"motion/e@tabs100k","status":"ok","reps":2000,"medianUs":0.92,"p99Us":1.25,"maxUs":17.9,"totalMs":1.91}
+{"id":"motion/0@tabs100k","status":"ok","reps":2000,"medianUs":0.79,"p99Us":0.88,"maxUs":5.88,"totalMs":1.57}
+{"id":"motion/$@tabs100k","status":"ok","reps":2000,"medianUs":0.79,"p99Us":0.88,"maxUs":3.38,"totalMs":1.59}
+{"id":"motion/G gg@tabs100k","status":"ok","reps":300,"medianUs":3.42,"p99Us":4.92,"maxUs":12.0,"totalMs":1.05}
+{"id":"motion/<C-d>@tabs100k","status":"ok","reps":500,"medianUs":1.25,"p99Us":2.13,"maxUs":11.0,"totalMs":0.64}
+{"id":"motion/<C-f>@tabs100k","status":"ok","reps":500,"medianUs":1.00,"p99Us":1.42,"maxUs":4.13,"totalMs":0.51}
+{"id":"motion/fe@tabs100k","status":"ok","reps":1000,"medianUs":1.83,"p99Us":2.21,"maxUs":232,"totalMs":2.10}
+{"id":"motion/ta ;@tabs100k","status":"ok","reps":1000,"medianUs":0.92,"p99Us":1.04,"maxUs":12.2,"totalMs":0.93}
+{"id":"motion/% near@tabs100k","status":"ok","reps":1000,"medianUs":1.92,"p99Us":2.13,"maxUs":13.8,"totalMs":1.94}
+{"id":"motion/h@one1M","status":"ok","reps":2000,"medianUs":1012,"p99Us":1361,"maxUs":1822,"totalMs":2042}
+{"id":"motion/j@one1M","status":"ok","reps":2000,"medianUs":697,"p99Us":715,"maxUs":758,"totalMs":1377}
+{"id":"motion/k@one1M","status":"ok","reps":1690,"medianUs":1962,"p99Us":2028,"maxUs":2077,"totalMs":3000}
+{"id":"motion/l@one1M","status":"ok","reps":1287,"medianUs":2330,"p99Us":2452,"maxUs":2501,"totalMs":3001}
+{"id":"motion/w@one1M","status":"ok","reps":1300,"medianUs":2307,"p99Us":2492,"maxUs":2569,"totalMs":3000}
+{"id":"motion/b@one1M","status":"ok","reps":1303,"medianUs":2305,"p99Us":2383,"maxUs":2524,"totalMs":3001}
+{"id":"motion/e@one1M","status":"ok","reps":1292,"medianUs":2315,"p99Us":2451,"maxUs":3004,"totalMs":3001}
+{"id":"motion/0@one1M","status":"ok","reps":1518,"medianUs":1969,"p99Us":2053,"maxUs":3381,"totalMs":3002}
+{"id":"motion/$@one1M","status":"ok","reps":1526,"medianUs":1963,"p99Us":2027,"maxUs":2144,"totalMs":3002}
+{"id":"motion/G gg@one1M","status":"ok","reps":300,"medianUs":7019,"p99Us":7064,"maxUs":7076,"totalMs":2087}
+{"id":"motion/<C-d>@one1M","status":"ok","reps":500,"medianUs":2329,"p99Us":2360,"maxUs":2371,"totalMs":1165}
+{"id":"motion/<C-f>@one1M","status":"ok","reps":500,"medianUs":2344,"p99Us":2379,"maxUs":2404,"totalMs":1173}
+{"id":"motion/fe@one1M","status":"ok","reps":594,"medianUs":5047,"p99Us":5380,"maxUs":6291,"totalMs":3005}
+{"id":"motion/ta ;@one1M","status":"ok","reps":1000,"medianUs":2682,"p99Us":2716,"maxUs":2756,"totalMs":2678}
+{"id":"motion/% near@one1M","status":"ok","reps":813,"medianUs":3674,"p99Us":3924,"maxUs":3950,"totalMs":3003}
+{"id":"motion/h@one10M","status":"ok","reps":112,"medianUs":26867,"p99Us":28140,"maxUs":28158,"totalMs":3006}
+{"id":"motion/j@one10M","status":"ok","reps":128,"medianUs":23437,"p99Us":23548,"maxUs":23590,"totalMs":3001}
+{"id":"motion/k@one10M","status":"ok","reps":129,"medianUs":23430,"p99Us":23615,"maxUs":23725,"totalMs":3023}
+{"id":"motion/l@one10M","status":"ok","reps":112,"medianUs":26905,"p99Us":28179,"maxUs":28212,"totalMs":3018}
+{"id":"motion/w@one10M","status":"ok","reps":112,"medianUs":26901,"p99Us":27594,"maxUs":28221,"totalMs":3012}
+{"id":"motion/b@one10M","status":"ok","reps":112,"medianUs":26899,"p99Us":28244,"maxUs":29725,"totalMs":3014}
+{"id":"motion/e@one10M","status":"ok","reps":112,"medianUs":26892,"p99Us":28146,"maxUs":28245,"totalMs":3008}
+{"id":"motion/0@one10M","status":"ok","reps":128,"medianUs":23431,"p99Us":25783,"maxUs":26771,"totalMs":3007}
+{"id":"motion/$@one10M","status":"ok","reps":129,"medianUs":23421,"p99Us":23561,"maxUs":23591,"totalMs":3022}
+{"id":"motion/G gg@one10M","status":"ok","reps":43,"medianUs":70284,"p99Us":70551,"maxUs":70551,"totalMs":3023}
+{"id":"motion/<C-d>@one10M","status":"ok","reps":128,"medianUs":23428,"p99Us":24404,"maxUs":24423,"totalMs":3004}
+{"id":"motion/<C-f>@one10M","status":"ok","reps":129,"medianUs":23403,"p99Us":23534,"maxUs":23542,"totalMs":3019}
+{"id":"motion/fe@one10M","status":"ok","reps":60,"medianUs":50398,"p99Us":51618,"maxUs":51618,"totalMs":3028}
+{"id":"motion/ta ;@one10M","status":"ok","reps":111,"medianUs":26984,"p99Us":28203,"maxUs":28219,"totalMs":3003}
+{"id":"motion/% near@one10M","status":"ok","reps":83,"medianUs":36456,"p99Us":38000,"maxUs":38000,"totalMs":3035}
+{"id":"motion/fZ nomatch@one10M","status":"ok","reps":20,"medianUs":47193,"p99Us":47340,"maxUs":47340,"totalMs":944}
+{"id":"motion/% far@block100k","status":"ok","reps":20,"medianUs":8565,"p99Us":9664,"maxUs":9664,"totalMs":174}
+{"id":"motion/% far@one1M","status":"ok","reps":20,"medianUs":5901,"p99Us":5967,"maxUs":5967,"totalMs":114}
+{"id":"motion/% far@one10M","status":"ok","reps":5,"medianUs":59416,"p99Us":59638,"maxUs":59638,"totalMs":288}
+{"id":"motion/} paragraph@100k","status":"ok","reps":2000,"medianUs":3.29,"p99Us":6.29,"maxUs":17.3,"totalMs":6.87}
+{"id":"motion/H M L@1M","status":"ok","reps":500,"medianUs":12.3,"p99Us":19.6,"maxUs":25.3,"totalMs":6.38}
+{"id":"motion/zz zt zb@1M","status":"ok","reps":500,"medianUs":17.1,"p99Us":18.5,"maxUs":23.7,"totalMs":8.59}
+{"id":"motion/50%@1M","status":"ok","reps":300,"medianUs":7.21,"p99Us":8.13,"maxUs":12.5,"totalMs":2.17}
+{"id":"motion/j wrap long lines@wide100k","status":"ok","reps":2000,"medianUs":4.83,"p99Us":5.42,"maxUs":11.2,"totalMs":9.70}
+{"id":"edit/x@1k","status":"ok","reps":1000,"medianUs":1.83,"p99Us":7.88,"maxUs":58.5,"totalMs":2.24}
+{"id":"edit/dw@1k","status":"ok","reps":1000,"medianUs":2.63,"p99Us":14.1,"maxUs":63.0,"totalMs":3.52}
+{"id":"edit/cw@1k","status":"ok","reps":1000,"medianUs":17.3,"p99Us":31.0,"maxUs":100,"totalMs":18.0}
+{"id":"edit/yy@1k","status":"ok","reps":1000,"medianUs":4.21,"p99Us":6.25,"maxUs":20.8,"totalMs":4.36}
+{"id":"edit/yw@1k","status":"ok","reps":1000,"medianUs":4.21,"p99Us":8.08,"maxUs":24.9,"totalMs":4.33}
+{"id":"edit/. (x)@1k","status":"ok","reps":1000,"medianUs":3.83,"p99Us":7.71,"maxUs":17.1,"totalMs":3.95}
+{"id":"edit/u (x)@1k","status":"ok","reps":1000,"medianUs":2.13,"p99Us":3.54,"maxUs":27.7,"totalMs":2.27}
+{"id":"edit/<C-r> (x)@1k","status":"ok","reps":1000,"medianUs":1.96,"p99Us":3.25,"maxUs":14.2,"totalMs":2.03}
+{"id":"edit/~@1k","status":"ok","reps":1000,"medianUs":2.17,"p99Us":6.79,"maxUs":21.8,"totalMs":2.38}
+{"id":"edit/rX@1k","status":"ok","reps":1000,"medianUs":6.50,"p99Us":11.0,"maxUs":33.5,"totalMs":6.82}
+{"id":"edit/p (word)@1k","status":"ok","reps":1000,"medianUs":18.9,"p99Us":35.4,"maxUs":105,"totalMs":19.3}
+{"id":"insert/type char@1k","status":"ok","reps":1000,"medianUs":3.38,"p99Us":5.54,"maxUs":20.3,"totalMs":3.43}
+{"id":"insert/type 1000 + <Esc>@1k","status":"ok","reps":3,"medianUs":6133,"p99Us":8916,"maxUs":8916,"totalMs":18.3}
+{"id":"insert/<Esc> after 1000@1k","status":"ok","reps":5,"medianUs":30.7,"p99Us":36.0,"maxUs":36.0,"totalMs":0.15}
+{"id":"insert/1000ix<Esc>@1k","status":"ok","reps":5,"medianUs":2160,"p99Us":3827,"maxUs":3827,"totalMs":11.0}
+{"id":"insert/<BS>@1k","status":"ok","reps":500,"medianUs":3.67,"p99Us":7.67,"maxUs":12.1,"totalMs":1.89}
+{"id":"edit/x@100k","status":"ok","reps":1000,"medianUs":1.88,"p99Us":3.13,"maxUs":17.3,"totalMs":1.97}
+{"id":"edit/dw@100k","status":"ok","reps":1000,"medianUs":3.83,"p99Us":21.8,"maxUs":86.0,"totalMs":5.44}
+{"id":"edit/cw@100k","status":"ok","reps":1000,"medianUs":15.9,"p99Us":24.4,"maxUs":31.8,"totalMs":16.1}
+{"id":"edit/yy@100k","status":"ok","reps":1000,"medianUs":3.96,"p99Us":4.96,"maxUs":99.9,"totalMs":4.10}
+{"id":"edit/yw@100k","status":"ok","reps":1000,"medianUs":3.96,"p99Us":5.00,"maxUs":9.08,"totalMs":4.00}
+{"id":"edit/. (x)@100k","status":"ok","reps":1000,"medianUs":3.75,"p99Us":7.79,"maxUs":11.1,"totalMs":3.89}
+{"id":"edit/u (x)@100k","status":"ok","reps":1000,"medianUs":1.96,"p99Us":3.08,"maxUs":20.1,"totalMs":2.03}
+{"id":"edit/<C-r> (x)@100k","status":"ok","reps":1000,"medianUs":1.92,"p99Us":2.88,"maxUs":19.0,"totalMs":1.99}
+{"id":"edit/~@100k","status":"ok","reps":1000,"medianUs":2.08,"p99Us":4.33,"maxUs":54.5,"totalMs":2.23}
+{"id":"edit/rX@100k","status":"ok","reps":1000,"medianUs":6.42,"p99Us":11.2,"maxUs":60.1,"totalMs":6.70}
+{"id":"edit/p (word)@100k","status":"ok","reps":1000,"medianUs":11.1,"p99Us":21.8,"maxUs":24.5,"totalMs":11.2}
+{"id":"insert/type char@100k","status":"ok","reps":1000,"medianUs":3.29,"p99Us":7.88,"maxUs":25.7,"totalMs":3.43}
+{"id":"insert/type 1000 + <Esc>@100k","status":"ok","reps":3,"medianUs":5983,"p99Us":8595,"maxUs":8595,"totalMs":17.9}
+{"id":"insert/<Esc> after 1000@100k","status":"ok","reps":5,"medianUs":20.1,"p99Us":33.7,"maxUs":33.7,"totalMs":0.10}
+{"id":"insert/1000ix<Esc>@100k","status":"ok","reps":5,"medianUs":1782,"p99Us":3280,"maxUs":3280,"totalMs":9.06}
+{"id":"insert/<BS>@100k","status":"ok","reps":500,"medianUs":2.88,"p99Us":3.71,"maxUs":9.46,"totalMs":1.47}
+{"id":"edit/x@1M","status":"ok","reps":1000,"medianUs":2.33,"p99Us":2.54,"maxUs":9.42,"totalMs":2.37}
+{"id":"edit/dw@1M","status":"ok","reps":1000,"medianUs":4.75,"p99Us":164,"maxUs":219,"totalMs":17.8}
+{"id":"edit/cw@1M","status":"ok","reps":1000,"medianUs":15.5,"p99Us":18.4,"maxUs":31.2,"totalMs":15.8}
+{"id":"edit/yy@1M","status":"ok","reps":1000,"medianUs":5.13,"p99Us":5.38,"maxUs":7.38,"totalMs":5.11}
+{"id":"edit/yw@1M","status":"ok","reps":1000,"medianUs":5.17,"p99Us":5.38,"maxUs":13.0,"totalMs":5.16}
+{"id":"edit/. (x)@1M","status":"ok","reps":1000,"medianUs":4.75,"p99Us":5.04,"maxUs":9.25,"totalMs":4.78}
+{"id":"edit/u (x)@1M","status":"ok","reps":1000,"medianUs":2.54,"p99Us":2.67,"maxUs":21.3,"totalMs":2.54}
+{"id":"edit/<C-r> (x)@1M","status":"ok","reps":1000,"medianUs":2.46,"p99Us":2.71,"maxUs":8.88,"totalMs":2.47}
+{"id":"edit/~@1M","status":"ok","reps":1000,"medianUs":2.63,"p99Us":3.38,"maxUs":22.0,"totalMs":2.69}
+{"id":"edit/rX@1M","status":"ok","reps":1000,"medianUs":7.96,"p99Us":8.21,"maxUs":13.5,"totalMs":7.97}
+{"id":"edit/p (word)@1M","status":"ok","reps":1000,"medianUs":10.9,"p99Us":19.6,"maxUs":29.7,"totalMs":11.0}
+{"id":"insert/type char@1M","status":"ok","reps":1000,"medianUs":3.50,"p99Us":4.88,"maxUs":5.46,"totalMs":3.64}
+{"id":"insert/type 1000 + <Esc>@1M","status":"ok","reps":3,"medianUs":6032,"p99Us":8810,"maxUs":8810,"totalMs":18.5}
+{"id":"insert/<Esc> after 1000@1M","status":"ok","reps":5,"medianUs":20.6,"p99Us":31.9,"maxUs":31.9,"totalMs":0.10}
+{"id":"insert/1000ix<Esc>@1M","status":"ok","reps":5,"medianUs":2128,"p99Us":3298,"maxUs":3298,"totalMs":10.2}
+{"id":"insert/<BS>@1M","status":"ok","reps":500,"medianUs":3.33,"p99Us":4.21,"maxUs":18.9,"totalMs":1.69}
+{"id":"edit/x@mb100k","status":"ok","reps":1000,"medianUs":3.63,"p99Us":5.67,"maxUs":29.6,"totalMs":3.79}
+{"id":"edit/dw@mb100k","status":"ok","reps":1000,"medianUs":7.71,"p99Us":25.0,"maxUs":106,"totalMs":8.75}
+{"id":"edit/cw@mb100k","status":"ok","reps":1000,"medianUs":29.3,"p99Us":36.1,"maxUs":59.8,"totalMs":29.4}
+{"id":"edit/yy@mb100k","status":"ok","reps":1000,"medianUs":8.25,"p99Us":8.67,"maxUs":17.1,"totalMs":8.30}
+{"id":"edit/yw@mb100k","status":"ok","reps":1000,"medianUs":7.88,"p99Us":8.13,"maxUs":13.8,"totalMs":7.89}
+{"id":"edit/. (x)@mb100k","status":"ok","reps":1000,"medianUs":7.29,"p99Us":8.04,"maxUs":19.0,"totalMs":7.35}
+{"id":"edit/u (x)@mb100k","status":"ok","reps":1000,"medianUs":4.00,"p99Us":10.3,"maxUs":47.9,"totalMs":4.27}
+{"id":"edit/<C-r> (x)@mb100k","status":"ok","reps":1000,"medianUs":3.75,"p99Us":4.08,"maxUs":13.9,"totalMs":3.77}
+{"id":"edit/~@mb100k","status":"ok","reps":1000,"medianUs":5.29,"p99Us":13.1,"maxUs":17.8,"totalMs":5.48}
+{"id":"edit/rX@mb100k","status":"ok","reps":1000,"medianUs":11.9,"p99Us":14.3,"maxUs":28.2,"totalMs":11.9}
+{"id":"edit/p (word)@mb100k","status":"ok","reps":1000,"medianUs":44.5,"p99Us":85.1,"maxUs":95.3,"totalMs":44.8}
+{"id":"insert/type char@mb100k","status":"ok","reps":1000,"medianUs":4.96,"p99Us":6.25,"maxUs":10.8,"totalMs":5.04}
+{"id":"insert/type 1000 + <Esc>@mb100k","status":"ok","reps":3,"medianUs":7378,"p99Us":9983,"maxUs":9983,"totalMs":22.4}
+{"id":"insert/<Esc> after 1000@mb100k","status":"ok","reps":5,"medianUs":25.4,"p99Us":38.6,"maxUs":38.6,"totalMs":0.13}
+{"id":"insert/1000ix<Esc>@mb100k","status":"ok","reps":5,"medianUs":2644,"p99Us":4681,"maxUs":4681,"totalMs":13.2}
+{"id":"insert/<BS>@mb100k","status":"ok","reps":500,"medianUs":4.79,"p99Us":8.50,"maxUs":17.2,"totalMs":2.41}
+{"id":"edit/x@tabs100k","status":"ok","reps":1000,"medianUs":0.75,"p99Us":1.00,"maxUs":11.5,"totalMs":0.78}
+{"id":"edit/dw@tabs100k","status":"ok","reps":1000,"medianUs":1.63,"p99Us":8.50,"maxUs":56.1,"totalMs":2.44}
+{"id":"edit/cw@tabs100k","status":"ok","reps":1000,"medianUs":11.9,"p99Us":13.2,"maxUs":23.5,"totalMs":11.3}
+{"id":"edit/yy@tabs100k","status":"ok","reps":1000,"medianUs":1.71,"p99Us":1.79,"maxUs":3.58,"totalMs":1.69}
+{"id":"edit/yw@tabs100k","status":"ok","reps":1000,"medianUs":1.71,"p99Us":1.88,"maxUs":9.08,"totalMs":1.71}
+{"id":"edit/. (x)@tabs100k","status":"ok","reps":1000,"medianUs":1.58,"p99Us":1.79,"maxUs":25.4,"totalMs":1.61}
+{"id":"edit/u (x)@tabs100k","status":"ok","reps":1000,"medianUs":0.83,"p99Us":0.88,"maxUs":11.2,"totalMs":0.84}
+{"id":"edit/<C-r> (x)@tabs100k","status":"ok","reps":1000,"medianUs":0.79,"p99Us":0.88,"maxUs":6.54,"totalMs":0.82}
+{"id":"edit/~@tabs100k","status":"ok","reps":1000,"medianUs":0.92,"p99Us":1.67,"maxUs":16.6,"totalMs":0.96}
+{"id":"edit/rX@tabs100k","status":"ok","reps":1000,"medianUs":2.79,"p99Us":3.00,"maxUs":10.9,"totalMs":2.83}
+{"id":"edit/p (word)@tabs100k","status":"ok","reps":1000,"medianUs":9.58,"p99Us":18.1,"maxUs":26.0,"totalMs":9.76}
+{"id":"insert/type char@tabs100k","status":"ok","reps":1000,"medianUs":2.25,"p99Us":3.75,"maxUs":3.88,"totalMs":2.29}
+{"id":"insert/type 1000 + <Esc>@tabs100k","status":"ok","reps":3,"medianUs":5176,"p99Us":7934,"maxUs":7934,"totalMs":15.4}
+{"id":"insert/<Esc> after 1000@tabs100k","status":"ok","reps":5,"medianUs":20.3,"p99Us":29.0,"maxUs":29.0,"totalMs":0.10}
+{"id":"insert/1000ix<Esc>@tabs100k","status":"ok","reps":5,"medianUs":1839,"p99Us":3133,"maxUs":3133,"totalMs":8.97}
+{"id":"insert/<BS>@tabs100k","status":"ok","reps":500,"medianUs":1.92,"p99Us":2.67,"maxUs":3.13,"totalMs":0.96}
+{"id":"edit/x@one1M","status":"ok","reps":200,"medianUs":3387,"p99Us":3551,"maxUs":3564,"totalMs":682}
+{"id":"edit/dw@one1M","status":"ok","reps":200,"medianUs":5833,"p99Us":5927,"maxUs":6018,"totalMs":1164}
+{"id":"edit/cw@one1M","status":"ok","reps":149,"medianUs":20108,"p99Us":21250,"maxUs":21785,"totalMs":3005}
+{"id":"edit/yy@one1M","status":"ok","reps":200,"medianUs":5275,"p99Us":5401,"maxUs":5430,"totalMs":1057}
+{"id":"edit/yw@one1M","status":"ok","reps":200,"medianUs":5259,"p99Us":5327,"maxUs":5368,"totalMs":1052}
+{"id":"edit/. (x)@one1M","status":"ok","reps":200,"medianUs":5714,"p99Us":5760,"maxUs":5767,"totalMs":1143}
+{"id":"edit/u (x)@one1M","status":"ok","reps":200,"medianUs":3120,"p99Us":3237,"maxUs":3240,"totalMs":624}
+{"id":"edit/<C-r> (x)@one1M","status":"ok","reps":200,"medianUs":3116,"p99Us":3310,"maxUs":3810,"totalMs":624}
+{"id":"edit/~@one1M","status":"ok","reps":200,"medianUs":3218,"p99Us":13354,"maxUs":20858,"totalMs":694}
+{"id":"edit/rX@one1M","status":"ok","reps":200,"medianUs":8281,"p99Us":8508,"maxUs":8528,"totalMs":1658}
+{"id":"edit/p (word)@one1M","status":"ok","reps":200,"medianUs":3207,"p99Us":3360,"maxUs":3971,"totalMs":644}
+{"id":"insert/type char@one1M","status":"ok","reps":1000,"medianUs":2782,"p99Us":2850,"maxUs":3303,"totalMs":2760}
+{"id":"insert/type 1000 + <Esc>@one1M","status":"ok","reps":2,"medianUs":2764857,"p99Us":2764857,"maxUs":2764857,"totalMs":5495}
+{"id":"insert/<Esc> after 1000@one1M","status":"ok","reps":2,"medianUs":3524,"p99Us":3524,"maxUs":3524,"totalMs":6.93}
+{"id":"insert/1000ix<Esc>@one1M","status":"ok","reps":5,"medianUs":438993,"p99Us":468229,"maxUs":468229,"totalMs":2174}
+{"id":"insert/<BS>@one1M","status":"ok","reps":500,"medianUs":2728,"p99Us":3020,"maxUs":3853,"totalMs":1367}
+{"id":"edit/x@one10M","status":"ok","reps":30,"medianUs":33718,"p99Us":35795,"maxUs":35795,"totalMs":1015}
+{"id":"edit/dw@one10M","status":"ok","reps":30,"medianUs":57095,"p99Us":58248,"maxUs":58248,"totalMs":1709}
+{"id":"edit/cw@one10M","status":"ok","reps":15,"medianUs":200555,"p99Us":203850,"maxUs":203850,"totalMs":3015}
+{"id":"edit/yy@one10M","status":"ok","reps":30,"medianUs":52608,"p99Us":53295,"maxUs":53295,"totalMs":1579}
+{"id":"edit/yw@one10M","status":"ok","reps":30,"medianUs":52706,"p99Us":52885,"maxUs":52885,"totalMs":1580}
+{"id":"edit/. (x)@one10M","status":"ok","reps":30,"medianUs":57099,"p99Us":58490,"maxUs":58490,"totalMs":1708}
+{"id":"edit/u (x)@one10M","status":"ok","reps":30,"medianUs":31282,"p99Us":33281,"maxUs":33281,"totalMs":939}
+{"id":"edit/<C-r> (x)@one10M","status":"ok","reps":30,"medianUs":31259,"p99Us":32313,"maxUs":32313,"totalMs":938}
+{"id":"edit/~@one10M","status":"ok","reps":30,"medianUs":35081,"p99Us":37094,"maxUs":37094,"totalMs":1023}
+{"id":"edit/rX@one10M","status":"ok","reps":30,"medianUs":82727,"p99Us":85032,"maxUs":85032,"totalMs":2486}
+{"id":"edit/p (word)@one10M","status":"ok","reps":30,"medianUs":32503,"p99Us":34576,"maxUs":34576,"totalMs":979}
+{"id":"insert/type char@one10M","status":"ok","reps":109,"medianUs":27796,"p99Us":29886,"maxUs":30087,"totalMs":3019}
+{"id":"insert/type 1000 + <Esc>@one10M","status":"ok","reps":1,"medianUs":27438467,"p99Us":27438467,"maxUs":27438467,"totalMs":27438}
+{"id":"insert/<Esc> after 1000@one10M","status":"ok","reps":1,"medianUs":35774,"p99Us":35774,"maxUs":35774,"totalMs":35.8}
+{"id":"insert/1000ix<Esc>@one10M","status":"ok","reps":1,"medianUs":4063728,"p99Us":4063728,"maxUs":4063728,"totalMs":4064}
+{"id":"insert/<BS>@one10M","status":"ok","reps":110,"medianUs":27270,"p99Us":28587,"maxUs":28613,"totalMs":3013}
+{"id":"edit/dd@1k","status":"ok","reps":1000,"medianUs":3.38,"p99Us":7.17,"maxUs":11.4,"totalMs":3.12}
+{"id":"edit/p (line)@1k","status":"ok","reps":1000,"medianUs":4.29,"p99Us":14.0,"maxUs":68.6,"totalMs":6.01}
+{"id":"edit/P (line)@1k","status":"ok","reps":1000,"medianUs":1.96,"p99Us":2.17,"maxUs":2.42,"totalMs":1.95}
+{"id":"edit/J@1k","status":"ok","reps":300,"medianUs":7.46,"p99Us":17.8,"maxUs":129,"totalMs":2.38}
+{"id":"edit/>>@1k","status":"ok","reps":1000,"medianUs":2.83,"p99Us":7.58,"maxUs":26.5,"totalMs":3.28}
+{"id":"edit/o line<Esc>@1k","status":"ok","reps":1000,"medianUs":2.08,"p99Us":7.54,"maxUs":16.8,"totalMs":2.28}
+{"id":"insert/<CR>@1k","status":"ok","reps":1000,"medianUs":1.17,"p99Us":2.42,"maxUs":10.9,"totalMs":1.14}
+{"id":"edit/<C-a>@1k","status":"ok","reps":1000,"medianUs":4.58,"p99Us":7.25,"maxUs":42.2,"totalMs":4.57}
+{"id":"edit/dd@100k","status":"ok","reps":1000,"medianUs":10.0,"p99Us":13.2,"maxUs":22.0,"totalMs":10.1}
+{"id":"edit/p (line)@100k","status":"ok","reps":1000,"medianUs":6.38,"p99Us":10.7,"maxUs":43.9,"totalMs":6.56}
+{"id":"edit/P (line)@100k","status":"ok","reps":1000,"medianUs":7.54,"p99Us":14.1,"maxUs":56.9,"totalMs":7.90}
+{"id":"edit/J@100k","status":"ok","reps":300,"medianUs":16.1,"p99Us":35.3,"maxUs":53.4,"totalMs":4.89}
+{"id":"edit/>>@100k","status":"ok","reps":1000,"medianUs":7.79,"p99Us":8.83,"maxUs":25.7,"totalMs":7.79}
+{"id":"edit/o line<Esc>@100k","status":"ok","reps":1000,"medianUs":7.54,"p99Us":16.3,"maxUs":38.8,"totalMs":7.86}
+{"id":"insert/<CR>@100k","status":"ok","reps":1000,"medianUs":6.46,"p99Us":8.21,"maxUs":24.8,"totalMs":6.58}
+{"id":"edit/<C-a>@100k","status":"ok","reps":1000,"medianUs":4.79,"p99Us":33.0,"maxUs":320,"totalMs":6.95}
+{"id":"edit/dd@1M","status":"ok","reps":1000,"medianUs":72.2,"p99Us":79.8,"maxUs":135,"totalMs":72.4}
+{"id":"edit/p (line)@1M","status":"ok","reps":1000,"medianUs":73.7,"p99Us":83.7,"maxUs":179,"totalMs":74.1}
+{"id":"edit/P (line)@1M","status":"ok","reps":1000,"medianUs":70.8,"p99Us":73.7,"maxUs":169,"totalMs":71.1}
+{"id":"edit/J@1M","status":"ok","reps":300,"medianUs":78.0,"p99Us":127,"maxUs":144,"totalMs":23.6}
+{"id":"edit/>>@1M","status":"ok","reps":1000,"medianUs":7.54,"p99Us":8.42,"maxUs":37.0,"totalMs":7.61}
+{"id":"edit/o line<Esc>@1M","status":"ok","reps":1000,"medianUs":67.9,"p99Us":80.1,"maxUs":192,"totalMs":68.4}
+{"id":"insert/<CR>@1M","status":"ok","reps":1000,"medianUs":66.9,"p99Us":72.5,"maxUs":173,"totalMs":67.2}
+{"id":"edit/<C-a>@1M","status":"ok","reps":1000,"medianUs":4.75,"p99Us":11.2,"maxUs":82.0,"totalMs":5.20}
+{"id":"edit/dd@mb100k","status":"ok","reps":1000,"medianUs":13.6,"p99Us":14.3,"maxUs":21.2,"totalMs":13.6}
+{"id":"edit/p (line)@mb100k","status":"ok","reps":1000,"medianUs":23.4,"p99Us":24.5,"maxUs":37.0,"totalMs":23.2}
+{"id":"edit/P (line)@mb100k","status":"ok","reps":1000,"medianUs":12.5,"p99Us":13.5,"maxUs":25.9,"totalMs":12.6}
+{"id":"edit/J@mb100k","status":"ok","reps":300,"medianUs":27.3,"p99Us":38.2,"maxUs":110,"totalMs":8.27}
+{"id":"edit/>>@mb100k","status":"ok","reps":1000,"medianUs":15.1,"p99Us":16.1,"maxUs":34.6,"totalMs":15.2}
+{"id":"edit/o line<Esc>@mb100k","status":"ok","reps":1000,"medianUs":6.71,"p99Us":23.5,"maxUs":42.3,"totalMs":7.25}
+{"id":"insert/<CR>@mb100k","status":"ok","reps":1000,"medianUs":6.00,"p99Us":9.00,"maxUs":21.8,"totalMs":6.13}
+{"id":"edit/<C-a>@mb100k","status":"ok","reps":1000,"medianUs":4.79,"p99Us":9.92,"maxUs":72.7,"totalMs":5.00}
+{"id":"edit/dd@tabs100k","status":"ok","reps":1000,"medianUs":7.38,"p99Us":7.75,"maxUs":21.3,"totalMs":7.39}
+{"id":"edit/p (line)@tabs100k","status":"ok","reps":1000,"medianUs":6.04,"p99Us":6.38,"maxUs":17.1,"totalMs":6.07}
+{"id":"edit/P (line)@tabs100k","status":"ok","reps":1000,"medianUs":6.21,"p99Us":6.42,"maxUs":16.8,"totalMs":6.22}
+{"id":"edit/J@tabs100k","status":"ok","reps":300,"medianUs":18.7,"p99Us":33.3,"maxUs":51.0,"totalMs":5.56}
+{"id":"edit/>>@tabs100k","status":"ok","reps":1000,"medianUs":4.71,"p99Us":4.96,"maxUs":16.5,"totalMs":4.70}
+{"id":"edit/o line<Esc>@tabs100k","status":"ok","reps":1000,"medianUs":6.71,"p99Us":9.67,"maxUs":23.2,"totalMs":6.82}
+{"id":"insert/<CR>@tabs100k","status":"ok","reps":1000,"medianUs":5.75,"p99Us":6.29,"maxUs":18.0,"totalMs":5.79}
+{"id":"edit/<C-a>@tabs100k","status":"ok","reps":1000,"medianUs":1.46,"p99Us":2.96,"maxUs":31.8,"totalMs":1.58}
+{"id":"insert/type char autowrap tw=78@100k","status":"ok","reps":1000,"medianUs":31.0,"p99Us":50.0,"maxUs":144,"totalMs":28.7}
+{"id":"insert/100000ix<Esc>@100k","status":"ok","reps":1,"medianUs":3775322,"p99Us":3775322,"maxUs":3775322,"totalMs":3775}
+{"id":"undo/1000 x then 1000u@100k","status":"ok","reps":3,"medianUs":18.1,"p99Us":34.3,"maxUs":34.3,"totalMs":0.07}
+{"id":"undo/1000 x,u then 1000<C-r>@100k","status":"ok","reps":3,"medianUs":13.8,"p99Us":13.8,"maxUs":13.8,"totalMs":0.04}
+{"id":"undo/20000 (xj) then 20000u@100k","status":"ok","reps":1,"medianUs":158,"p99Us":158,"maxUs":158,"totalMs":0.16}
+{"id":"undo/u of dd@1M","status":"ok","reps":500,"medianUs":69.0,"p99Us":96.0,"maxUs":229,"totalMs":35.0}
+{"id":"undo/u of :%s (100k lines)@100k","status":"ok","reps":3,"medianUs":7671,"p99Us":8548,"maxUs":8548,"totalMs":22.7}
+{"id":"undo/<C-r> of :%s (100k lines)@100k","status":"ok","reps":3,"medianUs":7013,"p99Us":9614,"maxUs":9614,"totalMs":21.1}
+{"id":"undo/u of dG (1M lines)@1M","status":"ok","reps":3,"medianUs":18748,"p99Us":55639,"maxUs":55639,"totalMs":92.2}
+{"id":"undo/U@100k","status":"ok","reps":300,"medianUs":0.75,"p99Us":7.13,"maxUs":10.3,"totalMs":0.27}
+{"id":"undo/heap: 100k x edits@100k","status":"ok","reps":100000,"medianUs":4.75,"p99Us":5.17,"maxUs":58.8,"totalMs":476,"heapPerRep":51}
+{"id":"undo/heap: 100k inserts ia<Esc>@100k","status":"ok","reps":100000,"medianUs":11.3,"p99Us":11.8,"maxUs":70.4,"totalMs":1105,"heapPerRep":-21}
+{"id":"undo/heap: 2k x edits on a 1 MB line@one1M","status":"ok","reps":2000,"medianUs":3326,"p99Us":3440,"maxUs":4924,"totalMs":6674,"heapPerRep":-502}
+{"id":"undo/heap: 100k x edits, 26 marks set@100k","status":"ok","reps":100000,"medianUs":4.96,"p99Us":5.88,"maxUs":84.9,"totalMs":497,"heapPerRep":-21}
+{"id":"undo/heap: 100k dd on 1M lines@1M","status":"ok","reps":100000,"medianUs":133,"p99Us":144,"maxUs":185,"totalMs":13289,"heapPerRep":-282}
+{"id":"visual/v + j extend@100k","status":"ok","reps":5000,"medianUs":2.71,"p99Us":2.96,"maxUs":12.8,"totalMs":13.7}
+{"id":"visual/V + j extend@100k","status":"ok","reps":5000,"medianUs":2.79,"p99Us":3.08,"maxUs":24.7,"totalMs":14.1}
+{"id":"visual/<C-v> + j extend@100k","status":"ok","reps":5000,"medianUs":2.75,"p99Us":3.00,"maxUs":18.3,"totalMs":13.9}
+{"id":"visual/<C-v> + l extend (5000 lines tall)@100k","status":"ok","reps":30,"medianUs":2.21,"p99Us":8.58,"maxUs":8.58,"totalMs":0.07}
+{"id":"visual/v + j extend@1M","status":"ok","reps":5000,"medianUs":2.71,"p99Us":2.92,"maxUs":14.3,"totalMs":13.7}
+{"id":"visual/V + j extend@1M","status":"ok","reps":5000,"medianUs":2.67,"p99Us":2.83,"maxUs":11.0,"totalMs":13.4}
+{"id":"visual/<C-v> + j extend@1M","status":"ok","reps":5000,"medianUs":2.67,"p99Us":2.88,"maxUs":19.4,"totalMs":13.4}
+{"id":"visual/<C-v> + l extend (5000 lines tall)@1M","status":"ok","reps":30,"medianUs":2.04,"p99Us":16.8,"maxUs":16.8,"totalMs":0.08}
+{"id":"visual/v + j extend@mb100k","status":"ok","reps":5000,"medianUs":6.83,"p99Us":7.25,"maxUs":24.0,"totalMs":34.3}
+{"id":"visual/V + j extend@mb100k","status":"ok","reps":5000,"medianUs":6.67,"p99Us":7.00,"maxUs":12.5,"totalMs":33.4}
+{"id":"visual/<C-v> + j extend@mb100k","status":"ok","reps":5000,"medianUs":6.71,"p99Us":7.04,"maxUs":18.7,"totalMs":33.5}
+{"id":"visual/<C-v> + l extend (5000 lines tall)@mb100k","status":"ok","reps":30,"medianUs":3.96,"p99Us":4.58,"maxUs":4.58,"totalMs":0.12}
+{"id":"visual/v + j extend@tabs100k","status":"ok","reps":5000,"medianUs":1.00,"p99Us":1.13,"maxUs":1.50,"totalMs":5.01}
+{"id":"visual/V + j extend@tabs100k","status":"ok","reps":5000,"medianUs":1.00,"p99Us":1.13,"maxUs":1.42,"totalMs":4.98}
+{"id":"visual/<C-v> + j extend@tabs100k","status":"ok","reps":5000,"medianUs":1.00,"p99Us":1.04,"maxUs":5.54,"totalMs":4.93}
+{"id":"visual/<C-v> + l extend (5000 lines tall)@tabs100k","status":"ok","reps":30,"medianUs":0.79,"p99Us":16.9,"maxUs":16.9,"totalMs":0.04}
+{"id":"visual/ggVGd@100k","status":"ok","reps":1,"medianUs":669,"p99Us":669,"maxUs":669,"totalMs":0.67}
+{"id":"visual/ggVGy@100k","status":"ok","reps":3,"medianUs":150,"p99Us":151,"maxUs":151,"totalMs":0.45}
+{"id":"visual/ggvGd@100k","status":"ok","reps":1,"medianUs":1771,"p99Us":1771,"maxUs":1771,"totalMs":1.77}
+{"id":"visual/ggVG>@100k","status":"ok","reps":1,"medianUs":37827,"p99Us":37827,"maxUs":37827,"totalMs":37.8}
+{"id":"visual/ggVG=@100k","status":"ok","reps":1,"medianUs":32620,"p99Us":32620,"maxUs":32620,"totalMs":32.6}
+{"id":"visual/ggVGJ@100k","status":"ok","reps":1,"medianUs":34141481,"p99Us":34141481,"maxUs":34141481,"totalMs":34141}
+{"id":"visual/ggVG~@100k","status":"ok","reps":1,"medianUs":23953,"p99Us":23953,"maxUs":23953,"totalMs":24.0}
+{"id":"visual/ggVGgq@100k","status":"ok","reps":1,"medianUs":713280,"p99Us":713280,"maxUs":713280,"totalMs":713}
+{"id":"visual/<C-v>G$A;<Esc>@100k","status":"ok","reps":1,"medianUs":11931,"p99Us":11931,"maxUs":11931,"totalMs":11.9}
+{"id":"visual/<C-v>GI//<Esc>@100k","status":"ok","reps":1,"medianUs":16468,"p99Us":16468,"maxUs":16468,"totalMs":16.5}
+{"id":"visual/<C-v>Glld@100k","status":"ok","reps":1,"medianUs":22875,"p99Us":22875,"maxUs":22875,"totalMs":22.9}
+{"id":"visual/<C-v>Gllc__<Esc>@100k","status":"ok","reps":1,"medianUs":19152,"p99Us":19152,"maxUs":19152,"totalMs":19.2}
+{"id":"visual/<C-v>Gllrx@100k","status":"ok","reps":1,"medianUs":13061,"p99Us":13061,"maxUs":13061,"totalMs":13.1}
+{"id":"visual/<C-v>Glly then P@100k","status":"ok","reps":1,"medianUs":13308,"p99Us":13308,"maxUs":13308,"totalMs":13.3}
+{"id":"visual/gv@100k","status":"ok","reps":300,"medianUs":6.50,"p99Us":8.38,"maxUs":16.5,"totalMs":1.96}
+{"id":"visual/ggVGd@1M","status":"ok","reps":1,"medianUs":22145,"p99Us":22145,"maxUs":22145,"totalMs":22.1}
+{"id":"visual/ggVGy@1M","status":"ok","reps":3,"medianUs":1404,"p99Us":3557,"maxUs":3557,"totalMs":6.33}
+{"id":"visual/ggvGd@1M","status":"ok","reps":1,"medianUs":55782,"p99Us":55782,"maxUs":55782,"totalMs":55.8}
+{"id":"visual/ggVG>@1M","status":"ok","reps":1,"medianUs":78734,"p99Us":78734,"maxUs":78734,"totalMs":78.7}
+{"id":"visual/ggVG=@1M","status":"ok","reps":1,"medianUs":49122,"p99Us":49122,"maxUs":49122,"totalMs":49.1}
+{"id":"visual/ggVGJ@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"visual/ggVG~@1M","status":"ok","reps":1,"medianUs":163563,"p99Us":163563,"maxUs":163563,"totalMs":164}
+{"id":"visual/ggVGgq@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"visual/<C-v>G$A;<Esc>@1M","status":"ok","reps":1,"medianUs":53314,"p99Us":53314,"maxUs":53314,"totalMs":53.3}
+{"id":"visual/<C-v>GI//<Esc>@1M","status":"ok","reps":1,"medianUs":82183,"p99Us":82183,"maxUs":82183,"totalMs":82.2}
+{"id":"visual/<C-v>Glld@1M","status":"ok","reps":1,"medianUs":57476,"p99Us":57476,"maxUs":57476,"totalMs":57.5}
+{"id":"visual/<C-v>Gllc__<Esc>@1M","status":"ok","reps":1,"medianUs":104515,"p99Us":104515,"maxUs":104515,"totalMs":105}
+{"id":"visual/<C-v>Gllrx@1M","status":"ok","reps":1,"medianUs":66694,"p99Us":66694,"maxUs":66694,"totalMs":66.7}
+{"id":"visual/<C-v>Glly then P@1M","status":"ok","reps":1,"medianUs":105829,"p99Us":105829,"maxUs":105829,"totalMs":106}
+{"id":"visual/gv@1M","status":"ok","reps":300,"medianUs":4.13,"p99Us":12.6,"maxUs":14.8,"totalMs":1.25}
+{"id":"visual/v$ on long line + d@one1M","status":"ok","reps":1,"medianUs":3900,"p99Us":3900,"maxUs":3900,"totalMs":3.90}
+{"id":"visual/v$ on long line + d@one10M","status":"ok","reps":1,"medianUs":23562,"p99Us":23562,"maxUs":23562,"totalMs":23.6}
+{"id":"visual/v + l extend@one10M","status":"ok","reps":480,"medianUs":6241,"p99Us":6569,"maxUs":8034,"totalMs":3000}
+{"id":"visual/v + w extend@one1M","status":"ok","reps":1000,"medianUs":622,"p99Us":641,"maxUs":647,"totalMs":624}
+{"id":"search/incsearch type compute99992 key by key + <CR>@100k","status":"ok","reps":3,"medianUs":6203,"p99Us":12255,"maxUs":12255,"totalMs":24.6}
+{"id":"search/incsearch key #1 'c' of compute99992@100k","status":"ok","reps":5,"medianUs":15.4,"p99Us":38.6,"maxUs":38.6,"totalMs":0.09}
+{"id":"search/incsearch key #7 'e' of compute99992@100k","status":"ok","reps":5,"medianUs":4.13,"p99Us":4.25,"maxUs":4.25,"totalMs":0.02}
+{"id":"search/incsearch key #8 '9' of compute99992@100k","status":"ok","reps":5,"medianUs":5.75,"p99Us":9.71,"maxUs":9.71,"totalMs":0.03}
+{"id":"search/incsearch key #12 '2' of compute99992@100k","status":"ok","reps":5,"medianUs":2236,"p99Us":2975,"maxUs":2975,"totalMs":11.4}
+{"id":"search//far<CR> (no incsearch)@100k","status":"ok","reps":3,"medianUs":1957,"p99Us":2000,"maxUs":2000,"totalMs":5.91}
+{"id":"search/?far<CR> backward@100k","status":"ok","reps":3,"medianUs":561,"p99Us":597,"maxUs":597,"totalMs":1.71}
+{"id":"search/n@100k","status":"ok","reps":2000,"medianUs":2.29,"p99Us":3.13,"maxUs":11.8,"totalMs":4.67}
+{"id":"search/N@100k","status":"ok","reps":2000,"medianUs":1.13,"p99Us":1.67,"maxUs":16.8,"totalMs":2.40}
+{"id":"search/*@100k","status":"ok","reps":1000,"medianUs":5.67,"p99Us":19.5,"maxUs":76.6,"totalMs":6.10}
+{"id":"search/#@100k","status":"ok","reps":1000,"medianUs":2.67,"p99Us":10.1,"maxUs":20.8,"totalMs":2.93}
+{"id":"search//nomatch wrapscan@100k","status":"ok","reps":3,"medianUs":3236,"p99Us":3389,"maxUs":3389,"totalMs":9.77}
+{"id":"search//multi-line pat near@100k","status":"ok","reps":200,"medianUs":8.71,"p99Us":42.2,"maxUs":1226,"totalMs":3.08}
+{"id":"search/?multi-line pat backward@100k","status":"ok","reps":20,"medianUs":3635,"p99Us":6716,"maxUs":6716,"totalMs":78.5}
+{"id":"search//multi-line nomatch@100k","status":"ok","reps":3,"medianUs":3280,"p99Us":3698,"maxUs":3698,"totalMs":10.3}
+{"id":"search/n after edit (multi-line pat)@100k","status":"ok","reps":20,"medianUs":540,"p99Us":567,"maxUs":567,"totalMs":10.0}
+{"id":"search//\\<word\\> regex@100k","status":"ok","reps":1000,"medianUs":14.0,"p99Us":25.8,"maxUs":211,"totalMs":14.6}
+{"id":"search/incsearch type compute999992 key by key + <CR>@1M","status":"ok","reps":3,"medianUs":98008,"p99Us":109051,"maxUs":109051,"totalMs":273}
+{"id":"search/incsearch key #1 'c' of compute999992@1M","status":"ok","reps":5,"medianUs":0.83,"p99Us":1.83,"maxUs":1.83,"totalMs":0.01}
+{"id":"search/incsearch key #7 'e' of compute999992@1M","status":"ok","reps":5,"medianUs":0.88,"p99Us":1.00,"maxUs":1.00,"totalMs":0.00}
+{"id":"search/incsearch key #8 '9' of compute999992@1M","status":"ok","reps":5,"medianUs":3.75,"p99Us":3.92,"maxUs":3.92,"totalMs":0.02}
+{"id":"search/incsearch key #13 '2' of compute999992@1M","status":"ok","reps":5,"medianUs":19791,"p99Us":20274,"maxUs":20274,"totalMs":98.8}
+{"id":"search//far<CR> (no incsearch)@1M","status":"ok","reps":3,"medianUs":20341,"p99Us":20737,"maxUs":20737,"totalMs":61.3}
+{"id":"search/?far<CR> backward@1M","status":"ok","reps":3,"medianUs":2972,"p99Us":3055,"maxUs":3055,"totalMs":8.75}
+{"id":"search/n@1M","status":"ok","reps":2000,"medianUs":1.54,"p99Us":1.92,"maxUs":17.3,"totalMs":3.15}
+{"id":"search/N@1M","status":"ok","reps":2000,"medianUs":0.33,"p99Us":0.46,"maxUs":8.00,"totalMs":0.71}
+{"id":"search/*@1M","status":"ok","reps":1000,"medianUs":3.42,"p99Us":3.88,"maxUs":11.8,"totalMs":3.48}
+{"id":"search/#@1M","status":"ok","reps":1000,"medianUs":1.67,"p99Us":2.42,"maxUs":11.3,"totalMs":1.73}
+{"id":"search//nomatch wrapscan@1M","status":"ok","reps":3,"medianUs":21562,"p99Us":22012,"maxUs":22012,"totalMs":64.8}
+{"id":"search//multi-line pat near@1M","status":"ok","reps":200,"medianUs":9.58,"p99Us":31.2,"maxUs":11158,"totalMs":13.1}
+{"id":"search/?multi-line pat backward@1M","status":"ok","reps":20,"medianUs":33777,"p99Us":46298,"maxUs":46298,"totalMs":690}
+{"id":"search//multi-line nomatch@1M","status":"ok","reps":3,"medianUs":32726,"p99Us":45748,"maxUs":45748,"totalMs":111}
+{"id":"search/n after edit (multi-line pat)@1M","status":"ok","reps":20,"medianUs":4871,"p99Us":20093,"maxUs":20093,"totalMs":116}
+{"id":"search//\\<word\\> regex@1M","status":"ok","reps":1000,"medianUs":16.2,"p99Us":24.3,"maxUs":36.8,"totalMs":16.9}
+{"id":"search/n@one1M","status":"ok","reps":1000,"medianUs":547,"p99Us":685,"maxUs":953,"totalMs":549}
+{"id":"search/n@one10M","status":"ok","reps":186,"medianUs":16030,"p99Us":19077,"maxUs":19253,"totalMs":3012}
+{"id":"search/N@one10M","status":"ok","reps":187,"medianUs":16052,"p99Us":17951,"maxUs":20585,"totalMs":3012}
+{"id":"search/*@one10M","status":"ok","reps":29,"medianUs":106629,"p99Us":114655,"maxUs":114655,"totalMs":3104}
+{"id":"search/incsearch key by key@one10M","status":"ok","reps":3,"medianUs":63199,"p99Us":63718,"maxUs":63718,"totalMs":190}
+{"id":"search//nomatch@one10M","status":"ok","reps":3,"medianUs":69204,"p99Us":69211,"maxUs":69211,"totalMs":208}
+{"id":"ex/:%s/a/b/g@1k","status":"ok","reps":1,"medianUs":685,"p99Us":685,"maxUs":685,"totalMs":0.68}
+{"id":"ex/:%s/\\<\\w\\+\\>/[&]/g@1k","status":"ok","reps":1,"medianUs":3041,"p99Us":3041,"maxUs":3041,"totalMs":3.04}
+{"id":"ex/:%s/result/r/ (1 per line)@1k","status":"ok","reps":1,"medianUs":419,"p99Us":419,"maxUs":419,"totalMs":0.42}
+{"id":"ex/:%s/nomatch/x/@1k","status":"ok","reps":1,"medianUs":90.5,"p99Us":90.5,"maxUs":90.5,"totalMs":0.09}
+{"id":"ex/:g/result/d@1k","status":"ok","reps":1,"medianUs":3495,"p99Us":3495,"maxUs":3495,"totalMs":3.50}
+{"id":"ex/:v/result/d@1k","status":"ok","reps":1,"medianUs":2884,"p99Us":2884,"maxUs":2884,"totalMs":2.88}
+{"id":"ex/:g/return/normal Ax@1k","status":"ok","reps":1,"medianUs":1041,"p99Us":1041,"maxUs":1041,"totalMs":1.04}
+{"id":"ex/:g/result/s/a/b/@1k","status":"ok","reps":1,"medianUs":1190,"p99Us":1190,"maxUs":1190,"totalMs":1.19}
+{"id":"ex/:%normal Ax@1k","status":"ok","reps":1,"medianUs":2733,"p99Us":2733,"maxUs":2733,"totalMs":2.73}
+{"id":"ex/:sort@1k","status":"ok","reps":1,"medianUs":926,"p99Us":926,"maxUs":926,"totalMs":0.93}
+{"id":"ex/:sort n@1k","status":"ok","reps":1,"medianUs":1673,"p99Us":1673,"maxUs":1673,"totalMs":1.67}
+{"id":"ex/:%d@1k","status":"ok","reps":1,"medianUs":57.1,"p99Us":57.1,"maxUs":57.1,"totalMs":0.06}
+{"id":"ex/:%>@1k","status":"ok","reps":1,"medianUs":651,"p99Us":651,"maxUs":651,"totalMs":0.65}
+{"id":"ex/:%j@1k","status":"ok","reps":1,"medianUs":6244,"p99Us":6244,"maxUs":6244,"totalMs":6.24}
+{"id":"ex/:%y@1k","status":"ok","reps":3,"medianUs":29.5,"p99Us":31.8,"maxUs":31.8,"totalMs":0.09}
+{"id":"ex/:g/^/m0 (reverse)@1k","status":"ok","reps":1,"medianUs":7176,"p99Us":7176,"maxUs":7176,"totalMs":7.18}
+{"id":"ex/:%t$ (copy all)@1k","status":"ok","reps":1,"medianUs":85.1,"p99Us":85.1,"maxUs":85.1,"totalMs":0.09}
+{"id":"ex/gqG@1k","status":"ok","reps":1,"medianUs":4323,"p99Us":4323,"maxUs":4323,"totalMs":4.32}
+{"id":"ex/gqG tw=40 long lines@wide1k","status":"ok","reps":1,"medianUs":26318,"p99Us":26318,"maxUs":26318,"totalMs":26.3}
+{"id":"ex/:N goto@1k","status":"ok","reps":300,"medianUs":7.75,"p99Us":9.54,"maxUs":14.9,"totalMs":2.33}
+{"id":"ex/:%s/a/b/g@100k","status":"ok","reps":1,"medianUs":25344,"p99Us":25344,"maxUs":25344,"totalMs":25.3}
+{"id":"ex/:%s/\\<\\w\\+\\>/[&]/g@100k","status":"ok","reps":1,"medianUs":93701,"p99Us":93701,"maxUs":93701,"totalMs":93.7}
+{"id":"ex/:%s/result/r/ (1 per line)@100k","status":"ok","reps":1,"medianUs":9986,"p99Us":9986,"maxUs":9986,"totalMs":9.99}
+{"id":"ex/:%s/nomatch/x/@100k","status":"ok","reps":1,"medianUs":2619,"p99Us":2619,"maxUs":2619,"totalMs":2.62}
+{"id":"ex/:g/result/d@100k","status":"ok","reps":1,"medianUs":2132906,"p99Us":2132906,"maxUs":2132906,"totalMs":2133}
+{"id":"ex/:v/result/d@100k","status":"ok","reps":1,"medianUs":2122278,"p99Us":2122278,"maxUs":2122278,"totalMs":2122}
+{"id":"ex/:g/return/normal Ax@100k","status":"ok","reps":1,"medianUs":43258,"p99Us":43258,"maxUs":43258,"totalMs":43.3}
+{"id":"ex/:g/result/s/a/b/@100k","status":"ok","reps":1,"medianUs":27350,"p99Us":27350,"maxUs":27350,"totalMs":27.4}
+{"id":"ex/:%normal Ax@100k","status":"ok","reps":1,"medianUs":347801,"p99Us":347801,"maxUs":347801,"totalMs":348}
+{"id":"ex/:sort@100k","status":"ok","reps":1,"medianUs":21659,"p99Us":21659,"maxUs":21659,"totalMs":21.7}
+{"id":"ex/:sort n@100k","status":"ok","reps":1,"medianUs":57119,"p99Us":57119,"maxUs":57119,"totalMs":57.1}
+{"id":"ex/:%d@100k","status":"ok","reps":1,"medianUs":749,"p99Us":749,"maxUs":749,"totalMs":0.75}
+{"id":"ex/:%>@100k","status":"ok","reps":1,"medianUs":13603,"p99Us":13603,"maxUs":13603,"totalMs":13.6}
+{"id":"ex/:%j@100k","status":"ok","reps":1,"medianUs":17079946,"p99Us":17079946,"maxUs":17079946,"totalMs":17080}
+{"id":"ex/:%y@100k","status":"ok","reps":3,"medianUs":138,"p99Us":140,"maxUs":140,"totalMs":0.42}
+{"id":"ex/:g/^/m0 (reverse)@100k","status":"ok","reps":1,"medianUs":13446201,"p99Us":13446201,"maxUs":13446201,"totalMs":13446}
+{"id":"ex/:%t$ (copy all)@100k","status":"ok","reps":1,"medianUs":2102,"p99Us":2102,"maxUs":2102,"totalMs":2.10}
+{"id":"ex/gqG@100k","status":"ok","reps":1,"medianUs":669790,"p99Us":669790,"maxUs":669790,"totalMs":670}
+{"id":"ex/gqG tw=40 long lines@wide100k","status":"ok","reps":1,"medianUs":4970105,"p99Us":4970105,"maxUs":4970105,"totalMs":4970}
+{"id":"ex/:N goto@100k","status":"ok","reps":300,"medianUs":6.79,"p99Us":8.13,"maxUs":12.5,"totalMs":2.05}
+{"id":"ex/:%s/a/b/g@1M","status":"ok","reps":1,"medianUs":257160,"p99Us":257160,"maxUs":257160,"totalMs":257}
+{"id":"ex/:%s/\\<\\w\\+\\>/[&]/g@1M","status":"ok","reps":1,"medianUs":941306,"p99Us":941306,"maxUs":941306,"totalMs":941}
+{"id":"ex/:%s/result/r/ (1 per line)@1M","status":"ok","reps":1,"medianUs":95266,"p99Us":95266,"maxUs":95266,"totalMs":95.3}
+{"id":"ex/:%s/nomatch/x/@1M","status":"ok","reps":1,"medianUs":25007,"p99Us":25007,"maxUs":25007,"totalMs":25.0}
+{"id":"ex/:g/result/d@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"ex/:v/result/d@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"ex/:g/return/normal Ax@1M","status":"ok","reps":1,"medianUs":348901,"p99Us":348901,"maxUs":348901,"totalMs":349}
+{"id":"ex/:g/result/s/a/b/@1M","status":"ok","reps":1,"medianUs":284644,"p99Us":284644,"maxUs":284644,"totalMs":285}
+{"id":"ex/:%normal Ax@1M","status":"ok","reps":1,"medianUs":2014565,"p99Us":2014565,"maxUs":2014565,"totalMs":2015}
+{"id":"ex/:sort@1M","status":"ok","reps":1,"medianUs":150665,"p99Us":150665,"maxUs":150665,"totalMs":151}
+{"id":"ex/:sort n@1M","status":"ok","reps":1,"medianUs":306336,"p99Us":306336,"maxUs":306336,"totalMs":306}
+{"id":"ex/:%d@1M","status":"ok","reps":1,"medianUs":13917,"p99Us":13917,"maxUs":13917,"totalMs":13.9}
+{"id":"ex/:%>@1M","status":"ok","reps":1,"medianUs":97668,"p99Us":97668,"maxUs":97668,"totalMs":97.7}
+{"id":"ex/:%j@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"ex/:%y@1M","status":"ok","reps":3,"medianUs":4345,"p99Us":6558,"maxUs":6558,"totalMs":12.8}
+{"id":"ex/:g/^/m0 (reverse)@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"ex/:%t$ (copy all)@1M","status":"ok","reps":1,"medianUs":64522,"p99Us":64522,"maxUs":64522,"totalMs":64.5}
+{"id":"ex/gqG@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"ex/gqG tw=40 long lines@wide100k","status":"ok","reps":1,"medianUs":4678961,"p99Us":4678961,"maxUs":4678961,"totalMs":4679}
+{"id":"ex/:N goto@1M","status":"ok","reps":300,"medianUs":6.38,"p99Us":16.7,"maxUs":116,"totalMs":2.07}
+{"id":"ex/:s/a/b/g on long line@one1M","status":"ok","reps":1,"medianUs":16498,"p99Us":16498,"maxUs":16498,"totalMs":16.5}
+{"id":"ex/:s/a/b/g on long line@one10M","status":"ok","reps":1,"medianUs":93655,"p99Us":93655,"maxUs":93655,"totalMs":93.7}
+{"id":"ex/gqq giant line@aline1M","status":"ok","reps":1,"medianUs":443166,"p99Us":443166,"maxUs":443166,"totalMs":443}
+{"id":"ex/gqq giant line@one1M","status":"ok","reps":1,"medianUs":391083,"p99Us":391083,"maxUs":391083,"totalMs":391}
+{"id":"ex/gww giant line tw=78@aline1M","status":"ok","reps":1,"medianUs":297306,"p99Us":297306,"maxUs":297306,"totalMs":297}
+{"id":"ex/type char at end, tw=78, giant line@aline1M","status":"ok","reps":1,"medianUs":309666,"p99Us":309666,"maxUs":309666,"totalMs":310}
+{"id":"macro/10000@a (a=xj)@100k","status":"ok","reps":1,"medianUs":26317,"p99Us":26317,"maxUs":26317,"totalMs":26.3}
+{"id":"macro/10000@a (a=A;<Esc>j)@100k","status":"ok","reps":1,"medianUs":34125,"p99Us":34125,"maxUs":34125,"totalMs":34.1}
+{"id":"macro/10000@a (a=0f(dwj)@100k","status":"ok","reps":1,"medianUs":45901,"p99Us":45901,"maxUs":45901,"totalMs":45.9}
+{"id":"macro/recursive @a to end of file (a=xj@a)@100k","status":"ok","reps":1,"medianUs":1213,"p99Us":1213,"maxUs":1213,"totalMs":1.21}
+{"id":"macro/10000. (dot repeat of x)@100k","status":"ok","reps":1,"medianUs":23.5,"p99Us":23.5,"maxUs":23.5,"totalMs":0.02}
+{"id":"macro/@@ single@100k","status":"ok","reps":2000,"medianUs":3.58,"p99Us":16.8,"maxUs":42.0,"totalMs":8.64}
+{"id":"macro/10000@a (a=xj)@1M","status":"ok","reps":1,"medianUs":20546,"p99Us":20546,"maxUs":20546,"totalMs":20.5}
+{"id":"macro/10000@a (a=A;<Esc>j)@1M","status":"ok","reps":1,"medianUs":41494,"p99Us":41494,"maxUs":41494,"totalMs":41.5}
+{"id":"macro/10000@a (a=0f(dwj)@1M","status":"ok","reps":1,"medianUs":249895,"p99Us":249895,"maxUs":249895,"totalMs":250}
+{"id":"macro/recursive @a to end of file (a=xj@a)@1M","status":"ok","reps":1,"medianUs":703,"p99Us":703,"maxUs":703,"totalMs":0.70}
+{"id":"macro/10000. (dot repeat of x)@1M","status":"ok","reps":1,"medianUs":12.9,"p99Us":12.9,"maxUs":12.9,"totalMs":0.01}
+{"id":"macro/@@ single@1M","status":"ok","reps":2000,"medianUs":4.08,"p99Us":7.13,"maxUs":20.5,"totalMs":8.95}
+{"id":"macro/recursive @a to end of file (a=xj@a), via q@100k","status":"ok","reps":1,"medianUs":753,"p99Us":753,"maxUs":753,"totalMs":0.75}
+{"id":"big/yank 100k lines (ggyG)@100k","status":"ok","reps":3,"medianUs":849,"p99Us":2227,"maxUs":2227,"totalMs":3.92}
+{"id":"big/paste 100k lines (P)@100k","status":"ok","reps":1,"medianUs":9113,"p99Us":9113,"maxUs":9113,"totalMs":9.11}
+{"id":"big/paste 100k lines (p) into 1M@1M","status":"ok","reps":1,"medianUs":3099,"p99Us":3099,"maxUs":3099,"totalMs":3.10}
+{"id":"big/paste 100k lines 10x (10p) into 100k@100k","status":"ok","reps":1,"medianUs":6384,"p99Us":6384,"maxUs":6384,"totalMs":6.38}
+{"id":"big/delete 100k lines (dG)@100k","status":"ok","reps":1,"medianUs":3261,"p99Us":3261,"maxUs":3261,"totalMs":3.26}
+{"id":"big/delete 100k lines (100000dd) in 1M@1M","status":"ok","reps":1,"medianUs":1231,"p99Us":1231,"maxUs":1231,"totalMs":1.23}
+{"id":"big/delete 100k lines charwise (d100000j via v)@1M","status":"ok","reps":1,"medianUs":1973,"p99Us":1973,"maxUs":1973,"totalMs":1.97}
+{"id":"big/paste charwise 1 MB (p)@100k","status":"ok","reps":1,"medianUs":7299,"p99Us":7299,"maxUs":7299,"totalMs":7.30}
+{"id":"big/1000p of a word@100k","status":"ok","reps":3,"medianUs":67.6,"p99Us":83.3,"maxUs":83.3,"totalMs":0.22}
+{"id":"big/paste 1 MB into one line@one10M","status":"ok","reps":1,"medianUs":21774,"p99Us":21774,"maxUs":21774,"totalMs":21.8}
+{"id":"textobj/yi{ inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":2645,"p99Us":10838,"maxUs":10838,"totalMs":63.5}
+{"id":"textobj/ya{ inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":3802,"p99Us":6192,"maxUs":6192,"totalMs":77.9}
+{"id":"textobj/vi{<Esc> inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":6.83,"p99Us":4834,"maxUs":4834,"totalMs":5.01}
+{"id":"textobj/yiw inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":5.04,"p99Us":25.0,"maxUs":25.0,"totalMs":0.12}
+{"id":"textobj/yip inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":4.50,"p99Us":20.9,"maxUs":20.9,"totalMs":0.12}
+{"id":"textobj/yap inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":5.04,"p99Us":11.3,"maxUs":11.3,"totalMs":0.11}
+{"id":"textobj/yi( inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":5.33,"p99Us":1786,"maxUs":1786,"totalMs":1.90}
+{"id":"textobj/yi\" inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":4.38,"p99Us":9.54,"maxUs":9.54,"totalMs":0.09}
+{"id":"textobj/yis inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":26778,"p99Us":29011,"maxUs":29011,"totalMs":534}
+{"id":"textobj/yit inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":4619,"p99Us":9091,"maxUs":9091,"totalMs":95.7}
+{"id":"textobj/vi{o<Esc> inside 100k-line block@block100k","status":"ok","reps":20,"medianUs":2473,"p99Us":4859,"maxUs":4859,"totalMs":51.9}
+{"id":"textobj/di{ 100k-line block@block100k","status":"ok","reps":1,"medianUs":5494,"p99Us":5494,"maxUs":5494,"totalMs":5.49}
+{"id":"textobj/>i{ 100k-line block@block100k","status":"ok","reps":1,"medianUs":22275,"p99Us":22275,"maxUs":22275,"totalMs":22.3}
+{"id":"textobj/[{ and ]}@block100k","status":"ok","reps":20,"medianUs":4868,"p99Us":5711,"maxUs":5711,"totalMs":97.3}
+{"id":"textobj/[( nomatch@block100k","status":"ok","reps":20,"medianUs":1202,"p99Us":1222,"maxUs":1222,"totalMs":24.1}
+{"id":"textobj/yi[ on long line@one1M","status":"ok","reps":50,"medianUs":1914,"p99Us":2137,"maxUs":2137,"totalMs":95.9}
+{"id":"textobj/yi( on long line@one1M","status":"ok","reps":50,"medianUs":1922,"p99Us":2126,"maxUs":2126,"totalMs":95.5}
+{"id":"textobj/yi{ on long line@one1M","status":"ok","reps":50,"medianUs":1837,"p99Us":2061,"maxUs":2061,"totalMs":92.6}
+{"id":"textobj/yi\" on long line@one1M","status":"ok","reps":50,"medianUs":1835,"p99Us":2128,"maxUs":2128,"totalMs":92.4}
+{"id":"textobj/yiw on long line@one1M","status":"ok","reps":50,"medianUs":1920,"p99Us":2304,"maxUs":2304,"totalMs":96.1}
+{"id":"textobj/yaw on long line@one1M","status":"ok","reps":50,"medianUs":1854,"p99Us":1943,"maxUs":1943,"totalMs":92.5}
+{"id":"textobj/yis on long line@one1M","status":"ok","reps":50,"medianUs":8657,"p99Us":9409,"maxUs":9409,"totalMs":427}
+{"id":"textobj/yi< on long line@one1M","status":"ok","reps":50,"medianUs":2095,"p99Us":2463,"maxUs":2463,"totalMs":106}
+{"id":"textobj/ci( on long line@one1M","status":"ok","reps":50,"medianUs":6186,"p99Us":7681,"maxUs":7681,"totalMs":318}
+{"id":"textobj/yi[ on long line@one10M","status":"ok","reps":10,"medianUs":28153,"p99Us":35874,"maxUs":35874,"totalMs":289}
+{"id":"textobj/yi( on long line@one10M","status":"ok","reps":10,"medianUs":25251,"p99Us":25536,"maxUs":25536,"totalMs":246}
+{"id":"textobj/yi{ on long line@one10M","status":"ok","reps":10,"medianUs":23641,"p99Us":27848,"maxUs":27848,"totalMs":240}
+{"id":"textobj/yi\" on long line@one10M","status":"ok","reps":10,"medianUs":22956,"p99Us":24759,"maxUs":24759,"totalMs":232}
+{"id":"textobj/yiw on long line@one10M","status":"ok","reps":10,"medianUs":23771,"p99Us":23974,"maxUs":23974,"totalMs":237}
+{"id":"textobj/yaw on long line@one10M","status":"ok","reps":10,"medianUs":22881,"p99Us":24635,"maxUs":24635,"totalMs":232}
+{"id":"textobj/yis on long line@one10M","status":"ok","reps":10,"medianUs":93322,"p99Us":100250,"maxUs":100250,"totalMs":938}
+{"id":"textobj/yi< on long line@one10M","status":"ok","reps":10,"medianUs":26122,"p99Us":27917,"maxUs":27917,"totalMs":263}
+{"id":"textobj/ci( on long line@one10M","status":"ok","reps":10,"medianUs":70052,"p99Us":74756,"maxUs":74756,"totalMs":698}
+{"id":"marks/ma@one1M","status":"ok","reps":500,"medianUs":1331,"p99Us":1551,"maxUs":1835,"totalMs":670}
+{"id":"marks/`a@one1M","status":"ok","reps":500,"medianUs":2481,"p99Us":2992,"maxUs":3323,"totalMs":1271}
+{"id":"marks/'a@one1M","status":"ok","reps":500,"medianUs":1634,"p99Us":1831,"maxUs":2116,"totalMs":813}
+{"id":"marks/``@one1M","status":"ok","reps":500,"medianUs":1819,"p99Us":2206,"maxUs":2275,"totalMs":832}
+{"id":"marks/x with 26 marks + full jump/change lists@one1M","status":"ok","reps":500,"medianUs":1549,"p99Us":1808,"maxUs":1882,"totalMs":777}
+{"id":"marks/l with 26 marks@one1M","status":"ok","reps":500,"medianUs":954,"p99Us":1134,"maxUs":1161,"totalMs":482}
+{"id":"marks/g; g,@one1M","status":"ok","reps":500,"medianUs":2662,"p99Us":2937,"maxUs":3167,"totalMs":1335}
+{"id":"marks/gi<Esc>@one1M","status":"ok","reps":500,"medianUs":4756,"p99Us":5302,"maxUs":5996,"totalMs":2373}
+{"id":"marks/`[ `]@one1M","status":"ok","reps":500,"medianUs":3993,"p99Us":4598,"maxUs":4990,"totalMs":2010}
+{"id":"marks/gv<Esc>@one1M","status":"ok","reps":500,"medianUs":3157,"p99Us":3614,"maxUs":3861,"totalMs":1602}
+{"id":"marks/<C-o> <C-i>@one1M","status":"ok","reps":500,"medianUs":1377,"p99Us":1459,"maxUs":1506,"totalMs":688}
+{"id":"marks/ma@one10M","status":"ok","reps":100,"medianUs":13758,"p99Us":14983,"maxUs":14983,"totalMs":1371}
+{"id":"marks/`a@one10M","status":"ok","reps":100,"medianUs":25164,"p99Us":29591,"maxUs":29591,"totalMs":2523}
+{"id":"marks/'a@one10M","status":"ok","reps":100,"medianUs":14711,"p99Us":18407,"maxUs":18407,"totalMs":1478}
+{"id":"marks/``@one10M","status":"ok","reps":100,"medianUs":17873,"p99Us":20413,"maxUs":20413,"totalMs":1764}
+{"id":"marks/x with 26 marks + full jump/change lists@one10M","status":"ok","reps":100,"medianUs":15535,"p99Us":18265,"maxUs":18265,"totalMs":1550}
+{"id":"marks/l with 26 marks@one10M","status":"ok","reps":100,"medianUs":9283,"p99Us":10550,"maxUs":10550,"totalMs":942}
+{"id":"marks/g; g,@one10M","status":"ok","reps":100,"medianUs":25058,"p99Us":33527,"maxUs":33527,"totalMs":2543}
+{"id":"marks/gi<Esc>@one10M","status":"ok","reps":64,"medianUs":47367,"p99Us":50467,"maxUs":50467,"totalMs":3019}
+{"id":"marks/`[ `]@one10M","status":"ok","reps":68,"medianUs":44557,"p99Us":47479,"maxUs":47479,"totalMs":3038}
+{"id":"marks/gv<Esc>@one10M","status":"ok","reps":95,"medianUs":31706,"p99Us":35001,"maxUs":35001,"totalMs":3030}
+{"id":"marks/<C-o> <C-i>@one10M","status":"ok","reps":100,"medianUs":12721,"p99Us":16511,"maxUs":16511,"totalMs":1283}
+{"id":"marks/dd with 26 marks + 100 jumps@100k","status":"ok","reps":1000,"medianUs":9.00,"p99Us":17.6,"maxUs":64.3,"totalMs":9.63}
+{"id":"marks/o<Esc> with 26 marks + 100 jumps@100k","status":"ok","reps":1000,"medianUs":7.96,"p99Us":18.1,"maxUs":77.5,"totalMs":10.5}
+{"id":"marks/<C-o>@100k","status":"ok","reps":90,"medianUs":0.04,"p99Us":1.42,"maxUs":1.42,"totalMs":0.01}
+{"id":"marks/'a@100k","status":"ok","reps":1000,"medianUs":4.67,"p99Us":4.92,"maxUs":11.0,"totalMs":4.70}
+{"id":"marks/:marks-free: ma on long file@100k","status":"ok","reps":1000,"medianUs":2.83,"p99Us":3.08,"maxUs":3.50,"totalMs":2.85}
+{"id":"marks/dd with 26 marks + 100 jumps@1M","status":"ok","reps":1000,"medianUs":69.7,"p99Us":81.6,"maxUs":113,"totalMs":70.8}
+{"id":"marks/o<Esc> with 26 marks + 100 jumps@1M","status":"ok","reps":1000,"medianUs":68.2,"p99Us":74.3,"maxUs":175,"totalMs":68.5}
+{"id":"marks/<C-o>@1M","status":"ok","reps":90,"medianUs":0.08,"p99Us":1.33,"maxUs":1.33,"totalMs":0.01}
+{"id":"marks/'a@1M","status":"ok","reps":1000,"medianUs":5.21,"p99Us":5.83,"maxUs":24.5,"totalMs":5.28}
+{"id":"marks/:marks-free: ma on long file@1M","status":"ok","reps":1000,"medianUs":3.50,"p99Us":3.75,"maxUs":9.88,"totalMs":3.51}
+{"id":"marks/x on wide lines, 26 marks@long100k","status":"ok","reps":1000,"medianUs":2.63,"p99Us":4.38,"maxUs":20.7,"totalMs":2.95}
+{"id":"freeze/999999999@a (a=xj... never fails: a=ix<Esc>)@1k","status":"ok","reps":1,"medianUs":2004277,"p99Us":2004277,"maxUs":2004277,"totalMs":2004}
+{"id":"freeze/100000000ix<Esc>@1k","status":"ok","reps":1,"medianUs":2004296,"p99Us":2004296,"maxUs":2004296,"totalMs":2004}
+{"id":"freeze/100000000ofoo<Esc>@1k","status":"ok","reps":1,"medianUs":2001728,"p99Us":2001728,"maxUs":2001728,"totalMs":2002}
+{"id":"freeze/999999999.@1k","status":"ok","reps":1,"medianUs":2008064,"p99Us":2008064,"maxUs":2008064,"totalMs":2008}
+{"id":"freeze/999999999p@1k","status":"EXCEPTION java.lang.OutOfMemoryError: Required array length 2147483642 + 45 is too large","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":-1,"totalMs":-1}
+{"id":"freeze/999999999x@one10M","status":"ok","reps":1,"medianUs":98007,"p99Us":98007,"maxUs":98007,"totalMs":98.0}
+{"id":"freeze/999999999J@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"freeze/999999999>>@1M","status":"ok","reps":1,"medianUs":138453,"p99Us":138453,"maxUs":138453,"totalMs":138}
+{"id":"freeze/999999999<C-a>@1k","status":"ok","reps":1,"medianUs":2335,"p99Us":2335,"maxUs":2335,"totalMs":2.33}
+{"id":"freeze/999999999~@one10M","status":"ok","reps":1,"medianUs":128980,"p99Us":128980,"maxUs":128980,"totalMs":129}
+{"id":"freeze/999999999u (after 100 edits)@1k","status":"ok","reps":1,"medianUs":368,"p99Us":368,"maxUs":368,"totalMs":0.37}
+{"id":"freeze/recursive macro that never fails (a=gg@a)@1k","status":"ok","reps":1,"medianUs":3180,"p99Us":3180,"maxUs":3180,"totalMs":3.18}
+{"id":"freeze/mutually recursive macros (a=@b b=@a)@1k","status":"ok","reps":1,"medianUs":3.46,"p99Us":3.46,"maxUs":3.46,"totalMs":0.00}
+{"id":"freeze/catastrophic regex /\\(x\\+x\\+\\)\\+y@xs40","status":"ok","reps":1,"medianUs":4874,"p99Us":4874,"maxUs":4874,"totalMs":4.87}
+{"id":"freeze/catastrophic regex incsearch typing@xs40","status":"ok","reps":1,"medianUs":2699,"p99Us":2699,"maxUs":2699,"totalMs":2.70}
+{"id":"freeze/catastrophic regex :s@xs40","status":"ok","reps":1,"medianUs":657,"p99Us":657,"maxUs":657,"totalMs":0.66}
+{"id":"freeze/catastrophic regex :g@xs40","status":"ok","reps":1,"medianUs":596,"p99Us":596,"maxUs":596,"totalMs":0.60}
+{"id":"freeze/catastrophic regex on 1 MB line /\\(\\w\\+\\s*\\)\\+Q@aline1M","status":"EXCEPTION java.lang.StackOverflowError","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":-1,"totalMs":-1}
+{"id":"freeze/quadratic regex /.*.*.*=.*Q on 10 MB line@one10M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"freeze//nomatch wrapscan@1M","status":"ok","reps":1,"medianUs":40795,"p99Us":40795,"maxUs":40795,"totalMs":40.8}
+{"id":"freeze//multi-line nomatch \\_.*zzqq@1M","status":"EXCEPTION java.lang.StackOverflowError","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":-1,"totalMs":-1}
+{"id":"freeze/?multi-line backward \\_.@1M","status":"ok","reps":1,"medianUs":788244,"p99Us":788244,"maxUs":788244,"totalMs":788}
+{"id":"freeze/:g/^/normal 99999999ix@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"freeze/:g/^/s/\\w/&&/g@1M","status":"ok","reps":1,"medianUs":1512332,"p99Us":1512332,"maxUs":1512332,"totalMs":1512}
+{"id":"freeze/:%s/\\w/&&/g@1M","status":"ok","reps":1,"medianUs":1100772,"p99Us":1100772,"maxUs":1100772,"totalMs":1101}
+{"id":"freeze/:%s/$/ + 2 KB/ (grows without bound)@1M","status":"OVER_BUDGET","reps":1,"medianUs":2640934,"p99Us":2640934,"maxUs":2640934,"totalMs":2641}
+{"id":"freeze/:g/^/m0@1M","status":"ok","reps":1,"medianUs":2054228,"p99Us":2054228,"maxUs":2054228,"totalMs":2054}
+{"id":"freeze/:g/^/t.@1M","status":"ok","reps":1,"medianUs":2213113,"p99Us":2213113,"maxUs":2213113,"totalMs":2213}
+{"id":"freeze/:%normal 99999A;@1M","status":"OVER_BUDGET","reps":1,"medianUs":3560453,"p99Us":3560453,"maxUs":3560453,"totalMs":3560}
+{"id":"freeze/:sort@1M","status":"ok","reps":1,"medianUs":190163,"p99Us":190163,"maxUs":190163,"totalMs":190}
+{"id":"freeze/:sort /regex/ r@1M","status":"ok","reps":1,"medianUs":242515,"p99Us":242515,"maxUs":242515,"totalMs":243}
+{"id":"freeze/gqq giant line@one10M","status":"ok","reps":1,"medianUs":2161896,"p99Us":2161896,"maxUs":2161896,"totalMs":2162}
+{"id":"freeze/gqG@1M","status":"ok","reps":1,"medianUs":2044908,"p99Us":2044908,"maxUs":2044908,"totalMs":2045}
+{"id":"freeze/ggVG=@1M","status":"ok","reps":1,"medianUs":116407,"p99Us":116407,"maxUs":116407,"totalMs":116}
+{"id":"freeze/ggVGJ@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"freeze/ggVG>@1M","status":"ok","reps":1,"medianUs":156133,"p99Us":156133,"maxUs":156133,"totalMs":156}
+{"id":"freeze/ggVGg?@1M","status":"ok","reps":1,"medianUs":135016,"p99Us":135016,"maxUs":135016,"totalMs":135}
+{"id":"freeze/<C-v>G$A;<Esc>@1M","status":"ok","reps":1,"medianUs":61375,"p99Us":61375,"maxUs":61375,"totalMs":61.4}
+{"id":"freeze/<C-v>GI//<Esc>@1M","status":"ok","reps":1,"medianUs":55017,"p99Us":55017,"maxUs":55017,"totalMs":55.0}
+{"id":"freeze/999999999@: (:s)@1k","status":"ok","reps":1,"medianUs":348,"p99Us":348,"maxUs":348,"totalMs":0.35}
+{"id":"freeze/:normal 999999999@a@1k","status":"ok","reps":1,"medianUs":2011460,"p99Us":2011460,"maxUs":2011460,"totalMs":2011}
+{"id":"freeze/999999999gJ@1M","status":"TIMEOUT","reps":0,"medianUs":-1,"p99Us":-1,"maxUs":40000000,"totalMs":40000}
+{"id":"freeze/999999999w@1M","status":"ok","reps":1,"medianUs":191205,"p99Us":191205,"maxUs":191205,"totalMs":191}
+{"id":"freeze/999999999n@1M","status":"OVER_BUDGET","reps":1,"medianUs":12134329,"p99Us":12134329,"maxUs":12134329,"totalMs":12134}
+{"id":"freeze/999999999fa@one10M","status":"ok","reps":1,"medianUs":108338,"p99Us":108338,"maxUs":108338,"totalMs":108}
+{"id":"freeze/999999999%@1k","status":"ok","reps":1,"medianUs":89.5,"p99Us":89.5,"maxUs":89.5,"totalMs":0.09}
+{"id":"freeze/999999999i<CR><Esc>@1k","status":"ok","reps":1,"medianUs":2005316,"p99Us":2005316,"maxUs":2005316,"totalMs":2005}
+{"id":"freeze/999999999rx@one10M","status":"ok","reps":1,"medianUs":77097,"p99Us":77097,"maxUs":77097,"totalMs":77.1}
+{"id":"freeze/999999999|@one10M","status":"ok","reps":1,"medianUs":89937,"p99Us":89937,"maxUs":89937,"totalMs":89.9}
+{"id":"freeze/v999999999wd@1M","status":"ok","reps":1,"medianUs":257599,"p99Us":257599,"maxUs":257599,"totalMs":258}
+{"id":"freeze/%% unmatched ( on 10 MB line@one10M","status":"ok","reps":1,"medianUs":124906,"p99Us":124906,"maxUs":124906,"totalMs":125}

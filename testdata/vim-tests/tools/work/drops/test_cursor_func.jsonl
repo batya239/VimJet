@@ -1,0 +1,1 @@
+{"why": "start: cursor coladd", "fn": "Test_setcursorcharpos", "lnum": 605, "keys": "1G", "pre": ["", "01\tà4è678", "Ⅵ", "012345678"], "precur": [4, 9, 100, 9], "want": ["", "01\tà4è678", "Ⅵ", "012345678"], "wantcur": [1, 1], "got": null}

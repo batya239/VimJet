@@ -1,0 +1,450 @@
+{"id": "join-0-default-colon.j.bang.cr", "before": ["‸one", "two", "three", "four"], "keys": ":j!<CR>", "tags": ["change", "join"]}
+{"id": "join-0-default-colon.pct.j.bang.cr", "before": ["‸one", "two", "three", "four"], "keys": ":%j!<CR>", "tags": ["change", "join"]}
+{"id": "join-0-default-dollar.J", "before": ["‸one", "two", "three", "four"], "keys": "$J", "tags": ["change", "join"]}
+{"id": "join-0-joinspaces-3J", "before": ["‸one", "two", "three", "four"], "keys": "3J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-0-nojoinspaces-J", "before": ["‸one", "two", "three", "four"], "keys": "J", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-0-nojoinspaces-3J", "before": ["‸one", "two", "three", "four"], "keys": "3J", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-0-nojoinspaces-3gJ", "before": ["‸one", "two", "three", "four"], "keys": "3gJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-0-nojoinspaces-VjJ", "before": ["‸one", "two", "three", "four"], "keys": "VjJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-0-nojoinspaces-vjjJ", "before": ["‸one", "two", "three", "four"], "keys": "vjjJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j-J", "before": ["‸one", "two", "three", "four"], "keys": "J", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j-4J", "before": ["‸one", "two", "three", "four"], "keys": "4J", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j-VjjgJ", "before": ["‸one", "two", "three", "four"], "keys": "VjjgJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j-colon.j.cr", "before": ["‸one", "two", "three", "four"], "keys": ":j<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j-colon.1.comma.3j.cr", "before": ["‸one", "two", "three", "four"], "keys": ":1,3j<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j-Jx", "before": ["‸one", "two", "three", "four"], "keys": "Jx", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j.comma.comments.eq.colon.sla-JJ", "before": ["‸one", "two", "three", "four"], "keys": "JJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j.comma.comments.eq.colon.sla-J.dot", "before": ["‸one", "two", "three", "four"], "keys": "J.", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j.comma.comments.eq.colon.sla-VjJ", "before": ["‸one", "two", "three", "four"], "keys": "VjJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.j.comma.comments.eq.colon.sla-VjjgJ", "before": ["‸one", "two", "three", "four"], "keys": "VjjgJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.M-2J", "before": ["‸one", "two", "three", "four"], "keys": "2J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.M-gJ", "before": ["‸one", "two", "three", "four"], "keys": "gJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.M-Ju", "before": ["‸one", "two", "three", "four"], "keys": "Ju", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.M-vjjJ", "before": ["‸one", "two", "three", "four"], "keys": "vjjJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.M-Jx", "before": ["‸one", "two", "three", "four"], "keys": "Jx", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.B-2J", "before": ["‸one", "two", "three", "four"], "keys": "2J", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.plus.eq.B-colon.j.sp.3.cr", "before": ["‸one", "two", "three", "four"], "keys": ":j 3<CR>", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.minus.eq.j.comma.comments.eq-4J", "before": ["‸one", "two", "three", "four"], "keys": "4J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-0-fo.minus.eq.j.comma.comments.eq-jJ", "before": ["‸one", "two", "three", "four"], "keys": "jJ", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-1-default-gJ", "before": ["‸one ", "  two"], "keys": "gJ", "tags": ["change", "join"]}
+{"id": "join-1-default-VjjgJ", "before": ["‸one ", "  two"], "keys": "VjjgJ", "tags": ["change", "join", "expect-fail"]}
+{"id": "join-1-joinspaces-gJ", "before": ["‸one ", "  two"], "keys": "gJ", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-joinspaces-J.dot", "before": ["‸one ", "  two"], "keys": "J.", "options": ["joinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-1-joinspaces-VjjgJ", "before": ["‸one ", "  two"], "keys": "VjjgJ", "options": ["joinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-1-joinspaces-vjjJ", "before": ["‸one ", "  two"], "keys": "vjjJ", "options": ["joinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-1-joinspaces-colon.pct.j.bang.cr", "before": ["‸one ", "  two"], "keys": ":%j!<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-joinspaces-dollar.J", "before": ["‸one ", "  two"], "keys": "$J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-nojoinspaces-3gJ", "before": ["‸one ", "  two"], "keys": "3gJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-nojoinspaces-J.dot", "before": ["‸one ", "  two"], "keys": "J.", "options": ["nojoinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-1-nojoinspaces-colon.j.sp.3.cr", "before": ["‸one ", "  two"], "keys": ":j 3<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-nojoinspaces-colon.pct.j.cr", "before": ["‸one ", "  two"], "keys": ":%j<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-nojoinspaces-gJx", "before": ["‸one ", "  two"], "keys": "gJx", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.j-3J", "before": ["‸one ", "  two"], "keys": "3J", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.j-VjJ", "before": ["‸one ", "  two"], "keys": "VjJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.j.comma.comments.eq.colon.sla-4J", "before": ["‸one ", "  two"], "keys": "4J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.j.comma.comments.eq.colon.sla-VjJ", "before": ["‸one ", "  two"], "keys": "VjJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.pct.j.cr", "before": ["‸one ", "  two"], "keys": ":%j<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.j.comma.comments.eq.colon.sla-Jx", "before": ["‸one ", "  two"], "keys": "Jx", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.B-Ju", "before": ["‸one ", "  two"], "keys": "Ju", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.B-VjJ", "before": ["‸one ", "  two"], "keys": "VjJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-1-fo.plus.eq.B-vjjJ", "before": ["‸one ", "  two"], "keys": "vjjJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-1-fo.minus.eq.j.comma.comments.eq-Ju", "before": ["‸one ", "  two"], "keys": "Ju", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-2-default-4J", "before": ["‸one.", "two!", "three?", "four"], "keys": "4J", "tags": ["change", "join"]}
+{"id": "join-2-default-9J", "before": ["‸one.", "two!", "three?", "four"], "keys": "9J", "tags": ["change", "join"]}
+{"id": "join-2-default-3gJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "3gJ", "tags": ["change", "join"]}
+{"id": "join-2-default-JJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "JJ", "tags": ["change", "join"]}
+{"id": "join-2-default-VjjgJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "VjjgJ", "tags": ["change", "join"]}
+{"id": "join-2-joinspaces-vjjJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "vjjJ", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-2-joinspaces-jJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "jJ", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-2-nojoinspaces-J", "before": ["‸one.", "two!", "three?", "four"], "keys": "J", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-2-nojoinspaces-3gJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "3gJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-2-nojoinspaces-VjjgJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "VjjgJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-2-nojoinspaces-colon.1.comma.3j.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":1,3j<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.j-colon.pct.j.bang.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":%j!<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.j.comma.comments.eq.colon.sla-J.dot", "before": ["‸one.", "two!", "three?", "four"], "keys": "J.", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.j.sp.3.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":j 3<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.j.comma.comments.eq.colon.sla-dollar.J", "before": ["‸one.", "two!", "three?", "four"], "keys": "$J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.M-JJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "JJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.M-VjJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "VjJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.M-colon.j.bang.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":j!<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.M-colon.j.sp.3.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":j 3<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.M-colon.pct.j.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":%j<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.M-jJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "jJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.B-gJ", "before": ["‸one.", "two!", "three?", "four"], "keys": "gJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.B-colon.pct.j.bang.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":%j!<CR>", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.plus.eq.B-gJx", "before": ["‸one.", "two!", "three?", "four"], "keys": "gJx", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.minus.eq.j.comma.comments.eq-colon.1.comma.3j.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":1,3j<CR>", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-2-fo.minus.eq.j.comma.comments.eq-colon.pct.j.bang.cr", "before": ["‸one.", "two!", "three?", "four"], "keys": ":%j!<CR>", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-3-default-2J", "before": ["‸one", ")two", "  )three"], "keys": "2J", "tags": ["change", "join"]}
+{"id": "join-3-default-4J", "before": ["‸one", ")two", "  )three"], "keys": "4J", "tags": ["change", "join"]}
+{"id": "join-3-default-Ju", "before": ["‸one", ")two", "  )three"], "keys": "Ju", "tags": ["change", "join"]}
+{"id": "join-3-joinspaces-9J", "before": ["‸one", ")two", "  )three"], "keys": "9J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-3-joinspaces-gJ", "before": ["‸one", ")two", "  )three"], "keys": "gJ", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-3-joinspaces-Jx", "before": ["‸one", ")two", "  )three"], "keys": "Jx", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.j-vjjJ", "before": ["‸one", ")two", "  )three"], "keys": "vjjJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.j.comma.comments.eq.colon.sla-vjjJ", "before": ["‸one", ")two", "  )three"], "keys": "vjjJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.j.bang.cr", "before": ["‸one", ")two", "  )three"], "keys": ":j!<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.j.comma.comments.eq.colon.sla-jJ", "before": ["‸one", ")two", "  )three"], "keys": "jJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.B-4J", "before": ["‸one", ")two", "  )three"], "keys": "4J", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.B-gJ", "before": ["‸one", ")two", "  )three"], "keys": "gJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.plus.eq.B-vjjJ", "before": ["‸one", ")two", "  )three"], "keys": "vjjJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-3-fo.minus.eq.j.comma.comments.eq-colon.pct.j.cr", "before": ["‸one", ")two", "  )three"], "keys": ":%j<CR>", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-4-default-J", "before": ["‸one", "", "three"], "keys": "J", "tags": ["change", "join"]}
+{"id": "join-4-default-9J", "before": ["‸one", "", "three"], "keys": "9J", "tags": ["change", "join"]}
+{"id": "join-4-default-colon.pct.j.bang.cr", "before": ["‸one", "", "three"], "keys": ":%j!<CR>", "tags": ["change", "join"]}
+{"id": "join-4-joinspaces-colon.1.comma.3j.cr", "before": ["‸one", "", "three"], "keys": ":1,3j<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-4-joinspaces-colon.pct.j.cr", "before": ["‸one", "", "three"], "keys": ":%j<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-4-nojoinspaces-J", "before": ["‸one", "", "three"], "keys": "J", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-4-nojoinspaces-colon.pct.j.cr", "before": ["‸one", "", "three"], "keys": ":%j<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.plus.eq.j-gJ", "before": ["‸one", "", "three"], "keys": "gJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.plus.eq.j-VjjgJ", "before": ["‸one", "", "three"], "keys": "VjjgJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.plus.eq.j.comma.comments.eq.colon.sla-JJ", "before": ["‸one", "", "three"], "keys": "JJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.plus.eq.j.comma.comments.eq.colon.sla-dollar.J", "before": ["‸one", "", "three"], "keys": "$J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.plus.eq.M-3J", "before": ["‸one", "", "three"], "keys": "3J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.plus.eq.B-gJx", "before": ["‸one", "", "three"], "keys": "gJx", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.minus.eq.j.comma.comments.eq-9J", "before": ["‸one", "", "three"], "keys": "9J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-4-fo.minus.eq.j.comma.comments.eq-colon.j.bang.cr", "before": ["‸one", "", "three"], "keys": ":j!<CR>", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-5-default-J.dot", "before": ["‸", "two", ""], "keys": "J.", "tags": ["change", "join"]}
+{"id": "join-5-default-vjjJ", "before": ["‸", "two", ""], "keys": "vjjJ", "tags": ["change", "join"]}
+{"id": "join-5-default-colon.1.comma.3j.cr", "before": ["‸", "two", ""], "keys": ":1,3j<CR>", "tags": ["change", "join"]}
+{"id": "join-5-default-Jx", "before": ["‸", "two", ""], "keys": "Jx", "tags": ["change", "join"]}
+{"id": "join-5-joinspaces-gJ", "before": ["‸", "two", ""], "keys": "gJ", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-5-nojoinspaces-colon.pct.j.bang.cr", "before": ["‸", "two", ""], "keys": ":%j!<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.j-vjjJ", "before": ["‸", "two", ""], "keys": "vjjJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.j-colon.pct.j.bang.cr", "before": ["‸", "two", ""], "keys": ":%j!<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.j.comma.comments.eq.colon.sla-JJ", "before": ["‸", "two", ""], "keys": "JJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.j.comma.comments.eq.colon.sla-Ju", "before": ["‸", "two", ""], "keys": "Ju", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.j.comma.comments.eq.colon.sla-dollar.J", "before": ["‸", "two", ""], "keys": "$J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.M-J", "before": ["‸", "two", ""], "keys": "J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.B-gJ", "before": ["‸", "two", ""], "keys": "gJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.B-3gJ", "before": ["‸", "two", ""], "keys": "3gJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.plus.eq.B-colon.j.sp.3.cr", "before": ["‸", "two", ""], "keys": ":j 3<CR>", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-5-fo.minus.eq.j.comma.comments.eq-3gJ", "before": ["‸", "two", ""], "keys": "3gJ", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-6-default-3J", "before": ["‸one\t", "\ttwo"], "keys": "3J", "tags": ["change", "join"]}
+{"id": "join-6-default-dollar.J", "before": ["‸one\t", "\ttwo"], "keys": "$J", "tags": ["change", "join"]}
+{"id": "join-6-joinspaces-colon.j.cr", "before": ["‸one\t", "\ttwo"], "keys": ":j<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-6-nojoinspaces-Ju", "before": ["‸one\t", "\ttwo"], "keys": "Ju", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-6-nojoinspaces-Jx", "before": ["‸one\t", "\ttwo"], "keys": "Jx", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.j-9J", "before": ["‸one\t", "\ttwo"], "keys": "9J", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.j-colon.j.bang.cr", "before": ["‸one\t", "\ttwo"], "keys": ":j!<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.j.comma.comments.eq.colon.sla-J", "before": ["‸one\t", "\ttwo"], "keys": "J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.j.comma.comments.eq.colon.sla-3J", "before": ["‸one\t", "\ttwo"], "keys": "3J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.j.comma.comments.eq.colon.sla-9J", "before": ["‸one\t", "\ttwo"], "keys": "9J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.j.bang.cr", "before": ["‸one\t", "\ttwo"], "keys": ":j!<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.M-colon.j.bang.cr", "before": ["‸one\t", "\ttwo"], "keys": ":j!<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.plus.eq.B-JJ", "before": ["‸one\t", "\ttwo"], "keys": "JJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-6-fo.minus.eq.j.comma.comments.eq-2J", "before": ["‸one\t", "\ttwo"], "keys": "2J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-6-fo.minus.eq.j.comma.comments.eq-dollar.J", "before": ["‸one\t", "\ttwo"], "keys": "$J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-7-default-3gJ", "before": ["‸  ", "  two", "   "], "keys": "3gJ", "tags": ["change", "join"]}
+{"id": "join-7-default-dollar.J", "before": ["‸  ", "  two", "   "], "keys": "$J", "tags": ["change", "join"]}
+{"id": "join-7-joinspaces-J.dot", "before": ["‸  ", "  two", "   "], "keys": "J.", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-7-joinspaces-colon.j.cr", "before": ["‸  ", "  two", "   "], "keys": ":j<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-7-joinspaces-colon.1.comma.3j.cr", "before": ["‸  ", "  two", "   "], "keys": ":1,3j<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-7-joinspaces-Jx", "before": ["‸  ", "  two", "   "], "keys": "Jx", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-7-nojoinspaces-9J", "before": ["‸  ", "  two", "   "], "keys": "9J", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-7-nojoinspaces-gJ", "before": ["‸  ", "  two", "   "], "keys": "gJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.plus.eq.j-jJ", "before": ["‸  ", "  two", "   "], "keys": "jJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.plus.eq.j.comma.comments.eq.colon.sla-9J", "before": ["‸  ", "  two", "   "], "keys": "9J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.plus.eq.j.comma.comments.eq.colon.sla-VjJ", "before": ["‸  ", "  two", "   "], "keys": "VjJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.plus.eq.M-2J", "before": ["‸  ", "  two", "   "], "keys": "2J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.plus.eq.B-VjJ", "before": ["‸  ", "  two", "   "], "keys": "VjJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.minus.eq.j.comma.comments.eq-9J", "before": ["‸  ", "  two", "   "], "keys": "9J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-7-fo.minus.eq.j.comma.comments.eq-VjJ", "before": ["‸  ", "  two", "   "], "keys": "VjJ", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-8-default-9J", "before": ["‸// a", "// b", "  // c"], "keys": "9J", "tags": ["change", "join"]}
+{"id": "join-8-default-3gJ", "before": ["‸// a", "// b", "  // c"], "keys": "3gJ", "tags": ["change", "join"]}
+{"id": "join-8-default-vjjJ", "before": ["‸// a", "// b", "  // c"], "keys": "vjjJ", "tags": ["change", "join"]}
+{"id": "join-8-default-dollar.J", "before": ["‸// a", "// b", "  // c"], "keys": "$J", "tags": ["change", "join"]}
+{"id": "join-8-nojoinspaces-colon.j.cr", "before": ["‸// a", "// b", "  // c"], "keys": ":j<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.plus.eq.j-JJ", "before": ["‸// a", "// b", "  // c"], "keys": "JJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.plus.eq.j-VjJ", "before": ["‸// a", "// b", "  // c"], "keys": "VjJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.j.sp.3.cr", "before": ["‸// a", "// b", "  // c"], "keys": ":j 3<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.pct.j.cr", "before": ["‸// a", "// b", "  // c"], "keys": ":%j<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.plus.eq.M-Ju", "before": ["‸// a", "// b", "  // c"], "keys": "Ju", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.plus.eq.B-colon.pct.j.bang.cr", "before": ["‸// a", "// b", "  // c"], "keys": ":%j!<CR>", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.minus.eq.j.comma.comments.eq-3J", "before": ["‸// a", "// b", "  // c"], "keys": "3J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.minus.eq.j.comma.comments.eq-J.dot", "before": ["‸// a", "// b", "  // c"], "keys": "J.", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-8-fo.minus.eq.j.comma.comments.eq-colon.pct.j.bang.cr", "before": ["‸// a", "// b", "  // c"], "keys": ":%j!<CR>", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-9-joinspaces-4J", "before": ["‸/* a", " * b", " */"], "keys": "4J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-9-joinspaces-dollar.J", "before": ["‸/* a", " * b", " */"], "keys": "$J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-9-fo.plus.eq.j-colon.j.cr", "before": ["‸/* a", " * b", " */"], "keys": ":j<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-9-fo.plus.eq.j.comma.comments.eq.colon.sla-VjjgJ", "before": ["‸/* a", " * b", " */"], "keys": "VjjgJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-9-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.j.bang.cr", "before": ["‸/* a", " * b", " */"], "keys": ":j!<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-9-fo.plus.eq.M-colon.1.comma.3j.cr", "before": ["‸/* a", " * b", " */"], "keys": ":1,3j<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-9-fo.plus.eq.B-jJ", "before": ["‸/* a", " * b", " */"], "keys": "jJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-10-default-3gJ", "before": ["‸日本", "語x", "é"], "keys": "3gJ", "tags": ["change", "join"]}
+{"id": "join-10-default-Ju", "before": ["‸日本", "語x", "é"], "keys": "Ju", "tags": ["change", "join"]}
+{"id": "join-10-default-colon.j.bang.cr", "before": ["‸日本", "語x", "é"], "keys": ":j!<CR>", "tags": ["change", "join"]}
+{"id": "join-10-default-gJx", "before": ["‸日本", "語x", "é"], "keys": "gJx", "tags": ["change", "join"]}
+{"id": "join-10-joinspaces-colon.pct.j.bang.cr", "before": ["‸日本", "語x", "é"], "keys": ":%j!<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-10-joinspaces-dollar.J", "before": ["‸日本", "語x", "é"], "keys": "$J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-10-nojoinspaces-VjjgJ", "before": ["‸日本", "語x", "é"], "keys": "VjjgJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-10-nojoinspaces-colon.j.sp.3.cr", "before": ["‸日本", "語x", "é"], "keys": ":j 3<CR>", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.j-colon.j.cr", "before": ["‸日本", "語x", "é"], "keys": ":j<CR>", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.j.comma.comments.eq.colon.sla-3J", "before": ["‸日本", "語x", "é"], "keys": "3J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.j.comma.comments.eq.colon.sla-gJx", "before": ["‸日本", "語x", "é"], "keys": "gJx", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.j.comma.comments.eq.colon.sla-dollar.J", "before": ["‸日本", "語x", "é"], "keys": "$J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.M-J", "before": ["‸日本", "語x", "é"], "keys": "J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.M-colon.j.sp.3.cr", "before": ["‸日本", "語x", "é"], "keys": ":j 3<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.M-dollar.J", "before": ["‸日本", "語x", "é"], "keys": "$J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.plus.eq.B-colon.j.cr", "before": ["‸日本", "語x", "é"], "keys": ":j<CR>", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-10-fo.minus.eq.j.comma.comments.eq-vjjJ", "before": ["‸日本", "語x", "é"], "keys": "vjjJ", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-11-default-J", "before": ["‸a", "日"], "keys": "J", "tags": ["change", "join"]}
+{"id": "join-11-default-gJx", "before": ["‸a", "日"], "keys": "gJx", "tags": ["change", "join"]}
+{"id": "join-11-default-dollar.J", "before": ["‸a", "日"], "keys": "$J", "tags": ["change", "join"]}
+{"id": "join-11-joinspaces-vjjJ", "before": ["‸a", "日"], "keys": "vjjJ", "options": ["joinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-11-nojoinspaces-4J", "before": ["‸a", "日"], "keys": "4J", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-11-nojoinspaces-Ju", "before": ["‸a", "日"], "keys": "Ju", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.j-Ju", "before": ["‸a", "日"], "keys": "Ju", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.j.comma.comments.eq.colon.sla-jJ", "before": ["‸a", "日"], "keys": "jJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-11-fo.plus.eq.M-colon.pct.j.bang.cr", "before": ["‸a", "日"], "keys": ":%j!<CR>", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.M-gJx", "before": ["‸a", "日"], "keys": "gJx", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.M-jJ", "before": ["‸a", "日"], "keys": "jJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-11-fo.plus.eq.B-J", "before": ["‸a", "日"], "keys": "J", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.B-3J", "before": ["‸a", "日"], "keys": "3J", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.B-4J", "before": ["‸a", "日"], "keys": "4J", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.B-3gJ", "before": ["‸a", "日"], "keys": "3gJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.B-Ju", "before": ["‸a", "日"], "keys": "Ju", "options": ["formatoptions+=B"], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.plus.eq.B-vjjJ", "before": ["‸a", "日"], "keys": "vjjJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-11-fo.plus.eq.B-jJ", "before": ["‸a", "日"], "keys": "jJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-11-fo.minus.eq.j.comma.comments.eq-J", "before": ["‸a", "日"], "keys": "J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.minus.eq.j.comma.comments.eq-3J", "before": ["‸a", "日"], "keys": "3J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.minus.eq.j.comma.comments.eq-J.dot", "before": ["‸a", "日"], "keys": "J.", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-11-fo.minus.eq.j.comma.comments.eq-colon.j.sp.3.cr", "before": ["‸a", "日"], "keys": ":j 3<CR>", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-11-fo.minus.eq.j.comma.comments.eq-dollar.J", "before": ["‸a", "日"], "keys": "$J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-12-default-gJ", "before": ["‸last"], "keys": "gJ", "tags": ["change", "join", "expect-fail"]}
+{"id": "join-12-default-vjjJ", "before": ["‸last"], "keys": "vjjJ", "tags": ["change", "join", "expect-fail"]}
+{"id": "join-12-default-colon.j.cr", "before": ["‸last"], "keys": ":j<CR>", "tags": ["change", "join", "expect-fail"]}
+{"id": "join-12-default-colon.j.bang.cr", "before": ["‸last"], "keys": ":j!<CR>", "tags": ["change", "join", "expect-fail"]}
+{"id": "join-12-default-colon.pct.j.bang.cr", "before": ["‸last"], "keys": ":%j!<CR>", "tags": ["change", "join"]}
+{"id": "join-12-joinspaces-2J", "before": ["‸last"], "keys": "2J", "options": ["joinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-joinspaces-9J", "before": ["‸last"], "keys": "9J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-12-joinspaces-colon.j.bang.cr", "before": ["‸last"], "keys": ":j!<CR>", "options": ["joinspaces"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-fo.plus.eq.j-vjjJ", "before": ["‸last"], "keys": "vjjJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-fo.plus.eq.j-Jx", "before": ["‸last"], "keys": "Jx", "options": ["formatoptions+=j"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-fo.plus.eq.j.comma.comments.eq.colon.sla-3J", "before": ["‸last"], "keys": "3J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-12-fo.plus.eq.j.comma.comments.eq.colon.sla-gJ", "before": ["‸last"], "keys": "gJ", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-fo.plus.eq.M-3J", "before": ["‸last"], "keys": "3J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-12-fo.plus.eq.B-Jx", "before": ["‸last"], "keys": "Jx", "options": ["formatoptions+=B"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-fo.plus.eq.B-jJ", "before": ["‸last"], "keys": "jJ", "options": ["formatoptions+=B"], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-12-fo.minus.eq.j.comma.comments.eq-gJx", "before": ["‸last"], "keys": "gJx", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option", "expect-fail"]}
+{"id": "join-13-default-colon.j.cr", "before": ["‸one:", "two;", "three,", "x"], "keys": ":j<CR>", "tags": ["change", "join"]}
+{"id": "join-13-joinspaces-3gJ", "before": ["‸one:", "two;", "three,", "x"], "keys": "3gJ", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-13-nojoinspaces-JJ", "before": ["‸one:", "two;", "three,", "x"], "keys": "JJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-13-nojoinspaces-VjJ", "before": ["‸one:", "two;", "three,", "x"], "keys": "VjJ", "options": ["nojoinspaces"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.plus.eq.j-VjJ", "before": ["‸one:", "two;", "three,", "x"], "keys": "VjJ", "options": ["formatoptions+=j"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.plus.eq.j.comma.comments.eq.colon.sla-colon.j.cr", "before": ["‸one:", "two;", "three,", "x"], "keys": ":j<CR>", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.plus.eq.j.comma.comments.eq.colon.sla-dollar.J", "before": ["‸one:", "two;", "three,", "x"], "keys": "$J", "options": ["formatoptions+=j", "comments=://,s1:/*,mb:*,ex:*/"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.plus.eq.M-3J", "before": ["‸one:", "two;", "three,", "x"], "keys": "3J", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.plus.eq.M-gJ", "before": ["‸one:", "two;", "three,", "x"], "keys": "gJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.plus.eq.M-VjJ", "before": ["‸one:", "two;", "three,", "x"], "keys": "VjJ", "options": ["formatoptions+=M"], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.minus.eq.j.comma.comments.eq-J", "before": ["‸one:", "two;", "three,", "x"], "keys": "J", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "join-13-fo.minus.eq.j.comma.comments.eq-gJx", "before": ["‸one:", "two;", "three,", "x"], "keys": "gJx", "options": ["formatoptions-=j", "comments="], "tags": ["change", "join", "option"]}
+{"id": "case-def-tilde-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~", "tags": ["change", "case"]}
+{"id": "case-def-tilde.tilde-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~~", "tags": ["change", "case"]}
+{"id": "case-def-g.qm.w-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g?w", "tags": ["change", "case"]}
+{"id": "case-def-tilde.w-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~w", "tags": ["change", "case"]}
+{"id": "case-def-VU-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "VU", "tags": ["change", "case"]}
+{"id": "case-def-V.tilde-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "V~", "tags": ["change", "case"]}
+{"id": "case-def-cv.jlU-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "<C-v>jlU", "tags": ["change", "case"]}
+{"id": "case-def-gu2w-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gu2w", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.fo-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~fo", "tags": ["change", "case"]}
+{"id": "case-def-tilde.u-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~u", "tags": ["change", "case"]}
+{"id": "case-top-99.tilde-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "99~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.tilde-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.w-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~w", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.iw-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~iw", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUU-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUU", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.l-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~l", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-v.tilde-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "v~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-veU-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "veU", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-Vu-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "Vu", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.qm.g.qm.g.qm.g.qm-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g?g?g?g?", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUip-1.1", "before": ["‸hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUip", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-def-tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~", "tags": ["change", "case"]}
+{"id": "case-def-99.tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "99~", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.iw-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~iw", "tags": ["change", "case"]}
+{"id": "case-def-gUw-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUw", "tags": ["change", "case"]}
+{"id": "case-def-gUiw-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUiw", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.j-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~j", "tags": ["change", "case"]}
+{"id": "case-def-gUj-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUj", "tags": ["change", "case"]}
+{"id": "case-def-ve.tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "ve~", "tags": ["change", "case"]}
+{"id": "case-top-tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.qm.g.qm-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g?g?", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUj-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUj", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUl-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUl", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.j-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~j", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-Vu-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "Vu", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-VU-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "VU", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-V.tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "V~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-cv.jl.tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "<C-v>jl~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-2guw-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "2guw", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.fo-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~fo", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.u-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~u", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option", "expect-fail"]}
+{"id": "case-top-gugu-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gugu", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.g.tilde-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~g~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-3guu-1.7", "before": ["hello ‸World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "3guu", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-def-guiw-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "guiw", "tags": ["change", "case"]}
+{"id": "case-def-g.qm.w-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g?w", "tags": ["change", "case"]}
+{"id": "case-def-guk-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "guk", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.l-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~l", "tags": ["change", "case"]}
+{"id": "case-def-v.tilde-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "v~", "tags": ["change", "case"]}
+{"id": "case-def-ve.tilde-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "ve~", "tags": ["change", "case"]}
+{"id": "case-def-veU-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "veU", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.tilde.dot-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~~.", "tags": ["change", "case"]}
+{"id": "case-def-gUiww.dot-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUiww.", "tags": ["change", "case"]}
+{"id": "case-def-gUip-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUip", "tags": ["change", "case"]}
+{"id": "case-def-gU3l-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gU3l", "tags": ["change", "case"]}
+{"id": "case-def-tilde.u-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~u", "tags": ["change", "case"]}
+{"id": "case-top-tilde-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.dollar-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~$", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-guw-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "guw", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.qm.w-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g?w", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-guk-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "guk", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.l-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~l", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUl-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "gUl", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.dollar-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~$", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.j-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~j", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-2.tilde.tilde-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "2~~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-V.tilde-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "V~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-cv.jl.tilde-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "<C-v>jl~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.dot-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "~.", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option", "expect-fail"]}
+{"id": "case-top-g.tilde.fo-2.3", "before": ["hello World 123 foo_bar", "ÀÉ‸Îõü ßtraße ǆ ωΣ", "MiXeD cAsE", ""], "keys": "g~fo", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option", "expect-fail"]}
+{"id": "case-def-3.tilde-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "3~", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.iw-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "g~iw", "tags": ["change", "case"]}
+{"id": "case-def-gUiw-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "gUiw", "tags": ["change", "case"]}
+{"id": "case-def-g.qm.qm-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "g??", "tags": ["change", "case"]}
+{"id": "case-def-g.qm.w-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "g?w", "tags": ["change", "case"]}
+{"id": "case-def-guk-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "guk", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.l-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "g~l", "tags": ["change", "case"]}
+{"id": "case-def-gUl-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "gUl", "tags": ["change", "case"]}
+{"id": "case-def-tilde.dollar-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "~$", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.ap-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "g~ap", "tags": ["change", "case"]}
+{"id": "case-def-2gUU-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "2gUU", "tags": ["change", "case"]}
+{"id": "case-top-3.tilde-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "3~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.tilde-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "g~~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-guu-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "guu", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.l-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "~l", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.dollar-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "~$", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.j-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "~j", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-3.tilde.dot-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "3~.", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option", "expect-fail"]}
+{"id": "case-top-gugu-3.4", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiX‸eD cAsE", ""], "keys": "gugu", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-def-tilde.tilde-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "~~", "tags": ["change", "case", "expect-fail"]}
+{"id": "case-def-g.tilde.tilde-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "g~~", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.w-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "g~w", "tags": ["change", "case"]}
+{"id": "case-def-gUU-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gUU", "tags": ["change", "case"]}
+{"id": "case-def-g.qm.w-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "g?w", "tags": ["change", "case"]}
+{"id": "case-def-gUj-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gUj", "tags": ["change", "case", "expect-fail"]}
+{"id": "case-def-guk-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "guk", "tags": ["change", "case"]}
+{"id": "case-def-cv.jlU-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "<C-v>jlU", "tags": ["change", "case", "expect-fail"]}
+{"id": "case-def-3.tilde.dot-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "3~.", "tags": ["change", "case", "expect-fail"]}
+{"id": "case-def-gu2w-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gu2w", "tags": ["change", "case"]}
+{"id": "case-def-g.tilde.tilde.u-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "g~~u", "tags": ["change", "case"]}
+{"id": "case-def-2gUU-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "2gUU", "tags": ["change", "case", "expect-fail"]}
+{"id": "case-def-3guu-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "3guu", "tags": ["change", "case", "expect-fail"]}
+{"id": "case-top-tilde.tilde-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "~~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUw-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gUw", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUiw-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gUiw", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-tilde.j-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "~j", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option", "expect-fail"]}
+{"id": "case-top-2.tilde.tilde-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "2~~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option", "expect-fail"]}
+{"id": "case-top-gUiww.dot-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gUiww.", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-gUgU-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "gUgU", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "case-top-g.tilde.g.tilde-4.1", "before": ["hello World 123 foo_bar", "ÀÉÎõü ßtraße ǆ ωΣ", "MiXeD cAsE", "‸"], "keys": "g~g~", "options": ["tildeop"], "tags": ["change", "case", "tildeop", "option"]}
+{"id": "align-colon.le.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":le<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.le.cr-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":le<CR>", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.le.sp.4.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":le 4<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.le.sp.4.cr-textwidth.eq.24", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":le 4<CR>", "options": ["textwidth=24"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.le.sp.4.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":le 4<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.le.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%le<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.le.cr-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%le<CR>", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.le.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%le<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.le.sp.2.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%le 2<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.le.sp.2.cr-textwidth.eq.24", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%le 2<CR>", "options": ["textwidth=24"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ri.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ri<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ri.sp.20.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ri 20<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ri.sp.20.cr-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ri 20<CR>", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ri.sp.20.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ri 20<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.ri.sp.30.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%ri 30<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.ri.sp.30.cr-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%ri 30<CR>", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ce.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ce<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ce.sp.20.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ce 20<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ce.sp.20.cr-textwidth.eq.24", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ce 20<CR>", "options": ["textwidth=24"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.ce.sp.20.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":ce 20<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.ce.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%ce<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.ce.cr-textwidth.eq.24", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%ce<CR>", "options": ["textwidth=24"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2ce.sp.11.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2ce 11<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2ri.sp.5.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2ri 5<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2ri.sp.5.cr-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2ri 5<CR>", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2ri.sp.5.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2ri 5<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.4ce.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":4ce<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.4ce.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":4ce<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.4le.sp.3.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":4le 3<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.4le.sp.3.cr-textwidth.eq.24", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":4le 3<CR>", "options": ["textwidth=24"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.5ri.sp.10.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":5ri 10<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.5ri.sp.10.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":5ri 10<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.left.sp.0.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%left 0<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.left.sp.0.cr-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%left 0<CR>", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.right.sp.12.cr-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%right 12<CR>", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.center.sp.12.cr-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%center 12<CR>", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2.comma.3le.sp.1.cr.u-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2,3le 1<CR>u", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2.comma.3le.sp.1.cr.u-expandtab", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2,3le 1<CR>u", "options": ["expandtab"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.2.comma.3le.sp.1.cr.u-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":2,3le 1<CR>u", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.ce.sp.40.cr.gg-def", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%ce 40<CR>gg", "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "align-colon.pct.ce.sp.40.cr.gg-tabstop.eq.4.comma.shiftwidth.eq.4", "before": ["‸  left text", "\tmiddle  ", "right", "", "a very long line of text that is long"], "keys": ":%ce 40<CR>gg", "options": ["tabstop=4", "shiftwidth=4"], "size": [10, 60], "tags": ["change", "align", "ex"]}
+{"id": "retab-colon.retab.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.cr-expandtab.comma.tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab<CR>", "options": ["expandtab", "tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.cr-tabstop.eq.2.comma.noexpandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab<CR>", "options": ["tabstop=2", "noexpandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.bang.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab!<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.sp.4.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab 4<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.sp.4.cr-tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab 4<CR>", "options": ["tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.sp.4.cr-tabstop.eq.2.comma.noexpandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab 4<CR>", "options": ["tabstop=2", "noexpandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.bang.sp.4.cr-expandtab.comma.tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab! 4<CR>", "options": ["expandtab", "tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.sp.2.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab 2<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.sp.2.cr-tabstop.eq.2.comma.noexpandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab 2<CR>", "options": ["tabstop=2", "noexpandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2retab.bang.cr-def", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2retab!<CR>", "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2retab.bang.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2retab!<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2retab.bang.cr-tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2retab!<CR>", "options": ["tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2retab.bang.cr-tabstop.eq.2.comma.noexpandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2retab!<CR>", "options": ["tabstop=2", "noexpandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2.comma.3retab.bang.sp.4.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2,3retab! 4<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2.comma.3retab.bang.sp.4.cr-tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2,3retab! 4<CR>", "options": ["tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.2.comma.3retab.bang.sp.4.cr-tabstop.eq.2.comma.noexpandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":2,3retab! 4<CR>", "options": ["tabstop=2", "noexpandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.pct.retab.sp.8.cr-def", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":%retab 8<CR>", "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.pct.retab.sp.8.cr-tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":%retab 8<CR>", "options": ["tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.pct.retab.sp.8.cr-tabstop.eq.2.comma.noexpandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":%retab 8<CR>", "options": ["tabstop=2", "noexpandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.bang.sp.3.cr-def", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab! 3<CR>", "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.bang.sp.3.cr-expandtab", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab! 3<CR>", "options": ["expandtab"], "tags": ["change", "retab", "ex"]}
+{"id": "retab-colon.retab.bang.sp.3.cr-expandtab.comma.tabstop.eq.4", "before": ["‸\tone\ttwo", "        eight spaces", "    four\t tab", "a\tb    c\t\td", "  \t  x"], "keys": ":retab! 3<CR>", "options": ["expandtab", "tabstop=4"], "tags": ["change", "retab", "ex"]}
+{"id": "tilde-stops-at-eol", "before": ["a‸bc", "def"], "keys": "9~", "tags": ["change", "case"]}
+{"id": "tilde-wraps-with-whichwrap", "before": ["a‸bc", "def"], "keys": "9~", "options": ["whichwrap+=~"], "tags": ["change", "case", "whichwrap", "option"]}
+{"id": "tilde-moves-right", "before": ["‸abc"], "keys": "~", "tags": ["change", "case"]}
+{"id": "tilde-on-last-char-stays", "before": ["ab‸c"], "keys": "~", "tags": ["change", "case"]}
+{"id": "tilde-nonalpha-just-moves", "before": ["‸1a"], "keys": "~", "tags": ["change", "case"]}
+{"id": "tilde-empty-line", "before": ["‸", "a"], "keys": "~", "tags": ["change", "case", "expect-fail"]}
+{"id": "gU-eszett-becomes-capital-eszett", "before": ["‸ß"], "keys": "gUl", "tags": ["change", "case", "multibyte"]}
+{"id": "tilde-turkish-dotless", "before": ["‸ıİ"], "keys": "g~$", "tags": ["change", "case", "multibyte"]}
+{"id": "gu-greek-final-sigma", "before": ["‸ΟΔΟΣ"], "keys": "guiw", "tags": ["change", "case", "multibyte"]}
+{"id": "rot13-roundtrip", "before": ["‸Hello"], "keys": "g??g??", "tags": ["change", "rot13"]}
+{"id": "J-cursor-at-join-point", "before": ["‸one", "two"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-cursor-when-no-space-inserted", "before": ["‸one", ")two"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-last-line-fails", "before": ["one", "‸two"], "keys": "J", "tags": ["change", "join", "expect-fail"]}
+{"id": "J-count-beyond-end", "before": ["one", "‸two", "three"], "keys": "5J", "tags": ["change", "join"]}
+{"id": "J-count-2-same-as-1", "before": ["‸a", "b", "c"], "keys": "2J", "tags": ["change", "join"]}
+{"id": "gJ-keeps-leading-space", "before": ["‸a", "   b"], "keys": "gJ", "tags": ["change", "join"]}
+{"id": "J-removes-leading-space", "before": ["‸a", "   b"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-trailing-space-no-double", "before": ["‸a ", "b"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-trailing-tab", "before": ["‸a\t", "b"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-empty-next-line-no-space", "before": ["‸a", "", "b"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-onto-empty-line", "before": ["‸", "b"], "keys": "J", "tags": ["change", "join"]}
+{"id": "J-joinspaces-period", "before": ["‸a.", "b"], "keys": "J", "options": ["joinspaces"], "tags": ["change", "join", "option"]}
+{"id": "J-marks", "before": ["‸a", "b", "c"], "keys": "3J", "tags": ["change", "join", "marks"]}
+{"id": "ex-join-count", "before": ["‸a", "b", "c", "d"], "keys": ":j 3<CR>", "tags": ["change", "join", "ex"]}
+{"id": "ex-join-range-count", "before": ["‸a", "b", "c", "d"], "keys": ":2j 2<CR>", "tags": ["change", "join", "ex"]}
+{"id": "ex-join-last-line", "before": ["a", "‸b"], "keys": ":j<CR>", "tags": ["change", "join", "ex", "expect-fail"]}
+{"id": "x-alias-dl", "before": ["a‸bc"], "keys": "xu\"_dl", "tags": ["change"]}
+{"id": "X-alias-dh", "before": ["a‸bc"], "keys": "X", "tags": ["change"]}
+{"id": "D-alias", "before": ["a‸bc"], "keys": "D", "tags": ["change"]}
+{"id": "Y-alias-yy", "before": ["a‸bc"], "keys": "Y", "tags": ["change"]}
+{"id": "s-alias-cl", "before": ["a‸bc"], "keys": "sX<Esc>", "tags": ["change"]}
+{"id": "S-alias-cc", "before": ["a‸bc"], "keys": "SX<Esc>", "tags": ["change"]}
+{"id": "C-alias", "before": ["a‸bc"], "keys": "CX<Esc>", "tags": ["change"]}
+{"id": "amp-alias", "before": ["‸a a", "a a"], "keys": ":s/a/b/<CR>j&", "tags": ["change", "amp"]}

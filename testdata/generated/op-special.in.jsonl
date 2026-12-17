@@ -1,0 +1,638 @@
+{"id": "word-cwX.esc-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cWX.esc-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ceX.esc-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-yw-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cwX.esc.dot-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>.", "tags": ["operator", "special", "cw"]}
+{"id": "word-db-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special", "expect-fail"]}
+{"id": "word-cgeX.esc-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "cgeX<Esc>", "tags": ["operator", "special", "cw", "expect-fail"]}
+{"id": "word-d2b-1.1", "before": ["‸foo bar  baz", "  qux", "", "a.b c", "x"], "keys": "d2b", "tags": ["operator", "special", "expect-fail"]}
+{"id": "word-de-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-yw-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-2dw-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-dwP-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-db-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-dge-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-cgeX.esc-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "cgeX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-d2b-1.2", "before": ["f‸oo bar  baz", "  qux", "", "a.b c", "x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "word-cWX.esc-1.3", "before": ["fo‸o bar  baz", "  qux", "", "a.b c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw-1.3", "before": ["fo‸o bar  baz", "  qux", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-dW-1.3", "before": ["fo‸o bar  baz", "  qux", "", "a.b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-2dw-1.3", "before": ["fo‸o bar  baz", "  qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.3", "before": ["fo‸o bar  baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-ceX.esc-1.4", "before": ["foo‸ bar  baz", "  qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-yw-1.4", "before": ["foo‸ bar  baz", "  qux", "", "a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-db-1.4", "before": ["foo‸ bar  baz", "  qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dW-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dwP-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-dge-1.5", "before": ["foo ‸bar  baz", "  qux", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-ceX.esc-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-yw-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-d2w-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-2dw-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-d3w-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-2d2w-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc.dot-1.6", "before": ["foo b‸ar  baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>.", "tags": ["operator", "special", "cw"]}
+{"id": "word-cwX.esc-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cWX.esc-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-d2w-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-dw.dot-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "dw.", "tags": ["operator", "special"]}
+{"id": "word-db-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-d2b-1.7", "before": ["foo ba‸r  baz", "  qux", "", "a.b c", "x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "word-dW-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-2dw-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-d3w-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc.dot-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>.", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw.dot-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "dw.", "tags": ["operator", "special"]}
+{"id": "word-dge-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-d2b-1.8", "before": ["foo bar‸  baz", "  qux", "", "a.b c", "x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-1.9", "before": ["foo bar ‸ baz", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dW-1.9", "before": ["foo bar ‸ baz", "  qux", "", "a.b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-de-1.9", "before": ["foo bar ‸ baz", "  qux", "", "a.b c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-d3w-1.9", "before": ["foo bar ‸ baz", "  qux", "", "a.b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-2d2w-1.9", "before": ["foo bar ‸ baz", "  qux", "", "a.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.9", "before": ["foo bar ‸ baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-ceX.esc-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-d2w-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-d3w-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-2d2w-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dwP-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-db-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-dge-1.10", "before": ["foo bar  ‸baz", "  qux", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cWX.esc-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ceX.esc-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-d2w-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-2dw-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dwP-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-db-1.11", "before": ["foo bar  b‸az", "  qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-1.12", "before": ["foo bar  ba‸z", "  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw-1.12", "before": ["foo bar  ba‸z", "  qux", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-ywP-1.12", "before": ["foo bar  ba‸z", "  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-cgeX.esc-1.12", "before": ["foo bar  ba‸z", "  qux", "", "a.b c", "x"], "keys": "cgeX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cwX.esc-2.1", "before": ["foo bar  baz", "‸  qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ceX.esc-2.1", "before": ["foo bar  baz", "‸  qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-c2wX.esc-2.1", "before": ["foo bar  baz", "‸  qux", "", "a.b c", "x"], "keys": "c2wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-2dw-2.1", "before": ["foo bar  baz", "‸  qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-ywP-2.1", "before": ["foo bar  baz", "‸  qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ceX.esc-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dw-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-de-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-yw-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-d2w-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-2dw-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-d3w-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-2d2w-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc.dot-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "cwX<Esc>.", "tags": ["operator", "special", "cw"]}
+{"id": "word-db-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-d2b-2.2", "before": ["foo bar  baz", " ‸ qux", "", "a.b c", "x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "word-ceX.esc-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-de-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-yw-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-2d2w-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ywP-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-dge-2.3", "before": ["foo bar  baz", "  ‸qux", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-dW-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-2dw-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-d3w-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-db-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-cbX.esc-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "cbX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dge-2.4", "before": ["foo bar  baz", "  q‸ux", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-dw-2.5", "before": ["foo bar  baz", "  qu‸x", "", "a.b c", "x"], "keys": "dw", "tags": ["operator", "special"]}
+{"id": "word-de-2.5", "before": ["foo bar  baz", "  qu‸x", "", "a.b c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-2d2w-2.5", "before": ["foo bar  baz", "  qu‸x", "", "a.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-dwP-2.5", "before": ["foo bar  baz", "  qu‸x", "", "a.b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-ywP-2.5", "before": ["foo bar  baz", "  qu‸x", "", "a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-dge-2.5", "before": ["foo bar  baz", "  qu‸x", "", "a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-3.1", "before": ["foo bar  baz", "  qux", "‸", "a.b c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-2dw-3.1", "before": ["foo bar  baz", "  qux", "‸", "a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-db-3.1", "before": ["foo bar  baz", "  qux", "‸", "a.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-d2b-3.1", "before": ["foo bar  baz", "  qux", "‸", "a.b c", "x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "word-dW-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-yw-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "yw", "tags": ["operator", "special"]}
+{"id": "word-2dw-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-dwP-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-ywP-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-dw.dot-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "dw.", "tags": ["operator", "special"]}
+{"id": "word-dge-4.1", "before": ["foo bar  baz", "  qux", "", "‸a.b c", "x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-de-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-c2wX.esc-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "c2wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-2cwX.esc-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-d2w-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-2d2w-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-db-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-cgeX.esc-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "cgeX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-d2b-4.2", "before": ["foo bar  baz", "  qux", "", "a‸.b c", "x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "word-cWX.esc-4.3", "before": ["foo bar  baz", "  qux", "", "a.‸b c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-dW-4.3", "before": ["foo bar  baz", "  qux", "", "a.‸b c", "x"], "keys": "dW", "tags": ["operator", "special"]}
+{"id": "word-d3w-4.3", "before": ["foo bar  baz", "  qux", "", "a.‸b c", "x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-dwP-4.3", "before": ["foo bar  baz", "  qux", "", "a.‸b c", "x"], "keys": "dwP", "tags": ["operator", "special"]}
+{"id": "word-dw.dot-4.3", "before": ["foo bar  baz", "  qux", "", "a.‸b c", "x"], "keys": "dw.", "tags": ["operator", "special"]}
+{"id": "word-cwX.esc-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cWX.esc-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-de-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-2cwX.esc-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-d2w-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-2dw-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-2d2w-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "2d2w", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ywP-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "ywP", "tags": ["operator", "special"]}
+{"id": "word-dw.dot-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "dw.", "tags": ["operator", "special"]}
+{"id": "word-cgeX.esc-4.4", "before": ["foo bar  baz", "  qux", "", "a.b‸ c", "x"], "keys": "cgeX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cwX.esc-4.5", "before": ["foo bar  baz", "  qux", "", "a.b ‸c", "x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cWX.esc-4.5", "before": ["foo bar  baz", "  qux", "", "a.b ‸c", "x"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-ceX.esc-4.5", "before": ["foo bar  baz", "  qux", "", "a.b ‸c", "x"], "keys": "ceX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-c2wX.esc-4.5", "before": ["foo bar  baz", "  qux", "", "a.b ‸c", "x"], "keys": "c2wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-cwX.esc-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-de-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "de", "tags": ["operator", "special"]}
+{"id": "word-c2wX.esc-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "c2wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-2cwX.esc-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "2cwX<Esc>", "tags": ["operator", "special"]}
+{"id": "word-d2w-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "d2w", "tags": ["operator", "special"]}
+{"id": "word-2dw-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "2dw", "tags": ["operator", "special"]}
+{"id": "word-d3w-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "d3w", "tags": ["operator", "special"]}
+{"id": "word-c3wX.esc-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "c3wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "word-db-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "db", "tags": ["operator", "special"]}
+{"id": "word-dge-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "dge", "tags": ["operator", "special"]}
+{"id": "word-d2b-5.1", "before": ["foo bar  baz", "  qux", "", "a.b c", "‸x"], "keys": "d2b", "tags": ["operator", "special"]}
+{"id": "line-2dd-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2dd", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2d2d-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2d2d", "tags": ["operator", "special", "linewise"]}
+{"id": "line-c2cX.esc-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "c2cX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-2Y-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2SX.esc-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2SX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-D-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "D", "tags": ["operator", "special"]}
+{"id": "line-2.gt.gt-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2>>", "tags": ["operator", "special"]}
+{"id": "line-lt.lt-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "<lt><lt>", "tags": ["operator", "special"]}
+{"id": "line-3.lt.lt-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "3<lt><lt>", "tags": ["operator", "special"]}
+{"id": "line-2.eq.eq-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2==", "tags": ["operator", "special"]}
+{"id": "line-g.tilde.tilde-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "g~~", "tags": ["operator", "special"]}
+{"id": "line-g.tilde.g.tilde-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "g~g~", "tags": ["operator", "special"]}
+{"id": "line-guu-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "guu", "tags": ["operator", "special"]}
+{"id": "line-gqgq-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "gqgq", "tags": ["operator", "special"]}
+{"id": "line-2J-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "2J", "tags": ["operator", "special"]}
+{"id": "line-X-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "X", "tags": ["operator", "special"]}
+{"id": "line-9X-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "9X", "tags": ["operator", "special"]}
+{"id": "line-3sX.esc-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "3sX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-tilde-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "~", "tags": ["operator", "special"]}
+{"id": "line-rZ-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "rZ", "tags": ["operator", "special"]}
+{"id": "line-Xp-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "Xp", "tags": ["operator", "special"]}
+{"id": "line-ddup-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "ddup", "tags": ["operator", "special"]}
+{"id": "line-dk-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "dk", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-d2j-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "d2j", "tags": ["operator", "special"]}
+{"id": "line-ckX.esc-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "ckX<Esc>", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-yk-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "yk", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-gt.j-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": ">j", "tags": ["operator", "special"]}
+{"id": "line-cGX.esc-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "cGX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-yG-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "yG", "tags": ["operator", "special"]}
+{"id": "line-ygg-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "ygg", "tags": ["operator", "special"]}
+{"id": "line-c0X.esc-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "c0X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-3x.dot-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "3x.", "tags": ["operator", "special"]}
+{"id": "line-x3.dot-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "x3.", "tags": ["operator", "special"]}
+{"id": "line-d.cv.j-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "d<C-v>j", "tags": ["operator", "special"]}
+{"id": "line-yvj-1", "before": ["  ‸one", "two", "\tthree", "", "five 5", "six"], "keys": "yvj", "tags": ["operator", "special"]}
+{"id": "line-9dd-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "9dd", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2yy-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "2yy", "tags": ["operator", "special", "linewise"]}
+{"id": "line-Y-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2Y-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "2Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2SX.esc-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "2SX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-3D-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "3D", "tags": ["operator", "special"]}
+{"id": "line-C.sp.X.esc-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "C X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-gt.2.gt-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": ">2>", "tags": ["operator", "special"]}
+{"id": "line-g.tilde.tilde-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "g~~", "tags": ["operator", "special"]}
+{"id": "line-gUgU-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "gUgU", "tags": ["operator", "special"]}
+{"id": "line-g.qm.g.qm-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "g?g?", "tags": ["operator", "special"]}
+{"id": "line-gqq-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "gqq", "tags": ["operator", "special"]}
+{"id": "line-gqgq-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "gqgq", "tags": ["operator", "special"]}
+{"id": "line-gww-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "gww", "tags": ["operator", "special"]}
+{"id": "line-J-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "J", "tags": ["operator", "special"]}
+{"id": "line-2J-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "2J", "tags": ["operator", "special"]}
+{"id": "line-9x-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "9x", "tags": ["operator", "special"]}
+{"id": "line-X-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "X", "tags": ["operator", "special"]}
+{"id": "line-3X-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "3X", "tags": ["operator", "special"]}
+{"id": "line-9X-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "9X", "tags": ["operator", "special"]}
+{"id": "line-s.sp.X.esc-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "s X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-3sX.esc-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "3sX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-tilde-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "~", "tags": ["operator", "special"]}
+{"id": "line-3.tilde-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "3~", "tags": ["operator", "special"]}
+{"id": "line-xp-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "xp", "tags": ["operator", "special"]}
+{"id": "line-ddu-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "ddu", "tags": ["operator", "special"]}
+{"id": "line-yyjp-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "yyjp", "tags": ["operator", "special"]}
+{"id": "line-yj-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "yj", "tags": ["operator", "special"]}
+{"id": "line-dG-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "dG", "tags": ["operator", "special"]}
+{"id": "line-dgg-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "dgg", "tags": ["operator", "special"]}
+{"id": "line-cGX.esc-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "cGX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-d.dollar-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "d$", "tags": ["operator", "special"]}
+{"id": "line-d.caret-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "d^", "tags": ["operator", "special"]}
+{"id": "line-c.dollar.X.esc-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "c$X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-x3.dot-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "x3.", "tags": ["operator", "special"]}
+{"id": "line-dvj-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "dvj", "tags": ["operator", "special"]}
+{"id": "line-d.cv.j-2", "before": ["  one", "tw‸o", "\tthree", "", "five 5", "six"], "keys": "d<C-v>j", "tags": ["operator", "special"]}
+{"id": "line-2dd-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "2dd", "tags": ["operator", "special", "linewise"]}
+{"id": "line-c2cX.esc-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "c2cX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-yy-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "yy", "tags": ["operator", "special", "linewise"]}
+{"id": "line-y2y-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "y2y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-Y-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2Y-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "2Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2yyp-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "2yyp", "tags": ["operator", "special"]}
+{"id": "line-dd.dot-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "dd.", "tags": ["operator", "special"]}
+{"id": "line-2dd.dot-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "2dd.", "tags": ["operator", "special"]}
+{"id": "line-C.sp.X.esc-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "C X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-gt.2.gt-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": ">2>", "tags": ["operator", "special"]}
+{"id": "line-g.tilde.g.tilde-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "g~g~", "tags": ["operator", "special"]}
+{"id": "line-guu-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "guu", "tags": ["operator", "special"]}
+{"id": "line-2gUU-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "2gUU", "tags": ["operator", "special"]}
+{"id": "line-gugu-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "gugu", "tags": ["operator", "special"]}
+{"id": "line-g.qm.qm-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "g??", "tags": ["operator", "special"]}
+{"id": "line-J-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "J", "tags": ["operator", "special"]}
+{"id": "line-3X-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "3X", "tags": ["operator", "special"]}
+{"id": "line-9sX.esc-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "9sX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-rZ-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "rZ", "tags": ["operator", "special"]}
+{"id": "line-yyjp-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "yyjp", "tags": ["operator", "special"]}
+{"id": "line-dj-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "dj", "tags": ["operator", "special"]}
+{"id": "line-dk-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "dk", "tags": ["operator", "special"]}
+{"id": "line-d2j-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "d2j", "tags": ["operator", "special"]}
+{"id": "line-lt.j-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "<lt>j", "tags": ["operator", "special"]}
+{"id": "line-dG-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "dG", "tags": ["operator", "special"]}
+{"id": "line-dgg-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "dgg", "tags": ["operator", "special"]}
+{"id": "line-cGX.esc-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "cGX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-d.caret-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "d^", "tags": ["operator", "special"]}
+{"id": "line-c.dollar.X.esc-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "c$X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-y0-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "y0", "tags": ["operator", "special"]}
+{"id": "line-y.caret-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "y^", "tags": ["operator", "special"]}
+{"id": "line-x.dot-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "x.", "tags": ["operator", "special"]}
+{"id": "line-yvj-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "yvj", "tags": ["operator", "special"]}
+{"id": "line-cvjX.esc-3", "before": ["  one", "two", "\tt‸hree", "", "five 5", "six"], "keys": "cvjX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-dd-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "dd", "tags": ["operator", "special", "linewise"]}
+{"id": "line-3dd-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "3dd", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2ccX.esc-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "2ccX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-c2cX.esc-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "c2cX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-yy-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "yy", "tags": ["operator", "special", "linewise"]}
+{"id": "line-Y-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2Y-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "2Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-yyP-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "yyP", "tags": ["operator", "special"]}
+{"id": "line-ddp-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "ddp", "tags": ["operator", "special"]}
+{"id": "line-2D-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "2D", "tags": ["operator", "special"]}
+{"id": "line-C.sp.X.esc-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "C X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-lt.lt-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "<lt><lt>", "tags": ["operator", "special"]}
+{"id": "line-3.lt.lt-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "3<lt><lt>", "tags": ["operator", "special"]}
+{"id": "line-2.eq.eq-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "2==", "tags": ["operator", "special"]}
+{"id": "line-gUU-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "gUU", "tags": ["operator", "special"]}
+{"id": "line-2gUU-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "2gUU", "tags": ["operator", "special"]}
+{"id": "line-g.qm.qm-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "g??", "tags": ["operator", "special"]}
+{"id": "line-2g.qm.qm-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "2g??", "tags": ["operator", "special"]}
+{"id": "line-gqgq-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "gqgq", "tags": ["operator", "special"]}
+{"id": "line-J-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "J", "tags": ["operator", "special"]}
+{"id": "line-gJ-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "gJ", "tags": ["operator", "special"]}
+{"id": "line-x-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "x", "tags": ["operator", "special"]}
+{"id": "line-3x-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "3x", "tags": ["operator", "special"]}
+{"id": "line-3X-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "3X", "tags": ["operator", "special"]}
+{"id": "line-tilde-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "~", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-ddup-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "ddup", "tags": ["operator", "special"]}
+{"id": "line-dj-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "dj", "tags": ["operator", "special"]}
+{"id": "line-dgg-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "dgg", "tags": ["operator", "special"]}
+{"id": "line-yG-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "yG", "tags": ["operator", "special"]}
+{"id": "line-d.dollar-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "d$", "tags": ["operator", "special"]}
+{"id": "line-c.caret.X.esc-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "c^X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-y0-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "y0", "tags": ["operator", "special"]}
+{"id": "line-y.caret-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "y^", "tags": ["operator", "special"]}
+{"id": "line-3x.dot-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "3x.", "tags": ["operator", "special"]}
+{"id": "line-dvj-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "dvj", "tags": ["operator", "special"]}
+{"id": "line-cvjX.esc-4", "before": ["  one", "two", "\tthree", "‸", "five 5", "six"], "keys": "cvjX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-d2d-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "d2d", "tags": ["operator", "special", "linewise"]}
+{"id": "line-yy-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "yy", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2Y-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "2Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-yyP-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "yyP", "tags": ["operator", "special"]}
+{"id": "line-ddp-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "ddp", "tags": ["operator", "special"]}
+{"id": "line-ddP-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "ddP", "tags": ["operator", "special"]}
+{"id": "line-2D-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "2D", "tags": ["operator", "special"]}
+{"id": "line-3.lt.lt-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "3<lt><lt>", "tags": ["operator", "special"]}
+{"id": "line-2.eq.eq-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "2==", "tags": ["operator", "special"]}
+{"id": "line-2gUU-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "2gUU", "tags": ["operator", "special"]}
+{"id": "line-2g.qm.qm-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "2g??", "tags": ["operator", "special"]}
+{"id": "line-gqq-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "gqq", "tags": ["operator", "special"]}
+{"id": "line-gqgq-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "gqgq", "tags": ["operator", "special"]}
+{"id": "line-3gJ-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "3gJ", "tags": ["operator", "special"]}
+{"id": "line-x-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "x", "tags": ["operator", "special"]}
+{"id": "line-3x-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "3x", "tags": ["operator", "special"]}
+{"id": "line-9X-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "9X", "tags": ["operator", "special"]}
+{"id": "line-rZ-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "rZ", "tags": ["operator", "special"]}
+{"id": "line-3rZ-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "3rZ", "tags": ["operator", "special"]}
+{"id": "line-xp-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "xp", "tags": ["operator", "special"]}
+{"id": "line-dj-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "dj", "tags": ["operator", "special"]}
+{"id": "line-ckX.esc-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "ckX<Esc>", "tags": ["operator", "special"]}
+{"id": "line-dG-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "dG", "tags": ["operator", "special"]}
+{"id": "line-d.dollar-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "d$", "tags": ["operator", "special"]}
+{"id": "line-d0-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "d0", "tags": ["operator", "special"]}
+{"id": "line-d.caret-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "d^", "tags": ["operator", "special"]}
+{"id": "line-c0X.esc-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "c0X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-y0-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "y0", "tags": ["operator", "special"]}
+{"id": "line-d2.under-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "d2_", "tags": ["operator", "special"]}
+{"id": "line-d.cv.j-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "d<C-v>j", "tags": ["operator", "special"]}
+{"id": "line-yvj-5", "before": ["  one", "two", "\tthree", "", "fi‸ve 5", "six"], "keys": "yvj", "tags": ["operator", "special"]}
+{"id": "line-d2d-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "d2d", "tags": ["operator", "special", "linewise", "expect-fail"]}
+{"id": "line-3dd-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "3dd", "tags": ["operator", "special", "linewise", "expect-fail"]}
+{"id": "line-2d2d-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2d2d", "tags": ["operator", "special", "linewise", "expect-fail"]}
+{"id": "line-c2cX.esc-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "c2cX<Esc>", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-yy-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "yy", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2yy-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2yy", "tags": ["operator", "special", "linewise", "expect-fail"]}
+{"id": "line-Y-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "Y", "tags": ["operator", "special", "linewise"]}
+{"id": "line-2yyp-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2yyp", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-ddP-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "ddP", "tags": ["operator", "special"]}
+{"id": "line-dd.dot-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "dd.", "tags": ["operator", "special"]}
+{"id": "line-2dd.dot-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2dd.", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-S.sp.X.esc-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "S X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-3D-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "3D", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-2.gt.gt-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2>>", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-2.eq.eq-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2==", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-2g.tilde.tilde-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2g~~", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-guu-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "guu", "tags": ["operator", "special"]}
+{"id": "line-gUU-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "gUU", "tags": ["operator", "special"]}
+{"id": "line-g.qm.qm-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "g??", "tags": ["operator", "special"]}
+{"id": "line-g.qm.g.qm-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "g?g?", "tags": ["operator", "special"]}
+{"id": "line-2g.qm.qm-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "2g??", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-gqgq-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "gqgq", "tags": ["operator", "special"]}
+{"id": "line-J-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "J", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-9x-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "9x", "tags": ["operator", "special"]}
+{"id": "line-X-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "X", "tags": ["operator", "special"]}
+{"id": "line-tilde-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "~", "tags": ["operator", "special"]}
+{"id": "line-rZ-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "rZ", "tags": ["operator", "special"]}
+{"id": "line-3rZ-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "3rZ", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-xp-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "xp", "tags": ["operator", "special"]}
+{"id": "line-Xp-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "Xp", "tags": ["operator", "special"]}
+{"id": "line-ddup-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "ddup", "tags": ["operator", "special"]}
+{"id": "line-yyjp-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "yyjp", "tags": ["operator", "special", "expect-fail"]}
+{"id": "line-yk-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "yk", "tags": ["operator", "special"]}
+{"id": "line-dG-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "dG", "tags": ["operator", "special"]}
+{"id": "line-yG-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "yG", "tags": ["operator", "special"]}
+{"id": "line-c0X.esc-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "c0X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-y0-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "y0", "tags": ["operator", "special"]}
+{"id": "line-d.under-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "d_", "tags": ["operator", "special"]}
+{"id": "line-c.under.X.esc-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "c_X<Esc>", "tags": ["operator", "special"]}
+{"id": "line-yvj-6", "before": ["  one", "two", "\tthree", "", "five 5", "si‸x"], "keys": "yvj", "tags": ["operator", "special", "expect-fail"]}
+{"id": "excl-d.lbrace-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.lbrace.X.esc-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "c{X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rpar-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lpar-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d(", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dw-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dw", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2w-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d3w-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d3w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-db-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "db", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "excl-y.slash.third.cr-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "y/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.apos.a-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d'a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.tick.a-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "y`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dV.rbrace-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dV}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dv.slash.third.cr-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dv/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.lbrace-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "excl-dj-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvj-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dvj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dk-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "excl-d.lbrk.lbrk-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d[[", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dgg-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvgg-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dvgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.cv.rbrace-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d<C-v>}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-1.1", "before": ["‸  first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rbrace-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rpar-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2w-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dW-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dW", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.qm.first.cr-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d?first<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.fifth.slash.e.cr-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/fifth/e<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.caret.dollar.cr-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/^$<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.tick.a-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.tick.a-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "y`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.lbrace-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "excl-dj-1.3", "before": ["  ‸first", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lbrace-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.lbrace.X.esc-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "c{X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2w-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d3w-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d3w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dW-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dW", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2b-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2b", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.fifth.slash.e.cr-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/fifth/e<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.caret.dollar.cr-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/^$<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.apos.a-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d'a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.tick.aX.esc-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "c`aX<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dV.rbrace-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dV}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dv.slash.third.cr-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dv/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rbrace-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lbrk.lbrk-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d[[", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-1.5", "before": ["  fi‸rst", "second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rpar-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lpar-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d(", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dw-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dw", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d3w-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d3w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-db-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "db", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.third.cr-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.fifth.slash.e.cr-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/fifth/e<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.apos.a-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d'a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dv.rbrace-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dv}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dV.rbrace-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dV}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rbrace-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvj-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dvj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dk-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvk-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dvk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dgg-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "dgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.cv.rbrace-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d<C-v>}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-2.1", "before": ["  first", "‸second", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rbrace-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lbrace-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.rbrace.X.esc-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "c}X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d3w-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d3w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d5w-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d5w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dW-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "dW", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-db-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "db", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.caret.third.cr-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/^third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.qm.first.cr-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d?first<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.caret.dollar.cr-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d/^$<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.tick.a-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.tick.a-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "y`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dj-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "dj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvj-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "dvj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-2.4", "before": ["  first", "sec‸ond", "", "third x", "  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.rbrace-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "y}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d3w-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d3w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-db-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "db", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2b-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d2b", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.qm.first.cr-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d?first<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.slash.third.cr.X.esc-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "c/third<CR>X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.tick.a-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dV.rbrace-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "dV}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rbrace-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d2}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvj-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "dvj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dk-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "dk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rbrk.rbrk-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d]]", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-4.1", "before": ["  first", "second", "", "‸third x", "  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rbrace-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lbrace-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.lbrace.X.esc-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "c{X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rpar-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lpar-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d(", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d5w-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d5w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.third.cr-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rbrace-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d2}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dj-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "dj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dk-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "dk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvk-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "dvk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lbrk.lbrk-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d[[", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvG-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "dvG", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.cv.rbrace-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d<C-v>}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-4.7", "before": ["  first", "second", "", "third ‸x", "  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.lbrace-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "y{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dw-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "dw", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.qm.first.cr-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "d?first<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.apos.a-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "d'a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.tick.a-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "y`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvj-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "dvj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.rbrk.rbrk-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "d]]", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dG-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "dG", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvgg-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "dvgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-5.1", "before": ["  first", "second", "", "third x", "‸  fourth", "", "", "fifth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.rbrace-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "y}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.lbrace-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "y{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.lbrace.X.esc-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "c{X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lpar-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "d(", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dw-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "dw", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d5w-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "d5w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.slash.third.cr-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "y/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.tick.aX.esc-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "c`aX<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dv.rbrace-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "dv}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvj-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "dvj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvk-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "dvk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lbrk.lbrk-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "d[[", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dgg-5.3", "before": ["  first", "second", "", "third x", "  ‸fourth", "", "", "fifth"], "keys": "dgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.lpar-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d(", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dW-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "dW", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-db-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "db", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2b-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d2b", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.caret.third.cr-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d/^third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.qm.first.cr-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d?first<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.slash.caret.dollar.cr-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d/^$<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.slash.third.cr.X.esc-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "c/third<CR>X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.apos.a-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d'a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dV.rbrace-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "dV}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.lbrace-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d2{", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvk-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "dvk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dG-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "dG", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvgg-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "dvgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.cv.rbrace-5.4", "before": ["  first", "second", "", "third x", "  f‸ourth", "", "", "fifth"], "keys": "d<C-v>}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-y.rbrace-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "y}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.lbrace.X.esc-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "c{X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d5w-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "d5w", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dW-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dW", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-db-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "db", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.slash.third.cr.X.esc-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "c/third<CR>X<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.tick.a-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "d`a", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-c.tick.aX.esc-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "c`aX<Esc>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dv.rbrace-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dv}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dv.slash.third.cr-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dv/third<CR>", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rbrace-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "d2}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "excl-dj-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dj", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "excl-dk-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dk", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dG-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dG", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-dvgg-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "dvgg", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d.cv.rbrace-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "d<C-v>}", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust"]}
+{"id": "excl-d2.rpar-8.3", "before": ["  first", "second", "", "third x", "  fourth", "", "", "fi‸fth"], "keys": "d2)", "marks": {"a": [4, 1]}, "tags": ["operator", "special", "exclusive-adjust", "expect-fail"]}
+{"id": "cw-on-blank-changes-one-blank", "before": ["a‸   b"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cw-count-on-blank", "before": ["a‸   b c"], "keys": "2cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cw-last-char-of-word", "before": ["fo‸o bar"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cw-single-char-word", "before": ["a ‸b c"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cW-punct", "before": ["‸a.b,c d"], "keys": "cWX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cw-punct", "before": ["‸a.b,c d"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cw-end-of-line-count", "before": ["one ‸two", "three four"], "keys": "c2wX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "cw-does-not-eat-newline", "before": ["one ‸two", "three"], "keys": "cwX<Esc>", "tags": ["operator", "special", "cw"]}
+{"id": "dw-last-word-keeps-newline", "before": ["one ‸two", "three"], "keys": "dw", "tags": ["operator", "special", "dw"]}
+{"id": "dw-last-word-trailing-space", "before": ["one ‸two  ", "three"], "keys": "dw", "tags": ["operator", "special", "dw"]}
+{"id": "d2w-last-word-joins", "before": ["one ‸two", "three four"], "keys": "d2w", "tags": ["operator", "special", "dw"]}
+{"id": "dw-on-empty-line", "before": ["one", "‸", "two"], "keys": "dw", "tags": ["operator", "special", "dw"]}
+{"id": "dw-on-last-empty-line", "before": ["one", "‸"], "keys": "dw", "tags": ["operator", "special", "dw"]}
+{"id": "d2w-over-empty-line", "before": ["one ‸two", "", "three"], "keys": "d2w", "tags": ["operator", "special", "dw"]}
+{"id": "d3w-over-empty-line", "before": ["one ‸two", "", "three four"], "keys": "d3w", "tags": ["operator", "special", "dw"]}
+{"id": "dw-whitespace-only-to-eol", "before": ["one‸   ", "two"], "keys": "dw", "tags": ["operator", "special", "dw"]}
+{"id": "yw-last-word", "before": ["one ‸two", "three"], "keys": "yw", "tags": ["operator", "special", "dw"]}
+{"id": "dw-indent-next-line", "before": ["one ‸two", "   three"], "keys": "dw", "tags": ["operator", "special", "dw"]}
+{"id": "d2w-indent-next-line", "before": ["one ‸two", "   three four"], "keys": "d2w", "tags": ["operator", "special", "dw"]}
+{"id": "dd-last-line-cursor-up", "before": ["one", "  two", "‸three"], "keys": "dd", "tags": ["operator", "special", "dd"]}
+{"id": "dd-only-line", "before": ["‸only"], "keys": "dd", "tags": ["operator", "special", "dd"]}
+{"id": "dd-only-line-put", "before": ["‸only"], "keys": "ddp", "tags": ["operator", "special", "dd"]}
+{"id": "dd-count-too-big", "before": ["one", "‸two", "three"], "keys": "5dd", "tags": ["operator", "special", "dd"]}
+{"id": "dd-cursor-first-nonblank", "before": ["o‸ne", "   two"], "keys": "dd", "tags": ["operator", "special", "dd"]}
+{"id": "cc-keeps-indent-with-ai", "before": ["    in‸dented", "x"], "keys": "ccnew<Esc>", "options": ["autoindent"], "tags": ["operator", "special", "cc", "autoindent"]}
+{"id": "cc-drops-indent-without-ai", "before": ["    in‸dented", "x"], "keys": "ccnew<Esc>", "tags": ["operator", "special", "cc"]}
+{"id": "S-keeps-indent-with-ai", "before": ["\tin‸dented", "x"], "keys": "Snew<Esc>", "options": ["autoindent"], "tags": ["operator", "special", "cc", "autoindent"]}
+{"id": "cc-count-ai", "before": ["  a‸a", "    bb", "cc"], "keys": "2ccnew<Esc>", "options": ["autoindent"], "tags": ["operator", "special", "cc", "autoindent"]}
+{"id": "C-count-joins", "before": ["on‸e", "two", "three"], "keys": "2CX<Esc>", "tags": ["operator", "special", "C"]}
+{"id": "D-count", "before": ["on‸e", "two", "three"], "keys": "2D", "tags": ["operator", "special", "D"]}
+{"id": "Y-is-linewise", "before": ["on‸e two"], "keys": "Yp", "tags": ["operator", "special", "Y"]}
+{"id": "x-count-clamps", "before": ["ab‸cd"], "keys": "5x", "tags": ["operator", "special", "x"]}
+{"id": "X-count-clamps", "before": ["ab‸cd"], "keys": "5X", "tags": ["operator", "special", "x"]}
+{"id": "x-on-empty-line", "before": ["a", "‸", "b"], "keys": "x", "tags": ["operator", "special", "x"]}
+{"id": "x-last-char-cursor-back", "before": ["ab‸c"], "keys": "x", "tags": ["operator", "special", "x"]}
+{"id": "s-count-past-eol", "before": ["a‸bc", "d"], "keys": "9sX<Esc>", "tags": ["operator", "special", "s"]}
+{"id": "operator-count-multiplies", "before": ["‸a b c d e f g h"], "keys": "2d3w", "tags": ["operator", "special", "count"]}
+{"id": "operator-count-register", "before": ["‸a b c d e f g h"], "keys": "\"a2d2w\"ap", "tags": ["operator", "special", "count", "register"]}
+{"id": "count-before-register", "before": ["‸a b c d e f g h"], "keys": "2\"adw\"aP", "tags": ["operator", "special", "count", "register"]}
+{"id": "count-zero-is-motion", "before": ["a b‸ c"], "keys": "d0", "tags": ["operator", "special", "count"]}
+{"id": "count-10w", "before": ["‸a b c d e f g h i j k l"], "keys": "d10w", "tags": ["operator", "special", "count"]}
+{"id": "d-esc-cancels", "before": ["‸abc def"], "keys": "d<Esc>x", "tags": ["operator", "special", "cancel"]}
+{"id": "d-count-esc-cancels", "before": ["‸abc def"], "keys": "2d<Esc>x", "tags": ["operator", "special", "cancel"]}
+{"id": "dd-vs-d-other-op-cancels", "before": ["‸abc", "def"], "keys": "dyx", "tags": ["operator", "special", "cancel", "expect-fail"]}
+{"id": "y-backward-moves-cursor", "before": ["foo ‸bar"], "keys": "yb", "tags": ["operator", "special", "yank"]}
+{"id": "y-forward-keeps-cursor", "before": ["foo ‸bar baz"], "keys": "yw", "tags": ["operator", "special", "yank"]}
+{"id": "yk-moves-to-first-line", "before": ["one", "tw‸o"], "keys": "yk", "tags": ["operator", "special", "yank"]}
+{"id": "yip-cursor", "before": ["a", "b‸b", "c", "", "d"], "keys": "yip", "tags": ["operator", "special", "yank"]}
+{"id": "y-brace-back", "before": ["a", "", "b", "c‸c"], "keys": "y{", "tags": ["operator", "special", "yank"]}
+{"id": "gu-cursor-stays-start", "before": ["FOO B‸AR BAZ"], "keys": "guiw", "tags": ["operator", "special", "case"]}
+{"id": "gU-backward-cursor", "before": ["foo bar‸ baz"], "keys": "gUb", "tags": ["operator", "special", "case"]}
+{"id": "tilde-op-needs-tildeop", "before": ["‸foo bar"], "keys": "~w", "tags": ["operator", "special", "case"]}
+{"id": "tilde-op-with-tildeop", "before": ["‸foo bar"], "keys": "~w", "options": ["tildeop"], "tags": ["operator", "special", "case", "tildeop", "option"]}
+{"id": "tilde-tilde-with-tildeop", "before": ["‸foo bar", "baz"], "keys": "~~", "options": ["tildeop"], "tags": ["operator", "special", "case", "tildeop", "option"]}
+{"id": "g-tilde-multibyte", "before": ["‸éÀß ǆ ω"], "keys": "g~$", "tags": ["operator", "special", "case", "multibyte"]}
+{"id": "gU-eszett", "before": ["‸straße"], "keys": "gUiw", "tags": ["operator", "special", "case", "multibyte"]}
+{"id": "rot13-nonalpha", "before": ["‸Hello, Wörld 123!"], "keys": "g??", "tags": ["operator", "special", "rot13"]}
+{"id": "shift-count-lines", "before": ["‸a", "b", "c", "d"], "keys": "3>>", "tags": ["operator", "special", "shift"]}
+{"id": "shift-empty-line-untouched", "before": ["‸a", "", "c"], "keys": ">2j", "tags": ["operator", "special", "shift"]}
+{"id": "shift-left-partial", "before": ["   ‸a", "\tb", " c"], "keys": "<lt>2j", "tags": ["operator", "special", "shift"]}
+{"id": "shift-op-count-motion", "before": ["‸a", "b", "c", "d", "e"], "keys": "2>2j", "tags": ["operator", "special", "shift"]}
+{"id": "d-search-offset-linewise", "before": ["‸one", "two", "three", "four"], "keys": "d/thr/+0<CR>", "tags": ["operator", "special", "search-motion"]}
+{"id": "d-search-end-inclusive", "before": ["‸one two three"], "keys": "d/two/e<CR>", "tags": ["operator", "special", "search-motion"]}
+{"id": "d-search-backward", "before": ["one two ‸three"], "keys": "d?one<CR>", "tags": ["operator", "special", "search-motion"]}
+{"id": "d-search-wraps", "before": ["one two ‸three"], "keys": "d/one<CR>", "tags": ["operator", "special", "search-motion"]}
+{"id": "d-n", "before": ["‸one two one two one"], "keys": "/two<CR>0dn", "tags": ["operator", "special", "search-motion"]}
+{"id": "c-star", "before": ["‸foo bar foo"], "keys": "c*X<Esc>", "tags": ["operator", "special", "search-motion"]}
+{"id": "d-backtick-mark-backward", "before": ["one ‸two three"], "keys": "wmaggd`a", "tags": ["operator", "special", "mark-motion"]}
+{"id": "d-apostrophe-mark-linewise", "before": ["one", "t‸wo", "three", "four"], "keys": "majjd'a", "tags": ["operator", "special", "mark-motion"]}
+{"id": "d-semicolon-after-t", "before": ["‸a,b,c,d"], "keys": "t,d;", "tags": ["operator", "special", "find"]}
+{"id": "dh-at-col1-silent", "before": ["‸abc"], "keys": "dh", "tags": ["operator", "special"]}
+{"id": "dl-last-char", "before": ["ab‸c"], "keys": "dl", "tags": ["operator", "special"]}
+{"id": "d-dollar-count", "before": ["a‸b", "cd", "ef"], "keys": "d2$", "tags": ["operator", "special"]}
+{"id": "d-bar", "before": ["abcdefgh‸i"], "keys": "d3|", "tags": ["operator", "special"]}
+{"id": "d-bar-forward", "before": ["a‸bcdefghi"], "keys": "d6|", "tags": ["operator", "special"]}
+{"id": "dk-first-line-fails", "before": ["‸abc", "def"], "keys": "dk", "tags": ["operator", "special", "expect-fail"]}
+{"id": "dj-last-line-fails", "before": ["abc", "‸def"], "keys": "dj", "tags": ["operator", "special", "expect-fail"]}
+{"id": "dG-count", "before": ["a", "‸b", "c", "d"], "keys": "d3G", "tags": ["operator", "special"]}
+{"id": "d-H-L", "before": ["a", "‸b", "c", "d"], "keys": "dL", "size": [10, 40], "tags": ["operator", "special"]}
+{"id": "d-pct", "before": ["x ‸(a (b) c) y"], "keys": "d%", "tags": ["operator", "special"]}
+{"id": "c-pct-back", "before": ["x (a (b) c‸) y"], "keys": "c%X<Esc>", "tags": ["operator", "special"]}

@@ -1,0 +1,20 @@
+<idea-plugin>
+    <dependencies>
+        <module name="vimjet.engine"/>
+        <module name="intellij.platform.frontend"/>
+    </dependencies>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <editorFactoryListener implementation="org.vimjet.ide.VimEditorListener"/>
+        <statusBarWidgetFactory id="VimJetMode" implementation="org.vimjet.ide.VimModeWidgetFactory"/>
+    </extensions>
+
+    <actions>
+        <action id="org.vimjet.Toggle" class="org.vimjet.ide.VimJetToggleAction" text="VimJet Emulation"
+                icon="/icons/vimjet.svg"
+                description="Turn Vim-style modal editing on or off">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="control alt shift V"/>
+        </action>
+    </actions>
+</idea-plugin>

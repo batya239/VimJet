@@ -1,0 +1,878 @@
+{"id": "vU-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vU", "tags": ["visual", "char"]}
+{"id": "vd.dot-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vd.", "tags": ["visual", "char"]}
+{"id": "vd1v-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vd1v", "tags": ["visual", "char"]}
+{"id": "vex-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vex", "tags": ["visual", "char"]}
+{"id": "vep-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vep", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "char"]}
+{"id": "vbgw-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vbgw", "tags": ["visual", "char"]}
+{"id": "v0yu-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v0yu", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjj.quote.under.d-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjj\"_d", "tags": ["visual", "char"]}
+{"id": "vjjgn-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjjgn", "tags": ["visual", "char", "expect-fail"]}
+{"id": "viwrX-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viwrX", "tags": ["visual", "char"]}
+{"id": "viwR.bang.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viwR!<Esc>", "tags": ["visual", "char"]}
+{"id": "viwY-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viwY", "tags": ["visual", "char"]}
+{"id": "viwgn-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viwgn", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vawv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vawv", "tags": ["visual", "char"]}
+{"id": "vGdp-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vGdp", "tags": ["visual", "char"]}
+{"id": "vGpgv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vGpgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "char"]}
+{"id": "vGg.ca-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vGg<C-a>", "tags": ["visual", "char"]}
+{"id": "vggygv.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vggygv<Esc>", "tags": ["visual", "char"]}
+{"id": "v.rbrace.Y-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v}Y", "tags": ["visual", "char"]}
+{"id": "v.rbrace.gn-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v}gn", "tags": ["visual", "char", "expect-fail"]}
+{"id": "v.rbrace.i.lpar-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v}i(", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjodu-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjodu", "tags": ["visual", "char"]}
+{"id": "vjojyj.dot-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjojyj.", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjojpgv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjojpgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "char"]}
+{"id": "Vjc.bang.esc.dot-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vjc!<Esc>.", "tags": ["visual", "line"]}
+{"id": "Vk.cv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vk<C-v>", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vkdgv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vkdgv", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vkaw-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vkaw", "tags": ["visual", "line", "expect-fail"]}
+{"id": "VGU-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "VGU", "tags": ["visual", "line"]}
+{"id": "VggD-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "VggD", "tags": ["visual", "line"]}
+{"id": "Vggy.tick.lt-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vggy`<lt>", "tags": ["visual", "line"]}
+{"id": "V.rbrace.it-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "V}it", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vipc.bang.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vipc!<Esc>", "tags": ["visual", "line"]}
+{"id": "Vip.eq-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vip=", "tags": ["visual", "line"]}
+{"id": "Vip.quote.ay.quote.aP-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vip\"ay\"aP", "tags": ["visual", "line"]}
+{"id": "cv.dgv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>dgv", "tags": ["visual", "block"]}
+{"id": "cv.dollar-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>$", "tags": ["visual", "block"]}
+{"id": "cv.y1v.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>y1v<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jlgq-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlgq", "tags": ["visual", "block"]}
+{"id": "cv.jll3J-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jll3J", "tags": ["visual", "block"]}
+{"id": "cv.jll.quote.under.d-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jll\"_d", "tags": ["visual", "block"]}
+{"id": "cv.jlly1v.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlly1v<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.2j3lX-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>2j3lX", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.2j3lyP-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>2j3lyP", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.j.dollar.g.qm-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>j$g?", "tags": ["visual", "block"]}
+{"id": "cv.j.dollar.esc.gvo.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>j$<Esc>gvo<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.j.dollar.pgv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>j$pgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block"]}
+{"id": "cv.kgq-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>kgq", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.kyu-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>kyu", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.khgJ-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>khgJ", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jloY-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloY", "tags": ["visual", "block"]}
+{"id": "cv.jlo.esc.gvo.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlo<Esc>gvo<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jlOy-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlOy", "tags": ["visual", "block"]}
+{"id": "cv.jloOc.bang.esc.dot-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloOc!<Esc>.", "tags": ["visual", "block"]}
+{"id": "cv.jloOI.bang.esc.j.dot-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloOI!<Esc>j.", "tags": ["visual", "block"]}
+{"id": "cv.jloO.esc.1vd-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloO<Esc>1vd", "tags": ["visual", "block"]}
+{"id": "cv.jbdgv-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jbdgv", "tags": ["visual", "block"]}
+{"id": "cv.jegn-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jegn", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.3j.dollar.o.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3j$o<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jj0s.bang.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jj0s!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jj0Y-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jj0Y", "tags": ["visual", "block"]}
+{"id": "cv.Gx-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>Gx", "tags": ["visual", "block"]}
+{"id": "cv.3jwR.bang.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jwR!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.3jwI.bang.esc-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jwI!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.3jwip-1.7", "before": ["alpha ‸beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jwip", "tags": ["visual", "block"]}
+{"id": "vU-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vU", "tags": ["visual", "char"]}
+{"id": "v.gt.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v>.", "tags": ["visual", "char"]}
+{"id": "vld1v-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vld1v", "tags": ["visual", "char"]}
+{"id": "veygvp-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "veygvp", "tags": ["visual", "char"]}
+{"id": "v0.tilde-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v0~", "tags": ["visual", "char"]}
+{"id": "v0c.bang.esc.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v0c!<Esc>.", "tags": ["visual", "char"]}
+{"id": "vjygvp-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjygvp", "tags": ["visual", "char"]}
+{"id": "vkc.bang.esc.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vkc!<Esc>.", "tags": ["visual", "char"]}
+{"id": "viwgJ-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viwgJ", "tags": ["visual", "char"]}
+{"id": "viw.tilde.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viw~.", "tags": ["visual", "char"]}
+{"id": "viwi.lpar-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "viwi(", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vawab-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vawab", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vGd.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vGd.", "tags": ["visual", "char"]}
+{"id": "vG.eq-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vG=", "tags": ["visual", "char"]}
+{"id": "vgg.colon.s.slash.a.slash.A.slash.g.cr-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vgg:s/a/A/g<CR>", "tags": ["visual", "char"]}
+{"id": "vggpgv-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vggpgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "char"]}
+{"id": "v.rbrace.yP-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v}yP", "tags": ["visual", "char"]}
+{"id": "v.rbrace.I.bang.esc.j.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v}I!<Esc>j.", "tags": ["visual", "char"]}
+{"id": "v3l3J-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v3l3J", "tags": ["visual", "char"]}
+{"id": "v3lyP-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "v3lyP", "tags": ["visual", "char"]}
+{"id": "vjhy.tick.lt-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjhy`<lt>", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjov-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjov", "tags": ["visual", "char"]}
+{"id": "vjodgvd-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjodgvd", "tags": ["visual", "char"]}
+{"id": "vjojg.tilde-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjojg~", "tags": ["visual", "char"]}
+{"id": "vjojygvp-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "vjojygvp", "tags": ["visual", "char"]}
+{"id": "V.quote.ay.quote.aP-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "V\"ay\"aP", "tags": ["visual", "line"]}
+{"id": "Vgw-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vgw", "tags": ["visual", "line"]}
+{"id": "Vi.lpar-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vi(", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vjo-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vjo", "tags": ["visual", "line"]}
+{"id": "Vjiw-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vjiw", "tags": ["visual", "line"]}
+{"id": "Vji.lpar-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vji(", "tags": ["visual", "line", "expect-fail"]}
+{"id": "VkV-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "VkV", "tags": ["visual", "line"]}
+{"id": "Vkdgv-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vkdgv", "tags": ["visual", "line"]}
+{"id": "Vkgv-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vkgv", "tags": ["visual", "line", "expect-fail"]}
+{"id": "V2jC.bang.esc-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "V2jC!<Esc>", "tags": ["visual", "line"]}
+{"id": "VGo.esc-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "VGo<Esc>", "tags": ["visual", "line"]}
+{"id": "VG.eq-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "VG=", "tags": ["visual", "line"]}
+{"id": "VGgw-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "VGgw", "tags": ["visual", "line"]}
+{"id": "Vgg.eq-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vgg=", "tags": ["visual", "line"]}
+{"id": "Vgg.cv-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vgg<C-v>", "tags": ["visual", "line"]}
+{"id": "V.rbrace.y.tick.gt-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "V}y`>", "tags": ["visual", "line"]}
+{"id": "V.rbrace.ca-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "V}<C-a>", "tags": ["visual", "line"]}
+{"id": "Vipx-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "Vipx", "tags": ["visual", "line"]}
+{"id": "cv.y-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>y", "tags": ["visual", "block"]}
+{"id": "cv.s.bang.esc-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>s!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.u-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>u", "tags": ["visual", "block"]}
+{"id": "cv.aw-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>aw", "tags": ["visual", "block"]}
+{"id": "cv.jg.qm-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jg?", "tags": ["visual", "block"]}
+{"id": "cv.j.ca-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>j<C-a>", "tags": ["visual", "block"]}
+{"id": "cv.jlgJ-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlgJ", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jll2.gt-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jll2>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.2j3lg.tilde-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>2j3lg~", "tags": ["visual", "block"]}
+{"id": "cv.j.dollar.gn-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>j$gn", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.kP-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>kP", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block"]}
+{"id": "cv.kR.bang.esc-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>kR!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.kI.bang.esc.j.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>kI!<Esc>j.", "tags": ["visual", "block"]}
+{"id": "cv.jloX-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloX", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlo.tilde.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlo~.", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlo.gt.dot-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlo>.", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jloOpgv-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloOpgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jeX-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jeX", "tags": ["visual", "block"]}
+{"id": "cv.je2.gt-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>je2>", "tags": ["visual", "block"]}
+{"id": "cv.jepgv-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jepgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block"]}
+{"id": "cv.3j.dollar.rX-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3j$rX", "tags": ["visual", "block"]}
+{"id": "cv.3j.dollar.dp-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3j$dp", "tags": ["visual", "block"]}
+{"id": "cv.3j.dollar.g.tilde-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3j$g~", "tags": ["visual", "block"]}
+{"id": "cv.jj0p-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jj0p", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block"]}
+{"id": "cv.jj0.quote.ay.quote.aP-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jj0\"ay\"aP", "tags": ["visual", "block"]}
+{"id": "cv.GX-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>GX", "tags": ["visual", "block"]}
+{"id": "cv.3jws.bang.esc-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jws!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.3jwC.bang.esc-2.5", "before": ["alpha beta gamma", "  de‸lta eps", "", "zeta eta theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jwC!<Esc>", "tags": ["visual", "block"]}
+{"id": "vo.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vo<Esc>", "tags": ["visual", "char"]}
+{"id": "vlO-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vlO", "tags": ["visual", "char"]}
+{"id": "vey-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vey", "tags": ["visual", "char"]}
+{"id": "ve.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "ve<Esc>", "tags": ["visual", "char"]}
+{"id": "ve2.gt-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "ve2>", "tags": ["visual", "char"]}
+{"id": "veaw-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "veaw", "tags": ["visual", "char"]}
+{"id": "vepgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vepgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "char"]}
+{"id": "vbvgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vbvgv", "tags": ["visual", "char"]}
+{"id": "vbyu-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vbyu", "tags": ["visual", "char", "expect-fail"]}
+{"id": "v0Y-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "v0Y", "tags": ["visual", "char"]}
+{"id": "v0.ca-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "v0<C-a>", "tags": ["visual", "char"]}
+{"id": "vjy.tick.lt-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjy`<lt>", "tags": ["visual", "char"]}
+{"id": "vjyP-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjyP", "tags": ["visual", "char"]}
+{"id": "vjdu-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjdu", "tags": ["visual", "char"]}
+{"id": "vjI.bang.esc.j.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjI!<Esc>j.", "tags": ["visual", "char"]}
+{"id": "vjj.gt.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjj>.", "tags": ["visual", "char"]}
+{"id": "vwI.bang.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vwI!<Esc>", "tags": ["visual", "char"]}
+{"id": "viwI.bang.esc.j.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "viwI!<Esc>j.", "tags": ["visual", "char"]}
+{"id": "vawo.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vawo<Esc>", "tags": ["visual", "char"]}
+{"id": "v2jdgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "v2jdgv", "tags": ["visual", "char"]}
+{"id": "v2jaw-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "v2jaw", "tags": ["visual", "char"]}
+{"id": "vgg.tilde-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vgg~", "tags": ["visual", "char"]}
+{"id": "vggaw-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vggaw", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vgggu-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vgggu", "tags": ["visual", "char"]}
+{"id": "vjhS.bang.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjhS!<Esc>", "tags": ["visual", "char"]}
+{"id": "vjh0-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjh0", "tags": ["visual", "char"]}
+{"id": "vjhygvp-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjhygvp", "tags": ["visual", "char"]}
+{"id": "vjoX-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjoX", "tags": ["visual", "char"]}
+{"id": "vjoj.quote.under.d-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjoj\"_d", "tags": ["visual", "char"]}
+{"id": "vjojygvp-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjojygvp", "tags": ["visual", "char"]}
+{"id": "vjojg.ca-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "vjojg<C-a>", "tags": ["visual", "char"]}
+{"id": "VjP-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "VjP", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "line"]}
+{"id": "Vjygvd-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vjygvd", "tags": ["visual", "line"]}
+{"id": "VjI.bang.esc.j.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "VjI!<Esc>j.", "tags": ["visual", "line"]}
+{"id": "Vjg.tilde-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vjg~", "tags": ["visual", "line"]}
+{"id": "Vk.lt-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vk<lt>", "tags": ["visual", "line"]}
+{"id": "VkJgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "VkJgv", "tags": ["visual", "line"]}
+{"id": "Vggvgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vggvgv", "tags": ["visual", "line", "expect-fail"]}
+{"id": "VggI.bang.esc.j.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "VggI!<Esc>j.", "tags": ["visual", "line"]}
+{"id": "Vjo2.gt-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vjo2>", "tags": ["visual", "line"]}
+{"id": "VjoI.bang.esc.j.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "VjoI!<Esc>j.", "tags": ["visual", "line"]}
+{"id": "Vjogw-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vjogw", "tags": ["visual", "line"]}
+{"id": "V.rbrace.3J-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "V}3J", "tags": ["visual", "line"]}
+{"id": "Vipgq-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "Vipgq", "tags": ["visual", "line"]}
+{"id": "cv.I.bang.esc.j.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>I!<Esc>j.", "tags": ["visual", "block"]}
+{"id": "cv.j.esc.1vd-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>j<Esc>1vd", "tags": ["visual", "block"]}
+{"id": "cv.jpgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jpgv", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block"]}
+{"id": "cv.jlX-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlX", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jldgvd-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jldgvd", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jllv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jllv", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jllg.tilde-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jllg~", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jllJgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jllJgv", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.2j3ldgv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>2j3ldgv", "tags": ["visual", "block"]}
+{"id": "cv.kygvp-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>kygvp", "tags": ["visual", "block"]}
+{"id": "cv.khC.bang.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>khC!<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jloP-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloP", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlOv-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jlOv", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jloOx-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloOx", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jloOiw-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jloOiw", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jby-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jby", "tags": ["visual", "block"]}
+{"id": "cv.jbd1v-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jbd1v", "tags": ["visual", "block"]}
+{"id": "cv.jeY-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jeY", "tags": ["visual", "block"]}
+{"id": "cv.jeiw-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jeiw", "tags": ["visual", "block"]}
+{"id": "cv.jeip-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>jeip", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.3j.dollar.esc-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3j$<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.3j.dollar.c.bang.esc.dot-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3j$c!<Esc>.", "tags": ["visual", "block"]}
+{"id": "cv.3jwdu-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jwdu", "tags": ["visual", "block"]}
+{"id": "cv.3jwygvp-4.10", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta ‸theta iota", "ab", "\tkappa\tlam"], "keys": "<C-v>3jwygvp", "tags": ["visual", "block"]}
+{"id": "vd-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vd", "tags": ["visual", "char"]}
+{"id": "vlD-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vlD", "tags": ["visual", "char"]}
+{"id": "ved-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "ved", "tags": ["visual", "char"]}
+{"id": "ve.quote.ay.quote.aP-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "ve\"ay\"aP", "tags": ["visual", "char"]}
+{"id": "vb.cv-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vb<C-v>", "tags": ["visual", "char"]}
+{"id": "vbgw-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vbgw", "tags": ["visual", "char"]}
+{"id": "vbi.lpar-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vbi(", "tags": ["visual", "char", "expect-fail"]}
+{"id": "v.dollar.esc.gv-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v$<Esc>gv", "tags": ["visual", "char"]}
+{"id": "v.dollar.du-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v$du", "tags": ["visual", "char"]}
+{"id": "v0iw-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v0iw", "tags": ["visual", "char"]}
+{"id": "vjgJ-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjgJ", "tags": ["visual", "char"]}
+{"id": "vjA.bang.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjA!<Esc>", "tags": ["visual", "char"]}
+{"id": "vk.tilde-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vk~", "tags": ["visual", "char"]}
+{"id": "vkgU-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vkgU", "tags": ["visual", "char"]}
+{"id": "vjj3J-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjj3J", "tags": ["visual", "char", "expect-fail"]}
+{"id": "viw.cv-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "viw<C-v>", "tags": ["visual", "char"]}
+{"id": "v2jgJ-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v2jgJ", "tags": ["visual", "char"]}
+{"id": "v2jygvd-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v2jygvd", "tags": ["visual", "char"]}
+{"id": "v2jA.bang.esc.u-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v2jA!<Esc>u", "tags": ["visual", "char"]}
+{"id": "v2jg.ca-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v2jg<C-a>", "tags": ["visual", "char"]}
+{"id": "vggc.bang.esc.dot-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vggc!<Esc>.", "tags": ["visual", "char"]}
+{"id": "v.rbrace.dgvd-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v}dgvd", "tags": ["visual", "char"]}
+{"id": "v3lygv.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "v3lygv<Esc>", "tags": ["visual", "char"]}
+{"id": "vjhd.dot-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjhd.", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjhygvp-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjhygvp", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjov-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjov", "tags": ["visual", "char"]}
+{"id": "vjojyP-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "vjojyP", "tags": ["visual", "char"]}
+{"id": "Vk.eq-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "Vk=", "tags": ["visual", "line"]}
+{"id": "Vkc.bang.esc.dot-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "Vkc!<Esc>.", "tags": ["visual", "line"]}
+{"id": "V2jv-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "V2jv", "tags": ["visual", "line"]}
+{"id": "V2j.esc.gvo.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "V2j<Esc>gvo<Esc>", "tags": ["visual", "line"]}
+{"id": "VG.esc.gvo.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "VG<Esc>gvo<Esc>", "tags": ["visual", "line"]}
+{"id": "VG.quote.ay.quote.aP-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "VG\"ay\"aP", "tags": ["visual", "line"]}
+{"id": "VgggU-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "VgggU", "tags": ["visual", "line"]}
+{"id": "Vjogu-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "Vjogu", "tags": ["visual", "line"]}
+{"id": "V.rbrace.yu-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "V}yu", "tags": ["visual", "line", "expect-fail"]}
+{"id": "V.rbrace.du-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "V}du", "tags": ["visual", "line"]}
+{"id": "cv.jlI.bang.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jlI!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jlc.bang.esc.dot-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jlc!<Esc>.", "tags": ["visual", "block"]}
+{"id": "cv.jllygvd-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jllygvd", "tags": ["visual", "block"]}
+{"id": "cv.jllc.bang.esc.u-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jllc!<Esc>u", "tags": ["visual", "block"]}
+{"id": "cv.jllg.ca-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jllg<C-a>", "tags": ["visual", "block"]}
+{"id": "cv.j.dollar.2.gt-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>j$2>", "tags": ["visual", "block"]}
+{"id": "cv.j.dollar.iw-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>j$iw", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.j.dollar.ygvp-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>j$ygvp", "tags": ["visual", "block"]}
+{"id": "cv.j.dollar.g.ca-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>j$g<C-a>", "tags": ["visual", "block"]}
+{"id": "cv.khgn-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>khgn", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlo.quote.ay.quote.aP-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jlo\"ay\"aP", "tags": ["visual", "block"]}
+{"id": "cv.jlOrX-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jlOrX", "tags": ["visual", "block"]}
+{"id": "cv.jlOy.tick.gt-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jlOy`>", "tags": ["visual", "block"]}
+{"id": "cv.jlOI.bang.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jlOI!<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jloOgw-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jloOgw", "tags": ["visual", "block"]}
+{"id": "cv.jbu-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jbu", "tags": ["visual", "block"]}
+{"id": "cv.jby.tick.lt-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jby`<lt>", "tags": ["visual", "block"]}
+{"id": "cv.jbgn-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jbgn", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.je.esc.gvo.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>je<Esc>gvo<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.3j.dollar.esc-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>3j$<Esc>", "tags": ["visual", "block"]}
+{"id": "cv.jj0.lt-5.2", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "a‸b", "\tkappa\tlam"], "keys": "<C-v>jj0<lt>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "vygvd-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vygvd", "tags": ["visual", "char"]}
+{"id": "vlrX-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vlrX", "tags": ["visual", "char"]}
+{"id": "vlO-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vlO", "tags": ["visual", "char"]}
+{"id": "vl.ca-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vl<C-a>", "tags": ["visual", "char"]}
+{"id": "veJ-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "veJ", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vevgv-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vevgv", "tags": ["visual", "char"]}
+{"id": "vb.quote.under.d-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vb\"_d", "tags": ["visual", "char"]}
+{"id": "v.dollar.gn-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "v$gn", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjJ-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjJ", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjR.bang.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjR!<Esc>", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjd1v-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjd1v", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vji.lpar-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vji(", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjj.esc.1vd-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjj<Esc>1vd", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vwy1v.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vwy1v<Esc>", "tags": ["visual", "char"]}
+{"id": "vG.esc.gvo.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vG<Esc>gvo<Esc>", "tags": ["visual", "char"]}
+{"id": "vGi.lpar-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vGi(", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vgg3J-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vgg3J", "tags": ["visual", "char"]}
+{"id": "vjojA.bang.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjojA!<Esc>", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjojc.bang.esc.u-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjojc!<Esc>u", "tags": ["visual", "char", "expect-fail"]}
+{"id": "vjoj.gt.dot-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "vjoj>.", "tags": ["visual", "char", "expect-fail"]}
+{"id": "VgU-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "VgU", "tags": ["visual", "line"]}
+{"id": "Vit-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "Vit", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vkit-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "Vkit", "tags": ["visual", "line", "expect-fail"]}
+{"id": "V2j.eq-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "V2j=", "tags": ["visual", "line", "expect-fail"]}
+{"id": "VG.cv-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "VG<C-v>", "tags": ["visual", "line"]}
+{"id": "VG.quote.under.d-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "VG\"_d", "tags": ["visual", "line"]}
+{"id": "Vgg.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "Vgg<Esc>", "tags": ["visual", "line"]}
+{"id": "Vjodp-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "Vjodp", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vjo.ca-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "Vjo<C-a>", "tags": ["visual", "line", "expect-fail"]}
+{"id": "Vipvgv-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "Vipvgv", "tags": ["visual", "line", "expect-fail"]}
+{"id": "cv.gn-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>gn", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jc.bang.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jc!<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jR.bang.esc-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jR!<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jI.bang.esc.j.dot-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jI!<Esc>j.", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jl.esc.gv-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jl<Esc>gv", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlaw-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jlaw", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jllip-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jllip", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jll.ca-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jll<C-a>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.2j3lv-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>2j3lv", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.kgu-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>kgu", "tags": ["visual", "block"]}
+{"id": "cv.jlo.dollar-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jlo$", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlOU-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jlOU", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jlOrX-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jlOrX", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jloOdgv-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jloOdgv", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jbJ-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jbJ", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jeo-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jeo", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.3j.dollar.p-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>3j$p", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jj0g.qm-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jj0g?", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jj0dp-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jj0dp", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.jj0gn-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>jj0gn", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.G2.gt-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>G2>", "tags": ["visual", "block"]}
+{"id": "cv.GgU-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>GgU", "tags": ["visual", "block"]}
+{"id": "cv.3jwrX-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>3jwrX", "tags": ["visual", "block", "expect-fail"]}
+{"id": "cv.3jwgu-6.3", "before": ["alpha beta gamma", "  delta eps", "", "zeta eta theta iota", "ab", "\tk‸appa\tlam"], "keys": "<C-v>3jwgu", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjc.bang.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjc!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjP-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjP", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.jjI.bang.cr.qm.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjI!<CR>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjdp-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjdp", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjd.dollar.p-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjd$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.d-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$d", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjA.bang.esc.dot-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjA!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlo-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlo", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlI.bang.cr.qm.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlI!<CR>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlI.bang.esc.u-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlI!<Esc>u", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllA.bang.esc.dot-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllA!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.o-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$o", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.O-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$O", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.A.bang.esc.dot-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$A!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.ygg0P-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$ygg0P", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.gt-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jI.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jI<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.y-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$y", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jygg0P-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jygg0P", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jly-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jly", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jl.gt-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jl>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jl.tilde-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jl~", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlU-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlU", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jl.dollar.A.bang.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jl$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.gt-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.p-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$p", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.C.bang.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$C!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.d.dollar.p-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$d$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.dollar.d-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$$d", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.oO.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$oO<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.I.bang.esc.dot-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$I!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhrX-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhrX", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhA.bang.bs.qm.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhA!<BS>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhdp-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhdp", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjh.dollar.A.bang.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjh$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhI.bang.esc.dot-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhI!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllx-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllx", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jlld.dollar.p-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jlld$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllygvp-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllygvp", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jl.gt-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jl>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.3jl.dollar.A.bang.esc-1.2", "before": ["a‸bcdefgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jl$A!<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjy-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjy", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjyP-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjyP", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjO-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjO", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjld-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjld", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjA.bang.esc.dot-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjA!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjl.tilde-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjl~", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlU-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlU", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlo-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlo", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllrX-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllrX", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllyGp-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllyGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.J-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$J", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.p-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$p", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.yP-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$yP", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.x-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$x", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.I.bang.esc.dot-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$I!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.yGp-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$yGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jp-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jp", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.4jP-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jP", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.4jo-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jo", "tags": ["visual", "block"]}
+{"id": "blk-cv.4js.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4js!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jA.bang.bs.qm.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jA!<BS>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jdP-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jdP", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jd.dollar.p-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jd$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.y-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$y", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jld-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jld", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jl.gt-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jl>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlP-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlP", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.4jly.dollar.p-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jly$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlD-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlD", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jld.dollar.p-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jld$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jl2.gt-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jl2>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.yp-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$yp", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.I.bang.esc.u-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$I!<Esc>u", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.yGp-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$yGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlA.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlA!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jl.tilde-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jl~", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.tilde-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$~", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.O-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$O", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.C.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$C!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.s.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$s!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.A.bang.bs.qm.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$A!<BS>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjh.gt-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjh>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhI.bang.esc.u-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhI!<Esc>u", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhygvp-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhygvp", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjh.dollar.A.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjh$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jlld-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jlld", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllo-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllo", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jll.dollar.A.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jll$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllld-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllld", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllygg0P-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllygg0P", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlA.bang.esc-1.5", "before": ["abcd‸efgh", "ab", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlA!<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjP-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjP", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.jjO-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjO", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.d-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$d", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.y-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$y", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj2.gt-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj2>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjg.qm-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjg?", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlU-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlU", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjlJ-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlJ", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjls.bang.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjls!<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjlA.bang.bs.qm.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlA!<BS>?<Esc>", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjldp-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjldp", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjllc.bang.esc.dot-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllc!<Esc>.", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jj.dollar.tilde-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$~", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jd-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jd", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jrX-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jrX", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jyp-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jyp", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jygg0P-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jygg0P", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlrX-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlrX", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jldp-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jldp", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlhd-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlhd", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.s.bang.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$s!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.c.bang.esc.dot-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$c!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.dP-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$dP", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jly.dollar.p-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jly$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jloO.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jloO<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlI.bang.esc.dot-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlI!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.J-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$J", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.I.bang.esc.u-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$I!<Esc>u", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.dollar.A.bang.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhJ-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhJ", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.jjhI.bang.esc.dot-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhI!<Esc>.", "tags": ["visual", "block", "expect-fail"]}
+{"id": "blk-cv.5jllc.bang.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllc!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jlly.dollar.p-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jlly$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jlld.dollar.p-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jlld$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllyGp-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllyGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlU-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlU", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlP-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlP", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlC.bang.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlC!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlc.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlc<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jl.dollar.A.bang.esc-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jl$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlhd-2.2", "before": ["abcdefgh", "a‸b", "abcdefgh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlhd", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.A.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.d-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$d", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlo-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlo", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlC.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlC!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllO-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllO", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllc.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllc<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllc.bang.esc.dot-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllc!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.yP-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$yP", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.dP-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$dP", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.dp-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$dp", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jD-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jD", "tags": ["visual", "block"]}
+{"id": "blk-cv.4js.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4js!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jI.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jI<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jdP-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jdP", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.d-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$d", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jhd-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jhd", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlU-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlU", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlJ-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlJ", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jly.dollar.p-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jly$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlg.qm-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlg?", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.y.dollar.p-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$y$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.I.bang.esc.dot-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$I!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.ygg0P-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$ygg0P", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlrX-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlrX", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jl.dollar.A.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jl$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlg.qm-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlg?", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlyGp-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlyGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.J-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$J", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.C.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$C!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhy.dollar.p-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhy$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhO-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhO", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhC.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhC!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhI.bang.cr.qm.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhI!<CR>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjh.dollar.A.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjh$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjh.dollar.y-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjh$y", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllc.bang.esc-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllc!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllJ-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllJ", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllyp-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllyp", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlyp-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlyp", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jld.dollar.p-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jld$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jlI.bang.esc.dot-3.7", "before": ["abcdefgh", "ab", "abcdef‸gh", "", "abcdefghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jlI!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjd-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjd", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjy.dollar.p-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjy$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjx-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjx", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjdP-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjdP", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlA.bang.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlA!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjly.dollar.p-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjly$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlD-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlD", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlI.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlI<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlA.bang.esc.dot-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlA!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllU-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllU", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjlldP-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjlldP", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjllyGp-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjllyGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.gt-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.y.dollar.p-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$y$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.s.bang.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$s!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.I.bang.cr.qm.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$I!<CR>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.A.bang.esc.dot-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$A!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.jj.dollar.2.gt-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jj$2>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jd-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jd", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jD-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jD", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jc.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jc<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jhd-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jhd", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlo-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlo", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jlO-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jlO", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jldP-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jldP", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jldp-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jldp", "tags": ["visual", "block"]}
+{"id": "blk-cv.4jld.dollar.p-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4jld$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.U-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$U", "tags": ["visual", "block"]}
+{"id": "blk-cv.4j.dollar.lt-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>4j$<lt>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jld-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jld", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlU-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlU", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jls.bang.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jls!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlI.bang.cr.qm.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlI!<CR>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlA.bang.bs.qm.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlA!<BS>?<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlc.bang.esc.dot-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlc!<Esc>.", "tags": ["visual", "block"]}
+{"id": "blk-cv.6jlyGp-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6jlyGp", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.c.bang.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$c!<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.y.dollar.p-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$y$p", "tags": ["visual", "block"]}
+{"id": "blk-cv.6j.dollar.I.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>6j$I<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhp-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhp", "registers": {"\"": {"text": ["12", "3"], "type": "b"}}, "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhI.esc-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhI<Esc>", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjhI.bang.esc.u-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjhI!<Esc>u", "tags": ["visual", "block"]}
+{"id": "blk-cv.jjh.dollar.y-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>jjh$y", "tags": ["visual", "block"]}
+{"id": "blk-cv.5jllo-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>5jllo", "tags": ["visual", "block"]}
+{"id": "blk-cv.3jl.tilde-5.4", "before": ["abcdefgh", "ab", "abcdefgh", "", "abc‸defghij", "a\tb\tc", "日本語abc"], "keys": "<C-v>3jl~", "tags": ["visual", "block"]}
+{"id": "opt-sel.eq.inclusive-viwd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "viwd", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-vllly-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vllly", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-cv.jjlllI.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jjlllI!<Esc>", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-dollar.lx-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lx", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-dollar.lll-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lll", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-dollar.jl-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$jl", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-v.dollar.esc.gv-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$<Esc>gv", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-Vjd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "Vjd", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-vlp-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vlp", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-10.bar-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-cv.10.bar.jd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>10|jd", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-v.dollar.y-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$y", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-vhd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vhd", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-v.dollar.ly-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$ly", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-cv.j.dollar.d-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>j$d", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-cv.jjA.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jjA!<Esc>", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-cv.jllllrX-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jllllrX", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-v.dollar.o.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$o<Esc>", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-10.bar.x-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "10|x", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-dollar.lD-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lD", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-vey-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vey", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-cv.jlllld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlllld", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-cv.jjlllc.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjlllc!<Esc>", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-cv.jlll.dollar.y-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlll$y", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-v.dollar.y.tick.gt-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$y`>", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-v.dollar.esc.gv-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$<Esc>gv", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.inclusive-A.esc.l-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "A<Esc>l", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-dollar.lD-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lD", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.inclusive-dollar.lr.bang-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lr!", "options": ["selection=inclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-vey-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vey", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vjd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vjd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vhd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vhd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-v.dollar.ly-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$ly", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-cv.jj.dollar.A.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jj$A!<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-dollar.li.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$li!<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-dollar.jl-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$jl", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-vly.tick.gt-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vly`>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vlygv-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vlygv", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vly1v-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vly1v", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vlp-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vlp", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-10.bar.ix.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|ix<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-dollar.lD-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lD", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-dollar.l.tilde-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$l~", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-cv.10.bar.jd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>10|jd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vawd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vawd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vjd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vjd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vhd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vhd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-cv.jlllld-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlllld", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-cv.jjlllI.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jjlllI!<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-cv.jllllrX-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jllllrX", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-vly.tick.gt-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vly`>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vly1v-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vly1v", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-Vjd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "Vjd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vlp-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vlp", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-v.dollar.o.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$o<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-dollar.llyl-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$llyl", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-vld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vld", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-v.dollar.y-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$y", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vwd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vwd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-vbd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vbd", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-cv.jlllld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlllld", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-cv.jllllrX-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jllllrX", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-dollar.a.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$a!<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-dollar.lll-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lll", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-cv.jlll.dollar.y-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlll$y", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive-vly.tick.gt-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vly`>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive-cv.8.bar.A.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>8|A!<Esc>", "options": ["selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-vhd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vhd", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-cv.j.dollar.d-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>j$d", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-cv.jjlllc.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jjlllc!<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-cv.jjA.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jjA!<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-cv.jllllrX-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jllllrX", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-vly.tick.gt-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vly`>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-v.dollar.esc.gv-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$<Esc>gv", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-vly1v-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vly1v", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-v.dollar.o.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$o<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-dollar.lr.bang-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lr!", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-cv.8.bar.A.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>8|A!<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-vey-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vey", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-vjd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vjd", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-dollar.a.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$a!<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-cv.jlllo-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-vly.tick.gt-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vly`>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-v.dollar.esc.gv-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$<Esc>gv", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-Vjd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "Vjd", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-A.esc.l-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "A<Esc>l", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-vld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vld", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-viwd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "viwd", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-cv.jjlllc.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjlllc!<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-cv.jj.dollar.A.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jj$A!<Esc>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-dollar.lll-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lll", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-vly.tick.gt-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vly`>", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-v.dollar.esc.gv-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$<Esc>gv", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-vly1v-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vly1v", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-10.bar.p-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "10|p", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.old-dollar.lD-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lD", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.old-dollar.llyl-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$llyl", "options": ["selection=old"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-ve.eq.block-vey-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vey", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-cv.jlllld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlllld", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-cv.kllly-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>kllly", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-dollar.lx-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lx", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-cv.jlllo-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-v.dollar.y.tick.gt-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$y`>", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-dollar.lr.bang-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lr!", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-v.dollar.y-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$y", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-viwd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "viwd", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-vhd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vhd", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-v.dollar.ly-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$ly", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-dollar.lx-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lx", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-dollar.a.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$a!<Esc>", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-cv.jlllo-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-vly.tick.gt-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vly`>", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-dollar.lr.bang-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lr!", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-v.dollar.d-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$d", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-viwd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "viwd", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-vawd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vawd", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-vjd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vjd", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-v.dollar.ly-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$ly", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-cv.jlllld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlllld", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-cv.jjA.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjA!<Esc>", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-cv.jjlllA.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjlllA!<Esc>", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-cv.kllly-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>kllly", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-dollar.lx-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lx", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block-dollar.a.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$a!<Esc>", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-vlp-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vlp", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-10.bar-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "10|", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block-cv.10.bar.jd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>10|jd", "options": ["virtualedit=block"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.all-v.dollar.y-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$y", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.jld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jld", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.jlllld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlllld", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.jllllrX-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jllllrX", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.jlll.dollar.y-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlll$y", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-v.dollar.y.tick.gt-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$y`>", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-vlp-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vlp", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-10.bar.x-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|x", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-A.esc.l-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "A<Esc>l", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.8.bar.A.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>8|A!<Esc>", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-vld-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vld", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-v.dollar.jd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$jd", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.kllly-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>kllly", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-dollar.a.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$a!<Esc>", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.jlllo-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-Vjd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "Vjd", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-cv.dollar.jd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>$jd", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-v.dollar.o.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$o<Esc>", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-dollar.llyl-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$llyl", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-dollar.lr.bang-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lr!", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-viwd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "viwd", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-vhd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vhd", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-vllly-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vllly", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-dollar.jl-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$jl", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.all-cv.dollar.jd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>$jd", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.all-v.dollar.o.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$o<Esc>", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.all-dollar.lr.bang-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lr!", "options": ["virtualedit=all"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vld", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.d-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$d", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vey-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vey", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vawd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vawd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.jd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$jd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vlc.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vlc!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.hd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$hd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vllly-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vllly", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.jld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jld", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jjlllc.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jjlllc!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jjlllI.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jjlllI!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-dollar.lx-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lx", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.jlllo-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-10.bar.x-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|x", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-dollar.l.tilde-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$l~", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.10.bar.jd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>10|jd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.8.bar.A.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>8|A!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vey-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vey", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-viwd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "viwd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.jd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$jd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vhd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vhd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.hd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$hd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.jlllld-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlllld", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jjA.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jjA!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.jllllrX-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jllllrX", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-dollar.li.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$li!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-dollar.lll-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lll", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-v.dollar.o.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$o<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-10.bar.rx-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "10|rx", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-dollar.lD-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lD", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vld", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.d-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$d", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-v.dollar.y-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$y", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vwd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vwd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-vawd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vawd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.jld-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jld", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jjA.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjA!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jj.dollar.A.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jj$A!<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jllllrX-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jllllrX", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-dollar.lll-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lll", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-dollar.jl-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$jl", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jlllo-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlllo", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-cv.jlll.dollar.y-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jlll$y", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-vly1v-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vly1v", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-cv.dollar.jd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>$jd", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.onemore-v.dollar.o.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$o<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.onemore-10.bar.ix.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "10|ix<Esc>", "options": ["virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vawd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vawd", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-v.dollar.hd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$hd", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-cv.jld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jld", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-dollar.a.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$a!<Esc>", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-cv.jlllo-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vlygv-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vlygv", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-10.bar.ix.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|ix<Esc>", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-dollar.l.tilde-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$l~", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vey-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vey", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vlc.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vlc!<Esc>", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vllly-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vllly", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-dollar.jl-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$jl", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vlygv-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vlygv", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-cv.dollar.jd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>$jd", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-10.bar.rx-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "10|rx", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-v.dollar.y-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$y", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-viwd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "viwd", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-vjd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "vjd", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-cv.jjlllc.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjlllc!<Esc>", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-cv.jjA.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jjA!<Esc>", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-cv.jllllrX-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jllllrX", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-dollar.lll-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$lll", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-dollar.jl-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$jl", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-Vjd-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "Vjd", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection", "expect-fail"]}
+{"id": "opt-sel.eq.exclusive.comma.ve-dollar.l.tilde-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$l~", "options": ["selection=exclusive", "virtualedit=onemore"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "selection"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-viwd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "viwd", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-vd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "vd", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-v.dollar.hd-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "v$hd", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jld-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jld", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jjlllI.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jjlllI!<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jllllrX-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jllllrX", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-dollar.lx-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lx", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-dollar.a.bang.esc-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$a!<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-dollar.lll-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "$lll", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jlllo-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "<C-v>jlllo", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-10.bar-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-10.bar.p-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "10|p", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-A.esc.l-1.3", "before": ["ab‸c def", "gh", "", "ijkl mn"], "keys": "A<Esc>l", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-vwd-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vwd", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jlllld-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlllld", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jjA.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jjA!<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jj.dollar.A.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jj$A!<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jjlllI.bang.esc-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jjlllI!<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-dollar.lx-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$lx", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jlll.dollar.y-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "<C-v>jlll$y", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-vly.tick.gt-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "vly`>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-v.dollar.y.tick.gt-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "v$y`>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-10.bar.p-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "10|p", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-dollar.llyl-2.2", "before": ["abc def", "g‸h", "", "ijkl mn"], "keys": "$llyl", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-cv.jj.dollar.A.bang.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "<C-v>jj$A!<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-dollar.jl-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "$jl", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit", "expect-fail"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-v.dollar.y.tick.gt-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$y`>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "opt-ve.eq.block.comma.sel.eq.-v.dollar.o.esc-4.6", "before": ["abc def", "gh", "", "ijkl ‸mn"], "keys": "v$o<Esc>", "options": ["virtualedit=block", "selection=exclusive"], "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["visual", "option", "virtualedit"]}
+{"id": "v-count-reselect-same-size", "before": ["‸abc def ghi", "jkl mno"], "keys": "vllyw1v", "tags": ["visual", "count"]}
+{"id": "v-count-multiplies-size", "before": ["‸abc def ghi jkl mno"], "keys": "vlyw3v", "tags": ["visual", "count"]}
+{"id": "V-count-reselect-lines", "before": ["‸a", "b", "c", "d", "e"], "keys": "Vjyjj1V", "tags": ["visual", "count"]}
+{"id": "v-count-starts-with-n-chars", "before": ["‸abcdef"], "keys": "3v", "tags": ["visual", "count"]}
+{"id": "gv-reselect-char", "before": ["‸abc def"], "keys": "vee<Esc>0gv", "tags": ["visual", "gv"]}
+{"id": "gv-reselect-line", "before": ["‸a", "b", "c"], "keys": "Vj<Esc>Ggv", "tags": ["visual", "gv"]}
+{"id": "gv-reselect-block", "before": ["‸abc", "def", "ghi"], "keys": "<C-v>jl<Esc>Ggv", "tags": ["visual", "gv"]}
+{"id": "gv-swaps-with-current", "before": ["‸abc def ghi"], "keys": "ve<Esc>wwvegv", "tags": ["visual", "gv"]}
+{"id": "gv-after-delete-lines", "before": ["a", "‸b", "c", "d"], "keys": "Vjdgv", "tags": ["visual", "gv"]}
+{"id": "gv-after-put-selects-old-area", "before": ["‸abc def"], "keys": "yiwwviwpgv", "tags": ["visual", "gv"]}
+{"id": "gv-cursor-end-remembered", "before": ["abc ‸def ghi"], "keys": "vb<Esc>$gv", "tags": ["visual", "gv"]}
+{"id": "gv-without-previous-fails", "before": ["‸abc"], "keys": "gv", "tags": ["visual", "gv", "expect-fail"]}
+{"id": "gv-block-dollar-remembered", "before": ["‸ab", "abcd", "abc"], "keys": "<C-v>jj$<Esc>gvd", "tags": ["visual", "gv", "block"]}
+{"id": "o-swaps-ends", "before": ["abc‸def"], "keys": "vllohh", "tags": ["visual"]}
+{"id": "O-in-char-mode-like-o", "before": ["a‸bcdef"], "keys": "vllOh", "tags": ["visual"]}
+{"id": "O-block-swaps-horizontally", "before": ["a‸bcdef", "abcdef"], "keys": "<C-v>jllOd", "tags": ["visual", "block"]}
+{"id": "mode-switch-v-to-V-and-back", "before": ["a‸bc", "def"], "keys": "vjVv", "tags": ["visual"]}
+{"id": "mode-switch-keeps-ends", "before": ["a‸bc", "def"], "keys": "vjl<C-v>d", "tags": ["visual", "block"]}
+{"id": "v-esc-cursor-stays", "before": ["a‸bcdef"], "keys": "vll<Esc>", "tags": ["visual"]}
+{"id": "v-v-ends-visual", "before": ["a‸bcdef"], "keys": "vllv", "tags": ["visual"]}
+{"id": "V-V-ends-visual", "before": ["a‸bcdef"], "keys": "VV", "tags": ["visual"]}
+{"id": "ctrl-v-twice-ends", "before": ["a‸bcdef"], "keys": "<C-v>l<C-v>", "tags": ["visual"]}
+{"id": "marks-lt-gt-order-backward-selection", "before": ["abc ‸def"], "keys": "vb<Esc>", "tags": ["visual", "marks"]}
+{"id": "marks-lt-gt-linewise-columns", "before": ["a‸bc", "def"], "keys": "Vj<Esc>", "tags": ["visual", "marks"]}
+{"id": "marks-lt-gt-jump", "before": ["‸abc def ghi"], "keys": "wve<Esc>0`>", "tags": ["visual", "marks"]}
+{"id": "apostrophe-lt-jump", "before": ["a", "  ‸b", "c"], "keys": "Vj<Esc>gg'>", "tags": ["visual", "marks"]}
+{"id": "colon-in-visual-inserts-range", "before": ["‸a", "b", "c"], "keys": "Vj:", "tags": ["visual", "cmdline"]}
+{"id": "colon-range-after-visual", "before": ["‸a", "b", "c"], "keys": "Vj<Esc>:'<lt>,'>d<CR>", "tags": ["visual", "cmdline"]}
+{"id": "visual-J-joins-selected-lines", "before": ["‸a", "b", "c", "d"], "keys": "VjjJ", "tags": ["visual", "join"]}
+{"id": "visual-J-single-line-joins-next", "before": ["‸a", "b", "c"], "keys": "vJ", "tags": ["visual", "join"]}
+{"id": "visual-gJ", "before": ["‸a", "  b", "c"], "keys": "VjgJ", "tags": ["visual", "join"]}
+{"id": "visual-tilde-block", "before": ["‸abc", "def"], "keys": "l<C-v>j~", "tags": ["visual", "case"]}
+{"id": "visual-u-U", "before": ["‸Abc Def"], "keys": "veUwveu", "tags": ["visual", "case"]}
+{"id": "visual-shift-count", "before": ["‸a", "b"], "keys": "Vj3>", "tags": ["visual", "shift"]}
+{"id": "visual-shift-block-inserts-at-block", "before": ["a‸bc", "abc"], "keys": "<C-v>j>", "tags": ["visual", "shift", "block"]}
+{"id": "visual-shift-left-block", "before": ["a‸    bc", "a    bc"], "keys": "<C-v>j<lt>", "options": ["shiftwidth=2"], "tags": ["visual", "shift", "block"]}
+{"id": "visual-p-replaces-and-swaps-register", "before": ["‸foo bar"], "keys": "yiwwviwp", "tags": ["visual", "put"]}
+{"id": "visual-P-keeps-register", "before": ["‸foo bar"], "keys": "yiwwviwP", "tags": ["visual", "put"]}
+{"id": "visual-p-linewise-into-char", "before": ["‸foo bar", "baz"], "keys": "yyjviwp", "tags": ["visual", "put"]}
+{"id": "visual-p-char-into-linewise", "before": ["‸foo bar", "baz", "qux"], "keys": "yiwjVp", "tags": ["visual", "put"]}
+{"id": "visual-p-block-into-char", "before": ["‸ab", "cd", "xyz"], "keys": "<C-v>jlyGvlp", "tags": ["visual", "put", "block"]}
+{"id": "visual-p-count", "before": ["‸foo bar"], "keys": "yiwwviw3p", "tags": ["visual", "put"]}
+{"id": "visual-p-named-register", "before": ["‸foo bar"], "keys": "\"ayiwwviw\"ap", "tags": ["visual", "put"]}
+{"id": "visual-p-then-dot", "before": ["‸foo bar baz"], "keys": "yiwwviwpw.", "tags": ["visual", "put", "repeat"]}
+{"id": "visual-y-cursor-to-start", "before": ["abc ‸def ghi"], "keys": "vey", "tags": ["visual", "yank"]}
+{"id": "visual-y-backward-cursor", "before": ["abc def‸ ghi"], "keys": "vby", "tags": ["visual", "yank"]}
+{"id": "visual-Y-linewise", "before": ["abc ‸def", "x"], "keys": "vlY", "tags": ["visual", "yank"]}
+{"id": "visual-block-Y", "before": ["a‸bc", "def"], "keys": "<C-v>jlY", "tags": ["visual", "yank", "block"]}
+{"id": "visual-D-char-deletes-lines", "before": ["abc ‸def", "x", "y"], "keys": "vjD", "tags": ["visual"]}
+{"id": "visual-block-D-to-eol", "before": ["a‸bcd", "efgh", "i"], "keys": "<C-v>jD", "tags": ["visual", "block"]}
+{"id": "visual-X-lines", "before": ["abc ‸def", "x", "y"], "keys": "vX", "tags": ["visual"]}
+{"id": "visual-C-char-changes-lines", "before": ["abc ‸def", "x", "y"], "keys": "vjC!<Esc>", "tags": ["visual"]}
+{"id": "visual-block-C-to-eol", "before": ["a‸bcd", "efgh"], "keys": "<C-v>jC!<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-R-S-lines", "before": ["abc ‸def", "x", "y"], "keys": "vjS!<Esc>", "tags": ["visual"]}
+{"id": "visual-block-I-short-line-skipped", "before": ["abc‸d", "a", "abcd"], "keys": "<C-v>jjI!<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-block-A-short-line-padded", "before": ["abc‸d", "a", "abcd"], "keys": "<C-v>jjA!<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-block-dollar-A-no-padding", "before": ["abc‸d", "a", "abcdef"], "keys": "<C-v>jj$A!<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-block-c-short-line-untouched", "before": ["abc‸d", "a", "abcd"], "keys": "<C-v>jjc!<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-block-I-with-cr-only-first-line", "before": ["‸abc", "abc"], "keys": "<C-v>jIx<CR>y<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-block-I-cursor-moved-no-repeat", "before": ["‸abc", "abc"], "keys": "<C-v>jIx<Left>y<Esc>", "tags": ["visual", "block"]}
+{"id": "visual-block-tab-split", "before": ["‸a\tb", "a\tb"], "keys": "l<C-v>jd", "tags": ["visual", "block", "tab"]}
+{"id": "visual-block-tab-partial", "before": ["‸\tab", "\tab"], "keys": "<C-v>jlly", "tags": ["visual", "block", "tab"]}
+{"id": "visual-block-wide-char-half", "before": ["‸a日本", "abcde"], "keys": "l<C-v>jd", "tags": ["visual", "block", "multibyte"]}
+{"id": "visual-block-yank-pads-short", "before": ["‸abcd", "a", "abcd"], "keys": "l<C-v>jjly", "tags": ["visual", "block"]}
+{"id": "visual-block-dollar-yank-no-pad", "before": ["‸abcd", "a", "abcdef"], "keys": "l<C-v>jj$y", "tags": ["visual", "block"]}
+{"id": "visual-block-put-pads-lines", "before": ["‸ab", "cd", "x", ""], "keys": "<C-v>jlyjj$p", "tags": ["visual", "block", "put"]}
+{"id": "visual-block-put-beyond-buffer-end", "before": ["‸ab", "cd"], "keys": "<C-v>jlyGp", "tags": ["visual", "block", "put"]}
+{"id": "visual-block-r-skips-short", "before": ["abc‸d", "a", "abcd"], "keys": "<C-v>jjrX", "tags": ["visual", "block"]}
+{"id": "visual-block-curswant-j", "before": ["abcdef", "ab", "abc‸def"], "keys": "<C-v>kkd", "tags": ["visual", "block"]}
+{"id": "visual-iw-extends", "before": ["‸foo bar baz"], "keys": "viwiwiw", "tags": ["visual", "textobject"]}
+{"id": "visual-ip-extends", "before": ["‸a", "", "b", "", "c"], "keys": "vipipip", "tags": ["visual", "textobject"]}
+{"id": "visual-i-paren-grows", "before": ["((a ‸b) c)"], "keys": "vi(i(", "tags": ["visual", "textobject"]}
+{"id": "visual-a-quote", "before": ["x \"a‸b\" y"], "keys": "va\"", "tags": ["visual", "textobject"]}
+{"id": "visual-star-searches-word-not-selection", "before": ["‸foo bar foo"], "keys": "ve*", "tags": ["visual", "search"]}
+{"id": "visual-slash-extends", "before": ["‸foo bar baz"], "keys": "v/baz<CR>d", "tags": ["visual", "search"]}
+{"id": "visual-n-extends", "before": ["‸foo bar baz bar"], "keys": "/bar<CR>ggvnnd", "tags": ["visual", "search"]}
+{"id": "visual-ends-in-V", "before": ["‸a", "b"], "keys": "Vj", "tags": ["visual"]}
+{"id": "visual-ends-in-block", "before": ["‸ab", "cd"], "keys": "<C-v>jl", "tags": ["visual", "block"]}
+{"id": "visual-ends-in-op-pending-after-register", "before": ["‸ab"], "keys": "v\"a", "tags": ["visual"]}
+{"id": "visual-gJ-keeps-spaces", "before": ["‸a ", " b"], "keys": "VjgJ", "tags": ["visual", "join"]}
+{"id": "visual-ctrl-a", "before": ["‸1 1", "1 1"], "keys": "Vj<C-a>", "tags": ["visual", "increment"]}
+{"id": "visual-g-ctrl-a", "before": ["‸1", "1", "1"], "keys": "Vjjg<C-a>", "tags": ["visual", "increment"]}
+{"id": "visual-block-ctrl-x", "before": ["‸9 5", "9 5"], "keys": "$<C-v>j<C-x>", "tags": ["visual", "increment", "block"]}
+{"id": "visual-dot-repeats-same-size", "before": ["‸abcdef ghijkl"], "keys": "vlldw.", "tags": ["visual", "repeat"]}
+{"id": "visual-linewise-dot", "before": ["‸a", "b", "c", "d", "e"], "keys": "Vjd.", "tags": ["visual", "repeat"]}
+{"id": "visual-block-dot", "before": ["‸abcd", "abcd", "abcd", "abcd"], "keys": "<C-v>jldjj.", "tags": ["visual", "repeat", "block"]}
+{"id": "visual-gq", "before": ["‸aaa bbb ccc", "ddd eee"], "keys": "Vjgq", "options": ["textwidth=10"], "tags": ["visual", "format"]}
+{"id": "visual-eq", "before": ["{", "‸x", "y", "}"], "keys": "Vj=", "options": ["cindent", "shiftwidth=2"], "tags": ["visual", "format"]}

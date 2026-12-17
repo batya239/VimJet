@@ -1,0 +1,691 @@
+{"id": "word-viwiw-1.1", "before": ["‸foo  bar.baz qux ", " x", "", "end"], "keys": "viwiw", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.1", "before": ["‸foo  bar.baz qux ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-vlaw-1.1", "before": ["‸foo  bar.baz qux ", " x", "", "end"], "keys": "vlaw", "tags": ["textobject", "word"]}
+{"id": "word-d3iW-1.1", "before": ["‸foo  bar.baz qux ", " x", "", "end"], "keys": "d3iW", "tags": ["textobject", "word"]}
+{"id": "word-d3aW-1.1", "before": ["‸foo  bar.baz qux ", " x", "", "end"], "keys": "d3aW", "tags": ["textobject", "word"]}
+{"id": "word-vlaW-1.1", "before": ["‸foo  bar.baz qux ", " x", "", "end"], "keys": "vlaW", "tags": ["textobject", "word"]}
+{"id": "word-vliw-1.2", "before": ["f‸oo  bar.baz qux ", " x", "", "end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-yaw-1.2", "before": ["f‸oo  bar.baz qux ", " x", "", "end"], "keys": "yaw", "tags": ["textobject", "word"]}
+{"id": "word-d2aw-1.2", "before": ["f‸oo  bar.baz qux ", " x", "", "end"], "keys": "d2aw", "tags": ["textobject", "word"]}
+{"id": "word-vawaw-1.2", "before": ["f‸oo  bar.baz qux ", " x", "", "end"], "keys": "vawaw", "tags": ["textobject", "word"]}
+{"id": "word-d2iW-1.2", "before": ["f‸oo  bar.baz qux ", " x", "", "end"], "keys": "d2iW", "tags": ["textobject", "word"]}
+{"id": "word-caWX.esc-1.2", "before": ["f‸oo  bar.baz qux ", " x", "", "end"], "keys": "caWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-viw-1.3", "before": ["fo‸o  bar.baz qux ", " x", "", "end"], "keys": "viw", "tags": ["textobject", "word"]}
+{"id": "word-voiw-1.3", "before": ["fo‸o  bar.baz qux ", " x", "", "end"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-voaw-1.3", "before": ["fo‸o  bar.baz qux ", " x", "", "end"], "keys": "voaw", "tags": ["textobject", "word"]}
+{"id": "word-ciWX.esc-1.3", "before": ["fo‸o  bar.baz qux ", " x", "", "end"], "keys": "ciWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-viWiWiW-1.3", "before": ["fo‸o  bar.baz qux ", " x", "", "end"], "keys": "viWiWiW", "tags": ["textobject", "word"]}
+{"id": "word-voaW-1.3", "before": ["fo‸o  bar.baz qux ", " x", "", "end"], "keys": "voaW", "tags": ["textobject", "word"]}
+{"id": "word-d3iw-1.4", "before": ["foo‸  bar.baz qux ", " x", "", "end"], "keys": "d3iw", "tags": ["textobject", "word"]}
+{"id": "word-yaw-1.4", "before": ["foo‸  bar.baz qux ", " x", "", "end"], "keys": "yaw", "tags": ["textobject", "word"]}
+{"id": "word-vhiW-1.4", "before": ["foo‸  bar.baz qux ", " x", "", "end"], "keys": "vhiW", "tags": ["textobject", "word"]}
+{"id": "word-voiW-1.4", "before": ["foo‸  bar.baz qux ", " x", "", "end"], "keys": "voiW", "tags": ["textobject", "word"]}
+{"id": "word-d2aW-1.4", "before": ["foo‸  bar.baz qux ", " x", "", "end"], "keys": "d2aW", "tags": ["textobject", "word"]}
+{"id": "word-d3aW-1.4", "before": ["foo‸  bar.baz qux ", " x", "", "end"], "keys": "d3aW", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.5", "before": ["foo ‸ bar.baz qux ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-voiw-1.5", "before": ["foo ‸ bar.baz qux ", " x", "", "end"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-d2aw-1.5", "before": ["foo ‸ bar.baz qux ", " x", "", "end"], "keys": "d2aw", "tags": ["textobject", "word"]}
+{"id": "word-vhiW-1.5", "before": ["foo ‸ bar.baz qux ", " x", "", "end"], "keys": "vhiW", "tags": ["textobject", "word"]}
+{"id": "word-vliW-1.5", "before": ["foo ‸ bar.baz qux ", " x", "", "end"], "keys": "vliW", "tags": ["textobject", "word"]}
+{"id": "word-vaWaW-1.5", "before": ["foo ‸ bar.baz qux ", " x", "", "end"], "keys": "vaWaW", "tags": ["textobject", "word"]}
+{"id": "word-vliw-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-voaw-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "voaw", "tags": ["textobject", "word"]}
+{"id": "word-viW-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "viW", "tags": ["textobject", "word"]}
+{"id": "word-d2iW-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "d2iW", "tags": ["textobject", "word"]}
+{"id": "word-daW-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "daW", "tags": ["textobject", "word"]}
+{"id": "word-vaWaWaW-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "vaWaWaW", "tags": ["textobject", "word"]}
+{"id": "word-voaW-1.6", "before": ["foo  ‸bar.baz qux ", " x", "", "end"], "keys": "voaW", "tags": ["textobject", "word"]}
+{"id": "word-diw-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "diw", "tags": ["textobject", "word"]}
+{"id": "word-viw-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "viw", "tags": ["textobject", "word"]}
+{"id": "word-ciwX.esc-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "ciwX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-vliw-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-vhaw-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "vhaw", "tags": ["textobject", "word"]}
+{"id": "word-d3iW-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "d3iW", "tags": ["textobject", "word"]}
+{"id": "word-daW-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "daW", "tags": ["textobject", "word"]}
+{"id": "word-caWX.esc-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "caWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-yaW-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "yaW", "tags": ["textobject", "word"]}
+{"id": "word-vlaW-1.7", "before": ["foo  b‸ar.baz qux ", " x", "", "end"], "keys": "vlaW", "tags": ["textobject", "word"]}
+{"id": "word-diw-1.8", "before": ["foo  ba‸r.baz qux ", " x", "", "end"], "keys": "diw", "tags": ["textobject", "word"]}
+{"id": "word-ciwX.esc-1.8", "before": ["foo  ba‸r.baz qux ", " x", "", "end"], "keys": "ciwX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-vliw-1.8", "before": ["foo  ba‸r.baz qux ", " x", "", "end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-voiw-1.8", "before": ["foo  ba‸r.baz qux ", " x", "", "end"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-v2iW-1.8", "before": ["foo  ba‸r.baz qux ", " x", "", "end"], "keys": "v2iW", "tags": ["textobject", "word"]}
+{"id": "word-viWiW-1.8", "before": ["foo  ba‸r.baz qux ", " x", "", "end"], "keys": "viWiW", "tags": ["textobject", "word"]}
+{"id": "word-d3iw-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "d3iw", "tags": ["textobject", "word"]}
+{"id": "word-viwiw-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "viwiw", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-daw-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "daw", "tags": ["textobject", "word"]}
+{"id": "word-viWiWiW-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "viWiWiW", "tags": ["textobject", "word"]}
+{"id": "word-caWX.esc-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "caWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-d2aW-1.9", "before": ["foo  bar‸.baz qux ", " x", "", "end"], "keys": "d2aW", "tags": ["textobject", "word"]}
+{"id": "word-viw-1.10", "before": ["foo  bar.‸baz qux ", " x", "", "end"], "keys": "viw", "tags": ["textobject", "word"]}
+{"id": "word-viwiw-1.10", "before": ["foo  bar.‸baz qux ", " x", "", "end"], "keys": "viwiw", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.10", "before": ["foo  bar.‸baz qux ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-yaw-1.10", "before": ["foo  bar.‸baz qux ", " x", "", "end"], "keys": "yaw", "tags": ["textobject", "word"]}
+{"id": "word-yiW-1.10", "before": ["foo  bar.‸baz qux ", " x", "", "end"], "keys": "yiW", "tags": ["textobject", "word"]}
+{"id": "word-vliw-1.11", "before": ["foo  bar.b‸az qux ", " x", "", "end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-vawaw-1.11", "before": ["foo  bar.b‸az qux ", " x", "", "end"], "keys": "vawaw", "tags": ["textobject", "word"]}
+{"id": "word-v2iW-1.11", "before": ["foo  bar.b‸az qux ", " x", "", "end"], "keys": "v2iW", "tags": ["textobject", "word"]}
+{"id": "word-v2aW-1.11", "before": ["foo  bar.b‸az qux ", " x", "", "end"], "keys": "v2aW", "tags": ["textobject", "word"]}
+{"id": "word-d2iw-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "d2iw", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-yaw-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "yaw", "tags": ["textobject", "word"]}
+{"id": "word-v2aw-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "v2aw", "tags": ["textobject", "word"]}
+{"id": "word-voaw-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "voaw", "tags": ["textobject", "word"]}
+{"id": "word-yiW-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "yiW", "tags": ["textobject", "word"]}
+{"id": "word-v2iW-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "v2iW", "tags": ["textobject", "word"]}
+{"id": "word-viWiWiW-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "viWiWiW", "tags": ["textobject", "word"]}
+{"id": "word-caWX.esc-1.12", "before": ["foo  bar.ba‸z qux ", " x", "", "end"], "keys": "caWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-yiw-1.13", "before": ["foo  bar.baz‸ qux ", " x", "", "end"], "keys": "yiw", "tags": ["textobject", "word"]}
+{"id": "word-d2aw-1.13", "before": ["foo  bar.baz‸ qux ", " x", "", "end"], "keys": "d2aw", "tags": ["textobject", "word"]}
+{"id": "word-viW-1.13", "before": ["foo  bar.baz‸ qux ", " x", "", "end"], "keys": "viW", "tags": ["textobject", "word"]}
+{"id": "word-vliW-1.13", "before": ["foo  bar.baz‸ qux ", " x", "", "end"], "keys": "vliW", "tags": ["textobject", "word"]}
+{"id": "word-v2aW-1.13", "before": ["foo  bar.baz‸ qux ", " x", "", "end"], "keys": "v2aW", "tags": ["textobject", "word"]}
+{"id": "word-diw-1.14", "before": ["foo  bar.baz ‸qux ", " x", "", "end"], "keys": "diw", "tags": ["textobject", "word"]}
+{"id": "word-viw-1.14", "before": ["foo  bar.baz ‸qux ", " x", "", "end"], "keys": "viw", "tags": ["textobject", "word"]}
+{"id": "word-vawaw-1.14", "before": ["foo  bar.baz ‸qux ", " x", "", "end"], "keys": "vawaw", "tags": ["textobject", "word"]}
+{"id": "word-viW-1.14", "before": ["foo  bar.baz ‸qux ", " x", "", "end"], "keys": "viW", "tags": ["textobject", "word"]}
+{"id": "word-vaWaWaW-1.14", "before": ["foo  bar.baz ‸qux ", " x", "", "end"], "keys": "vaWaWaW", "tags": ["textobject", "word"]}
+{"id": "word-yiw-1.15", "before": ["foo  bar.baz q‸ux ", " x", "", "end"], "keys": "yiw", "tags": ["textobject", "word"]}
+{"id": "word-vlaW-1.15", "before": ["foo  bar.baz q‸ux ", " x", "", "end"], "keys": "vlaW", "tags": ["textobject", "word"]}
+{"id": "word-ciwX.esc-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "ciwX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-d3iw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "d3iw", "tags": ["textobject", "word"]}
+{"id": "word-v2iw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "v2iw", "tags": ["textobject", "word"]}
+{"id": "word-viwiwiw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "viwiwiw", "tags": ["textobject", "word"]}
+{"id": "word-vliw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-voiw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-yaw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "yaw", "tags": ["textobject", "word"]}
+{"id": "word-v2aw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "v2aw", "tags": ["textobject", "word"]}
+{"id": "word-voaw-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "voaw", "tags": ["textobject", "word"]}
+{"id": "word-vlaW-1.16", "before": ["foo  bar.baz qu‸x ", " x", "", "end"], "keys": "vlaW", "tags": ["textobject", "word"]}
+{"id": "word-diw-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "diw", "tags": ["textobject", "word"]}
+{"id": "word-vhiw-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "vhiw", "tags": ["textobject", "word"]}
+{"id": "word-vhaw-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "vhaw", "tags": ["textobject", "word"]}
+{"id": "word-vlaw-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "vlaw", "tags": ["textobject", "word"]}
+{"id": "word-d2iW-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "d2iW", "tags": ["textobject", "word"]}
+{"id": "word-caWX.esc-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "caWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-v2aW-1.17", "before": ["foo  bar.baz qux‸ ", " x", "", "end"], "keys": "v2aW", "tags": ["textobject", "word"]}
+{"id": "word-vaw-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "vaw", "tags": ["textobject", "word"]}
+{"id": "word-cawX.esc-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "cawX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-v2aw-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "v2aw", "tags": ["textobject", "word"]}
+{"id": "word-viW-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "viW", "tags": ["textobject", "word"]}
+{"id": "word-v2iW-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "v2iW", "tags": ["textobject", "word"]}
+{"id": "word-viWiW-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "viWiW", "tags": ["textobject", "word"]}
+{"id": "word-voiW-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "voiW", "tags": ["textobject", "word"]}
+{"id": "word-caWX.esc-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "caWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-vaWaWaW-2.1", "before": ["foo  bar.baz qux ", "‸ x", "", "end"], "keys": "vaWaWaW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-ciwX.esc-2.2", "before": ["foo  bar.baz qux ", " ‸x", "", "end"], "keys": "ciwX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-d3aw-2.2", "before": ["foo  bar.baz qux ", " ‸x", "", "end"], "keys": "d3aw", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-viWiW-2.2", "before": ["foo  bar.baz qux ", " ‸x", "", "end"], "keys": "viWiW", "tags": ["textobject", "word"]}
+{"id": "word-vliW-2.2", "before": ["foo  bar.baz qux ", " ‸x", "", "end"], "keys": "vliW", "tags": ["textobject", "word"]}
+{"id": "word-vaWaW-2.2", "before": ["foo  bar.baz qux ", " ‸x", "", "end"], "keys": "vaWaW", "tags": ["textobject", "word"]}
+{"id": "word-ciwX.esc-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "ciwX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-voiw-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-cawX.esc-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "cawX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-d2aw-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "d2aw", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-vhaw-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "vhaw", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-voiW-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "voiW", "tags": ["textobject", "word"]}
+{"id": "word-v2aW-3.1", "before": ["foo  bar.baz qux ", " x", "‸", "end"], "keys": "v2aW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-vliw-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "vliw", "tags": ["textobject", "word"]}
+{"id": "word-voiw-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-viW-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "viW", "tags": ["textobject", "word"]}
+{"id": "word-d3iW-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "d3iW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-voiW-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "voiW", "tags": ["textobject", "word"]}
+{"id": "word-yaW-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "yaW", "tags": ["textobject", "word"]}
+{"id": "word-vhaW-4.1", "before": ["foo  bar.baz qux ", " x", "", "‸end"], "keys": "vhaW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-voiw-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "voiw", "tags": ["textobject", "word"]}
+{"id": "word-yaw-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "yaw", "tags": ["textobject", "word"]}
+{"id": "word-d2aw-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "d2aw", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-d3aw-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "d3aw", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-vhaw-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "vhaw", "tags": ["textobject", "word"]}
+{"id": "word-diW-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "diW", "tags": ["textobject", "word"]}
+{"id": "word-voiW-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "voiW", "tags": ["textobject", "word"]}
+{"id": "word-d2aW-4.2", "before": ["foo  bar.baz qux ", " x", "", "e‸nd"], "keys": "d2aW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-cawX.esc-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "cawX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-vlaw-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "vlaw", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-voaw-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "voaw", "tags": ["textobject", "word"]}
+{"id": "word-ciWX.esc-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "ciWX<Esc>", "tags": ["textobject", "word"]}
+{"id": "word-d3iW-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "d3iW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-vliW-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "vliW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "word-v2aW-4.3", "before": ["foo  bar.baz qux ", " x", "", "en‸d"], "keys": "v2aW", "tags": ["textobject", "word", "expect-fail"]}
+{"id": "sent-d3as-1.1", "before": ["‸One two.  Three four! Five", "six.", "", "Seven."], "keys": "d3as", "tags": ["textobject", "sentence"]}
+{"id": "sent-vis-1.3", "before": ["On‸e two.  Three four! Five", "six.", "", "Seven."], "keys": "vis", "tags": ["textobject", "sentence"]}
+{"id": "sent-vasas-1.3", "before": ["On‸e two.  Three four! Five", "six.", "", "Seven."], "keys": "vasas", "tags": ["textobject", "sentence"]}
+{"id": "sent-yas-1.5", "before": ["One ‸two.  Three four! Five", "six.", "", "Seven."], "keys": "yas", "tags": ["textobject", "sentence"]}
+{"id": "sent-cisX.esc-1.7", "before": ["One tw‸o.  Three four! Five", "six.", "", "Seven."], "keys": "cisX<Esc>", "tags": ["textobject", "sentence"]}
+{"id": "sent-d2is-1.7", "before": ["One tw‸o.  Three four! Five", "six.", "", "Seven."], "keys": "d2is", "tags": ["textobject", "sentence"]}
+{"id": "sent-d2as-1.7", "before": ["One tw‸o.  Three four! Five", "six.", "", "Seven."], "keys": "d2as", "tags": ["textobject", "sentence"]}
+{"id": "sent-vis-1.9", "before": ["One two.‸  Three four! Five", "six.", "", "Seven."], "keys": "vis", "tags": ["textobject", "sentence"]}
+{"id": "sent-vasas-1.9", "before": ["One two.‸  Three four! Five", "six.", "", "Seven."], "keys": "vasas", "tags": ["textobject", "sentence"]}
+{"id": "sent-dis-1.11", "before": ["One two.  ‸Three four! Five", "six.", "", "Seven."], "keys": "dis", "tags": ["textobject", "sentence"]}
+{"id": "sent-yis-1.11", "before": ["One two.  ‸Three four! Five", "six.", "", "Seven."], "keys": "yis", "tags": ["textobject", "sentence"]}
+{"id": "sent-vas-1.11", "before": ["One two.  ‸Three four! Five", "six.", "", "Seven."], "keys": "vas", "tags": ["textobject", "sentence"]}
+{"id": "sent-vasas-1.11", "before": ["One two.  ‸Three four! Five", "six.", "", "Seven."], "keys": "vasas", "tags": ["textobject", "sentence"]}
+{"id": "sent-vis-1.13", "before": ["One two.  Th‸ree four! Five", "six.", "", "Seven."], "keys": "vis", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3is-1.13", "before": ["One two.  Th‸ree four! Five", "six.", "", "Seven."], "keys": "d3is", "tags": ["textobject", "sentence"]}
+{"id": "sent-das-1.13", "before": ["One two.  Th‸ree four! Five", "six.", "", "Seven."], "keys": "das", "tags": ["textobject", "sentence"]}
+{"id": "sent-vas-1.13", "before": ["One two.  Th‸ree four! Five", "six.", "", "Seven."], "keys": "vas", "tags": ["textobject", "sentence"]}
+{"id": "sent-vis-1.15", "before": ["One two.  Thre‸e four! Five", "six.", "", "Seven."], "keys": "vis", "tags": ["textobject", "sentence"]}
+{"id": "sent-yis-1.15", "before": ["One two.  Thre‸e four! Five", "six.", "", "Seven."], "keys": "yis", "tags": ["textobject", "sentence"]}
+{"id": "sent-das-1.15", "before": ["One two.  Thre‸e four! Five", "six.", "", "Seven."], "keys": "das", "tags": ["textobject", "sentence"]}
+{"id": "sent-casX.esc-1.15", "before": ["One two.  Thre‸e four! Five", "six.", "", "Seven."], "keys": "casX<Esc>", "tags": ["textobject", "sentence"]}
+{"id": "sent-vasas-1.15", "before": ["One two.  Thre‸e four! Five", "six.", "", "Seven."], "keys": "vasas", "tags": ["textobject", "sentence"]}
+{"id": "sent-visis-1.19", "before": ["One two.  Three fo‸ur! Five", "six.", "", "Seven."], "keys": "visis", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3is-1.19", "before": ["One two.  Three fo‸ur! Five", "six.", "", "Seven."], "keys": "d3is", "tags": ["textobject", "sentence"]}
+{"id": "sent-vas-1.19", "before": ["One two.  Three fo‸ur! Five", "six.", "", "Seven."], "keys": "vas", "tags": ["textobject", "sentence"]}
+{"id": "sent-d2as-1.19", "before": ["One two.  Three fo‸ur! Five", "six.", "", "Seven."], "keys": "d2as", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3as-1.19", "before": ["One two.  Three fo‸ur! Five", "six.", "", "Seven."], "keys": "d3as", "tags": ["textobject", "sentence"]}
+{"id": "sent-vis-1.21", "before": ["One two.  Three four‸! Five", "six.", "", "Seven."], "keys": "vis", "tags": ["textobject", "sentence"]}
+{"id": "sent-casX.esc-1.21", "before": ["One two.  Three four‸! Five", "six.", "", "Seven."], "keys": "casX<Esc>", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3as-1.21", "before": ["One two.  Three four‸! Five", "six.", "", "Seven."], "keys": "d3as", "tags": ["textobject", "sentence"]}
+{"id": "sent-vasas-1.23", "before": ["One two.  Three four! ‸Five", "six.", "", "Seven."], "keys": "vasas", "tags": ["textobject", "sentence"]}
+{"id": "sent-d2as-1.25", "before": ["One two.  Three four! Fi‸ve", "six.", "", "Seven."], "keys": "d2as", "tags": ["textobject", "sentence"]}
+{"id": "sent-visis-1.26", "before": ["One two.  Three four! Fiv‸e", "six.", "", "Seven."], "keys": "visis", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3as-1.26", "before": ["One two.  Three four! Fiv‸e", "six.", "", "Seven."], "keys": "d3as", "tags": ["textobject", "sentence"]}
+{"id": "sent-vas-2.3", "before": ["One two.  Three four! Five", "si‸x.", "", "Seven."], "keys": "vas", "tags": ["textobject", "sentence"]}
+{"id": "sent-yis-2.4", "before": ["One two.  Three four! Five", "six‸.", "", "Seven."], "keys": "yis", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3is-2.4", "before": ["One two.  Three four! Five", "six‸.", "", "Seven."], "keys": "d3is", "tags": ["textobject", "sentence"]}
+{"id": "sent-d2is-3.1", "before": ["One two.  Three four! Five", "six.", "‸", "Seven."], "keys": "d2is", "tags": ["textobject", "sentence"]}
+{"id": "sent-yis-4.1", "before": ["One two.  Three four! Five", "six.", "", "‸Seven."], "keys": "yis", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3is-4.1", "before": ["One two.  Three four! Five", "six.", "", "‸Seven."], "keys": "d3is", "tags": ["textobject", "sentence"]}
+{"id": "sent-das-4.1", "before": ["One two.  Three four! Five", "six.", "", "‸Seven."], "keys": "das", "tags": ["textobject", "sentence"]}
+{"id": "sent-dis-4.3", "before": ["One two.  Three four! Five", "six.", "", "Se‸ven."], "keys": "dis", "tags": ["textobject", "sentence"]}
+{"id": "sent-d3is-4.3", "before": ["One two.  Three four! Five", "six.", "", "Se‸ven."], "keys": "d3is", "tags": ["textobject", "sentence"]}
+{"id": "sent-vis-4.5", "before": ["One two.  Three four! Five", "six.", "", "Seve‸n."], "keys": "vis", "tags": ["textobject", "sentence"]}
+{"id": "sent-vasas-4.5", "before": ["One two.  Three four! Five", "six.", "", "Seve‸n."], "keys": "vasas", "tags": ["textobject", "sentence"]}
+{"id": "sent-das-4.6", "before": ["One two.  Three four! Five", "six.", "", "Seven‸."], "keys": "das", "tags": ["textobject", "sentence"]}
+{"id": "sent-vas-4.6", "before": ["One two.  Three four! Five", "six.", "", "Seven‸."], "keys": "vas", "tags": ["textobject", "sentence"]}
+{"id": "para-vipip-1", "before": ["‸a", "b", "", "", "c", " ", "d", "", "e"], "keys": "vipip", "tags": ["textobject", "paragraph"]}
+{"id": "para-Vip-1", "before": ["‸a", "b", "", "", "c", " ", "d", "", "e"], "keys": "Vip", "tags": ["textobject", "paragraph"]}
+{"id": "para-vjip-1", "before": ["‸a", "b", "", "", "c", " ", "d", "", "e"], "keys": "vjip", "tags": ["textobject", "paragraph"]}
+{"id": "para-d9ap-1", "before": ["‸a", "b", "", "", "c", " ", "d", "", "e"], "keys": "d9ap", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-vipip-2", "before": ["a", "‸b", "", "", "c", " ", "d", "", "e"], "keys": "vipip", "tags": ["textobject", "paragraph"]}
+{"id": "para-capX.esc-2", "before": ["a", "‸b", "", "", "c", " ", "d", "", "e"], "keys": "capX<Esc>", "tags": ["textobject", "paragraph"]}
+{"id": "para-gUap-2", "before": ["a", "‸b", "", "", "c", " ", "d", "", "e"], "keys": "gUap", "tags": ["textobject", "paragraph"]}
+{"id": "para-yip-3", "before": ["a", "b", "‸", "", "c", " ", "d", "", "e"], "keys": "yip", "tags": ["textobject", "paragraph"]}
+{"id": "para-d9ip-3", "before": ["a", "b", "‸", "", "c", " ", "d", "", "e"], "keys": "d9ip", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-Vap-3", "before": ["a", "b", "‸", "", "c", " ", "d", "", "e"], "keys": "Vap", "tags": ["textobject", "paragraph"]}
+{"id": "para-gt.ap-3", "before": ["a", "b", "‸", "", "c", " ", "d", "", "e"], "keys": ">ap", "tags": ["textobject", "paragraph"]}
+{"id": "para-vip-4", "before": ["a", "b", "", "‸", "c", " ", "d", "", "e"], "keys": "vip", "tags": ["textobject", "paragraph"]}
+{"id": "para-vkip-4", "before": ["a", "b", "", "‸", "c", " ", "d", "", "e"], "keys": "vkip", "tags": ["textobject", "paragraph"]}
+{"id": "para-dap-4", "before": ["a", "b", "", "‸", "c", " ", "d", "", "e"], "keys": "dap", "tags": ["textobject", "paragraph"]}
+{"id": "para-gt.ap-4", "before": ["a", "b", "", "‸", "c", " ", "d", "", "e"], "keys": ">ap", "tags": ["textobject", "paragraph"]}
+{"id": "para-gUap-4", "before": ["a", "b", "", "‸", "c", " ", "d", "", "e"], "keys": "gUap", "tags": ["textobject", "paragraph"]}
+{"id": "para-vkip-5", "before": ["a", "b", "", "", "‸c", " ", "d", "", "e"], "keys": "vkip", "tags": ["textobject", "paragraph"]}
+{"id": "para-vap-5", "before": ["a", "b", "", "", "‸c", " ", "d", "", "e"], "keys": "vap", "tags": ["textobject", "paragraph"]}
+{"id": "para-dap-6", "before": ["a", "b", "", "", "c", "‸ ", "d", "", "e"], "keys": "dap", "tags": ["textobject", "paragraph"]}
+{"id": "para-yip-7", "before": ["a", "b", "", "", "c", " ", "‸d", "", "e"], "keys": "yip", "tags": ["textobject", "paragraph"]}
+{"id": "para-dap-7", "before": ["a", "b", "", "", "c", " ", "‸d", "", "e"], "keys": "dap", "tags": ["textobject", "paragraph"]}
+{"id": "para-d2ap-7", "before": ["a", "b", "", "", "c", " ", "‸d", "", "e"], "keys": "d2ap", "tags": ["textobject", "paragraph"]}
+{"id": "para-Vap-7", "before": ["a", "b", "", "", "c", " ", "‸d", "", "e"], "keys": "Vap", "tags": ["textobject", "paragraph"]}
+{"id": "para-gt.ap-7", "before": ["a", "b", "", "", "c", " ", "‸d", "", "e"], "keys": ">ap", "tags": ["textobject", "paragraph"]}
+{"id": "para-vip-8", "before": ["a", "b", "", "", "c", " ", "d", "‸", "e"], "keys": "vip", "tags": ["textobject", "paragraph"]}
+{"id": "para-vap-8", "before": ["a", "b", "", "", "c", " ", "d", "‸", "e"], "keys": "vap", "tags": ["textobject", "paragraph"]}
+{"id": "para-vjap-8", "before": ["a", "b", "", "", "c", " ", "d", "‸", "e"], "keys": "vjap", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-gUap-8", "before": ["a", "b", "", "", "c", " ", "d", "‸", "e"], "keys": "gUap", "tags": ["textobject", "paragraph"]}
+{"id": "para-d3ip-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": "d3ip", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-yip-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": "yip", "tags": ["textobject", "paragraph"]}
+{"id": "para-vjip-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": "vjip", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-d3ap-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": "d3ap", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-vapap-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": "vapap", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "para-Vap-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": "Vap", "tags": ["textobject", "paragraph"]}
+{"id": "para-gt.ap-9", "before": ["a", "b", "", "", "c", " ", "d", "", "‸e"], "keys": ">ap", "tags": ["textobject", "paragraph"]}
+{"id": "quote-yi.quote-3", "before": ["a ‸\"b c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.apos-3", "before": ["a ‸\"b c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi'", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.tick-3", "before": ["a ‸\"b c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi`", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote-4", "before": ["a \"‸b c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "va\"", "tags": ["textobject", "quote"]}
+{"id": "quote-yi.quote-4", "before": ["a \"‸b c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.apos-4", "before": ["a \"‸b c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi'", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote-5", "before": ["a \"b‸ c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "va\"", "tags": ["textobject", "quote"]}
+{"id": "quote-ci.quote.X.esc-6", "before": ["a \"b ‸c\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "ci\"X<Esc>", "tags": ["textobject", "quote"]}
+{"id": "quote-ci.quote.X.esc-7", "before": ["a \"b c‸\" d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "ci\"X<Esc>", "tags": ["textobject", "quote"]}
+{"id": "quote-di.quote-8", "before": ["a \"b c\"‸ d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote-8", "before": ["a \"b c\"‸ d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "va\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.apos-8", "before": ["a \"b c\"‸ d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "da'", "tags": ["textobject", "quote"]}
+{"id": "quote-da.tick-8", "before": ["a \"b c\"‸ d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "da`", "tags": ["textobject", "quote"]}
+{"id": "quote-ci.quote.X.esc-9", "before": ["a \"b c\" ‸d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "ci\"X<Esc>", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.tick-9", "before": ["a \"b c\" ‸d \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi`", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.quote-10", "before": ["a \"b c\" d‸ \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-v2i.quote-10", "before": ["a \"b c\" d‸ \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "v2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.apos-10", "before": ["a \"b c\" d‸ \"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi'", "tags": ["textobject", "quote"]}
+{"id": "quote-da.quote-11", "before": ["a \"b c\" d ‸\"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote-11", "before": ["a \"b c\" d ‸\"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "va\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.quote.i.quote-11", "before": ["a \"b c\" d ‸\"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "vi\"i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-di.apos-11", "before": ["a \"b c\" d ‸\"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "di'", "tags": ["textobject", "quote"]}
+{"id": "quote-da.tick-11", "before": ["a \"b c\" d ‸\"e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "da`", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote.a.quote-12", "before": ["a \"b c\" d \"‸e\" 'f g' `h` \"i \\\" j\" k \""], "keys": "va\"a\"", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote-13", "before": ["a \"b c\" d \"e‸\" 'f g' `h` \"i \\\" j\" k \""], "keys": "va\"", "tags": ["textobject", "quote"]}
+{"id": "quote-yi.quote-14", "before": ["a \"b c\" d \"e\"‸ 'f g' `h` \"i \\\" j\" k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-d2i.quote-14", "before": ["a \"b c\" d \"e\"‸ 'f g' `h` \"i \\\" j\" k \""], "keys": "d2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.apos-14", "before": ["a \"b c\" d \"e\"‸ 'f g' `h` \"i \\\" j\" k \""], "keys": "da'", "tags": ["textobject", "quote"]}
+{"id": "quote-di.quote-15", "before": ["a \"b c\" d \"e\" ‸'f g' `h` \"i \\\" j\" k \""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.quote-17", "before": ["a \"b c\" d \"e\" 'f‸ g' `h` \"i \\\" j\" k \""], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.quote-17", "before": ["a \"b c\" d \"e\" 'f‸ g' `h` \"i \\\" j\" k \""], "keys": "vi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.tick-17", "before": ["a \"b c\" d \"e\" 'f‸ g' `h` \"i \\\" j\" k \""], "keys": "da`", "tags": ["textobject", "quote"]}
+{"id": "quote-di.apos-18", "before": ["a \"b c\" d \"e\" 'f ‸g' `h` \"i \\\" j\" k \""], "keys": "di'", "tags": ["textobject", "quote"]}
+{"id": "quote-d2i.quote-19", "before": ["a \"b c\" d \"e\" 'f g‸' `h` \"i \\\" j\" k \""], "keys": "d2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-v2i.quote-19", "before": ["a \"b c\" d \"e\" 'f g‸' `h` \"i \\\" j\" k \""], "keys": "v2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.quote-20", "before": ["a \"b c\" d \"e\" 'f g'‸ `h` \"i \\\" j\" k \""], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote-20", "before": ["a \"b c\" d \"e\" 'f g'‸ `h` \"i \\\" j\" k \""], "keys": "va\"", "tags": ["textobject", "quote"]}
+{"id": "quote-d2i.quote-20", "before": ["a \"b c\" d \"e\" 'f g'‸ `h` \"i \\\" j\" k \""], "keys": "d2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-di.quote-21", "before": ["a \"b c\" d \"e\" 'f g' ‸`h` \"i \\\" j\" k \""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-d2i.quote-21", "before": ["a \"b c\" d \"e\" 'f g' ‸`h` \"i \\\" j\" k \""], "keys": "d2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote.a.quote-21", "before": ["a \"b c\" d \"e\" 'f g' ‸`h` \"i \\\" j\" k \""], "keys": "va\"a\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.tick-21", "before": ["a \"b c\" d \"e\" 'f g' ‸`h` \"i \\\" j\" k \""], "keys": "vi`", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.quote.i.quote-22", "before": ["a \"b c\" d \"e\" 'f g' `‸h` \"i \\\" j\" k \""], "keys": "vi\"i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-v2i.quote-22", "before": ["a \"b c\" d \"e\" 'f g' `‸h` \"i \\\" j\" k \""], "keys": "v2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.apos-22", "before": ["a \"b c\" d \"e\" 'f g' `‸h` \"i \\\" j\" k \""], "keys": "da'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-vi.tick-23", "before": ["a \"b c\" d \"e\" 'f g' `h‸` \"i \\\" j\" k \""], "keys": "vi`", "tags": ["textobject", "quote"]}
+{"id": "quote-yi.quote-24", "before": ["a \"b c\" d \"e\" 'f g' `h`‸ \"i \\\" j\" k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.quote.i.quote-24", "before": ["a \"b c\" d \"e\" 'f g' `h`‸ \"i \\\" j\" k \""], "keys": "vi\"i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.apos-24", "before": ["a \"b c\" d \"e\" 'f g' `h`‸ \"i \\\" j\" k \""], "keys": "da'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-di.quote-26", "before": ["a \"b c\" d \"e\" 'f g' `h` \"‸i \\\" j\" k \""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.apos-26", "before": ["a \"b c\" d \"e\" 'f g' `h` \"‸i \\\" j\" k \""], "keys": "da'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-vi.apos-26", "before": ["a \"b c\" d \"e\" 'f g' `h` \"‸i \\\" j\" k \""], "keys": "vi'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-yi.quote-27", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i‸ \\\" j\" k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-v2i.quote-27", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i‸ \\\" j\" k \""], "keys": "v2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-va.quote.a.quote-28", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i ‸\\\" j\" k \""], "keys": "va\"a\"", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-di.tick-28", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i ‸\\\" j\" k \""], "keys": "di`", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-vi.apos-29", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\‸\" j\" k \""], "keys": "vi'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-vi.quote-30", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\"‸ j\" k \""], "keys": "vi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.tick-30", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\"‸ j\" k \""], "keys": "da`", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-yi.quote-31", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" ‸j\" k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-vi.quote.i.quote-31", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" ‸j\" k \""], "keys": "vi\"i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-di.quote-32", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j‸\" k \""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.quote-32", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j‸\" k \""], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-da.apos-32", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j‸\" k \""], "keys": "da'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-di.quote-33", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\"‸ k \""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-yi.quote-33", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\"‸ k \""], "keys": "yi\"", "tags": ["textobject", "quote"]}
+{"id": "quote-v2i.quote-33", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\"‸ k \""], "keys": "v2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-di.apos-33", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\"‸ k \""], "keys": "di'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-vi.quote.i.quote-34", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\" ‸k \""], "keys": "vi\"i\"", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-va.quote.a.quote-34", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\" ‸k \""], "keys": "va\"a\"", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-da.apos-34", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\" ‸k \""], "keys": "da'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-da.quote-35", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\" k‸ \""], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-di.apos-36", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\" k ‸\""], "keys": "di'", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-di.tick-36", "before": ["a \"b c\" d \"e\" 'f g' `h` \"i \\\" j\" k ‸\""], "keys": "di`", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "brk-da.lpar-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar.i.lpar-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lpar.a.lpar-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(a(", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lbrk-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di[", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lbrk-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da[", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va{", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.rbrace-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lt.a.lt-1.1", "before": ["‸f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lpar-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(", "tags": ["textobject", "bracket"]}
+{"id": "brk-dib-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "dib", "tags": ["textobject", "bracket"]}
+{"id": "brk-vab-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vab", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lbrace-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrace.a.lbrace-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{a{", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-ci.lt.X.esc-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci<lt>X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-v3a.lt-1.3", "before": ["f(‸a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lpar-1.5", "before": ["f(a,‸ (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lpar.a.lpar-1.5", "before": ["f(a,‸ (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(a(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vab-1.5", "before": ["f(a,‸ (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vab", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lbrk-1.5", "before": ["f(a,‸ (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lbrace-1.5", "before": ["f(a,‸ (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lt.a.lt-1.5", "before": ["f(a,‸ (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lpar-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di(", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lpar-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lpar-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-dib-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "dib", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.rbrk-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va]", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2i.lbrace-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lbrace-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrace.i.lbrace-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{i{", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lt-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt.i.lt-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lt.a.lt-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-v3a.lt-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.a.lt-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.gt-1.7", "before": ["f(a, (‸b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di>", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2a.lpar-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lpar.i.lpar-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vab-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vab", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lbrk-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.rbrk-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di]", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace.a.lbrace-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va{a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-diB-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "diB", "tags": ["textobject", "bracket"]}
+{"id": "brk-vaB-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vaB", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lt-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lt-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt.i.lt-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.a.lt-1.9", "before": ["f(a, (b)‸, [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lpar-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-ci.lbrk.X.esc-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci[X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lbrk-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket"]}
+{"id": "brk-v3a.lbrk-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rbrk-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va]", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrace-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-v3a.lbrace-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rbrace-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.rbrace-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va}", "tags": ["textobject", "bracket"]}
+{"id": "brk-vaB-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vaB", "tags": ["textobject", "bracket"]}
+{"id": "brk-ci.lt.X.esc-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci<lt>X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lt-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt.a.lt-1.11", "before": ["f(a, (b), ‸[c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lpar-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar.i.lpar-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrk-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va[", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrk.i.lbrk-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi[i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrk.a.lbrk-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrk-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lbrace-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da{", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrace-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-diB-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "diB", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lt-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lt-1.13", "before": ["f(a, (b), [c‸ {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lpar-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar.i.lpar-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lpar.a.lpar-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(a(", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrk-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va[", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrk.a.lbrk-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi[a[", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrace-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lt-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lt.a.lt-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.gt-1.15", "before": ["f(a, (b), [c {‸d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di>", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2i.lpar-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lpar-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lpar-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-v3a.lpar-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-ci.lbrk.X.esc-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci[X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrk.a.lbrk-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi[a[", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lbrace-1.17", "before": ["f(a, (b), [c {d}‸ e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da{", "tags": ["textobject", "bracket"]}
+{"id": "brk-v3a.lpar-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rpar-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di)", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lbrk-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da[", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrace-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va{", "tags": ["textobject", "bracket"]}
+{"id": "brk-ci.lbrace.X.esc-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci{X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lt-1.19", "before": ["f(a, (b), [c {d} e‸]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lpar-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lpar-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrk-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrace-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va{", "tags": ["textobject", "bracket"]}
+{"id": "brk-ci.lbrace.X.esc-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci{X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace.a.lbrace-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va{a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lt-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.gt-1.21", "before": ["f(a, (b), [c {d} e])‸ <x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di>", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrk.a.lbrk-1.23", "before": ["f(a, (b), [c {d} e]) <‸x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lt-1.23", "before": ["f(a, (b), [c {d} e]) <‸x <y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lpar.a.lpar-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-ci.lbrk.X.esc-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "ci[X<Esc>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk.i.lbrk-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi[i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lbrace-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lbrace-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da{", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va{", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2i.lbrace-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lbrace-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rbrace-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lt-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lt-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lt-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2a.lt-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt.a.lt-1.25", "before": ["f(a, (b), [c {d} e]) <x ‸<y>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>a<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lpar-1.27", "before": ["f(a, (b), [c {d} e]) <x <y‸>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rpar-1.27", "before": ["f(a, (b), [c {d} e]) <x <y‸>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va)", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lbrk-1.27", "before": ["f(a, (b), [c {d} e]) <x <y‸>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrace-1.27", "before": ["f(a, (b), [c {d} e]) <x <y‸>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-vaB-1.27", "before": ["f(a, (b), [c {d} e]) <x <y‸>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vaB", "tags": ["textobject", "bracket"]}
+{"id": "brk-yi.lt-1.27", "before": ["f(a, (b), [c {d} e]) <x <y‸>> (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi<lt>", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lpar-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar.a.lpar-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi(a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rpar-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di)", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vab-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vab", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lbrk-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lbrace-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.i.lt-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lt.a.lt-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lt-1.29", "before": ["f(a, (b), [c {d} e]) <x <y>>‸ (", "()", "{", "  a (", "  b", "  )", "}"], "keys": "yi<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lpar-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lpar-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lpar-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lpar.a.lpar-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va(a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lpar-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vab-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vab", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lbrk-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lbrk-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lbrk-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk.i.lbrk-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi[i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rbrk-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "va]", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lbrace-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "d2i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lbrace-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "v3a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lt-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lt-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "da<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.a.lt-1.30", "before": ["f(a, (b), [c {d} e]) <x <y>> ‸(", "()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lpar-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lpar-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "va(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrk.a.lbrk-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "vi[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rbrk-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "va]", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrace-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "vi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.rbrace-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt.i.lt-2.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "‸()", "{", "  a (", "  b", "  )", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lpar-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "da(", "tags": ["textobject", "bracket"]}
+{"id": "brk-dib-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "dib", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrace.i.lbrace-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "vi{i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrace-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "yi{", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.rbrace-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "va}", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lt-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-ci.lt.X.esc-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "ci<lt>X<Esc>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lt.a.lt-2.2", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "(‸)", "{", "  a (", "  b", "  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-ci.lbrk.X.esc-3.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "‸{", "  a (", "  b", "  )", "}"], "keys": "ci[X<Esc>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lbrk-3.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "‸{", "  a (", "  b", "  )", "}"], "keys": "d2i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-diB-3.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "‸{", "  a (", "  b", "  )", "}"], "keys": "diB", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lpar-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "di(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lpar-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "vi(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrk.a.lbrk-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "va[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lbrace-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "va{", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrace.a.lbrace-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "va{a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrace.a.lbrace-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "vi{a{", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.rbrace-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "vi<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lt-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "d2i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.i.lt-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.a.lt-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "vi<lt>a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.gt-4.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "‸  a (", "  b", "  )", "}"], "keys": "di>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-ci.lpar.X.esc-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "ci(X<Esc>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rpar-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "di)", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rpar-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "va)", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lbrk-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "di[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk.i.lbrk-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "vi[i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrk.a.lbrk-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "va[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrk-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrace.i.lbrace-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "vi{i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rbrace-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.lt-4.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  ‸a (", "  b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lpar-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "yi(", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lpar.a.lpar-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "vi(a(", "tags": ["textobject", "bracket"]}
+{"id": "brk-dib-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "dib", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2i.lbrk-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "d2i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lbrk-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "v3a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk.a.lbrk-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "vi[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrace.i.lbrace-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "vi{i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rbrace-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.rbrace-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "va}", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lt-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "da<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lt-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "d2a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.gt-4.5", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a ‸(", "  b", "  )", "}"], "keys": "va>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lpar-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "d2i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vab-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "vab", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.lbrk-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "va[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lbrk-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "d2a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrk.a.lbrk-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "va[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lbrace-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "da{", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.rbrace-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.rbrace-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "va}", "tags": ["textobject", "bracket"]}
+{"id": "brk-diB-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "diB", "tags": ["textobject", "bracket"]}
+{"id": "brk-va.gt-5.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "‸  b", "  )", "}"], "keys": "va>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk-5.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  ‸b", "  )", "}"], "keys": "vi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lbrace-5.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  ‸b", "  )", "}"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-d2a.lbrace-5.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  ‸b", "  )", "}"], "keys": "d2a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.lt-5.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  ‸b", "  )", "}"], "keys": "di<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt-5.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  ‸b", "  )", "}"], "keys": "vi<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-di.rpar-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "di)", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lbrk-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "vi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrk-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "yi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lbrace-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "d2i{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrace.a.lbrace-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "va{a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lbrace-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "v3a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-diB-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "diB", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lt-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "da<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-ci.lt.X.esc-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "ci<lt>X<Esc>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2a.lt-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "d2a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lt.i.lt-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lt.a.lt-6.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "‸  )", "}"], "keys": "va<lt>a<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lpar-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "va(", "tags": ["textobject", "bracket"]}
+{"id": "brk-da.lbrk-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "da[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "vi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk.i.lbrk-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "vi[i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrk-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "yi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lbrk-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "v3a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lbrace-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "v3a{", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrace.a.lbrace-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "vi{a{", "tags": ["textobject", "bracket"]}
+{"id": "brk-di.rbrace-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "di}", "tags": ["textobject", "bracket"]}
+{"id": "brk-vi.lt.i.lt-6.3", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  ‸)", "}"], "keys": "vi<lt>i<lt>", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lpar-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "d2i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lpar-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "v3a(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rpar-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "va)", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vab-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "vab", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-da.lbrk-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "da[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-vi.lbrk-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "vi[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-d2i.lbrk-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "d2i[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.lbrk.a.lbrk-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "va[a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-v3a.lbrk-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "v3a[", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-va.rbrk-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "va]", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-yi.lbrace-7.1", "before": ["f(a, (b), [c {d} e]) <x <y>> (", "()", "{", "  a (", "  b", "  )", "‸}"], "keys": "yi{", "tags": ["textobject", "bracket"]}
+{"id": "tag-vitat-1.1", "before": ["‸<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitat", "tags": ["textobject", "tag"]}
+{"id": "tag-dit-1.3", "before": ["<a‸><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-vit-1.3", "before": ["<a‸><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vit", "tags": ["textobject", "tag"]}
+{"id": "tag-yit-1.3", "before": ["<a‸><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "yit", "tags": ["textobject", "tag"]}
+{"id": "tag-dit-1.5", "before": ["<a><‸b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-dat-1.5", "before": ["<a><‸b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dat", "tags": ["textobject", "tag"]}
+{"id": "tag-citX.esc-1.5", "before": ["<a><‸b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-vitit-1.7", "before": ["<a><b>‸x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitit", "tags": ["textobject", "tag"]}
+{"id": "tag-vatat-1.9", "before": ["<a><b>x<‸/b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vatat", "tags": ["textobject", "tag"]}
+{"id": "tag-v2at-1.9", "before": ["<a><b>x<‸/b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "v2at", "tags": ["textobject", "tag"]}
+{"id": "tag-citX.esc-1.11", "before": ["<a><b>x</b‸> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-1.11", "before": ["<a><b>x</b‸> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag"]}
+{"id": "tag-vat-1.13", "before": ["<a><b>x</b> ‸y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vat", "tags": ["textobject", "tag"]}
+{"id": "tag-yit-1.13", "before": ["<a><b>x</b> ‸y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "yit", "tags": ["textobject", "tag"]}
+{"id": "tag-vitat-1.13", "before": ["<a><b>x</b> ‸y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitat", "tags": ["textobject", "tag"]}
+{"id": "tag-dat-1.15", "before": ["<a><b>x</b> y ‸<c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dat", "tags": ["textobject", "tag"]}
+{"id": "tag-d2at-1.15", "before": ["<a><b>x</b> y ‸<c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "d2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vitit-1.17", "before": ["<a><b>x</b> y <c‸/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitit", "tags": ["textobject", "tag"]}
+{"id": "tag-v2at-1.17", "before": ["<a><b>x</b> y <c‸/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "v2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vititit-1.17", "before": ["<a><b>x</b> y <c‸/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dit-1.19", "before": ["<a><b>x</b> y <c/>‸ <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-vatat-1.19", "before": ["<a><b>x</b> y <c/>‸ <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vatat", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vitat-1.19", "before": ["<a><b>x</b> y <c/>‸ <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitat", "tags": ["textobject", "tag"]}
+{"id": "tag-v2at-1.19", "before": ["<a><b>x</b> y <c/>‸ <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "v2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vititit-1.19", "before": ["<a><b>x</b> y <c/>‸ <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-citX.esc-1.21", "before": ["<a><b>x</b> y <c/> <‸b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-1.23", "before": ["<a><b>x</b> y <c/> <b>‸z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag"]}
+{"id": "tag-citX.esc-1.25", "before": ["<a><b>x</b> y <c/> <b>z<‸/b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-1.25", "before": ["<a><b>x</b> y <c/> <b>z<‸/b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-1.27", "before": ["<a><b>x</b> y <c/> <b>z</b‸></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag"]}
+{"id": "tag-vitit-1.29", "before": ["<a><b>x</b> y <c/> <b>z</b><‸/a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitit", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-1.29", "before": ["<a><b>x</b> y <c/> <b>z</b><‸/a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dat-1.33", "before": ["<a><b>x</b> y <c/> <b>z</b></a> ‸t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dat", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vit-1.33", "before": ["<a><b>x</b> y <c/> <b>z</b></a> ‸t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vatat-1.33", "before": ["<a><b>x</b> y <c/> <b>z</b></a> ‸t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vatat", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-v2at-1.33", "before": ["<a><b>x</b> y <c/> <b>z</b></a> ‸t", "<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "v2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-d2it-2.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "‸<p>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "d2it", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-yit-2.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p‸>", "  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "yit", "tags": ["textobject", "tag"]}
+{"id": "tag-vit-3.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "‸  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vit", "tags": ["textobject", "tag"]}
+{"id": "tag-vitit-3.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "‸  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitit", "tags": ["textobject", "tag"]}
+{"id": "tag-vatat-3.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "‸  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vatat", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-yit-3.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "‸  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "yit", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-3.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "‸  text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dit-3.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  ‸text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-citX.esc-3.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  ‸text", "</p>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-dit-3.5", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  te‸xt", "</p>", "<A>w</a> <br> <d></d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-vit-3.5", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  te‸xt", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vit", "tags": ["textobject", "tag"]}
+{"id": "tag-vititit-3.5", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  te‸xt", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vitat-3.6", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  tex‸t", "</p>", "<A>w</a> <br> <d></d>"], "keys": "vitat", "tags": ["textobject", "tag"]}
+{"id": "tag-vit-4.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "‸</p>", "<A>w</a> <br> <d></d>"], "keys": "vit", "tags": ["textobject", "tag"]}
+{"id": "tag-d2at-4.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "‸</p>", "<A>w</a> <br> <d></d>"], "keys": "d2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vititit-4.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "‸</p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vit-4.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</‸p>", "<A>w</a> <br> <d></d>"], "keys": "vit", "tags": ["textobject", "tag"]}
+{"id": "tag-citX.esc-4.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</‸p>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-d2it-4.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</‸p>", "<A>w</a> <br> <d></d>"], "keys": "d2it", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vititit-4.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</‸p>", "<A>w</a> <br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dat-4.4", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p‸>", "<A>w</a> <br> <d></d>"], "keys": "dat", "tags": ["textobject", "tag"]}
+{"id": "tag-citX.esc-4.4", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p‸>", "<A>w</a> <br> <d></d>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-vitit-4.4", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p‸>", "<A>w</a> <br> <d></d>"], "keys": "vitit", "tags": ["textobject", "tag"]}
+{"id": "tag-vatat-5.1", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "‸<A>w</a> <br> <d></d>"], "keys": "vatat", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dit-5.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A‸>w</a> <br> <d></d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-v2at-5.3", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A‸>w</a> <br> <d></d>"], "keys": "v2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-yit-5.5", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w‸</a> <br> <d></d>"], "keys": "yit", "tags": ["textobject", "tag"]}
+{"id": "tag-d2at-5.7", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</‸a> <br> <d></d>"], "keys": "d2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-vititit-5.11", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <‸br> <d></d>"], "keys": "vititit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dit-5.13", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br‸> <d></d>"], "keys": "dit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-dat-5.15", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> ‸<d></d>"], "keys": "dat", "tags": ["textobject", "tag"]}
+{"id": "tag-d2at-5.15", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> ‸<d></d>"], "keys": "d2at", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-yit-5.15", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> ‸<d></d>"], "keys": "yit", "tags": ["textobject", "tag"]}
+{"id": "tag-dit-5.19", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d><‸/d>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-vatat-5.19", "before": ["<a><b>x</b> y <c/> <b>z</b></a> t", "<p>", "  text", "</p>", "<A>w</a> <br> <d><‸/d>"], "keys": "vatat", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "iw-on-single-space", "before": ["a‸ b"], "keys": "diw", "tags": ["textobject", "word"]}
+{"id": "aw-trailing-uses-leading-space", "before": ["foo ‸bar"], "keys": "daw", "tags": ["textobject", "word"]}
+{"id": "aw-at-eol-then-dot", "before": ["a b c ‸d"], "keys": "daw.", "tags": ["textobject", "word", "repeat"]}
+{"id": "aw-on-only-word", "before": ["‸word"], "keys": "daw", "tags": ["textobject", "word"]}
+{"id": "aw-leading-ws-line", "before": ["   ‸foo"], "keys": "daw", "tags": ["textobject", "word"]}
+{"id": "aw-whitespace-start-joins-next-word", "before": ["foo‸   bar baz"], "keys": "daw", "tags": ["textobject", "word"]}
+{"id": "iw-count-crosses-line", "before": ["foo ‸bar", "baz qux"], "keys": "d3iw", "tags": ["textobject", "word"]}
+{"id": "aw-count-crosses-line", "before": ["foo ‸bar", "baz qux"], "keys": "d2aw", "tags": ["textobject", "word"]}
+{"id": "iw-multibyte", "before": ["日本語 ‸テスト abc"], "keys": "diw", "tags": ["textobject", "word", "multibyte"]}
+{"id": "iw-mixed-script", "before": ["abc‸日本語def"], "keys": "diw", "tags": ["textobject", "word", "multibyte"]}
+{"id": "aw-visual-backward", "before": ["one two th‸ree four"], "keys": "vhhawaw", "tags": ["textobject", "word", "visual"]}
+{"id": "iw-visual-backward", "before": ["one two th‸ree four"], "keys": "vbiwiw", "tags": ["textobject", "word", "visual"]}
+{"id": "ip-count-blank", "before": ["a", "‸", "", "b", "", "c"], "keys": "d2ip", "tags": ["textobject", "paragraph"]}
+{"id": "ap-at-end-uses-preceding-blank", "before": ["a", "", "‸b"], "keys": "dap", "tags": ["textobject", "paragraph"]}
+{"id": "ap-no-blank-anywhere", "before": ["‸a", "b"], "keys": "dap", "tags": ["textobject", "paragraph"]}
+{"id": "ap-last-para-trailing-none-fail", "before": ["a", "", "b", "", "‸c"], "keys": "d2ap", "tags": ["textobject", "paragraph", "expect-fail"]}
+{"id": "quote-cursor-before-first", "before": ["‸x = \"a\" + \"b\""], "keys": "ci\"X<Esc>", "tags": ["textobject", "quote"]}
+{"id": "quote-between-pairs", "before": ["\"a\" ‸x \"b\""], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-escaped", "before": ["\"a \\\" ‸b\" c"], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-quoteescape-option", "before": ["\"a |\" ‸b\" c"], "keys": "di\"", "options": ["quoteescape=|"], "tags": ["textobject", "quote", "option"]}
+{"id": "quote-a-includes-trailing-ws", "before": ["x \"a‸b\"   y"], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-a-includes-leading-ws-at-eol", "before": ["x   \"a‸b\""], "keys": "da\"", "tags": ["textobject", "quote"]}
+{"id": "quote-empty", "before": ["x \"‸\" y"], "keys": "ci\"X<Esc>", "tags": ["textobject", "quote"]}
+{"id": "quote-empty-di", "before": ["x ‸\"\" y"], "keys": "di\"", "tags": ["textobject", "quote"]}
+{"id": "quote-count2-includes-quotes", "before": ["x \"a‸b\" y"], "keys": "d2i\"", "tags": ["textobject", "quote"]}
+{"id": "quote-odd-count-on-line", "before": ["a \" b ‸c"], "keys": "di\"", "tags": ["textobject", "quote", "expect-fail"]}
+{"id": "quote-visual-extend", "before": ["\"a\" \"b‸c\" \"d\""], "keys": "vi\"a\"", "tags": ["textobject", "quote", "visual"]}
+{"id": "brk-empty-parens-ci", "before": ["f(‸)"], "keys": "ci(X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-empty-parens-di", "before": ["f‸() x"], "keys": "di(", "tags": ["textobject", "bracket"]}
+{"id": "brk-on-open", "before": ["a ‸(b c) d"], "keys": "di(", "tags": ["textobject", "bracket"]}
+{"id": "brk-on-close", "before": ["a (b c‸) d"], "keys": "da(", "tags": ["textobject", "bracket"]}
+{"id": "brk-multiline-inner-linewise", "before": ["f {", "  ‸a", "  b", "}"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-multiline-inner-change", "before": ["f {", "  ‸a", "  b", "}"], "keys": "ci{X<Esc>", "tags": ["textobject", "bracket"]}
+{"id": "brk-multiline-inner-text-after-open", "before": ["f { x", "  ‸a", "}"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-multiline-inner-text-before-close", "before": ["f {", "  ‸a", "  b }"], "keys": "di{", "tags": ["textobject", "bracket"]}
+{"id": "brk-multiline-a", "before": ["f {", "  ‸a", "}", "g"], "keys": "da{", "tags": ["textobject", "bracket"]}
+{"id": "brk-multiline-yank-inner", "before": ["f {", "  ‸a", "  b", "}"], "keys": "yi{P", "tags": ["textobject", "bracket"]}
+{"id": "brk-visual-inner-multiline", "before": ["f {", "  ‸a", "  b", "}"], "keys": "vi{", "tags": ["textobject", "bracket", "visual"]}
+{"id": "brk-count-nesting", "before": ["((a (‸b) c))"], "keys": "d3i(", "tags": ["textobject", "bracket"]}
+{"id": "brk-count-too-big", "before": ["((a (‸b) c))"], "keys": "d4i(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-quoted-paren-not-ignored", "before": ["(a \")\" ‸b)"], "keys": "di(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-escaped-paren", "before": ["(a \\) ‸b)"], "keys": "di(", "tags": ["textobject", "bracket"]}
+{"id": "brk-not-inside-searches-forward", "before": ["a ‸b (c)"], "keys": "di(", "tags": ["textobject", "bracket"]}
+{"id": "brk-not-inside-searches-next-line", "before": ["a ‸b", "(c)"], "keys": "di(", "tags": ["textobject", "bracket"]}
+{"id": "brk-not-inside-none-after", "before": ["(c) a ‸b"], "keys": "di(", "tags": ["textobject", "bracket", "expect-fail"]}
+{"id": "brk-angle-in-code", "before": ["if (a ‸< b && c > d)"], "keys": "di<lt>", "tags": ["textobject", "bracket"]}
+{"id": "tag-attrs", "before": ["<div class=\"x\">‸hello</div>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-case-insensitive", "before": ["<DIV>‸hello</div>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-empty-inner", "before": ["<a>‸</a>"], "keys": "citX<Esc>", "tags": ["textobject", "tag"]}
+{"id": "tag-on-open-tag", "before": ["x <‸a>hello</a> y"], "keys": "dat", "tags": ["textobject", "tag"]}
+{"id": "tag-on-close-tag", "before": ["x <a>hello</‸a> y"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-mismatched-skipped", "before": ["<a><b>‸x</c></a>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-self-closing-skipped", "before": ["<a>‸x<br/>y</a>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-none", "before": ["plain ‸text"], "keys": "dit", "tags": ["textobject", "tag", "expect-fail"]}
+{"id": "tag-multiline-inner", "before": ["<a>", "  ‸x", "</a>"], "keys": "dit", "tags": ["textobject", "tag"]}
+{"id": "tag-count", "before": ["<a><b><c>‸x</c></b></a>"], "keys": "d2it", "tags": ["textobject", "tag"]}
+{"id": "tag-repeat-inner-then-outer", "before": ["<a><b>‸x</b></a>"], "keys": "vitit", "tags": ["textobject", "tag", "visual"]}

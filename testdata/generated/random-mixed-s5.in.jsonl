@@ -1,0 +1,795 @@
+{"id": "mixed-s5-00000", "before": ["", "‸", "two → 007 \" a-b naïve"], "keys": "ge?007?e<CR>l:d<CR><C-v>4Gy2a y<Esc>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00001", "before": ["foo.‸bar(baz) Foo テスト a-b / beta"], "keys": "gEAfoo_bar baz12<Esc>\"bybRif7a-ba<Esc>/bar<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00002", "before": ["foo  =  = ‸ 日本  /", "", "* y 007", "    end."], "keys": "qriテスト <Esc>gw<C-v>4Gq@r:g/y/normal Ax<CR>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00003", "before": ["    y | three a \"", "(x [y] {z})", "\tif b‸ar [ a-b", " ", "if (x) { a-b BAR 0x1f"], "keys": ":d<CR>:%s/B/a b/n<CR>VNiW$<lt>o007f(x)<C-w><Esc>3.", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00004", "before": ["‸"], "keys": ":s/^/a b/<CR>:m1<CR>a wordbeta<BS><Esc>R<C-w>f(x)a-bword<Esc>vn<lt>mb", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00005", "before": ["BAR a-b‸ naïve", ": x.y 12 a  b   c 7"], "keys": "cgEybazFoo<BS><Esc>11|<C-v>wg_r-Oa-b<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00006", "before": ["bet‸a Foo", "foo.bar(baz)"], "keys": "2JgI→a1<CR><Esc>", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00007", "before": ["", "\tx if 12", "bar BAR +", "\tone ba‸r alpha", "y * 'q' one"], "keys": "_aFoo<Esc><C-v>6|y", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00008", "before": ["\ta = b + c;", "‸", "\ta 100 foo_bar 7 a1", "BAR {", "one 12 the 12 : a"], "keys": "Oqux three<Tab><Esc>3.Ix <Tab>one<Esc>s <C-t> <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00009", "before": ["Foo end.", "    1 + 22 - 333", "beta 日本 + a-b item2", "", ", BAR BAR ? 100", "‸\t", "bar y ! one", "\t(x [y] {z})"], "keys": "yEe", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00010", "before": ["  ", "wo‸rd f(x) item2 ?"], "keys": "c4|baz<Esc>o,beta0x1fitem2<Esc>?item2<CR>\"C2c7|é 0x1fbaz<Esc>Vd/x<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00011", "before": ["", "! ! 0x1f", "      }", "f(a, ‸b)", "baz beta item2 word  "], "keys": "?0x1f<CR><C-o>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00012", "before": ["   ‸ a"], "keys": ":/a/s/a/<&>/n<CR>2dn:$s/o\\|a/[\\0]/&<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00013", "before": ["( BAR . foo", "      -3 7 x = \"a \\\" b\"; &&", "baz 12 ( 12", "      x = \"a \\\" b\";", "ß #tag @user the f(x) f(x)", "‸beta 7 baz 12 f(x)", "aa = b + c;", "if (x) { "], "keys": ":5,6><CR>:s/o\\|a/\\u&/<CR>:6,7s/12/\\t/e<CR>:3,3s/\\(\\w\\)\\(\\w\\)/\\1-\\2/i<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00014", "before": ["      f(a, b)", "→ 12", "foo.bar(baz)", "007 if Foo ‸foo"], "keys": "ma/bar/+1<CR>/Foo<CR>:1,3s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/i<CR>3ddpp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00015", "before": [" ‸ ", "the"], "keys": "Athe=<Esc>:m.<CR>1|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00016", "before": ["0x1f", " ‸ ", "== Foo ? two"], "keys": "}11|gIif<BS><Tab>-3<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00017", "before": ["one naïve word a } ]", "word fo‸o_bar", "", "a = b + c;", "] y a1 (x [y] {z}) 7 a", "foo\tend", "\tfoo -- note", "\"quoted text\""], "keys": ":.,+1s/$/-/g<CR>Aa-bone<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00018", "before": ["      if (x) {", "if é -3", "y if three", "\"quoted text\"", "  ( x.y foo_bar < alpha 007", "qux qux == BAR w‸ord (", "foo .", "      a-b } -> 0x1f item2 #"], "keys": "Of(x)0x1fend<Esc>4yypgUU3guu/if/;/y<CR>s<Tab>Foo<CR><BS><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00019", "before": ["alpha", "f(x‸) a-b the", "12 |", "foo_bar qux qux qux bar", "über alpha bar One. Two!  Three? the baz ", "    f(a, b)"], "keys": "d2d:s/\\w\\+/[\\0]/ge<CR>mb:/One/s/\\s*$/\\u&/i<CR>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00020", "before": ["three two #tag @user key: value 12 BAR", "y =‸= if"], "keys": ":%y<CR>d{<C-v>I-- <Esc>2emaa\"<Esc>", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00021", "before": ["      -‸3", ".betabazqux-3x"], "keys": "mb:g/foo/normal ~<CR>:1s/$/<&>/<CR>y3l:v/foo/t$<CR>", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00022", "before": ["      it‸em2 a1 <a>t</a> bar 100 y ", "", "Foo  three  alpha  x", "a1 baz item2 two"], "keys": "O x.y0x1fone<Esc>g~2G<C-x>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00023", "before": ["1 + 22 - 3‸33", "a1 one f(x) * a one", "\tif alpha foo beta the", "    one → item2 f(x) the"], "keys": "2I  <Esc>/the\\w*<CR>gEBA<Del><BS>a-b<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00024", "before": ["-3", "the", " ‸     ω"], "keys": "yy:/the/pu<CR>o-3BAR<Esc>", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00025", "before": ["f(a, b) > 0x1f foo_bar qux", "", "    /* c */", "\" -- note foo_‸bar a"], "keys": "ddge", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00026", "before": ["\tf(x)", "baz", "\ta1 ‸if", "the qux a x.y the", "f(a, b)", "+ ω \" y → a1", "      one a1", "100\tテスト\t/* c */\t12\tbar  "], "keys": "11|qsgIthe0x1f<Esc>cap<CR>7<Esc>q2@sVgE^rémc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00027", "before": ["  | end x.‸y 100", "* f(x) + 日本"], "keys": "qsa) étwo<Esc>Ia-ba-b<Esc>q2@s<C-v>Ix<Esc>\"cd(/\\v<lt>100><CR>2GAword-37<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00028", "before": ["  0x1f three x f(x) qux a-b", "12 foo‸.bar(baz) 007 y =", " ", "BAR qux 日本 y -3 *", "", "  bar"], "keys": "dd[(", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00029", "before": ["7", "→‸ ]"], "keys": "2|I→foo<Esc>E", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00030", "before": ["\t", "", "three word テスト é >", "[1, ‸2, 3]", "\tif the f(a, b) word é", "two\tthe", "/* c */", "if # one foo 日本 "], "keys": "v^Od2gP#qsAword<Esc>q@sDa<Tab>twox<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00031", "before": ["BAR", "      ß 日本 a three word /", "‸Foo y }", "bar a = b + c; foo_bar -3 item2"], "keys": "3<BS><C-v>\"Ay", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00032", "before": ["     ‸ a1 12 if ω", "end item2 One. Two!  Three? TODO: fix -3", "", "<a>t</a>"], "keys": "qr3A<Del>if<Del><Esc>q@r:v/ω/normal .<CR>\"Bcisa1 <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00033", "before": ["foo Foo three", "", "\te‸nd 'q'", "three BAR foo a-b end -3"], "keys": "<BS>mbi12 <BS><Esc>yiwA100baz<Del><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00034", "before": ["foo 0x1f word", "", "foo_bar { end 1 + 22 - 333 → ‸the"], "keys": "qsA<CR> \"bar<Esc>3Abar.alpha <Esc>q@svap3gEy../1/+1<CR>N", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00035", "before": ["f(a, b)", "‸", "\txalpha"], "keys": "/b<CR>VU", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00036", "before": ["x‸.y two", "\talpha a-b ß x beta baz", "", "", "' #tag @user bar \" 12"], "keys": "v2|6Gfgda <Esc>salpha<C-w>word<Esc>:retab 8<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00037", "before": ["the 007 日本", "  <a>t</a>", "endFo‸o100", ""], "keys": "Eqq3Aa1<Esc>C<CR><C-u><Esc>q@q", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00038", "before": ["テスト a → ω a1", "the", "{ 100 bar", "‸"], "keys": "qsAß;foo_barbaz<Esc>yiwq@sP", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00039", "before": ["   ‸ three a", "ω #tag @user 100 : ω 12", "<a>t</a>"], "keys": ":1,2m0<CR>\"AXu", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00040", "before": ["two 12 BAR +", "a item2 / -3 qux", "‸key: value"], "keys": "3O0x1f<Del><Esc>i<Tab><Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00041", "before": ["word ' BAR TODO: fix 007", "\t1 + 22‸ - 333", "\tqux a  b   c テスト y"], "keys": "ibar <BS><Esc>Afoo<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00042", "before": ["alpha one", "\"quoted text\" the‸ qux é two ,", "beta x \"quoted text\" 100 #tag @user *"], "keys": "BI100 日本baz<Esc>X:ri 20<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00043", "before": ["-> end alp‸ha <a>t</a>", "beta", "100 qux a1 foo_bar x"], "keys": "2d3gE_", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00044", "before": ["foo 12 . / a1 if", "    -3 7 f(x)‸ if", "-- note", "", "    テスト", "x = \"a \\\" b\";"], "keys": "gU4jVoas(x?f<CR>", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00045", "before": ["TODO: fix ( naïve ‸&& == 0x1f", "a-b", "7\t\"\tfoo", "", "\t'q'"], "keys": "CBAR0x1f<Esc>a100<BS>foo_barqux<Esc>r9a12foo_barthreex<Esc>[[", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00046", "before": ["(x [y] {z})", "007 word Foo", "<a>t</a> f(a, b) x 7", "  ‸  →iftwofoo_barif:"], "keys": "c``→twoBAR<Esc>.", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00047", "before": ["  ", "a", "", "t‸he 0x1f"], "keys": "<C-v>2Gyxy2asyb2.>Vge", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00048", "before": ["(x [y] {z}) 0x1f x", "100 #tag @user", "a = b + c‸;", "a  b   c -3"], "keys": "Citem2a1<Esc>ha) <Esc>)gu0cVhx.y)item2<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00049", "before": ["beta beta && ‸7"], "keys": ":1m$<CR>yypuu", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00050", "before": ["7 if y alpha", "one if a beta", "[", "    -3ω#", "\tf(a, b)", "-- note", "x = \"a \\\" ‸b\";", "  Foo -3 ? beta 0x1f item2"], "keys": "yiw2<BS>RFoo<Esc>v1|(d", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00051", "before": ["\"quo‸ted text\" 007", "  x = \"a \\\" b\";"], "keys": ":1,1m0<CR>Vdu<C-r>ofoo_baralphaqux <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00052", "before": ["      beta", ")‸foo_bar"], "keys": "ibeta<C-w><Esc>ma", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00053", "before": [". 007 it‸em2 x.y a-b =="], "keys": "gU2ge:%s/\\w\\+/X/i<CR>Eegq2G", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00054", "before": [" ‸     }"], "keys": "yiwI.0x1f <Esc>mb", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00055", "before": ["", "\tthree item2", "a1 item2 a =‸ b + c; a one }"], "keys": ":2normal ciwX<CR>ddpvlo<lt>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00056", "before": ["      y", "x.y 007‸ ", "    'q'"], "keys": "VJ/y/e-1<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00057", "before": ["three‸ Foo #tag @user the", "< 0x1f a BAR baz", "", "  qux x 'q' naïve item2", "One. Two!  Three? é", ""], "keys": "ithe<C-d><Esc>guu`^``", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00058", "before": ["  100 x", "‸", "the BAR"], "keys": "ddpg?Ei;<Esc>dd", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00059", "before": ["-> 007 x.y ?", "x = \"a‸ \\\" b\";", " "], "keys": "dg_:.,+2normal f;x<CR>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00060", "before": ["end.", "baz 100", "x = \"a \\\" b\"; BAR item2 # Foo word", "; ‸0x1f x.y qux x bar"], "keys": "/bar/;/end<CR>?100?-1<CR>/word/e-1<CR>jxr_", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00061", "before": ["x one ‸;"], "keys": ":s/;/\\r/gi<CR>>1G:%j!<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00062", "before": ["a-b ß foo 007‸ the", ""], "keys": "ma<C-v>11|4l<lt>y<C-v>3|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00063", "before": ["\ta-b  naïve  fo‸o.bar(baz)  Foo  f(x)", "      x"], "keys": "``vcx.y0x1f7qux<Esc>#gEgIfoo_bar;<Esc>d4b", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00064", "before": ["\tf(a‸, b)", "-- note", "\ta  b   c"], "keys": "\"A3y3bqs>>q@s\"Cc1|BAR<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00065", "before": ["\t", "    0x1f テスト three x x‸ x.y"], "keys": "gIa-balpha <Esc>3eDr<Space>`.", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00066", "before": ["thex.yif0x1féFoo", "‸\t; Foo 0x1f -3 a-b", "y 7 Foo", "Foo"], "keys": "yg*:g/Foo/t$<CR>a<BS>barfoo<C-w><Esc>eD", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00067", "before": ["\tf(x) foo_bar y item2 12 y", "ω \" ‸y", "  a-b (", "\"quoted text\" ", "12 f(x) 日本 12 ' x.y", "", "\t< Foo x.y BAR end a-b", "baz"], "keys": "yiw\"C2c3G;-3<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00068", "before": ["100 a y a-b", "\t", "", "i‸tem2 Foo beta a"], "keys": "-d9|3G+_", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00069", "before": ["12 →‸ two &&"], "keys": "/two/;/two<CR>ddpMgUV<BS>Uvgq", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00070", "before": ["if\tfoo_bar\tnaïve", "bar‸ bar a-b 日本", ": two ω f(x) baz ->", "  "], "keys": "<C-v>3bc <Esc>/日本<CR>v4|c<CR><Esc><C-v>y", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00071", "before": ["\ty 007 a", "if (x) {", "  item2 ß", ")\t100\tBAR\ttwo\ta\tFoo", "O‸ne. Two!  Three?"], "keys": "/a/e-1<CR><lt><Space>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00072", "before": ["?‸ \"", "TODO: fix"], "keys": "?fix?-1<CR>dl.}//e<CR>.", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00073", "before": ["      1 + 22‸ - 333"], "keys": "xp2ithree007two<BS><Esc>2iy=<Esc>", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00074", "before": ["item2", "\tfoo‸ ("], "keys": "qsabeta<CR>100<Esc>gu3Gq@svWo<Esc>M", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00075", "before": ["three‸ baz + 0x1f"], "keys": "\"bd#V3Trnd", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00076", "before": ["if -3 qux three TODO: fix -3", "100 item2 x.y x", "&&", "", "the‸ alpha -3"], "keys": ":s/\\d\\+/[\\0]/e<CR>/alpha<CR>/y<CR>3A<Tab><Tab><Esc>vnO1|<lt>dd", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00077", "before": ["‸y  ", "-- note", "", "0x1f"], "keys": "a <Esc>gu``aitem2(<Esc>?0x1f<CR>S<BS><C-w><Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00078", "before": ["end‸ 0x1f = y", "    -3"], "keys": "V2gEoy2Ithree<Esc>O0x1f0x1f<Esc>?0x1f<CR>2dl", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00079", "before": ["", " ", "  ", "   ‸   word\tbeta\tß\tif"], "keys": "abaz-3<Esc>dV6|3o<C-w>)naïve<Esc>:v/beta/m0<CR>\"AX", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00080", "before": ["  naïve foo_bar -3", "the ) 100 )", "end. 日本 item2", "", "      → 12 007 baz two beta", "  [1, 2, 3]  ", "1 + 22 - 333", "TODO‸: fix "], "keys": "TOyyvGc(f(x)<Esc>g~~<C-v>o>", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00081", "before": ["a-b naïve x.y x item2 alpha", "    a1 ‸foo_bar -3 a1  ", "a1 BAR two y x end"], "keys": "MvOO6|<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00082", "before": ["f(a, b)", "‸end.", "    foo.bar(baz)", "", "/* c */", "      a a1 && foo.bar(baz) word"], "keys": "vl2|Sx100if0x1f<Esc>ddy12|v#$<Esc>c<BS>a<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00083", "before": ["‸  [", "", "x\ta"], "keys": "/x<CR>:2<lt><CR>:/a/s/[aeiou]/\\r/&<CR>:/x/t0<CR>3d<BS>:%s/\\<lt>\\w/[\\0]/g<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00084", "before": [" ‸ if (x) {", "    two", "", " "], "keys": "yiwqrPA<CR>betaBARa-b<Esc>q@rOword<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00085", "before": ["if Foo a1 -3 beta", "end 7 foo_bar [ foo‸ key: value"], "keys": "gI007word0x1f <Esc>xp3oa<Esc>sxbarif <Esc>]pdi`", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00086", "before": ["", "foo.bar(baz)", "end.", "‸"], "keys": ":/baz/d<CR><C-v>J:retab 4<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00087", "before": ["", "\tfoo ' the [ f(x) beta", "x.y ( x + \"qu‸oted text\""], "keys": "Oa<Esc>/f/+1<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00088", "before": ["end naïve the word", "qux  one  alpha  0x1f  7  one  ", "\tend ‸| a if"], "keys": "<C-v>x?word<CR>qsc3Gtwo,<Esc>q3@s", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00089", "before": ["qux foo_bar x.y word foo .", "‸", "007 two 7 12", ""], "keys": "d<Space>ddp4G", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00090", "before": ["", "      e‸nd.", "", "x = \"a \\\" b\";", "\tbar the BAR } 0x1f", "BAR  ", "", "  bar a1 three x.y"], "keys": "qrYgPq@ryyp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00091", "before": ["‸-- note", "über one baz", "' bar x.y x x", "\t12  naïve  )  y "], "keys": "/\\cone<CR>A<BS>foo_bar<Esc>yNd)", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00092", "before": ["(x [y] {z})", "item2‸ ' / *", "  "], "keys": "i100<Esc>0:s/\\<lt>\\w/\\U&/ge<CR>ax.ya )<Esc>4kge", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00093", "before": ["‸"], "keys": "mbqsa7<CR><Esc>q@sv1GOrX'b><BS>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00094", "before": ["x.y  Foo  ‸12", "", "-3", "  ] alpha", "→x.yytwobaz", "the f(x)"], "keys": "Witwo<Esc>B", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00095", "before": ["}", "naïve 'q' ?", "‸f(x)  one  テスト  a-b  ß  beta", "      0x1f", "      foo.bar(baz)", "foo_bar?日本100"], "keys": "3<lt>7|xp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00096", "before": ["  a1‸ a1 two", "a1"], "keys": "yiwiBAR<Esc>:j!<CR>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00097", "before": ["word #tag @user -- note { y", "      , über 日本 alpha", "  |ωword>naïve", "a‸  b   c"], "keys": "v<BS>rX>><C-v>I-- <Esc>ge2u", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00098", "before": ["TODO: fix", "f(x) alpha BAR", "  <a>t</a>", "item2 foo_‸bar"], "keys": "<C-v>_~v[[Ei<lt><Esc>C<C-d>word<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00099", "before": ["/* c */ item2", "12 x.y word qux <a>t</a> two", "bar", "\t-- no‸te -> テスト 007 7"], "keys": "mbqrc#-3<Esc>q@r", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00100", "before": ["", "1 + 22 - 333 foo_bar word‸ a 12", "if (x) {", "end."], "keys": "B<C-v>\"Cx2obarwordx.y<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00101", "before": ["\t[ {", "foo.bar(baz)", "\ttwo foo.bar(baz) a-b", "\t[ ‸y one 100", "1 + 22 - 333", "x 007 three * beta"], "keys": "3gwjguuD:%s/\\(\\w\\)\\(\\w\\)/\\1-\\2/g<CR>h11|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00102", "before": ["y the ‸end", "    }", "  / BAR ! x x"], "keys": "qsyiwy2yq@sg_vsa<C-u><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00103", "before": ["", "‸y -3 y item2"], "keys": "g~~Oalpha<Esc>2iFoo<CR><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00104", "before": ["1 + 2‸2 - 333", "é x.y 12 ' item2", "7007", "  #tag @user", "-- note", "foo_bar the ! TODO: fix ]"], "keys": "dipifoo<Esc>:s/o\\|a/~/gi<CR>:k b<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00105", "before": ["a-b < a a1 y 12", "ba‸zfoo_bar-37", "foo.bar(baz)", "", "  0x1f the", "      one 7 100", "", "-- note"], "keys": "a=a-bfoo <Esc>o<BS>\"foo <Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00106", "before": ["a1 the f(x) ? alph‸a alpha", "", "beta bar", "end ,", "\t", "f(a, b)"], "keys": "A<BS>theFoo<Esc>?f?e<CR>gqit", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00107", "before": ["\ta  b   c )", "a alpha ω a1", "\"", "  key: value", "> f(x) alpha the ß", "one 7 x -3 BAR ‸7", "\tif (x) {", "  -- note"], "keys": "d(i-3<Esc>", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00108", "before": ["      12", "‸\t", "      end.", "'q'", "007 item2 é item2 /* c */ 日本", "#tag @user", "", "007 a-b"], "keys": "mc''", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00109", "before": ["    one ) word", "", "the  <  )  f‸(x)", "/* c */"], "keys": "g~~+", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00110", "before": ["‸  ", "      'q'", " "], "keys": "vo(da<BS><Esc>a007 007<Esc>g_11|g~~", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00111", "before": ["word two", "if", "      , Foo x.y", "baz end three", "<a>t</a> a foo_bar a-b the #", "      three x.y → x = \"a \\\" b\"; -- note word", "(", "One. Two!  Thr‸ee?"], "keys": "}>gE", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00112", "before": ["a-b a‸-b", "    f(a, b)"], "keys": "?f<CR>Rbaz\"x<Esc>guugi!<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00113", "before": ["  beta a-b qux beta 100", "‸"], "keys": "/100<CR>Vh\"adR.<Tab>(.<Esc><C-x>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00114", "before": ["    t‸wo } x.y qux key: value", ""], "keys": "^:+<CR>vY", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00115", "before": ["> x.y , beta", "7", "the 12 ( 7 a‸lpha"], "keys": "><Space>~hi<Tab><Esc><C-v>2ge4e~", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00116", "before": ["B‸AR", "{ end -3 foo_bar", "\t"], "keys": "Roneitem2 <C-d><Esc>Lb", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00117", "before": ["f(x)", "three a-b ! foo", "", "    /* c */", "\tqux bar", "f‸(x) BAR"], "keys": "emc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00118", "before": ["item‸212", "    ß one qux | two if", "a  b   c ,"], "keys": ":$t0<CR>gJ?if?-1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00119", "before": ["100 three three x 12 BAR", "Foo", "0x1f end item2 BAR", "baz 12 007 t‸he"], "keys": "/\\v<lt>12><CR>\"bd''Vr-", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00120", "before": ["      foo.bar(baz) end. two über [", "\tf(a, b)", "10‸0"], "keys": "Send<C-u><Esc>?foo<CR><C-v><CR>lod", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00121", "before": ["→", "1 + 22 - 333 wor‸d Foo -3 naïve", "foo.bar(baz)"], "keys": ":g/333/j<CR>yiw?22<CR>:g/333/normal Ax<CR>6|", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00122", "before": ["1 + ‸22 - 333  ", "f(x) qux end. [ = 12", "<a>t</a>"], "keys": "?x?e<CR><Space>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00123", "before": ["One. Two!  Three?", "007 y 007 == Foo", "‸", "[", "foo_bar foo 0x1f x.y if 日本", "007 日本 two 0x1f", " ", "#tag @user"], "keys": "<C-v>d4j\"adb:g/007/t.<CR>]p", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00124", "before": ["    ‸? foo_bar 100 ."], "keys": "ix.y<BS><Esc>:s/[aeiou]/X/<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00125", "before": ["  ‸1 + 22 - 333 Foo baz ; three ß"], "keys": ":sort<CR>10|", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00126", "before": ["  ", "bar", "‸bar y baz BAR"], "keys": "qrSx.yω<Esc>q@rdv8|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00127", "before": ["[1, 2,‸ 3]"], "keys": "A7(<CR>alpha<Esc>^A<BS> <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00128", "before": ["<‸ 0x1f end"], "keys": "``/\\<lt>0x1f\\><CR>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00129", "before": ["qux ‸a end", "", "bar three x.y"], "keys": "gqip:.,$s/\\s\\+/\\U&/ge<CR>yiwg,:2,2normal .<CR>n", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00130", "before": ["<a>t</a>", "100\tkey: valu‸e\ty\t-- note\ta = b + c;\t{", "f(a, b)", "      qux"], "keys": "yyp.wiyé<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00131", "before": ["‸", "", "-3 baz 12 12 Foo  ", "f(a, b)", "100 the BAR f(x)"], "keys": ")3D", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00132", "before": ["f(x) word -3 ω if ‸(x) {", "-- note"], "keys": "3l:%s/\\s\\+/[\\0]/gi<CR>cl.<Esc>0", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00133", "before": ["  , BAR 7‸ ? テスト bar", "f(a, b)", "a = b + c;", ""], "keys": "v5Gygvo<Esc>:/b/s/$//n<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00134", "before": ["‸"], "keys": "2Gdib", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00135", "before": ["f(x) a-b x.y BAR baz /", "      a1  100", " ‸ a1"], "keys": "ciwifx100<Esc>.A12<BS>foo_bar<Esc>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00136", "before": ["‸", "if (x) {", "(x [y] {z})", "\tfoo.bar(baz)"], "keys": "<C-x>``:%s/o\\|a/[\\0]/<CR>10|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00137", "before": ["qux baz ? foo", "      x.y", "‸end x baz TODO: fix beta"], "keys": "~yy:pu<CR>maathree<C-w><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00138", "before": [") a-b", "    two BAR > BAR } alpha", "b‸ar the } a foo_bar", "\t"], "keys": "yiw<BS>gpj", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00139", "before": ["‸日本", "foo_bar -3 100 # a-b bar"], "keys": "8|Bma<C-v>0<CR>$Iab<Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00140", "before": ["", "007 end ( three é", "word a = b + c; the [ -3", "bar 7 -3 -3 Foo bar", "7 7 item2 } x 007", "-- n‸ote"], "keys": "a<C-w><C-w>a1<Esc>.B", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00141", "before": ["f(x) foo_bar y テスト beta", "three q‸ux a-b ß beta", "", "BAR x.y 日本 if 12"], "keys": ":m$<CR>:/テスト/normal x<CR>:$s/^/\\r/g<CR>C<C-o>0;threethe<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00142", "before": ["100 foo.bar(baz) Foo über foo_bar", "    bar bar", "o‸ne 0x1f x"], "keys": "g*<C-v>ec<BS>-3<Esc>3gE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00143", "before": ["a‸1"], "keys": ":><CR>yyp\"ada>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00144", "before": ["( y alpha 007 100 7", "    007 a-b", "‸ ", "one\tFoo"], "keys": "3B/100<CR>\"bd3Bu2.<C-v>Sx.y<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00145", "before": ["foo → #tag @user alpha item2 <", "  a = b + c;", "  { BAR qux on‸e", "      two one + one", "      bar x.y 0x1f Foo"], "keys": "C  beta <Esc>V2|{<Space>yAendif<BS><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00146", "before": ["üb‸er"], "keys": "qsyypg?asq@sxp3w<C-v>6|Iab<Esc>Othe)<Esc>gi!<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00147", "before": ["      -3 a ‸BAR == word x", "\t", "a1"], "keys": "gegE<lt>L", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00148", "before": ["item2 two baz -3 a1 a1", "", "      the ‸three beta"], "keys": "Ia-bitem2<BS> <Esc>yiwyygP:s/\\w\\+/\\t/<CR>:.,+1sort r /\\d/<CR>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00149", "before": ["  ", "    7 } x.y -3 f(x) ω", "\ty", "7#ta‸g @usera1", "", "?"], "keys": "<C-a>yyp", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00150", "before": ["#‸tag @user", ",if", "foo_bar 0x1f beta ;", "", "x.y ( x = \"a \\\" b\"; item2", "\t100 \" ? naïve "], "keys": "gI \"f(x)y<Esc>g;Vd", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00151", "before": ["‸", "item2 three x  ", "if", ") 0x1f über 12 7", "      f(x) x.y"], "keys": "dd2gUUy<C-v>2w<C-v>g_(Y:%j<CR>]]", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00152", "before": ["if if (x) { word item2", "three", "-- n‸ote", "a-b 12"], "keys": "v3Gdg~+qsaone\"x.y<Esc>A<Tab><Esc>q@s", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00153", "before": ["    0x1f Foo foo ω word x", "", "item2‸ #", "TODO: fix if Foo end # ."], "keys": "<C-v>(B{Aab<Esc>aone <Esc>.a.7item2<Tab><Esc>5GAif<Esc>", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00154", "before": ["      ‸/* c */", "a  b   c"], "keys": "~#othree7the\"<Esc>:%sort n<CR>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00155", "before": ["  100 a-b BAR 100", "", "007 a1 f(x) 100", "beta", "", "‸"], "keys": "Vxc2Ba-b100<C-d><BS><Esc>", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00156", "before": ["12 \" ‸Foo if x = \"a \\\" b\"; one ", "= -3 日本", "\t' y end alpha", "TODO: fix-3|alphax=="], "keys": "3gqBialphabaz<Esc>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00157", "before": ["    0x1f", "'q'", "baz", "  0x1f x‸ x.y"], "keys": "aone<Up>two<Esc>3Iy<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00158", "before": ["  a‸  b   c"], "keys": "AthreeBARthe7<Esc>6|t<Space>:%d<CR>cw<End><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00159", "before": ["  a = b + c; a x", "    three テスト item2 end", "      ==", "thr‸ee", "      ] two", "    qux"], "keys": "vDyB2iFoothree<Esc>.", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00160", "before": ["‸(x [y] {z})", "a", "    One. Two!  Three? a =", "<a>t</a>", "\ta"], "keys": "/One/s+1<CR>/a<CR>:.,$j<CR>oa1<BS><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00161", "before": ["100 { = two", "one #", "0x‸1f x BAR bar BAR", "  x.y"], "keys": "B:/x/t.<CR>", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00162", "before": ["", "item2 a-b two > -3", "x && tw‸o", "      a1"], "keys": "Wdk4s007007 -3<Esc>gP", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00163", "before": ["fo‸o", "日本 7 baz one"], "keys": "?日本<CR>{", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00164", "before": ["a foo item‸2 y", "#tag @user"], "keys": "mc:v/a/t.<CR>Fa", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00165", "before": ["0x1f", "  x.y\t\"\t12\tüber\tthree\tbeta", "", "", "    ‸  <"], "keys": "$qqgugeq@qAfoo_barBARfooω<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00166", "before": ["  if ω t‸hree", "100"], "keys": "D7|>w``/ω/+1<CR>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00167", "before": ["a1  ,  日本  a  b   c", "\tbar < item2 a1 end", "(x [y] {z})", " ‸     Foo {"], "keys": "c2iwthreeitem2<Esc>Bd12|d#", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00168", "before": ["threenaïve", "  -3 x‸.y", "y a1 a-b"], "keys": "gU*x:$<CR>:s/\\s/\\U&/gi<CR>I12 <C-w><Esc>}", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00169", "before": ["      end y 7 <a>t</a>", "\t", "‸end.", "x = \"a \\\" b\";", "", "end BAR foo.bar(baz) the"], "keys": "vUv<CR>r-<C-v>4Wecitem2 -3<C-w><Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00170", "before": ["\tBAR", "‸"], "keys": "10|qsi<Tab><Esc>q@sG", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00171", "before": ["→ / 0x1f 7 a1 qux", "x end a1 BAR = x", "‸", "\"quoted text\""], "keys": "sbarthebarx<Esc>?end<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00172", "before": ["x.y ‸if 日本 three", "-- note"], "keys": "OBAR<Tab><C-w>foo<Esc>vH<Esc>O 7 <Esc>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00173", "before": ["ba‸r\tword\titem2\tone", "", "a1 a-b item2 beta 0x1f", "[ 12", "y 0x1f )", ""], "keys": "qrYq2@r\"Bd3e2yya a1007qux<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00174", "before": ["Foo\tBA‸R\titem2\tone"], "keys": "g~4w./one/;/BAR<CR>\"bddx", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00175", "before": ["12", "thr‸ee ) y x", ""], "keys": "Cquxfoo_bara1Foo<Esc>>>cvb)alpha<Esc>3gUU", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00176", "before": ["      Foo TODO: fix = BAR :", "  naïve'12100→", "ω  one  BAR  two  key: va‸lue  BAR", "\talpha three one", "foo_bar", "three foo_bar"], "keys": "?alpha<CR>?Foo<CR>i =<Esc>", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00177", "before": ["wo‸rd < 7"], "keys": "ho<C-w>one<C-u><C-w><Esc><C-v>>D", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00178", "before": ["[ the", "#\tthree", "  foo end [ item2", "b‸az #tag @user über word", "  ! bar a1 item2 foo", "    x a", "alpha", "a  7  baz"], "keys": "yiwd-", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00179", "before": ["bar foo y the ", "", "one 100", "      bar -3 baz beta two two", "} BA‸R three =", "three BAR <a>t</a> if"], "keys": "\"cd<C-v>3Gmb", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00180", "before": ["end 7 if ba‸r + f(x)", "12 if"], "keys": "qsa<Tab>BARthree<Esc>q@sgI<C-w><C-u>foo<Esc>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00181", "before": ["\t", "one  BAR  end.  ‸baz  two", "f(x)"], "keys": ">(2aend0x1f<Esc>:/BAR/m.<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00182", "before": ["a-b", "[1, 2, 3] y BAR item2 beta 007", "", "a = ‸b + c;"], "keys": "yvk}", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00183", "before": ["      {", "‸", "end foo bar a-b f(x)"], "keys": "\"AX2WviW2<Space>~:s/\\s*$/\\u&/&<CR><BS>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00184", "before": ["qux a1 #‸ 0x1f 12", "", "テスト"], "keys": "gEgq<CR>\"ac<Space><C-t><Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00185", "before": ["‸| :", "/* c */ ' x 7", "", "] 0x1f one"], "keys": "a<C-w>テスト a<Esc>:g/7/y A<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00186", "before": ["\"quo‸ted text\""], "keys": "yiwEcapbetaalphaquxone<Esc>.vuqq2gI if<Esc>q@q", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00187", "before": ["Foo word f(x) a = b + c; if", "a = b + c;beta]naïve", "-- note", "one ‸0x1f end"], "keys": "gg/a/e-1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00188", "before": [" ‸   key: value ", ""], "keys": "2>4jo710012<BS><Esc>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00189", "before": ["    ω\t100\ta-b\ttwo\tword\ta1", "end 007 f(a, b‸)", "/* c */", "", "ß baz", "-- note"], "keys": "?two<CR>yiw2d<Space>c<Space>a7→<Esc><C-v>yu<C-r>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00190", "before": [".‸ a-b 0x1f 100 +"], "keys": "if(x)<C-w><Esc>guuWguF<Space>M", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00191", "before": ["t‸he 007 ß two", "three alpha y", "    two foo_bar 100", "| 7 -3 100 one", "/\tif\t007\t]\t/* c */  "], "keys": "Ax.yüber<Esc>~:s/$/X/ge<CR>VW``NU", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00192", "before": ["‸    a1 one", "  the a 7 x f(x) a-b"], "keys": "<C-a>(qqA <Esc>abaza, <Esc>q@quma", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00193", "before": ["foo_bar 100 :", "‸é"], "keys": "V{2<BS>iW~qq\"cyF:gUvbq@q2gJ:s/:/~/n<CR>g?a(12|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00194", "before": ["end.", "‸", "threethebetaa1", "", "a1 -3"], "keys": "ioneif<Esc>af(x)<CR>7<Esc><C-v>$apgE<Esc>O7<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00195", "before": ["", "    Foo 12 three the 12 x.y", "a = ‸b + c;", "a-b -3 item2 one", ""], "keys": "gexV<Space>Yg?<CR>S Foo<Esc>:1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00196", "before": ["  a-b a1 BAR 007 foo‸ foo", "0x1f [1, 2, 3] 100", "naïve  (", "    qux foo_bar 12 ] 12 f(a, b)"], "keys": ":s/\\<lt>\\w/\\U&/g<CR>oßbar.<Esc>yiwJ", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00197", "before": ["f(x)\tif (x) {", "one 007 y BAR a1", "    ‸x.y a  b   c"], "keys": "4e1G+2b:$<lt><lt><CR>", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00198", "before": ["7", "two é a1 the", "three two item2 ‸x Foo"], "keys": "<C-v>xPOifω<BS><Esc>2.w", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00199", "before": ["foo_bari‸tem2three ", "' テスト end x ;"], "keys": "?end?-1<CR>r<CR>A a-b100<Esc>vgnd", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00200", "before": ["x = \"a \\\" b\";", "  ", "‸", "word ß x.y 0x1f two if", "-> -3 item2 qux a1 Foo"], "keys": "gI<C-o>$<C-d><Esc>?Foo<CR>./\\c0x1f<CR>", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00201", "before": ["", "", "[1, 2, 3] Foo‸ beta é 日本", "}"], "keys": "jma", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00202", "before": ["‸"], "keys": "yiw3i<C-w>xitem2 <Esc>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00203", "before": ["word", "end ]", "fo‸o a end { 007", "  #tag @user", ""], "keys": "Mfa", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00204", "before": [" ‸   TODO: fix", "bar x.y 0x1f , a-b word", "    BAR \" naïve qux BAR foo_bar", "foo_bar end. = 0x1f"], "keys": "?0x1f<CR>nc$ 100BAR<Esc>sbar<Esc>mcge", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00205", "before": ["      y", "the :", "y -3 foo Foo ω foo", "\"quo‸ted text\"", "", "= ( . y qux x = \"a \\\" b\";"], "keys": "LqrgugEg~3|q3@rma:t.<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00206", "before": ["{", "One. Two!  Three?", "‸", "f(x) word 007", "BAR 007 -3 one f(x)"], "keys": "<C-v>as''Iab<Esc>8|V4G#Ui007naïve<Esc>.gI word)テスト<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00207", "before": ["word (x [y] {z}) bar the word a-b", "foo one f(x) baz ß \"", "  the", "‸  "], "keys": "qq\"bdipq@qE", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00208", "before": ["-> a1 -3", "beta item2", "1 + 22 - 333", "‸  Foo qux qux"], "keys": "6|k*W", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00209", "before": ["three ‸> a-b one f(x) Foo", "foo_bar f(x) word", "100  x.y  100  baz  \""], "keys": "ch<C-t>item212three<Esc>:/x/y<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00210", "before": ["alpha 12 one [1, 2, 3] }  ", "<a>t</a>7naïve-3baz", "\t", "", "\talpha qux < y beta", "f(x) → end", "fo‸o_bar 12 0x1f qux  ", "x.y a1 foo foo.bar(baz)"], "keys": "dw?bar<CR>gIthree<Esc><C-v>d", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00211", "before": [" ", "    x ; th‸e Foo foo.bar(baz)", " "], "keys": "?baz?e<CR>qsdisq@s4gp", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00212", "before": ["      テスト a-b baz one", "1 + 22 - 333", "<a>t</‸a>", "[1, 2, 3]"], "keys": ":.,$j<CR>s12 <Home><Esc>Aone<C-d>qux<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00213", "before": ["x two the a BAR", "‸", "beta foo → a  b   c", "x.y y bar", "end \" x.y", "BAR 7 -3 ω foo_bar Foo", "if three a = b + c; >", "  word beta"], "keys": "gEw:v/c/d<CR>:s/i/日/&<CR><C-o>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00214", "before": ["‸", "-3 bar a word 007 end"], "keys": "3Gb?007<CR>2A100日本<C-u><C-t><Esc>", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00215", "before": ["end a-b BAR Foo", "<a>t</a>", "foo_bar bar 7 two x", "word && Foo", "on‸e -3"], "keys": "qraa<C-w><C-u>a1<Esc>q@raf(x)f(x);<BS><Esc>/end<CR>mb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00216", "before": ["a  b   c  BAR  ==", "&& baz", "      0x1f alph‸a beta", "key: value\tbar\t*\t100\t->", "  007", "BAR", "item2 f(x)", "日本 100 x qux a-b"], "keys": "/x<CR>4G:.,$normal I# <CR>", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00217", "before": ["naïve '‸ [ y"], "keys": ":/naïve/ce 20<CR>y0", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00218", "before": [" ‸     baza1a-bfoo_barthex"], "keys": ":/foo/d<CR>I the<Esc>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00219", "before": ["== qux", "foo 007‸ 007 007 ["], "keys": "r<CR>/qux<CR>Vap5|d:1<CR>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00220", "before": ["/ /* c */ x.y qux", "\t", "if foo ? if Fo‸o -- note", "/", "barxa = b + c;", "f(x) x = \"a \\\" b\"; | bar item2"], "keys": "yiwcwé<Esc>*gi!<Esc>vd?note?-1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00221", "before": ["  foo bar foo.bar(ba‸z) foo", "", "  } <a>t</a>", "foo"], "keys": "dwv<Space>=<C-v>x", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00222", "before": ["  \"quoted‸ text\""], "keys": "<C-v>U3|i<BS><C-u><Home><Esc>mb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00223", "before": ["7 a1", "word 7‸ x.y the", "", "\"quoted text\""], "keys": ":j!<CR>3==", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00224", "before": ["[1, 2, 3]", "  beta /", "k‸ey: value"], "keys": "A<C-w>.<Esc>d6|mb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00225", "before": ["the", "    end. naïve y end y", "y *", "bar qux item2 == ‸a1 y"], "keys": "/qux/e-1<CR>ca(  BAR<Esc>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00226", "before": ["über if", "end. y alp‸ha", "é 12 > bar"], "keys": "V<C-a>ofoo_bar<CR><Esc>4koa-b<C-w><Esc>gI007<BS><Esc>ré", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00227", "before": ["\t#‸tag @user"], "keys": "<C-v>cbarifwordテスト<Esc>WY", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00228", "before": ["key: val‸ue"], "keys": ":s/\\s*$/\\r/gi<CR><C-v>>2.Bn", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00229", "before": ["en‸d.", ""], "keys": "\"cyyEaa<Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00230", "before": ["? fo‸o_bar x qux"], "keys": "othreefoo<C-o>~0x1f<Esc>:1normal I# <CR>O,<Esc>Vd", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00231", "before": ["‸a1 a1 y"], "keys": "c<C-v>ltwo<Esc>.<C-x>:s/\\s*$/a b/e<CR>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00232", "before": ["if bar if 12 0x‸1f one"], "keys": "<C-v>*A-- <Esc>2Obeta<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00233", "before": ["\tthree foo_bar -3", "‸"], "keys": "A100f(x)endtwo<Esc>uvgEhc<C-o>dw<Esc>.ygE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00234", "before": ["foo.bar(ba‸z)  foo", "", "      y a BAR", "      baz foo"], "keys": "otwof(x)<Esc>i<BS><Esc>mb", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00235", "before": ["      ‸x.y"], "keys": "9|L?x<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00236", "before": ["One. Two!  Three?", "  <a>t</a> ", "  <a>t</‸a>", "      über a-b ( y word"], "keys": "3a,<BS>= <Esc>2c7|word<BS>ωbaz<Esc>4w", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00237", "before": ["naïve", "", "  naïve", "\ti‸f two end.", ""], "keys": "ione<BS>ß<C-d><Esc>vohOU2dgEA<Tab><Esc>map", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00238", "before": ["über foo 0x1f 007 f(x) fo‸o"], "keys": "\"Ax/foo<CR>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00239", "before": ["7\ta ‸= b + c;", "", "\t#tag @user"], "keys": "i.foo_bar<Esc>/7<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00240", "before": ["007 f(a, b) ‸Foo foo if"], "keys": "2Gqqd)gIitem2if<Esc>q@q", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00241", "before": ["one ‸end", "\"quoted text\"", "", "baz ' foo_bar", "\" naïve a 日本 [1, 2, 3] word", "alpha"], "keys": "yiwHvo<Esc>:%s/word/X/<CR>gP", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00242", "before": ["if (x) { three One. Two!  Three?", "‸", "three two ) 7", "  a = b + c; 007 a1 qux beta"], "keys": ":2<CR>3yaWgg", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00243", "before": ["‸100 "], "keys": "i;  <Esc>c``-3<Esc>?100<CR>yN", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00244", "before": ["naïve q‸ux # 100 end. bar", "\tkey: value  word  beta", "] über f(x)", "if (x) {  ", "\ta1 bar item2 if", "Foo # é a x", "    f(a, b)", "-3 ("], "keys": "3<Space>onaïvequx<Esc>yy:%pu<CR>Wccnaïvealphaa-bf(x)<Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00245", "before": ["key: ‸value", "end x :  "], "keys": "gUUg*aa-bfoo)<Esc>afoo_barx.yx.ya-b<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00246", "before": ["‸two|0x1fbar", "y é the", "", "x BAR"], "keys": "v3|H<lt><CR>A  <Esc>h3iitem2<Esc>", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00247", "before": ["\tword", "baz -3 y one", "a-b f(‸x) 7 baz"], "keys": ":/baz/j<CR>?7<CR>mb:v/7/><CR>", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00248", "before": ["      foo\tBAR", "‸"], "keys": "5|O<CR>bazqux<Esc>", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00249", "before": ["the x b‸ar f(x) 100", "", "word a1 y 100 beta 0x1f", "y007", "item2 if the if #tag @user ;"], "keys": "qrO0x1f <C-o>x-3<Esc>q2@rd1Gaalpha<Esc>BY", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00250", "before": ["\tbar Foo ? TODO: fix one", "", "three 7 → 7 -3 BAR", "}", "one x = \"a \\\" b\"; BAR y 0x1f", "f(a, ‸b)", "BAR", "  x.y foo_bar "], "keys": ":/x/s/\\(\\w\\)\\(\\w\\)/\\1-\\2/g<CR>xp", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00251", "before": ["-3 12‸ x.y", "", "      a-b"], "keys": "Y:$><CR>p<C-v>``I-- <Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00252", "before": ["    two 100 Foo if two bar", "bet‸a"], "keys": "=2<BS>/if/e<CR>", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00253", "before": ["", "", "    12 ‸baz f(x)", "#tag @user テスト"], "keys": "gUasyiwd<C-v>1|2dge", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00254", "before": ["foo_bar one 7 12", "a-bbetakey: valuebar100", "", "word x.y", "      }", "w‸ord if 日本"], "keys": "qsyiwq@sL", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00255", "before": ["foo.bar(b‸az)", "f(x)", "foo_bar  ", "} Foo"], "keys": "=e\"bY:/x/normal ciwX<CR>\"cdge", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00256", "before": ["  [1‸, 2, 3]", "three 100 über x = \"a \\\" b\"; Foo", "", "\titem2 * qux 7", "テスト ' one if"], "keys": "/über<CR>2d8|d2aWVy03|", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00257", "before": ["naïve -> x.y a1 bar", "‸a1 é one x", "\tbar a end if", "100 ] = the 007", "\tbar && !", "(x [y] {z}) foo_bar | two"], "keys": "gE2|itwoquxword<Esc>", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00258", "before": ["", "'q'", "\tfoo 1 + 22 - 333 qux", "", "é", "‸"], "keys": "I=<Esc>u<C-r>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00259", "before": ["\t", "0x1f baz b‸ar ) 7", "key: value", "\tBAR * 0x1f", "\t"], "keys": ":%s/:/\\t/g<CR>:1,.s/\\s*$/a b/<CR>qsyiwa<C-w><Esc>q@s", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00260", "before": ["/* c */", "f(a‸, b)", "7 007 bar -3 alpha", "    two\t007\t100\tfoo_bar"], "keys": "vgEh#umc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00262", "before": ["f(x)  end  x.y  +", "", "      /* c ‸*/"], "keys": "\"ac#<C-w>)<C-d><Esc>gUUA<BS>bar<Esc>:%normal .<CR>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00263", "before": [",a10x1f<\"quoted text\"", "bar", "BAR 007", "t‸he ? 'q'", "key: value f(x) foo_bar qux"], "keys": ":s/\\w\\+/\\r/g<CR>:y<CR>nYB", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00264", "before": ["      quxififbe‸ta"], "keys": "g~_XAword<C-r>\"beta<Esc>V)B~?quxififbeta<CR>:'<lt>,'>m0<CR>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00265", "before": ["é alpha ‸f(a, b)", "f(x) if a", "    item2 bar the 007 a foo", "beta a-b 007 baz -3 0x1f"], "keys": "Yqsxq@s", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00266", "before": ["+ word ) BAR", "7\tba‸z\t==\ttwo", "a = b + c;"], "keys": "o<CR><Tab>,<Esc>gUU03dasb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00267", "before": ["* 12 be‸ta /* c */", "-> word foo", "naïve beta 007 x.y word x", "  , alpha (x [y] {z})"], "keys": "3~''", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00268", "before": ["x = \"‸a \\\" b\";"], "keys": ":1y<CR>A threeif <Esc>^``a betaf(x)<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00269", "before": ["a-b the a‸1 One. Two!  Three?"], "keys": "?the<CR>/the/s+1<CR>:.,$s/r/[\\0]/gi<CR>i007<Esc>yiwe", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00270", "before": ["key: ‸value", "beta"], "keys": "<C-v>''UX", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00271", "before": ["0x1f", "x.y ω f(x) = beta é", ": end 日本 two -> 7", "a über one !", "x.y 100 BAR a-b bar", "", "one ‸12 foo_bar", "== →"], "keys": ":4,6>><CR>?12<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00272", "before": ["\tnaïve foo", "\ty + a1 wor‸d"], "keys": "2geccテストthe<Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00273", "before": ["\tf(x) a = b + c;", "f(a, b)", "alp‸ha the", "12", "a", "    end } word 12 alpha", "TODO: fix foo_bar ?", "a f(x) x.y a1 item2"], "keys": "?alpha?-1<CR>qsY\"aYq@s", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00274", "before": ["#\titem2\tbeta\tnaïve\tx\talpha  ", "x.yendf(x)threea", "-> q‸ux [ Foo  "], "keys": ":ri 4<CR>/x/+1<CR>u:d<CR>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00275", "before": ["‸", "alpha f(x) BAR f(x)", "", "      a-b baz word x 0x1f y"], "keys": "?word<CR>k:<lt><CR>\"By4kgq10|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00276", "before": ["the qux qux ->", " ", "a 100 ß 007 ‸/ one", "", "\tif beta x alpha"], "keys": "bgIf(x)<Esc><C-v>=.yiwR<Tab>,<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00277", "before": ["bar a", "item2 x foo qux BAR /", "BAR foo_bar a1 beta i‸f alpha"], "keys": "o<C-t>betathree <Esc>guu4guu", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["autoindent"]}
+{"id": "mixed-s5-00278", "before": ["\t\"quoted text\"", "‸", "", "      ;"], "keys": "v3|3gEd2Athe<BS><Esc>mb<Space>M:v/foo/t$<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00279", "before": ["‸", "", "\"quoted text\"", "two foo"], "keys": "qqAquxbazf(x)<Esc>gq+q@q4|:/two/m$<CR>gE/two/e-1<CR>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00280", "before": ["    100ω", "f‸(x) naïve qux"], "keys": "X2.di(ofoo_bar12 <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00281", "before": ["foo.bar(baz)", "  qux alpha 100 == BAR ω", "", "‸-- note"], "keys": "<Space>:s/\\<lt>\\w/X/<CR>mbc}12<C-w>BAR<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00282", "before": ["\tthree / beta key: value 7", "‸", "bar"], "keys": "2<lt>ipabazfoo_bar<Esc>..:/value/>><CR>b", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00283", "before": ["qu‸x ! ;", "One. Two!  Three?  a-b  Foo  a-b", "    7 && a-b two 12", "a1 x = \"a \\\" b\"; #"], "keys": "?7?-1<CR>gU1G.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00284", "before": ["      [ ß bar qux beta", "12 wor‸d", "' 007"], "keys": "Ema/007/;/12<CR>kqs4g~~q@s", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00285", "before": ["y foo qux foo", "-- note", "fooa-btwofoof(x)end  ", "", "y‸ if"], "keys": "yiwréa<CR>100three<Esc>:/end/j!<CR>y<Space>gJ", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00286", "before": ["‸", "7 one [1, 2, 3] y", "> ] <a>t</a> 12", "", "baz 100 0x1f two a"], "keys": "a <Esc>:m.<CR>\"bd4G", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00287", "before": ["f(x)  100  a  007  word  <", "?  qux  x.y  [1, 2,‸ 3]"], "keys": "v0}9|c foofoo<Esc>6|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00288", "before": ["qux\t12\t7\ta1\t7\tbar", "three 7 beta ß", "‸end word 12 a-b foo_bar 7", ""], "keys": "o<BS>three<Esc>gu-kE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00289", "before": ["\tBAR ‸the two 7 テスト alpha "], "keys": "Ré<BS><Esc><C-v>f<Space>I# <Esc>?the?e<CR>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00290", "before": ["qux", "‸One. Two!  Three?", "# x qux 12", "a1 < a word", "\t;", "x = \"a \\\" b\"; two three word", "alpha ) /", "x"], "keys": "qs~q@s:/12/t.<CR>o alpha<Esc>gg:%y<CR>?a<CR>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00291", "before": ["na‸ïve a1 bar 7 qux f(x)", "    über foo one bar", "", "\tfoo.bar(baz)"], "keys": "qrx<C-x>q@r:$t$<CR>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00292", "before": ["{ |‸ the beta bar (x [y] {z})", "é 007 item2"], "keys": "Eddpd^<C-v>o=/007/+1<CR>qqy11|q3@q", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00293", "before": ["      a1 #tag @user TODO: fix end a-b", "", "      -‸3 x.y ]"], "keys": "ma^Oa-b<BS>)<Esc>=hd1G", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00294", "before": ["\t[1, 2, 3]", "a  b   c", "‸"], "keys": "d[[A <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00295", "before": ["‸x.y alpha", "[ baz qux 1 + 22 - 333 x.y baz", "beta  |  -3  y  -3  a1", "f(x)", "a = b + c;"], "keys": "Yqs\"a4X3gJq@sAfoo_bar <C-u><Esc>.2OFoo<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00296", "before": ["-3\tqux\t}\tbeta\tnaïve\t0x1f", "TODO: fi‸x", "12 beta"], "keys": "mc\"ccBfoo_bar100x.y<C-w><Esc>yyR three<Esc><BS>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00297", "before": ["a1 bar naïve", "beta < end word 12", "#tag @user", "/* c */", "f(a, b)", "[1, 2, 3] 100  ", "‸", ""], "keys": "sf(x).BAR<Esc>2g~is", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00298", "before": ["é a word one word naïve", "  100 the 日本 one", "a‸-b if > Foo two three "], "keys": "3X=4|aone<Esc>:3s/\\s*$/~/gi<CR>ge", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00299", "before": ["12 y if ‸)", "    beta -3 テスト foo"], "keys": "o <Esc>g~~", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00300", "before": ["y beta t‸he", "  "], "keys": "W}", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00301", "before": ["? word a", "", "a  b  ‸ c"], "keys": "O<Home><BS><Esc>gUiwdi<lt>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00302", "before": ["    the 100 > übe‸r"], "keys": "g_:s/\\(\\w\\)\\(\\w\\)/\\1-\\2/e<CR>o007a-ba-bfoo_bar<Esc>u", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00303", "before": ["baz 7 item2 + x", "", ")‸ 'q' a qux", "x = \"a \\\" b\"; x (x [y] {z}) 12"], "keys": "oFoo three<Esc>/7/e-1<CR>H", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00304", "before": ["foo One. Two!  Three? y word one", "\"quo‸ted text\""], "keys": "11|*I<C-o>0<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00305", "before": ["[1, 2, 3]", "      alpha x baz Foo beta a", " ", "x  f(x)  x  if  >  end", "      yx.yalphaone", "#tag @‸user", "", ""], "keys": "Ax.yBAR<Esc>(v)u/yx/;/f<CR>gv~", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00306", "before": ["TODO: f‸ix", ";  .  a-b"], "keys": "qryiwywq@rguu/fix\\w*<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00307", "before": ["", ") the && a 12 alpha", "a‸1", "→ a-b (", "BAR : if (x) { two"], "keys": "\"ayy:5t0<CR>VEhc<CR>one<CR><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00308", "before": ["0x1f end", "", "‸→"], "keys": "/end<CR>3c8|;two beta<Esc>a.<Esc>hoßa1<Esc>cgEß<Esc>", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00309", "before": ["    baz  Foo  0x1f", "x = \"a \\\" b\";", "end‸.", "\tテスト", "\tüberbarwordfoo", ""], "keys": "7|bI <Esc>", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00310", "before": ["(x [y] ‸{z})", "", "\t&& && a", "      テスト alpha qux alpha"], "keys": "V]]$<Esc>:1,.j<CR>vg?#~", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00311", "before": ["/* c */", "‸", "", "    x qux a = b + c;"], "keys": "qryiwq2@r?a<CR>f;:s/c/\\t/<CR>?x<CR>iifω<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00312", "before": ["end‸. 12", "", "\tx a1 : beta"], "keys": "?beta<CR>:%g/x/t$<CR>A<C-u>BARif<Right><Esc>:%><CR>yiw", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00313", "before": ["\t", "x.y -3", "‸", "100", "007 x", "ß 100 foo foo"], "keys": "djqqA<C-w><Esc>d^q@q:%s/o\\|a/[\\0]/&<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00314", "before": ["‸>"], "keys": "yypBif(x)two<Esc>3iéa-bbar<Down><Esc>gU<Space>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00315", "before": ["baz", "", "", "\t7 o‸ne 0x1f foo"], "keys": "<C-a>o<BS>x.y<CR><Esc>8|geccテスト100<Esc>.", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00316", "before": ["t‸hree three -3 a1", "      12 three 100 日本 item2"], "keys": "gu_<lt>e/three<CR>ugI-3;100 <Esc>", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00317", "before": ["      0x1f 007 :", "    日本 bar‸ 12", "    One. Two!  Three?  two  ."], "keys": ":.,$normal D<CR>8|i ythe<Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00318", "before": ["&& word beta ! ) Foo", "  *", "", "ω", "      ‸Foo < foo y", "bar 7  ", "", "      beta 7 über alpha 7"], "keys": "vjgEcfoo<Esc><C-x>u:.,+2j<CR>dh<C-v>$<BS>d", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00319", "before": ["  ‸    ?", "x0x1fa-bFoo0x1ftwo", "  baz0x1f77", "\"  "], "keys": "yy:.,$pu<CR><C-v>$o}I-- <Esc>i日本one日本007<Esc>:le 4<CR>Vx", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00320", "before": ["a = b + c; one qu‸x end.", "f(x) a1 |", "f(a, b)"], "keys": "qqyg_4gpq@qw:.,+2m0<CR>aüber <Esc>vctwo<Esc>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00321", "before": ["", "One. Two!  Three?", ";\ttwo\t12 ", "\tone foo x baz end", "  a a qux a", "Foo alpha a-b ) qux 7", "x ‸y a bar ,", "  [ a qux"], "keys": "I.<Del>,<Esc>3.?end<CR>:t$<CR>:s/\\s*$/日/i<CR>v4Gx", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00322", "before": ["TODO: fix", "ω\t&&\t\"", "key: value", "", "‸"], "keys": "d2EyvgEv1|pgpvy", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00323", "before": ["a1 x -3 12 ‸BAR a1", "  '  y  y", "naïve", "  /* c */"], "keys": "?a1<CR>:%s/\\(\\w\\)\\(\\w\\)/\\2\\1/g<CR>qrA\"baza1<Esc>aBARtwo12BAR<Esc>q@rOx.yx<Esc>2u", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00324", "before": ["\t-- note ", "", "a-b‸ BAR 日本 = x.y 12"], "keys": "2G7|Xu<C-r>2o BAR<C-t>)<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00325", "before": ["=", "bar", "‸if (x) {"], "keys": "<C-v>gE4eA-- <Esc>mbHH", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00326", "before": ["‸", "<a>t</a>", "One. Two!  Three?"], "keys": "+:2,2s/[aeiou]/~/n<CR>", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00327", "before": ["TODO: fix [ 12 → a1 foo_bar", "  -3 BAR baz 007 / 007", "] foo_bar a1 a1 -3 <a>t‸</a>", "baz"], "keys": "/007<CR>2afoo);naïve<Esc>:+<CR>''", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00328", "before": ["  word\ta-b\tfoo_bar\t/* c */\tit‸em2\tf(x)  ", "über item2 x.y a-b"], "keys": ":s/\\s\\+/&&/e<CR>3dNaf(x)<Esc>g~~v3n<Esc>X", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00329", "before": ["-3 100 007 a-b f(x) 7", "    f(a, b)  baz", "if (x) {", "1‸00 ,"], "keys": "yiw<C-v>Wcnaïvealpha<Up><Esc>d0o日本bar<C-u>12<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00330", "before": ["007‸ + ß", "", "12 -- note"], "keys": "aa1é<Esc>guu:m$<CR>guu", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00331", "before": ["qux y", "end 0x1f #tag ‸@user x"], "keys": "V4B2|2|C<CR><Esc>gI,<Esc>yw`.oß<End>a-b<Esc>gP", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00332", "before": ["#tag @user", "bar /* c */ a-‸b", "", "\tfoo 007 = baz foo"], "keys": "\"byycconebeta<Esc>2aendßBAR<Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00333", "before": ["\t? a1 ;", "      the end two", "  foo == ", "x beta", "[1, 2, 3]", "", "[1, 2, 3] ", "item2 beta ‸BAR item2"], "keys": ":%s/\\s\\+/~/&<CR>:.,$t1<CR><C-v>1|<Space><lt>", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00334", "before": ["end", "", "{ key: valu‸e a1 007 baz Foo", "TODO: fix", "x { baz word three"], "keys": ":%v/value/y A<CR>qs3gIthe007<Esc>ybq@s", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00335", "before": ["x.y a-b foo y ω", "‸"], "keys": ":2<CR>Bv3Bd", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00336", "before": ["  bar (x [y] {z}) a baz 'q'", "Foo é 007 bar qux", "", "", "‸", "bar alpha && a"], "keys": "mb^", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00337", "before": ["12 ß |‸ baz", "item2BAR", "x = \"a \\\" b\";]éa-bbeta", ""], "keys": "wddp/x<CR>j", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00338", "before": ["‸"], "keys": "a,beta→<Esc>cE-3<Esc>LCthey12<Esc>yw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00339", "before": ["-3 -3 100 foo_bar‸ end"], "keys": "W:<lt><CR>1Gg~~", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00340", "before": ["y t‸he bar 7"], "keys": "ccfoo_barfoo_bar<Esc>I <C-u>7<Esc>\"B3c2G oneend<Esc><C-v>2G$P3Oone<Esc>u", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00341", "before": ["100  qux", "a‸lpha\tx.y\tthe\té\t100", "      0x1f → 100 7 a ", "item2 → 007 = x.y", "f(x) item2 if (x) {", "BAR a three"], "keys": "ge/alpha<CR>ddpk", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00342", "before": ["1 + 22 - 333", "?\t‸the\t/\tüber\tß\t-3", ") two if 0x1f qux beta", "item2 / a-b", "/ key: value 7 word ' a"], "keys": ":.,$s/\\w\\+/[\\0]/n<CR>i <C-o>lBAR<Esc>Atwo <Tab>→<Esc>Sfoo<Esc>d3gE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00343", "before": ["", "1 + 22 - 333", "-- note", "BAR", "a  b   c", "‸: f(x) 100 [ &&", "Foo one two == a1", "alpha"], "keys": "mcwVy\"bcwß<Esc>`[u", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00344", "before": ["‸foo.bar(baz) f(x) word the < item2", "", "a  b   c", ""], "keys": "gIone.if<Esc>yyp\"adG:1,.s/^/~/i<CR>:.,$s/[aeiou]/\\U&/gi<CR>[[", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00345", "before": ["  * f(a, b) ) naïve two beta", "\t[1, 2, 3]", "", "a1 ‸? é one "], "keys": "VolrXyyp:$s/[aeiou]/\\U&/ge<CR>:retab 4<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00346", "before": ["12 end", "item2 a-b foo ‸if", "", "One. Two!  Three?"], "keys": "c0if<Esc>>4G", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00347", "before": ["  if baz TODO: fix \" テスト", "three BAR two", "? \" alpha ; 0x1f", "alph‸a two"], "keys": "Oyif<Esc><C-v>$conefoo-3<Esc>boa1three<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00348", "before": [". 7‸ a Foo 12 if", "  "], "keys": "gIf(x)<C-w><Esc>]]?Foo?-1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00349", "before": ["qux f(x)", "\"quot‸ed text\" +"], "keys": "gI<C-w>12<CR>y<Esc>ié)<Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00350", "before": ["'q'", "  100 * BAR > (x [y]‸ {z}) #", "a  b   c", "BAR f(a, b)", "key: value", "", "", "beta x.y"], "keys": "4<BS>:%<lt><lt><CR>aübertwoテスト<Esc>uu", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00351", "before": ["‸  if (x) {", "foo 007 Foo alpha foo a-b", "baz Foo"], "keys": "qsiüber<BS><CR><Esc>Jq@scTF  <Esc>afooテスト007<Esc>:d<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00352", "before": ["", "    baz f(x) the two alpha one", "three a-b -3", "a  b   ‸c"], "keys": "vc 007end<Esc>ifoo_bar<BS><Esc>2=2Wcc(<C-u>qux<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00353", "before": ["] if qux", "‸", "two"], "keys": "Dyyp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00354", "before": ["    T‸ODO: fix", "foo_bar word 0x1f 100 -3", "foo_bar"], "keys": "iqux<BS><Esc>2|.yiw:3,3s/[aeiou]/[\\0]/ge<CR>VBrX", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00355", "before": ["y beta -3 '", "a -3 x.y", "BAR a 0x1f foo_bar", "one ‸ 0x1f", "a -3", "→\talpha", "x.y baz bar f(x) 7", "100 a-b a1"], "keys": "S\"<Esc>/BAR/;/baz<CR>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00356", "before": ["a = b + c;", "‸", "the -> . bar"], "keys": "?bar?e<CR>2xpVMpvUU", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00357", "before": ["      a1", "foo_bar end ba‸z"], "keys": "i<C-t>007baza1<Esc>W:.,$s/end/X/<CR>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00358", "before": ["a1  007  ?  end", "one the ‸foo  ", "a end", "qux ? a -3", "", "    foo.bar(baz)", "", "'q'"], "keys": "$qq3ddq@q/end/e<CR>cH7<Esc>Vy:v/foo/><CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00359", "before": ["日本 f(x) ==", "y 100 x a-b 1 + 22 - 333", "the key: value bar‸ x"], "keys": "Monaïvealphabeta<Esc>u<C-r>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00360", "before": ["    12 f‸(x) ="], "keys": "2|?x<CR>macaw;<C-u><Esc>u:%s/\\s*$/日/i<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00361", "before": ["three x.y ‸-3 foo f(a, b)", " ", "One. Two!  Three?"], "keys": "qs2gJq@s11|", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00362", "before": ["\"quoted text\"", "a ‸end the naïve"], "keys": "<lt>-:m.<CR>:1<CR>VGk~réyiw", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00363", "before": ["‸alpha", "One. Two!  Three? 0x1f 007 foo f(x) a-b"], "keys": ":.,$s/\\<lt>\\w/[\\0]/<CR>dipcasnaïvewordthree<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00364", "before": ["1 + 22 - 333", "end [1, 2, 3]", "=foo_bar->a1wordfoo_bar  ", "100  }  7 ‸ |  qux  two"], "keys": "$gI<C-w>quxbaz<Esc>v-<lt>ax.y ya-b<Esc>", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00365", "before": ["  ‸a == foo_bar", "f(a, b)", "", "  a = b + c;", "foo.bar(baz)", "  x naïve y }"], "keys": ":g/bar/y A<CR>8|mb", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00366", "before": ["      a1 a-b foo_bar x.y -- note", "foo foo_bar x.y == f(x) two", "] item2 the a1 12 :", "", "a = b + c;", "foo_bar f(x) a x.y three word", "‸ ", "two a1 one  "], "keys": "qqA(y7a-b<Esc>>>q3@qhguu==/y<CR>gqq", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00367", "before": ["   ‸ end BAR if"], "keys": "qsgUUq3@sg~3wgE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00368", "before": ["x.y baz if", "\tbeta if y", "BAR >", "f(a, b) baz a-b if ω", "‸a  .  100  if"], "keys": "aa-balpha007=<Esc>`^", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00369", "before": ["ω‸ ß foo_bar / ß one", "", ""], "keys": ":3,3t.<CR>:1,3j<CR>?one?-1<CR>:/ω/j!<CR>v>diw", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00370", "before": ["beta", "x = \"a \\\" b‸\";", ": -- note three a alpha 7"], "keys": ":%y<CR>Y:.,$<lt><lt><CR>pvWEré", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00371", "before": ["  / item2", "0x‸1f", "    beta"], "keys": "<lt>12|<Space>yiw3Abeta.<Esc>/beta<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00372", "before": ["\t", "-‸- note"], "keys": "gUF-]]3G", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00373", "before": ["007 one x.y key: value end. -3", "qux y", "the 12‸ ; naïve  ", "\tテスト a  b   c a foo_bar"], "keys": ":.,$s/b/~/<CR>qsyiwgpq@s.V4|P:1<CR>ma", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00374", "before": ["\tend.", "a-b", "      f(x)  ‸0x1f  >  f(x)", "end alpha", "beta beta x.y f(x) 0x1f", "    } 12 if"], "keys": ":.,$sort i<CR>?beta<CR><C-v>$k2GgJcipfoo(0x1f <Esc>gUUVy", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00375", "before": ["\t", "->  baz  100", "foo -3 é", "  ", "two the baz", "    f(x)\t-3\t'q'\ty", "    word  word  ω  a  end  the", "Foo } ‸two beta word"], "keys": "/beta<CR>blmbmc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00376", "before": ["→ -- note foo_bar 100", "  * x } end.", "テスト a  b   c } BAR }", "    Foo BAR", "\"q‸uoted text\" 007 x.y", "12"], "keys": "b10|2yypiω<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00377", "before": ["&& one", "‸ ", "#tag @user", "f(a, b)", " ", "key: value"], "keys": "?value<CR>dd.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00378", "before": ["日本 \"quoted text\" baz the", "7 100 -3 y", "7 ? a-b", "  end‸.", "foo_bar", "", "a x.y → é ->", "a1\ty\talpha"], "keys": "v6Gsalphabeta <BS><Esc>L", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00379", "before": ["word  a‸1  one  -3"], "keys": "yiwo-3three=<Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00380", "before": ["foo Foo naïve )", "\t#tag @user three y ba‸z Foo if", "qux \" # if  "], "keys": ":%s/^/<&>/e<CR><C-v>aWwiWd\"bynw2|tf", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00381", "before": ["f(x) 12 ( x x ‸three"], "keys": ">VLyiw?three<CR>N3|?x<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00382", "before": ["      item2 qux / 7 ‸x.y", "    One. Two!  Three?", "a 7"], "keys": "d``d<BS>/One<CR><C-v>CBARbarwordfoo_bar<Esc>mb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00383", "before": ["      100", "\twor‸d \" the the three", ""], "keys": ":t$<CR>:%j<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00384", "before": ["‸", "qux", "  One. Two!  Three?", "a1 item2 baz", "\t100 alpha", "if (x) {", "foo.bar(baz)", ":  foo_bar  a-b  ==  ?  bar"], "keys": ":3,5s/\\w\\+/<&>/g<CR><C-v>$Ix<Esc>", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00385", "before": ["if  alpha  if  Foo", "‸", "(x [y] {z})", "", "/* c */ 0x1f } 7 '  ", "# y bar two"], "keys": "yy:pu<CR>d<C-v>L", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00386", "before": ["‸-3baz", "f(x)"], "keys": "2i100<Esc>u\"Addu", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00387", "before": ["    x.y\ta1", "", "[1, 2, 3] x.y a == two -3", "word 100 12 the y", "über beta if three 0x1f", "‸"], "keys": "cis<CR>Foobarfoo_bar<Esc>o0x1f→<Esc>?three<CR>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00388", "before": ["007 tw‸o a-b", "foo_bar 1 + 22 - 333 -3 if 7"], "keys": "<C-v>=mc3.U", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nomagic"]}
+{"id": "mixed-s5-00389", "before": ["x baz x.y foo‸_bar end"], "keys": "<C-v>ou<lt>eE<BS>4X", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00390", "before": ["the 0x1f if", "\tfoo.bar(baz)", "beta Foo", "BAR", "bar Foo 12", "a ‸= b + c; 100", "x.y qux", "a = b + c; 7 x 7 if 7"], "keys": "3~Sthree<Esc>:v/bar/y A<CR>4gp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00391", "before": ["end -3 / 100 ‸é", "  ", "", "<a>t</a>", "Fooy", "two über } ->", "beta\t*\ta-b", "a  item2"], "keys": "gui<lt>dH.o<Tab>y a<Esc><C-v>Oj12|YX", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00392", "before": ["", "    1 + 22 - 333", "", "foo‸.bar(baz)", "f(a, b) alpha 100 two baz", "      if Foo 0x1f f(x) word if"], "keys": ":%le 0<CR>WX<C-v>yaa-b<Esc>", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00393", "before": ["      # foo <a>t</a> beta [ 7", "\tbar < foo_bar qux two", "      /* c‸ */", "key: value"], "keys": "vgEr-3.", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00394", "before": ["alpha y -3 >", "1 + 22 - 333", "\t7\tbar\titem2", "12 a-b '", "end.", "a-b }", "  one word the", "‸ "], "keys": "yiws-3if<Esc>4<Space>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00395", "before": ["x the foo ]", "the  007  Foo  foo_bar  ]  テスト", "100 ] ω a = b + c; a1 日本", "\"quoted text‸\"  "], "keys": "mb3Afoo_bar ,<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00396", "before": ["é TODO: fix foo_bar a : naïve", "< two Foo qux 12 7", "‸a-b"], "keys": "qsi;a-b<Esc>q@s/12<CR>`.", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00397", "before": ["      0x1f  end  foo", "f(x)‸ ->"], "keys": "g?Eci`a-by <Esc>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00398", "before": ["a ‸100 テスト f(x) ->", "-3 y", "      foo_bar0x1fnaïve7日本"], "keys": ":1y<CR>veyJ/x<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00399", "before": ["\" beta if (x) { foo a1", "", "‸end -3 ! end baz two "], "keys": ":normal A;<CR>/\\v<lt>two><CR>g~~yiwV$\"Cd", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00400", "before": ["|foothreequxfoo_bar", "‸"], "keys": "vU.xu", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00401", "before": ["'q'", "x = \"a \\\" b\";", "", "‸", "\t< qux >", "      Foo -> alpha baz the foo_bar"], "keys": "cv7G0x1f<BS>0x1fFoo<Esc>2pgww", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00402", "before": ["a  b   cßiffoo.bar(baz)a-bone", "7 0x1f qux a1 a1", "", "‸0x1f a1 f(x)"], "keys": "?cßiffoo<CR>othe<Esc>V}w3lc007 twoy<Esc>guui<C-w> <CR><BS><Esc>`[", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00403", "before": ["foo ' a = b + c; three", "12 alpha <a>t</a> | { if", "x y One. Two!  Three? <a>t</a> ? #", "B‸AR"], "keys": "3gIendFooquxthree<Esc>yiw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00404", "before": ["‸"], "keys": "<lt><lt>ma<C-v>i(4kTay", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00405", "before": ["‸\""], "keys": "I-3<C-w>x <Esc>hvaW~12|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00406", "before": ["| foo_bar the one", "the x é y a \"", "a1 7", "‸  end one"], "keys": "capx.y<C-w>f(x)<BS><Esc>g~i(", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00407", "before": ["  /* c ‸*/", "  foo.bar(baz)", ": BAR", "-3 <a>t</a> a1 -3 7 日本"], "keys": "2gI <C-w><Esc>yiw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00408", "before": ["[1, 2, 3]", "  007 y the foo a  ‸b   c beta"], "keys": "<C-v>kcbazif<Esc>yE<lt>V]]:%d<CR>3Aa-bthree<C-r>\"<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00409", "before": ["", "", "<a>t</a>", "/* c */ 007 One. Two!  Three? item2 ß alpha", "One. Two!  Three?", "the 100 7 x‸.y 100", "", "baz Foo a1 one"], "keys": "gEG:v/alpha/normal Ax<CR>yv<Space>g,V\"ay", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00410", "before": ["", "alpha BAR -> 007", "  ‸über two #tag @user"], "keys": "VapD\"cc2wwordBARbar-3<Esc>`^ia-bwordend <Esc>qqddq@q.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00411", "before": ["x = \"a \\\" b\";\tthe\ta-b\tß\t-‸3", "the é"], "keys": "4gUU.qsax.y<CR>12<Esc>q@s", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00412", "before": ["x.y", "12", "(x [y] {z})  ", "    \"quoted text\"", "a1 the if", "", "' item2 word end", "(x [y] {z}) beta ‸BAR one"], "keys": "vggdA <Esc>:k b<CR>2.ifooif<C-u><Esc>ma", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00413", "before": ["    BAR qux 7 -3", "}", "the 'q' Foo", "      -- note", "*‸ beta"], "keys": "qqo<BS>beta<Esc>q@qu<C-r>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00414", "before": ["  foo_bar ß 007 -3", "f(a, b)", "‸", "baz  12"], "keys": "Vocf(x)<Esc>WUgIendx<Esc><C-v>A# <Esc>\"Cd2d", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00415", "before": ["alpha word item2 ‸007 <"], "keys": "qqdWq@q3i007a<Esc>v>:.,$t0<CR>PgUiw", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00416", "before": ["f(x) foo two = foo", "", "‸", "0x1f one", "beta if 7"], "keys": "gJ3|d3d[[2Ca<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00417", "before": ["  two a a-b a-b alpha 007", "1 + 22 - 333", "      TODO: fix bar é foo bar", "\t", "テスト", "-3  if  x.y  if  ß", ">if*7end", "‸"], "keys": "g~(.yiwv^``HP", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00418", "before": ["  ‸one"], "keys": "of(x)qux007über<Esc>Athe<Esc>#gUUA 12<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00419", "before": ["x.y  foo.bar(baz)", "x", "  { 1 + 22 - 333 foo Foo two", "‸\"", "'q' one BAR if two"], "keys": ":t0<CR><C-v><C-a>xp/y<CR>OFoo<Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00420", "before": ["    naïve f(a, b)‸ bar BAR qux", "    alpha bar alpha word if Foo", "/* c */", "foo_bar foo if 12 a >", "    ]alpha", "", "  #tag @user", "foo_bar qux テスト"], "keys": "xpa<End><CR><Esc>gUUuu", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00421", "before": ["foo_bar two a && foo_bar", "007 Foo qux a1 baz y", "if ‸(x) { two", "| y BAR 7", "if (x) {", "two → word ,"], "keys": "Lsbar<Esc>O-3(über<Esc>ma", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00422", "before": ["f(x)\tone\ta-b", "\tf(x) alpha } x >", "", "\"q‸uoted text\"", "yéthe"], "keys": "3iqux-3<Esc>/f/e-1<CR>.3X>iw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00423", "before": ["> Foo x -3", "", "Foo f(x) + bar -3 x", "‸  テスト x.y"], "keys": "<Space>:/x/s/^/[\\0]/ge<CR>:%g/x/s/\\w\\+/X/<CR>\"ByVHV1|d", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00424", "before": ["100 y テスト 0x1f x‸ a"], "keys": "qra007<Esc>q@r4w3A<CR>Foo<Esc>dawgE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00425", "before": ["f(x‸) a1", "if baz the -3 word", "\tbar ?", "two  12  qux  bar  a1"], "keys": ":s/(/~/g<CR>if(x)<Esc>./a1/s+1<CR>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00426", "before": ["( beta y foo_bar‸ x", "→foo日本};", ""], "keys": "S<Del>bar=bar<Esc>gE7|", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00427", "before": ["foo_bar three 7‸ {", "(x [y] {z})", "alpha if 100 three # BAR", "    'q'", "two 100 qux "], "keys": "4hi<CR>über<Esc>i<BS><Esc>Gguk", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00428", "before": ["  7 f(a, b) 7 Foo the", "\t<a>t</a>", "k‸ey: value", "\tテスト y -3 007"], "keys": "/the<CR><C-v>5|uguu", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00429", "before": ["‸three x == Foo", "Foo"], "keys": "<lt>hV*N<lt>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00430", "before": ["    f(x) 12 qux", "y", "", "    a  ‸b   c"], "keys": "Wy5|<C-v>*awp3o)f(x)a<Esc>d_Othree<Esc>", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00431", "before": ["two one bar 7 ß", "  日本 item2", "‸", "f(a, b)", "the the foo"], "keys": "aFoo<Esc>vaWUi <Esc>yis", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00432", "before": ["e‸nd", "é < y x ω foo  "], "keys": "v~b<C-v>I-- <Esc>L", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00433", "before": ["a-b BAR BAR > alpha foo", "=", "\tBAR BAR", "\"quoted text\"", "", "", "f(x)Fo‸o0x1fx.yüber", "7\tif\t007\t0x1f\tbaz\tbeta"], "keys": "#vgeas<lt>ix.y<Esc>A bar;<Esc>capFooa12<Esc>\"bcge<End><BS>x<C-t><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00434", "before": ["*", "    qux 100 } a1 BAR", "‸12", "", "\tüber y if"], "keys": "2gq0yiwr<Space><C-v>xc3aw 100xbaz<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00435", "before": ["007 foo_bar ; baz 007", "qux", "7\t100\tit‸em2\tfoo\tthe", "", "end\tone"], "keys": "0/baz\\|zzz<CR>aone100baz<Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00436", "before": ["  100 one 日本 item2", "-3", "    a * == 100", "‸", "  -> | the f(x) \" one", "'q' one alpha"], "keys": "DgI007-3<Esc>L<C-v>EM3gErXA<Del><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00437", "before": ["x the 007 One. Two!  Three? y /", "", "alpha 12  ", "日本 x = \"a \\\" b\";", "  + BAR", "t‸wo  "], "keys": "/One/e<CR>:g/One/t.<CR>", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00438", "before": ["\ta‸  b   c", "  ß x.y two テスト", "-3 007 end f(x) 7 0x1f", ">", "beta"], "keys": "<C-v>Ié<Esc>o<C-w>;<BS><Esc>", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00439", "before": ["be‸ta 7 1 + 22 - 333 bar item2", "", "baz word baz beta"], "keys": "qscg*xa1.a-b<Esc>yypq2@s<C-x>rXn", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00440", "before": ["; ? ‸' bar", "    two foo baz 007 Foo &&"], "keys": "$xp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00441", "before": ["three 0x1f 日本 a-b *", "xthebarFooitem2", "if (x)‸ {"], "keys": "Xyv10|", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00442", "before": ["a1 über über three 7", "", "      a  ‸b   c"], "keys": "g~~yiw:%j!<CR>", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00443", "before": ["    ' naïve", "foo baz ", "x = \"a \\\"‸ b\";", "\t→ ß", "item2", "100 -3 [1, 2, 3] 100"], "keys": "qqddq@qgerXv4|<Space>y", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00444", "before": ["\té ‸{", "", "/* c */"], "keys": "11|4|ma<Space>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00445", "before": ["", "      b‸ar 1 + 22 - 333 if "], "keys": "y)d<BS>gE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00446", "before": ["      BAR if BAR ß", "if a1 ba‸r baz", "      Foo 007 f(x) the One. Two!  Three? Foo", "100 a1 alpha x baz", "  > 'q' [ one x.y", "100  }  7  <a>t</a>  100"], "keys": "3gI0x1f<BS><Esc>W?Foo<CR>U~", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00447", "before": ["007 . a-b 007", "naïve", "007 baz 0x1f |", "alpha foo テ‸スト alpha", "", "\t-3word", "0x1f y qux 12 -3 a1", "beta end. a  b   c the"], "keys": "3|Mvy/0x1f<CR>vjOdn", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00448", "before": ["‸bar", "      BAR 12"], "keys": "xp*1Gv4|gerXdd", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00449", "before": ["テスト qux the ? BAR )", "0x1‸f 0x1f", "(x [y] {z})", "-- note"], "keys": "yiwqrd^q@r", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00450", "before": ["\t&‸&", "word #"], "keys": "o7<Esc>\"B2c1|alphafoof(x)word<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00451", "before": ["BAR item2 7 7", "if → a  ‸b   c Foo"], "keys": "\"AD\"bXkmc", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00452", "before": ["key: value", "  qux ) f(x)", "Fo‸o"], "keys": "gE:s/\\s\\+/-/ge<CR>2G", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00453", "before": ["\t} 日本 BAR alpha f(x) one", "‸", " "], "keys": "cip77ax<Esc>ge", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00454", "before": ["    the a  b   c a1 ;", "", " ‸ "], "keys": "A <CR><Esc>:/b/s/\\s\\+/&&/ge<CR>\"A2d-", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00455", "before": ["0x1f .", "bar beta item2 0x1f ‸word foo"], "keys": ":%s/\\s*$/-/e<CR>*gUUygE(", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00456", "before": ["TODO: fix", "' ‸,", "BAR f(x) +"], "keys": "y)qr<lt>v3kq@r", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00457", "before": ["\talpha end beta x.y F‸oo", "f(x) 7", "\"quoted text\" Foo f(x) 'q'"], "keys": "^vH<Esc>:1,.j!<CR>Iテスト<CR><End><C-t><Esc>:><CR>/Foo<CR>", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00458", "before": ["'‸q'", "a end.", "", "#tag @user"], "keys": "qqcc<Home>enda1)<Esc>Cx<Esc>q@qmb=<BS>D.", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00459", "before": ["f(a, ‸b)"], "keys": "V1GG\"bdi007<BS>7a1<Esc>:retab 8<CR>mc", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00460", "before": ["one #tag @user -‸3", "  ", "a  b   c", "-- note", "", "bar 日本"], "keys": "yh3j", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00461", "before": ["Foo y the ! 12", "12 #‸ beta the"], "keys": "Aword <Esc>-a100<Del><Esc>.", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00462", "before": ["", "  key: value a1 + Foo BAR f(x)", "\tbeta three 100 x.y it‸em2"], "keys": "3gEa<BS><C-d><Esc>mb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00463", "before": ["100 one ] end", "  ", "<a>t</‸a>"], "keys": "12|qr<C-a>q@r", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00464", "before": ["\t", "<", "three x.y‸ word", "  -3  0x1f  alpha  if  one  .", "\"quoted text\"", "a1 beta", "foo.bar(baz)", "a the a-b two end item2"], "keys": "Xci(→.ifテスト<Esc>.", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00465", "before": ["y BAR テスト 0x1f the", "    <a>t‸</a>"], "keys": "O<Tab><C-w>BAR<Esc><Space>`]ccBARa-bitem2<Esc>.", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00466", "before": ["\ty 12 [ BAR 0x1f -3", "x one y", "end. if (x) { y x.y 'q'‸ foo", "", "[1, 2, 3]", "", "", "baz"], "keys": "A<Tab>threex.yqux<Esc>/0x1f/;/x<CR>n", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00467", "before": ["12 x one", "? #tag @user alpha é x.y ß", "/* c */", "\t.", "? word テスト", "    0x1f a { y", "the foo‸_bar", "\tfoo_bar one -3"], "keys": "I.<Esc>yiwmaggu<C-r>\"cy`a", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00468", "before": ["‸Foo", "Foo three Foo", "[1, 2, 3] if"], "keys": "qsgIé.<Esc>i12<Esc>q@s''", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00469", "before": ["‸"], "keys": "O007if<Esc>mca <Esc>v%gEu", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["tildeop"]}
+{"id": "mixed-s5-00470", "before": ["‸"], "keys": ":><CR><C-v>>dl2gI\"BARxf(x)<Esc>Otheテストfoo_bar<Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00471", "before": ["→ 7", "‸", "  ß  One. Two!  Three?  →  \"", "#tag @user"], "keys": "Vy:%j<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00472", "before": ["x.y 12", "a-b 日本 Foo \"quoted text\"", "", "item2 x.y über -‸3"], "keys": "5|oone127<Esc>:normal D<CR>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00473", "before": ["1 + 22 - ‸333 007 x.y y"], "keys": "qsAテスト<Esc>q2@s/22<CR>:%v/y/j<CR>4e", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00474", "before": ["-3  f(a, b)  7  beta", ")‸ y Foo bar =", "    -3 end", "(x [y] {z})", "end.", "if ?", "  0x1f } f(x) three item2", "\txa-b"], "keys": "H4Yqs2gJOendyalpha<Esc>q@sSfoo_bar(<Esc>/7<CR>2cNthe;if <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00475", "before": ["a-bnaïvea-b/0x1fx = \"a \\\" b\";", "", "‸", "  end 12 "], "keys": "gUaw<C-v>Ix<Esc>gU}.yiw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00476", "before": [" ", "key: value", "", "key: value  ", "‸"], "keys": "vge4G6|dgUUgg3yyp``", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00477", "before": ["two", "if (x)‸ { end"], "keys": "/end/e<CR>g~~vuyiwgu3|2|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00478", "before": ["y BAR f‸(x) x 0x1f if", "== y beta"], "keys": "YH/x/+1<CR>:m$<CR>", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00479", "before": ["a1 item2 007 7 f(x)", "One. Two!  Three?", "qux 0x‸1f", "", "foo_bar '", "", "[1, 2, 3]", "(x [y] {z})"], "keys": "jO;bar<Esc>/007<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00480", "before": ["on‸e", "foo_bar word beta"], "keys": "aa1<C-w>word0x1f<Esc>3Abetax.y<Esc>if(x)<BS><Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00481", "before": ["é", "12 foo_bar ; b‸eta -- note item2"], "keys": "Oqux<C-w>twobar<Esc>:.,$j!<CR>:2s/\\d\\+/[\\0]/g<CR>?é<CR>d2i'", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00482", "before": ["‸  '", "foo a1 , -3"], "keys": "qrddpq@r.\"a2yap", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00483", "before": ["‸the"], "keys": "A12<Esc>:1m0<CR>0Rf(x)12the<BS><Esc>yyp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00484", "before": ["12 foo_bar end. /", "\"q‸uoted text\"", "bar foo_bar → ==", ", ,", "-3\tbar"], "keys": "qrxq@rA <Esc>", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00485", "before": ["a -3", "", "      テスト baz y three item2 -- note", "  100 (‸ one", "three", "ß\tthe\talpha"], "keys": "3k<C-v>A# <Esc>qq\"Bd<CR>q@q", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00486", "before": ["On‸e. Two!  Three?", "\t#tag @user", ". alpha >", "] y TODO: fix", "a1 if (x) {"], "keys": "qqdey6Gq@qiüber<CR><Esc>J", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00487", "before": ["one  if  qux  alpha  ß", "key: value if ß", "the  ,", "foo.bar(baz‸)"], "keys": "qqd}Athreequx 12<Esc>q2@q/baz/;/the<CR>cw <C-r>q-3baz<Esc>2g~~<C-v>5|)Ix<Esc>", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00488", "before": ["a1 Foo /* c */ BAR -3 12", "→ 007 ' 12 alpha a-b", "", "‸'q' one é"], "keys": ":4,4d<CR>=isvrX11|:s/^/\\u&/g<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00489", "before": ["      word", "      BAR BAR alpha one foo ", "7‸ →"], "keys": "w:%sort n<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00490", "before": ["\t", "‸", "12  y  BAR  the  ("], "keys": "mcC<CR><C-d>a<C-w><Esc>afoo<C-u>ω<C-w><Esc>vY4ddpu<C-r>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00491", "before": ["100 a = b + c; a‸lpha -3 y a"], "keys": "o <Tab><Esc>yiwVcendthree0x1fa<Esc><C-v>4|aW<Space><Esc>i<CR><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00492", "before": ["      a\tqux\t>\tfoo", "‸", "Foo 12 7 -3 12"], "keys": "11|g~k1|aend<Tab>f(x)naïve<Esc>", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00493", "before": ["x", "‸é the"], "keys": ":/é/le 2<CR>yiw3dW/\\cx<CR>mc", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00494", "before": ["      -3 0x1f a‸-b", "three alpha three 7 Foo 'q' "], "keys": "Ibeta<Esc><C-a>2>i<lt>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00495", "before": ["\"quot‸ed text\"", "    a-b foo_bar", "", "007 if qux"], "keys": "8|Ofoo_bar12 f(x)<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00496", "before": ["\tone  x = \"a \\\" b\";", "o‸ne", "", "[1, 2, 3]"], "keys": "vO=vcword a-b<Esc>u<C-r>.", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00498", "before": ["ß‸ x a-b", "item2 / 0x1f 100 a1 BAR", "\t; é f(a, b) foo"], "keys": "xp.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00499", "before": ["alpha Foo", "BAR x item2 three one BAR", "== one テスト", "\tfoo key: value", "‸", "    two one # : the 007 "], "keys": "qso<Tab>two <Esc>d4lq@sB", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00500", "before": ["0x1f\tbar", "Foo a1 é x 日本 Foo", "\t1 + 22 - 333", "a ‸word", "TODO: fix", "", "fooa-b|wordword", "foo"], "keys": "vgedcGif007<C-w><Esc><CR>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00501", "before": ["1 + 22 -‸ 333", "", "0x1f 7 , qux end"], "keys": "gw6|?7<CR>:%d<CR>:>><CR>Cone<Esc>", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00502", "before": ["\tthe 7 Foo f(x) baz ", "‸!", "    if \" the"], "keys": "g~<C-v>''<C-v>oy<C-a>d9|d2|<C-a>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00503", "before": ["foo_bar0x1f{!0x1fx.y", "#‸ three", "baz , 007 <", "alpha über beta", "", "", "TODO: fix", "if ' Foo ; ,"], "keys": "v-}MD<C-x>2gwiW", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00504", "before": ["    é  bar  }", "two ‸bar ] end a One. Two!  Three?", "f(a, b)"], "keys": "vWY/\\<lt>two\\><CR>", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00505", "before": ["0x1f naïve a", "x = \"a \\\" b\"; -> 0x1f baz", "x", "日本 | . bet‸a > end", "item2 x.y a", "y /* c */ qux"], "keys": "a<Up><Esc>VO$dDi<BS><Esc>A-3<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00506", "before": ["    two end", "foo_bar\tqu‸x", "beta é baz ß | 100", "  "], "keys": "5|:retab! 2<CR>>ap:%sort i<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00507", "before": ["12 12 q‸ux", "beta \"quoted text\" word über :", "( ;  ", "      two one f(x)"], "keys": "mb3wqraalpha<C-w><Esc>aone\"<Esc>q@r", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00508", "before": ["    x end", "", "‸"], "keys": ":3,3y<CR><lt>gE<Space>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00509", "before": ["  ‸x.y item2 [1, 2, 3] word", "      One. Two!  Three?"], "keys": "i7x<Esc>cap a1<Esc>:1s/\\(\\w\\)\\(\\w\\)/\\2\\1/n<CR>mc\"bd`c", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00510", "before": ["  y f(x)", "      #tag @user", "<a>t</a>", "<a>t</a> → a beta if (x) { word", "{", "\t", "\ta  b ‸  c", "'"], "keys": "guuyiw:normal D<CR>kiitem2 <Esc>gUU", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00511", "before": ["\t+ ' the", "foo alpha", "ω be‸ta x"], "keys": "a)<BS>qux<Esc>:2t0<CR>\"cy<CR>v1|Wlp", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00512", "before": ["\ty 7 0x1f ==  ", "naïve y 100 two foo über", "0x1f BAR word 0x1f", "x.y * word ‸a1"], "keys": "D<C-v>4|>2Gi<CR> \"<Esc>g*gq<C-v>7|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00513", "before": ["", "  )", "‸foo\tBAR", "foo < 100 f(a, b)", "\tüber 100 テスト", "x.y a1 one \"quoted text\" a-b f(x)", "#tag @user", "\tß / f(x) -- note beta 7"], "keys": "gE2i<Left><C-u><BS>a-b<Esc>>(Ialpha<Esc>", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00514", "before": ["", "if (x) {", "word 100 \" x.y Foo", "‸"], "keys": "mbqsYc5|7<C-w>y12<Esc>q@sIf(x)(<Esc>\"BddgP", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00515", "before": ["foo.bar(baz)", "‸", "x.y f(x)", "two\tif\tbaz\tテスト\t7\tthe", "if", "key: value"], "keys": "vWSone<Esc>?y<CR><C-v>3l~dFe", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00516", "before": ["y qux end", "<a>t</a>", "* ‸? 007", "\tbar 100 , / y x.y", "key: value"], "keys": "O12<Esc>o qux<Esc>``/qux/+1<CR>yiw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00517", "before": ["‸\t"], "keys": "Rテスト <Esc>``.}d3l", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00518", "before": ["", "naïve : naïve end.‸ a"], "keys": "y3GxprX:%t.<CR>mb", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00519", "before": ["* ω ] a  b   c über -3", "\tTODO: fix", "", "One. Two!  Three?", "", "x alpha F‸oo"], "keys": "3|xpmb", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00520", "before": ["naïve one baz", "a-b 007 one beta x", "", "One. Two!  Three‸?"], "keys": "obarx.y<Home><Esc>?one?e<CR>gI<C-w>.<Down><Esc>\"add2u.", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00521", "before": ["  x qux 7", "x = \"a \\\" b\"; == foo_bar a‸-b x .", "a1 naïve"], "keys": "qscge12 foo_bar<BS><Esc>q3@s/\\<lt>qux\\><CR>cas1000x1f<Esc>a<CR>a17<Esc>/x/e<CR>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00522", "before": ["      ! -> One. Two!  Three?", "‸\t", "}"], "keys": "Vygvy:normal 0x<CR>gE", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00523", "before": ["\t", "", "qux && } \" 10‸0 \"quoted text\""], "keys": "guuc[(foofoo_barfoo_bar<Esc>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00524", "before": ["qux  007", "", "  b‸etaa-bend,'q'"], "keys": "/qux/;/qux<CR>V<CR>c<Del>alpha;<Esc>v''D.o twof(x)foo_bar<Esc>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00525", "before": ["key: va‸lue x.y > Foo + <", "foo_bar a1 three 007 end", "foo.bar(baz)", "#tag @user ;"], "keys": "\"acawxa<BS>;<Esc>5|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00526", "before": ["BAR == item2 qux 12 7", "->", "    x‸.y\t007"], "keys": "/BAR/s+1<CR>dN", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00527", "before": ["é \"quoted text\" 0x1f the", " ", "      BAR a  b   c item2 0x1f", "# two two", "x.y [", "a1", "one 0x1f", "a1 B‸AR"], "keys": ":7s/^/~/g<CR>/y<CR>Woitem2<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00528", "before": ["-- n‸ote"], "keys": "o(BAR<Esc>bo<Tab>aBAR<Esc>yiwd12|2y2ge", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00529", "before": ["a", "item2 7 , f(x) foo", " ", "\tfoofoo_baralpha.word", "# ! f(‸x) ! #", "(", "  ? 0x1f x.y ", "foo Foo * 007 two a"], "keys": ":.,$d<CR>gEg*", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00530", "before": ["‸baz [ (", "alpha { 100 BAR", "\tf(a, b)"], "keys": "yiwdj", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00531", "before": ["      ‸naïve x.y #tag @user"], "keys": "mc<C-v>$Aé<Esc>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00532", "before": ["‸\tbar { item2"], "keys": ":1,1s/item2/日/e<CR>O barf(x)three<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00533", "before": ["* Foo word", "a ‸ b   c"], "keys": "\"C2dv-gp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00534", "before": ["'q'", "foo‸ 12"], "keys": "<C-v>cquxfoo the<Esc>3cWfoo007<Esc>3.ddu<C-r>O<C-d>a<CR>baz<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00535", "before": ["\"quoted text\" BAR \"quoted text\" Fo‸o", "1 + 22 - 333"], "keys": "D<BS>:s/BAR//g<CR>c+item2a-b<BS>a<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00536", "before": ["[1, 2, 3]", "   ‸ }"], "keys": "A <End><Esc>dF<Space>mc", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00537", "before": ["bar\t100\t<\tkey: value\tx.y\tkey: value", "‸end"], "keys": "gI7-3<C-u><Esc>?value?-1<CR>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00538", "before": ["x end item2", "#tag @user", "foo", "‸}", "", "}"], "keys": "mbifoo<Esc>yyp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00539", "before": ["", "<a>t</a> one baz", "    foo a1 One. Two!  Three?", "‸", "-3"], "keys": ":4s/$/\\u&/&<CR>=j", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00540", "before": ["0x1f ", "      ‸0x1f -3 f(a, b) 100 y 0x1f"], "keys": "#IFoo<C-d>x.y<C-w><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00541", "before": ["    alpha if alpha one ] 1 + 22 - 333", "beta key: value", "two item2", "‸", "    7 ' x.y x.y"], "keys": "a;three<Esc>u<C-r>gUB", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00542", "before": ["      'q'", "=", "  end.", "  alpha } thre‸e the", "é\tfoo_bar\tnaïve"], "keys": "yyp$i12\".0x1f<Esc>8|/naïve/;/end<CR>", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00543", "before": ["‸", "the", "if a-b"], "keys": "9|v<Esc>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00545", "before": ["end x.y ‸12", "qux 7 | qux bar", "end foo", "}"], "keys": "V\"cddl12|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00546", "before": ["'‸ 007 Foo {"], "keys": ":/007/s/Foo/~/g<CR>vcf(x)<Esc>:1,.s/\\<lt>\\w/X/&<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00547", "before": ["1 + 22 - 333", "two item2", "\"quoted text\" 12 -3 word", "bar ‸x テスト é -3 y", "foo BAR Foo bar", "    -- note"], "keys": "qqddpofoo<Esc>q3@qGkithea-b<Esc>vO<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00548", "before": ["1‸2", "#tag @user foo_bar a = b + c; 7"], "keys": "?12<CR>2<Space>:g/b/s/^/> /<CR>7|mc", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00549", "before": ["ifa‸1a-b"], "keys": "yiwv$aBSbaz <Esc>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00550", "before": ["if (x) {", "\"quoted text\"", "item2 }", "\tFoo‸ \" ] if", "alpha", "a = b + c;", "", "beta "], "keys": "ié<Esc>ciW12<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00551", "before": ["\t", "‸", "end a1 TODO: fix foo.bar(baz) 100 TODO: fix", "x.y \"quoted text\""], "keys": "R<C-u>foo_bar<C-t><Esc>wv\"cd`[3B:.,$s/\\s\\+/\\U&/ge<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00552", "before": ["One. Two!  Three?  ", "One. Two!  Three?", "      ‸f(x) 007", "x.y end →", "      Foo a two two"], "keys": "9|/007<CR>:%j<CR>mc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00553", "before": ["one", "", "      | { y a 日本 item2", " ", "? } ‸three"], "keys": "A=if<Esc>y<Space>c8|-3 =item2<Esc>2u2./日本<CR>", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00554", "before": [" ", "", "#tag @user", "}", "  ", "'", "\t| ‸\"", "three"], "keys": "qqA <Esc>Obar<Esc>q@qIthe<Esc>v\"ay", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00555", "before": ["", "100", "| a", "‸"], "keys": "g_}\"bxk", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00556", "before": ["      foo_bar a three a two", "", "‸", "a two"], "keys": "\"ace100<C-o>x<Esc>:%normal >><CR>/a/s+1<CR>a<Tab>12<Esc>:s/\\<lt>\\w/~/n<CR>n", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00557", "before": ["a =‸ b + c;"], "keys": "O(a1<Esc><C-v>_{gqRbartwoテスト.<Esc>2G", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00558", "before": ["f(x) ; baz", "‸", "x.y\t-3"], "keys": "mbVy<C-v>`beox\"B2Y", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00559", "before": ["   ‸ x", "", "key: value"], "keys": "magU5|qrA.ybeta<Esc>3g~~q@ra-3x007<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00560", "before": ["  ", "if", "  ‸\"quoted text\""], "keys": "v2h-y/if<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00561", "before": ["7 x = \"a \\\" b\"; ‸f(x)", "é bar  ", "      a  b   c 7 beta a-b"], "keys": "V``~/a<CR>2.:'<lt>,'>normal $x<CR>2xyyp", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00562", "before": ["テスト", "      →‸ foo_bar"], "keys": "'':%j!<CR>:><CR>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00563", "before": ["‸日本 0x1f", "", "  -- note", "three TODO: fix x.y foo", "", "two}"], "keys": "I yword<Tab><Esc>qqI0x1f<Esc>yiwq2@qyy", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00564", "before": ["foo.bar(baz)", "", "baz a-b two end foo.bar(baz‸) a", ""], "keys": "qqd1Goa-b<C-w>12ß<Esc>q@q/end<CR>", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00565", "before": ["ω Foo y } a 12", "", "f(x) qux /* c */‸ One. Two!  Three?", "007 bar -3 beta '"], "keys": ":3normal $x<CR>Aalpha item2three<Esc>g~T/Aend\"é<Esc>caw<Down>two<Esc>2ofoo_bar<C-w>a <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00566", "before": ["<a>t</a> key: value a +", "\t12 beta → x = \"a \\\" b\"; 7 &&", "the über if (x) {", "on‸e one"], "keys": ":g/7/d<CR>i100 <Esc>3gUU", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00567", "before": ["item‸2", "0x1f if # if 7 the"], "keys": "\"bdFm:s/$/日/<CR>:.,+1s/\\w\\+/-/n<CR>vEgEc<CR><C-w>xbeta<Esc>.:1m1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00568", "before": ["  7 | f(x) ‸ ", "= -3 baz ( -3 item2", "One. Two!  Three? word three beta x.y beta ", "    1 + 22 - 333 a end", "", "7 a } 12 *"], "keys": "/y/e-1<CR>/item2/e-1<CR>i<C-w>beta<Esc>yiw:g/item2/normal Ax<CR>", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00569", "before": ["", "( 007 = 0x1f ‸100 two", "é two x.y x x.y a", "", "'q'"], "keys": "v<lt>qsAword<BS>-3<BS><Esc>abaz<Tab><Esc>q@saalphaa1<Esc>:s/\\s\\+/X/ge<CR>iテストFoo<C-w><Esc>Oa1naïve<Esc>", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00570", "before": ["< ‸alpha", "12 x 'q' a-b"], "keys": "a<BS> <Esc>:s/o\\|a/日/<CR>N<C-v>Iab<Esc>2c4W<C-w>f(x)<C-w><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00571", "before": ["テスト the one + y 007", "beta + , the", "100‸ x 0x1f 7 ω"], "keys": "\"cyyL?one<CR>gElV\"bx", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00572", "before": ["one the ;", "One. Two!  Three‸?"], "keys": "/One<CR>Ix.y<CR><BS><Esc>VO3l<Space><C-a>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00573", "before": ["    key: value", "== Foo beta a baz", "B‸AR"], "keys": "yiw?a<CR>:%s/beta/X/<CR>~vcbetabar<Esc>`>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00574", "before": ["\t", "fo‸o"], "keys": "diWgg", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00575", "before": ["‸  ", "  0x1f ω foo beta"], "keys": "a<C-o>Déx<Esc>gInaïve<Esc>?foo?e<CR>guEmc?beta<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00576", "before": ["", "alpha if y word", "TODO: fix", "beta ‸f(a, b) -> f(x)", "      'q'", "beta qux"], "keys": "jqqyypq@qv2<BS>aW[(<lt>gI<BS>bar<Esc>''", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00577", "before": ["", "? ( Foo word end", "<", " ", "end.", "    y key: value ? 0‸07 f(a, b)"], "keys": "qr\"BYq@r:5s/\\s/a b/ge<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00578", "before": ["\t", "#tag‸ @user"], "keys": "<C-v>-Ié<Esc>LDgI(x<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00579", "before": ["  a-b‸ foo three", "", "x x end foo_bar"], "keys": "<CR><BS>qqa0x1f<Esc>datq@q", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00580", "before": ["", "f(a, b)", "      if if 007 Foo one a1", "a 日本 word 12 three y", "    1 + 22 - 333", "   ‸   }"], "keys": "yiww:%d<CR>qro(f(x)two<Esc>q@r:.,$>><CR>U", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00581", "before": ["", "y <‸ three foo naïve 12", "\t", "      Foo x.y 100", "", "]"], "keys": "\"ADo<Tab>one<BS><Esc>3d2d", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00582", "before": ["TODO‸: fix", "é word end", "<a>t</a>"], "keys": ":%s/\\w\\+/[\\0]/e<CR>yiw<C-v>O$<lt>2umb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00583", "before": ["0x1f", "‸", "qux 日本 foo_bar ! f(a, b)"], "keys": "c2is-3word<Esc>gI7éωx.y<Esc>", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00584", "before": ["/* c */ 日本 == foo three ;", "a  b   c‸\t#\ttwo\tfoo\tbaz\tf(x)"], "keys": "Aifqux <CR><Esc>:/b/d<CR>\"ayE<C-v>d", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00585", "before": ["y ( two end.", "beta *", "fo‸o"], "keys": "ddpR100barx.y)<Esc>V_C<Tab>f(x)if <Esc>S\"<CR><Esc>.", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00586", "before": ["item2 <a>t</a> → 007 ", "‸7", "\tTODO: fix", "== ß &&  "], "keys": "s7<BS><Esc>ma3J", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00587", "before": ["[1, 2,‸ 3]", ""], "keys": "<C-v>OEIé<Esc>4~", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00588", "before": ["      -3 007", "0x1f", "x = \"a‸ \\\" b\";"], "keys": "<lt>$yiw4<Space>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00589", "before": ["a =‸ b + c;", "    a1 qux", "* BAR qux y item2 the "], "keys": "qsctcbetax.y007<Esc>q@su2>>mcof(x)baz100<Esc>1G", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00590", "before": ["end‸.", "  Foo one a alpha"], "keys": "mcréuyiw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00591", "before": ["‸", "\tword / item2 a y 0x1f"], "keys": ":.,$s/[aeiou]/~/<CR>vk)D", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00592", "before": ["threefoo_barx ‸= \"a \\\" b\";Footwoqux"], "keys": "gU10|\"CccFoo100 <Esc>:v/foo/normal .<CR>:%s/[aeiou]/\\r/n<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00593", "before": ["  two a‸-b foo alpha baz", ""], "keys": "qsa<C-w>the12<Esc>q@so<BS>(a-b<Esc>c<C-v>3bBAR <Esc>/foo/+1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00594", "before": ["\t\" 12 end", "100 → end", "it‸em2 beta x.y 007 | f(x)", "über", "<a>t</a> word . 12 f(x) BAR", "'  日本  x  x.y"], "keys": "qqitwonaïve<Tab><Esc>q@q/f<CR>:m.<CR>p", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00595", "before": ["a = b + c;", "‸"], "keys": "yiw4guuVd:1,.s/\\<lt>\\w/\\r/e<CR>.", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00597", "before": ["&& 0x‸1f", "", "<a>t</a>", "bar / three", "bar", "  ", "-> 0x1f ", "      the end two baz bar ->"], "keys": "H\"c3dd", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00598", "before": ["    item2", "", "  100", "", "‸    1 + 22 - 333"], "keys": "V2E''~Cqux foo <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00599", "before": ["‸", "", "/ beta a-b ; f(a, b)"], "keys": "qr>1|yibq@r<C-v><Space>pV%5|c<BS><Esc>oitem2quxf(x)<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00600", "before": ["\ta1 th‸e ==", "      [ 0x1f bar two foo 007"], "keys": ":2s/$/[\\0]/ge<CR>AFoo<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00601", "before": ["/ beta", "\tf(x) 007 (x [y] {z}) テスト", "al‸pha  ", "= } two", ""], "keys": "Ay<Esc><C-v>gE3ju$gIFoo<Left><Esc>u", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00602", "before": ["      (x [y] {z})", "‸7"], "keys": "aaa-bthree<Esc>v<lt>yiw.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00603", "before": ["BAR BAR a 7 bar (", "12 ‸foo "], "keys": "r9:-<CR><C-v>c<CR><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00604", "before": ["beta alpha → alpha x.y -3", "‸<a>t</a>"], "keys": "/beta/e-1<CR>qrCalphaBAR<BS><Esc>q2@rABAR=)three<Esc>HM", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00605", "before": ["über naïve one > -3 y", "two\t007\tfoo\tthree\tbar\t#tag @user", "    naïve x.y { ‸0x1f ;", "12 if → f(x) foo_bar", "foo.bar(baz)", "  } end y 007 two bar"], "keys": "va(du", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00606", "before": ["\t7 #", "", "‸-3"], "keys": "Ialphaa-ba-b<Esc>3gJ`^", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00607", "before": ["/* c */item2007", "\tOn‸e. Two!  Three?", "    -3 x One. Two!  Three? #tag @user x.y item2"], "keys": "EAfooa-bbar <Esc>:<lt><CR>vU:$m$<CR>", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00608", "before": ["bar\tf‸oo_bar\t7\t12\t->\tf(x)", "  bar two the", "", "] beta", "-> foo_bar a-b ω x = \"a \\\" b\";", "\" { , <a>t</a> three", "baz bar one one -3 foo.bar(baz)", "= one [ foo 12"], "keys": ":%d<CR>qqg??q@q:1,.j!<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00609", "before": ["‸a  b   c", "\t12 naïve item2 a 日本", "foo.bar(baz) the the end beta", "Foo foo_bar foo BAR y bar  "], "keys": "iFoo<C-d><Esc>:s/\\w\\+//<CR>gJ", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00610", "before": ["/* c */", "      f(x) a [", "    end\t-3", "12 wor‸d"], "keys": "qsY3gI0x1f-3alpha<Esc>q2@sJ", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nrformats="]}
+{"id": "mixed-s5-00611", "before": ["a1 ‸) 12", "\t007 one テスト foo_bar bar one"], "keys": "qq<C-a>q@q.?bar?-1<CR>Vcbeta<Esc>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00612", "before": ["Fooy<テスト", "a1 alpha x a = b + c;", "BAR\t&&\tFoo\ta1\té\t100", "\titem2 word ω 日本 -- note end", "    a f(x) baz 0‸x1f", "    <a>t</a>"], "keys": "<C-v>I-- <Esc>.c$<CR>the<Esc>ddge", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00613", "before": ["  ? BAR foo_bar", "baz if a one if wor‸d", ""], "keys": "2gI<Tab><Esc>Ialpha=<Esc><BS>g~``'':+<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00614", "before": ["\t-- note Foo x Foo baz foo_bar", "if bar a‸-b \"", "  →\tFoo\t日本\t(x [y] {z})"], "keys": "yy:1,.pu<CR>qsgq''q@sb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00615", "before": ["(x [y] {z}) baz beta '", "a-b 12 テスト", "100 foo foo_bar 7", "‸"], "keys": ":%normal gUU<CR>Ix.y if<Esc>d$", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00616", "before": ["three item2 three ß ==", "( three three f(x) a-b", "日本 7 One. Two!  Three? f(x)", "-3 item2 f(x) f‸(x)", "  TODO: fix", "-- note"], "keys": "^oquxfoo_bar<Tab><Esc>:%normal >><CR>dB:s/\\s\\+/X/gi<CR>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00617", "before": ["baz", "f(a, b)", "alpha qux", "y x.y a-b 007 ]", "item2  BAR  f(a, b)  ‸key: value"], "keys": "<C-v>BI# <Esc>#Y.u3aword<BS>if<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00618", "before": ["if 12", "\tq‸ux\t7\t==\tbar\tword\talpha", "007 f(x) x"], "keys": "~?7?-1<CR>", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00619", "before": ["\"quot‸ed text\" item2"], "keys": "E:.,$s/\\s\\+/[\\0]/ge<CR>c3N<C-t>three<Esc>/item2/s+1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00620", "before": ["| テスト‸ } *", "  a-b]"], "keys": "yiw<C-v>uPI007qux qux<Esc>o<C-u>a-bbaz<Esc>:s/$/X/e<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00621", "before": ["   ‸ 0x1f", "beta foo_bar the alpha if"], "keys": "g~~3Oquxtwo <CR><Esc>Obeta<Esc><C-v>#Lwr-", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00622", "before": ["x", "‸", "  "], "keys": "yiwax.y<Esc>iiffoo<Esc>.?x<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00623", "before": ["  two\tthree\tthe\t/*‸ c */\t0x1f", "a1 bar 12"], "keys": "A<C-t><C-u><C-t>a<Esc>VLcBARtwo<CR><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00624", "before": ["12  x.y  f(x)", "  über ‸| [ word → \"quoted text\"", "", "word 0x1f -3 .", "0x1f if ,", "foo_bar a1 a qux TODO: fix über", "    <a>t</a>", "foo_bar →"], "keys": "yiw[[''Vw$<lt>4k", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00625", "before": ["    baz ‸> <"], "keys": "\"CyTadap3dlcHalpha0x1fFoox.y<Esc>b", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00626", "before": ["    x.y foo_bar three if Foo end", "", "      k‸ey: value"], "keys": ":1d<CR><C-v>U", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00627", "before": ["word →‸ } a-b", "  1 + 22 - 333 the é BAR BAR"], "keys": "4xpM", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00628", "before": ["a-b", "\t", "‸\t", "      key: value"], "keys": "\"b3c5|two<Tab><End><Esc>ddpVcbazbaz<CR><Esc>/value/e<CR>mb", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00629", "before": ["", "  007 a = b + c; two", "‸", "#tag @user"], "keys": "?007<CR>v)O11|y?a?e<CR>3<Space>l", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00630", "before": ["b‸arthe==", "{ + . 12", "baz foo_bar -> alpha", ""], "keys": "^qqaé100a-b<Esc>q@qdLg;.:g/alpha/j<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00631", "before": ["a-b BAR ( y item2 x.y", "} ", "foo.bar(baz) f(x) <a>t</a> テス‸ト ß", "", "end. ", "[1, 2, 3] ( == baz naïve"], "keys": "<C-v>hjAx<Esc>a <Esc>mc:6,6d<CR>", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00632", "before": ["if bar bar a-b", "key: va‸lue", "if (x) { the x 7 x"], "keys": "ddp/\\cif<CR>qsItheテスト<Esc>gUUq@s<C-v>oAé<Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00633", "before": ["  x = \"a \\\" b\";  ", "/* c */", "  ‸  == →"], "keys": ":%normal A;<CR>\"cy*sfoo)<Esc>S7Foo<Esc>:1s/\\w\\+/日/i<CR>H", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00634", "before": ["1‸00\ta\ta1", "", "'q'"], "keys": "/a/e-1<CR>:.,$s/$/\\u&/ge<CR>M/\\ca1<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00635", "before": ["a  end  three  a  b   c  one  ", "7 if‸ three", "a  b   c naïve 100"], "keys": "B:1normal fcx<CR>o<Tab><Down><Esc>yiw", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00636", "before": ["y", "‸", "the a-b a-b .", "  (x [y] {z})"], "keys": "12|vyR two<Esc>", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00637", "before": ["One.‸ Two!  Three? end 007 007 baz", "    word qux テスト end → x", "= ; foo_bar + BAR a", "      qux ' 007 f(x) . ", "One. Two!  Three?"], "keys": "d11|.sbetabeta<Del><Esc>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00638", "before": ["bar‸ über #tag @user two >", "テスト f(a, b) beta → 日本 x.y"], "keys": "<C-v>ujL:<lt><CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00639", "before": ["7 | y", "", "  -- note", "‸foo ="], "keys": "lqrgu4|q3@r/7/e-1<CR>gItwo. <Esc>N\"cdgg", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00640", "before": ["a }", "# end‸ two a", "f(a, b)", "007 beta bar"], "keys": ":j<CR>A<BS><C-d><CR><Esc>g?(:normal $x<CR>:1,.normal ciwX<CR>", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00641", "before": ["über one } foo item2 if", "‸", "two baz end."], "keys": "cc a1,<Esc>S theoneone<Esc>:%s/\\(\\w\\)\\(\\w\\)/\\1-\\2/g<CR><C-v>>o.)<CR><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00642", "before": ["7", "]", "a1", "‸7"], "keys": ":$y<CR>vd5|dv'':y<CR>", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00643", "before": ["0x1f", "foo y baz alpha )", "two qux one 0x1f the", "a‸-b -3 foo", "\tqux x = \"a \\\" b\"; 7 0x1f", "a-b , ? 007 a1 item2", "", "  /* c */"], "keys": "i12betaa-3<Esc>7|v10|11|yA →<Esc>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00644", "before": ["    é t‸he 7 ω", "a-b 100 qux x.y", "a = b + c;", "end 0x1f"], "keys": "V2ass one <Esc>d2w", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00645", "before": ["#tag @us‸er", "日本 a if (x) {"], "keys": "d<Space>:2s/o\\|a//ge<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00646", "before": ["\tß\tqux\tthe", "; foo 12 qux 日本‸ x.y"], "keys": "1|<C-v>w$ygeo12 <Esc>11|1G", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00647", "before": ["foo.bar(baz) naïve", "<a>t‸</a>", "", "*\ta\tthe\t'q'\ta-b"], "keys": "2gu<BS>c]]baz<C-w>word<Esc>abar<Esc>mbUO two=<Esc>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00648", "before": ["  'q'", "", "ω a  b   c 100 |", "bar\t0x1f\titem2\tx\t\"", "‸x.y"], "keys": "qsa<BS><Esc>q2@sU12|AFooitem2<Tab><Esc>/bar\\|zzz<CR>", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00649", "before": ["‸  bar", "      007", "beta\tbar\tend\titem2\t/", "7 BAR naïve 7 alpha", "a über ? the a-b a  b   c"], "keys": "#<C-v>OWc007end<C-u><Esc>madis:%sort i<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00650", "before": ["\ta", "100 ‸the", "\t12 -3 beta if item2", "(})7;end", "", "end.  end  x.y  [  #  a-b"], "keys": "gIa-b<Esc>axalphaendfoo<Esc>:.,$s/100/\\t/i<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00651", "before": ["foo a1 テスト y", " ", "foo_bar", "007 baz 007 #tag @user", "foo_bar if", "‸ "], "keys": ":k b<CR>iFoo<Esc>:4,4le 4<CR>V<lt>H", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00652", "before": ["‸BAR word a = b + c; one 007 =", "a = b + c; foo.bar(baz) two end alpha", "    word", "x ->", "One. Two!  Three?", "007 } two"], "keys": "yiwqr2g~[{q@r", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["tildeop"]}
+{"id": "mixed-s5-00653", "before": ["end → über f(x) \" Foo", "‸"], "keys": "mc4b", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00654", "before": ["  the foo‸ 100 { #"], "keys": "11|B:d<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00655", "before": ["日本", "      key: value", "    -3 Foo if", "#tag @use‸r", "      #tag @user"], "keys": "ma\"cdh<C-v>Ix<Esc>(", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00656", "before": ["‸end.", "three 007 one 100 007 &&"], "keys": "''o\"if<Esc>I<BS>item2beta<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00657", "before": ["      ! x", "en‸d.", "beta -3 bar", "word"], "keys": "o beta<Esc>k:%ce 4<CR>.mc", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00658", "before": ["", "\ta-b two", "‸"], "keys": "Hwf-", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00659", "before": ["ω a if BAR", "a one TODO: fix y ,", "\t== k‸ey: value ,", "007 |", "x = \"a \\\" b\";", "1 + 22 - 333 ω f(x) three ß 12"], "keys": "3EX3a→<Esc>2G", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00660", "before": ["f(a, b)", "", "a 100", "[1, 2, 3] two -3 ;", "bar f‸(x) end.  "], "keys": "ci(<Tab>if<Esc>:5,5normal ww~<CR>/b<CR>:m0<CR>3|2A12ifxbar<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00661", "before": ["\tif (x) {", "\ta1 12 word three 0x1f foo", "key: value", "    beta x", "007", "beta the é three‸ foo.bar(baz)", "  = qux ] qux 100", "the 100 ; one"], "keys": "abar<Esc>gu{?foo?e<CR>", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00662", "before": ["end word x  ", "qux foo_bar | \" if", "‸      two \" -> > /", ""], "keys": "ddC0x1f<C-w>ß<Esc>g~2Bguu.<C-v>A# <Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00663", "before": ["/* c‸ */"], "keys": "M>10|d8|\"Bcc007<Esc>$<C-v>Aab<Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00664", "before": ["y f(x) one a-b", "‸", "if", "beta -3"], "keys": ":t0<CR>:le 2<CR>''/one/e-1<CR>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00665", "before": ["\t\"quoted text\"", "thea1#0070x‸1fqux", "\tif (x) {", "", "", "      [1, 2, 3]"], "keys": "A<Up>beta7<Esc>Gv<C-a>12|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00666", "before": ["<a>t</a> a-b über Foo beta 12", "'q' beta f(x) a-b", "", "    -- not‸e > 100 a end", ""], "keys": "V12|daa1baré<Esc>~", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00667", "before": ["日本 ‸100", "", "\t0x1f"], "keys": "qsDq@s:.,$pu<CR>gP", "tags": ["random", "mixed", "option"], "options": ["nomagic"]}
+{"id": "mixed-s5-00668", "before": ["item2 -‸3 a1", "", "alpha end", " "], "keys": "mb\"b3c7|Foo<Esc>gUUv$``W=9|gP", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00669", "before": ["TODO: fix", "f(x) 007 two naïve alpha f(x)", "two x 0x1f Fo‸o", "  x = \"a \\\" b\";"], "keys": "2Ibary<CR>テスト<Esc>gJ", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00670", "before": ["\t‸end.", "item2 日本 BAR 7", "", "qux"], "keys": "yiw<C-v>$I-- <Esc>/item2/+1<CR>4j.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00671", "before": ["-- note", "-3 if ß über ‸the a", "x.y", "12 * if end -3 three"], "keys": "qrRqux)twoa1<Esc>a7<Esc>q@r<C-v>B<lt>#?12<CR>oalphatheif<Esc>n", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00672", "before": ["  ", "if a ) bar", "ω the‸ テスト"], "keys": "v$o*ds<Tab>BAR<Esc>-<C-v>^xX:j<CR>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00673", "before": ["-3 007 foo", "‸", "'q'"], "keys": ":%normal A;<CR>VSf(x)foobetaß<Esc>$gUge", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00674", "before": ["      ‸TODO: fix", "      ->  =  the  x  word  foo_bar"], "keys": "/word/;/fix<CR>mbdj", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00675", "before": ["\"", " ", "foo . word über alpha", "three x = \"a \\\" b\"; foo 0x1f", "  ( ->", "TODO: fix", "", "one‸ 100 Foo \" y"], "keys": "6|<C-v>l_isCif0070x1f<Esc>/alpha<CR>guu10|.", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00676", "before": ["| beta 12 BAR !", "foo_bar end word word ß f(a, b)", "three", "a -‸- note ["], "keys": "gUip#gEd<C-v>``", "tags": ["random", "mixed", "option"], "options": ["virtualedit=block"]}
+{"id": "mixed-s5-00677", "before": ["/* c */ one 1 + 22 - 333 foo_bar", "", "‸alpha  ", "naïvey7", "if (x) {", "\"quoted text\""], "keys": "gu<Space>guuR<C-u><Esc>\"Add`.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00678", "before": ["‸one", "", "", "\tone 100 baz"], "keys": "Lma/one<CR><C-v>Ix<Esc>y<Space>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00679", "before": ["qux ba‸z ? → BAR \"  ", "0x1f foo_bar → foo alpha /", "word f(x) )", "Foof(x)"], "keys": "S7qux  <Esc>.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00680", "before": ["word x { i‸tem2 →", "", "the ) word", "if (x) {", "f(a, b)"], "keys": "A12 <Esc>]}", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00681", "before": ["} ‸two 7", "-3 12 baz the"], "keys": "mb?12<CR>\"Cyy0<C-v>Iab<Esc>/7<CR>", "tags": ["random", "mixed", "option"], "options": ["nrformats="]}
+{"id": "mixed-s5-00682", "before": ["?\tFoo\tnaïve\tthree", "‸ "], "keys": "mcqsg~(q2@sd2awyyp", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00683", "before": ["100 x.y 100 foo_bar item2", "-3 alpha ‸baz two"], "keys": "yiw<C-v>bxa<BS> word<Tab><Esc><C-v>B#oI# <Esc>V*DVeox", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00684", "before": ["baz two", "", "\t‸a", ""], "keys": ":t4<CR>o<BS><Esc>4|o<C-w>007beta<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00685", "before": ["qux", "a = ‸b + c;"], "keys": "=MgJ3XmbO12xxfoo_bar<Esc>2yy", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00686", "before": ["      if (x) {", "-‸3 ! ω 7 if (x) {", "f(a, b)", "word ] word one f(x)", "one 100 if (x) { Foo "], "keys": "9|v{i(<Esc><C-v>Iab<Esc>v{\"cy:'<lt>,'>d<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00687", "before": ["<a>t</a>", "‸  <a>t</a> 007 if", "  one alpha a1 ->", "12 "], "keys": "BS→Foo-3-3<Esc>ione<BS> 7<Esc>/12\\|zzz<CR>ndap", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00688", "before": ["      if -3", "\t", "-3 -3 a‸-b ( y"], "keys": "gwVMO <Esc>gUUd}", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00689", "before": ["  x ‸= \"a \\\" b\";", "a1 BAR ? f(a, b) BAR"], "keys": "h:%s/1/\\U&/e<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00690", "before": ["‸y 007", "\t"], "keys": "v2Gcω betaend<Esc>_mc)<BS>$", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00691", "before": ["-3 > beta y . x.y", "über end -3 if end", "\tTODO: fix  ", "f(a, b)", "y three foo_bar three", "‸", "the x.y three BAR word a-b", "a-b one item2"], "keys": "d<C-v>E<C-v>8Gec-3threeend<Esc>ccone100<Esc>c3ge<C-w><Esc>2ug~~", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00692", "before": ["/* c */", "‸"], "keys": ":1,.sort r /\\d/<CR>V<Space>4hx:t1<CR>:normal ww~<CR>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00693", "before": ["", "x + end‸. 12 y 100"], "keys": "2gE:$s/\\<lt>\\w/a b/e<CR>:1,2s/\\w\\+/&&/gi<CR>VC007 if<Esc><C-v>=oß<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00694", "before": ["beta‸ ?"], "keys": "i<BS><C-u><C-o>~ <Esc><C-v>$oOD:.,$d<CR>c1|<Tab>;<Esc>guugp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00695", "before": ["  ", "  two a‸1", "", "alphaf(x)1 + 22 - 333y|f(x)", ""], "keys": "3>1G<C-v>y/x<CR>/two/;/x<CR>b<C-v>Gd", "tags": ["random", "mixed", "option"], "options": ["backspace="]}
+{"id": "mixed-s5-00696", "before": ["      item‸2 bar ' a-b ,"], "keys": "V12|9|gqqqg~11|q@qUgeV<lt>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00697", "before": ["BARfoo_bar7ybaz  ", "three  one  one  ,", "007 one foo_bar BAR Foo", "‸foo", "", "x 0x1f beta Foo", "<a>t</a>", "\ttwo y the end über 0x1f"], "keys": "yap/0x1f<CR>cwbeta 7.<Esc>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00698", "before": ["", "if beta", "baz →‸ two y one y"], "keys": "G:g/baz/m0<CR>3Gqqcc7<Esc>rXq@q", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00699", "before": ["f(x) 12 100 foo.bar(baz) if (x) {", "‸", "-- note", "  "], "keys": "3wgI<C-d>three. <Esc>Uy3gEE3gE", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00700", "before": ["\t' , if‸ (x) { two", "beta end a alpha ; item2", "-> x"], "keys": "/end<CR>cge;item2007<Del><Esc>}gI12f(x)→<C-r>\"<Esc>", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00701", "before": ["007 word a-b", "f(a, b)", "yfoo_bar-3", "end foo two", "  /* c */", "? beta alp‸ha bar -3 100  ", "# beta foo a", "a ω 007 . the end"], "keys": "~y{.?word?e<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00702", "before": ["bar", "x = \"a \\\" b\";007‸->item2TODO: fix"], "keys": "3c''  <Esc>a0x1fa-b<C-r>\"<CR><Esc>:%<lt><CR>>>", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00704", "before": ["      end", "item2 12 TODO:‸ fix < ", "", "/"], "keys": "v}e#<lt><C-x>[(", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nrformats="]}
+{"id": "mixed-s5-00705", "before": ["the -3 item2", "a = b + c;", "      beta 0x1f‸ | word baz", "f(x) baz beta ω 日本 }", "0x1f\t007\tbeta\tbeta\t日本\t0x1f"], "keys": "yiwy4|", "tags": ["random", "mixed", "option"], "options": ["tabstop=4"]}
+{"id": "mixed-s5-00706", "before": ["alpha", "item‸2 (x [y] {z}) a ω [1, 2, 3] foo", "      1 + 22 - 333", "0x1f ! x Foo Foo", "x = \"a \\\" b\";", "", "two / 7", "    item2"], "keys": "?x?e<CR>?Foo<CR>Oif f(x)Foo<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00707", "before": ["007 -3 one x.y y", "a1\t日本\tend\t7", "if (x) {", "007 -3 item2 alpha bar  ", "", "--‸ note"], "keys": "yy:sort r /\\d/<CR>", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00708", "before": ["bar a-b", "\" ‸#tag @user one y", "one x 0x1f a1"], "keys": "<lt>*_ND/bar/e-1<CR>2gu<BS>", "tags": ["random", "mixed", "option"], "options": ["tildeop"]}
+{"id": "mixed-s5-00709", "before": ["  x.y foo_bar end. 100 日本 ", "One. Two!  Three?", "    7 -3 bar", "qux foo y", "", "‸", "a-b BAR", "  -3 two item2 item2"], "keys": "vly>``/y<CR>mb", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00710", "before": ["    ß -- no‸te テスト a", "foo_bar f(x) 7 0x1f 7 foo_bar", "a = b + c;", "\t}", ""], "keys": "dWu", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00711", "before": ["foo.bar(baz)", "      ! 100‸ a  b   c a-b 100"], "keys": ":1ce 0<CR>r_", "tags": ["random", "mixed", "option"], "options": ["ignorecase", "smartcase"]}
+{"id": "mixed-s5-00712", "before": ["alpha ω y thre‸e", "", "    # a1", "\ta1\t#\t]\t."], "keys": "vo<Esc><C-v>gegEAé<Esc>V)ftM\"Cy", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00713", "before": ["\tFoo a1", "if foo_bar", "", "‸/* c */"], "keys": "/if<CR>Otwoa-b<Esc>u<C-r>2G", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=2"]}
+{"id": "mixed-s5-00714", "before": ["a = b + c;", "      \" Foo 0x1f", "‸ ", " "], "keys": "/\\cFoo<CR><lt>ge/b/s+1<CR>", "tags": ["random", "mixed", "option"], "options": ["shiftwidth=4", "expandtab"]}
+{"id": "mixed-s5-00715", "before": ["a-b", "", "three if alpha , x = \"a \\\" b\";", "\ty the 12 a1", "12 qux y the > <a>t</a>", "+ beta f(x) item2", "    7\tword", "テス‸ト  "], "keys": "qqyiwix100alpha<C-w><Esc>q@q?12?e<CR>3|<C-v>kU", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00716", "before": ["    x = \"‸a \\\" b\";", "Foo  beta  über  foo  BAR  [1, 2, 3]", "baz 12 beta 100 if"], "keys": "4W\"ayygUU", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00717", "before": ["(x [y] {z})", "      \"quoted text\"", "[1, 2, 3] beta", "1 ‸+ 22 - 333", "} ", "end.  ", "      |", "\"quoted text\" 007 -- note :"], "keys": "2A<C-w><C-o>x<Esc>:%g/end/><CR>yiwVc<BS>a-bxa<Esc>gU4B", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00718", "before": ["three two", "    f(x) 12 a-b word foo_bar /", "a-b", "‸"], "keys": "4X4G", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00719", "before": [") ; ] alpha", " ‸ ", "      f(x) 7", ""], "keys": "c]]0x1fbeta<Esc>kgu''mc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00720", "before": ["/* c */", "foo.bar(baz)", "if x y beta *", "\tthree y", ". qux ω a = b + c; y‸ <a>t</a>"], "keys": "yiw:m.<CR>vUpaa1<Esc>o<C-u>Fooone\"<Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00721", "before": ["  a1  007", "    1 + 22 - 333", "[1, 2, 3]", "‸\tend 7"], "keys": "g*mb:1,.t0<CR>>2gE", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00722", "before": ["\t1‸ + 22 - 333", "  "], "keys": "AaFooa<Esc>Sa-b<Left><Esc>\"Ayg*", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00723", "before": ["\tOne. Two!  Three?", "      + item2 a-b", "‸", "", "x.y foo_bar 100  ", "<a>t</a>"], "keys": "Oalpha<Esc>/item2/+1<CR>:%s/\\<lt>\\w/a b/<CR>xp2O7if<Esc>G", "tags": ["random", "mixed", "option"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00724", "before": ["the beta word", "", "", "", "-- not‸e"], "keys": "4gE<Space>E<C-v>oe>/beta\\|zzz<CR>y*", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00725", "before": ["alpha # i‸tem2 foo alpha", "if (x) {"], "keys": "4gE>>oa<Home><BS>ß<Esc>2Gax100=baz<Esc>yiw", "tags": ["random", "mixed", "option"], "options": ["gdefault"]}
+{"id": "mixed-s5-00726", "before": ["TODO: fix", "", "f(x) -3 end if 007 foo", "    [ one Foo", "t‸wo", "", "end 12 7 7 ", "barone1000x1ffooalpha"], "keys": "qryyp3g~~q@r:%normal D<CR>b", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00727", "before": ["<a>t‸</a>", "日本 qux ] über", "\tbar"], "keys": "Sa1=two<Esc>d}:s/o\\|a//n<CR>I.one <Esc>gIthree<Esc>Afoo_bary<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00728", "before": ["x.y a1", "", "  12‸ }"], "keys": "/a1/;/a1<CR>i <C-d>x<BS><Esc>:y<CR>Vd", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00729", "before": ["a‸ Foo 0x1f"], "keys": "?0x1f<CR><lt><BS>2|/a<CR>>ap", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00730", "before": ["foo.bar(baz)  ", "a-b", "| beta beta", "‸", "\tx ", ") bar the alpha foo 0x1f"], "keys": "3gUjckif<Esc>-", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00731", "before": ["     ‸ three\t0x1f\t&&\tfoo\ta-b\tbar", "1 + 22 - 333", "", "    =="], "keys": "<C-v>^7|<Esc>vggSword<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00732", "before": ["      :\t-- note\tx", "foo f(a, ‸b) + naïve &&", "x = \"a \\\" b\";"], "keys": "xgIitem2theitem2100<Esc>:3s/\\d\\+/&&/e<CR>\"aY:%s/\\(\\w\\)\\(\\w\\)/\\2\\1/g<CR>mc", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00733", "before": ["100 üb‸er", "Foo BAR 0x1f ", "x a1"], "keys": "\"cx3Do<BS>100 <C-d><Esc>udl", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00734", "before": ["the 日本 \" 'q' f(a, b)", "Foo BAR Foo y it‸em2 a1"], "keys": "2G-iif<Esc>3..S bar<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00735", "before": ["BAR foo item2 alph‸a y"], "keys": "3gJyiw<C-v>iWAé<Esc>/item2/e<CR>gUU<C-v>gq", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00736", "before": ["  ‸é ß", "  alphaalpha"], "keys": "o7foo<Esc>`^", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00737", "before": ["\tbe‸ta the 0x1f three alpha f(x)", "item2BARx.ythe", "", "\"quoted text\"", "== one 12 \""], "keys": "qrstwobetayone<Esc>q@r<C-v>]]Y>vjv\"Ad", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00738", "before": ["if  y  ->  item2  ß", "end.", "     ‸ [1, 2, 3]"], "keys": "/ß<CR>mbE3Bqryiwq@rIfoo_bar<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00739", "before": ["      é word -3 >", "‸", "", "x = \"a \\\" b\"; BAR Foo baz"], "keys": ":k b<CR>/word<CR>", "tags": ["random", "mixed", "option"], "options": ["shiftround", "shiftwidth=4"]}
+{"id": "mixed-s5-00740", "before": ["    three  foo  end", "‸beta /", "ω \"quoted text\" end > ω foo_bar", "\"", "naïve → 12 =", "      } "], "keys": ":%normal gUU<CR>Xcwbaz<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00741", "before": ["bet‸a", "ω", "item2 foo bar"], "keys": "?ω<CR>\"cdhVoo7|c007the→<C-w><Esc>Othree<Esc>I.テストéend<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00742", "before": ["  a", "two bar 007 12 a", "a ‸ b   c", ""], "keys": "A(.<Esc>/a<CR>v4G3|nJa baztwo <Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00743", "before": ["One. Two!  Three?", "", "    == x ? ] / BAR", "<a>t</a>", "if‸ f(x) bar f(x) foo }"], "keys": "?f<CR>gqas./f/;/BAR<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00744", "before": ["über", ":\ta = b + c;\tx\t}", "item2 foo a1 foo item2 .", "end | BAR baz 0x1f x.y", "‸"], "keys": ":%d<CR>qq\"ccc<C-t><Esc>q@q<C-v><BS>oGA# <Esc>ma<BS>", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00745", "before": ["\tquxf(x)", "", "\t-3 fo‸o"], "keys": "qryiwq3@r\"cdd", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00746", "before": ["f(x) x.y → three three baz", "item‸2 \" -3", ""], "keys": "<C-v>2GgeOAab<Esc>:1d<CR>4|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00747", "before": ["  x = \"a‸ \\\" b\";", ""], "keys": "mba ωé<Esc>3gI<C-u><Esc>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00748", "before": ["end. . }", "", "alph‸a BAR", "f(x) One. Two!  Three? foo_bar foo"], "keys": ":%normal D<CR>9|c(qux<Esc>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=onemore"]}
+{"id": "mixed-s5-00749", "before": ["foo_bar a a", "  a1 item2 foo alpha Foo", "      12 007 (x [y] {z})", "  7  baz  #tag @use‸r"], "keys": "cvgEω<Esc>3a <Esc>]]:m$<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00750", "before": ["7 007 Foo ] bet‸a foo", "x.y"], "keys": "oüber007<Esc><C-a>", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00751", "before": ["three alpha baz", "‸? naïve", "== ' < )", " "], "keys": "Aitem2 three <Esc>:g/baz/s/\\w\\+/X/<CR>/baz<CR>d4<Space>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00752", "before": ["foo 007 +", "‸", "\t12 -3 -3"], "keys": ":%s/\\s*$/\\r/<CR>G2<BS>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00753", "before": ["‸\t", "", "BAR word : a1 = 日本"], "keys": "qrgu<C-v>``gJq@rw:1,1le 0<CR>vd", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00754", "before": ["  ", "-- note", "x == Foo a 7 two", "the Foo 007", "<a>t</a>", "0x‸1f"], "keys": "qsd2GOf(x)<Esc>q@sb.", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00755", "before": ["#tag @us‸er", "\t100 TODO: fix -3 a-b", "100 a Foo end", "foo.bar(baz)", "", "a = b + c;"], "keys": "gUU3ix.y;<Esc>E/100\\|zzz<CR>", "tags": ["random", "mixed", "option"], "options": ["virtualedit=all"]}
+{"id": "mixed-s5-00756", "before": [" ‸ BAR", "      if 007", ""], "keys": ":v/007/normal dd<CR>2gIthe<C-w><Esc>", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00757", "before": ["#tag @‸user", "  y Foo", "a  b   c"], "keys": "}vyX", "tags": ["random", "mixed", "option"], "options": ["nojoinspaces"]}
+{"id": "mixed-s5-00758", "before": [", one 007 b‸az foo_bar"], "keys": "qrithree<Esc>2c1Gnaïvex<Esc>q@rV3|o3iw>", "tags": ["random", "mixed", "expect-fail"]}
+{"id": "mixed-s5-00759", "before": ["ß == end. ‸= a-b"], "keys": "mc3<Space>gUUyy:%pu<CR>v{4<Space>gJM", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00760", "before": ["1 + 22 - 333", "TOD‸O: fix  ", "", "12 é", "f(x) 100 y foo", "  7 bar 12 foo_bar bar '"], "keys": "qqcc.the<Esc>gUasq@q/100<CR>", "tags": ["random", "mixed", "option"], "options": ["whichwrap=b,s,h,l"]}
+{"id": "mixed-s5-00761", "before": ["    One. Two!  Three?", "x.y word", "== if BAR ‸{ ß é"], "keys": ":1s/\\w\\+/\\u&/gi<CR>OBAR<CR><Esc>g;:.,+1s/^/日/i<CR>`]Ralpha<Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00762", "before": ["word the → Foo", "", "foo baz } #tag @user bar BAR", "? the alph‸a", "007 a-b one 0x1f"], "keys": "?Foo?e<CR>r9", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00763", "before": ["0x1f : ,", "‸x", "100 end beta Foo a1 100"], "keys": "guu``cipテスト <Esc>9|ddp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00764", "before": ["‸end.", "end é", "é \"quoted text\"", "if (x) {", "two 100 a1 f(x) a  ", "  007"], "keys": ":$<CR>R<C-t><Tab><CR><C-d><Esc>3y6G", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00765", "before": ["‸a1 two Foo", "  x > f(x) y", "      x = \"a \\\" b\";"], "keys": ":/two/s/o\\|a/X/gi<CR>t1", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00766", "before": ["0x1f the baz beta }", "      100", "‸> y", ""], "keys": "?the?e<CR>/0x1f<CR>qrIitem2 <Left><Esc>q@r//e<CR>11|", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00767", "before": ["y a1 == é baz x.y", "\tend.", "'q'", "", "é ‸x é <"], "keys": "/é<CR>nyiw3Y/y<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00768", "before": ["{ 0x1f ‸テスト", "7 bar beta", "endf(x)x.y12y==", "[ three 1 + 22 - 333"], "keys": "vY<lt><lt>/\\v<lt>テスト><CR>xA100quxif<Down><Esc>#", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00769", "before": ["] é = en‸d. 007 テスト", "    -3 end"], "keys": "mb3<lt>iW:s/[aeiou]/[\\0]/g<CR>3d2dmcRif<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00770", "before": ["a1", "      f(x)", "one the", "      x.y x bar Foo BAR Foo", "‸"], "keys": "Athe<Home><Esc>\"BY", "tags": ["random", "mixed", "option"], "options": ["autoindent"]}
+{"id": "mixed-s5-00771", "before": ["f‸(a, b)"], "keys": "ddddp", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00772", "before": ["x beta 100 -> end", "007 über f(x)", "f(x) ) qux word‸ \"quoted text\"", "\t-3 the", "\tone item2 foo Foo", "x = \"a \\\" b\";"], "keys": "qrcaW) <C-w><Home><Esc>q@rgUw:t0<CR>2daw/007/;/über<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00773", "before": ["foo one one [1, 2, 3] baz", "a ‸ b   c", ""], "keys": ":/one/y<CR>Bp/a/e<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00774", "before": ["      0x‸1f 100 7", "      x.y the 100 x.y baz a-b"], "keys": "yiw2P<C-a>dwqs>}2IendyFoo <Esc>q@s", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00775", "before": ["  ", "‸", "word -3 qux"], "keys": "_:2,2normal $x<CR>Jyy", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}
+{"id": "mixed-s5-00776", "before": ["+ foo_bar a-b a", "über the", "    x.y", "y -‸> ]", "}", "    12 y a1 x.y !", "three", "      f(x) naïve qux naïve 0x1f"], "keys": "ma*qsy<Space>gpq@s2>2j", "tags": ["random", "mixed", "option"], "options": ["smartindent"]}
+{"id": "mixed-s5-00777", "before": ["1 + 22 - 333", "} ", "100 x.y end. 100", "foo\tx.y\tß", "  baz", "One. Two!  Th‸ree?", "  if a baz qux one x.y", "Foo"], "keys": "yis:1,.d<CR>aendFoo<C-t>a1<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00778", "before": ["x a", "      two item2 f(a, b) baz ?", "x.y", "-3 x i‸tem2", "! one bar ;", "three 12 <a>t</a> x a = b + c; 12"], "keys": "Vw>:><CR>:%sort!<CR>2gUU", "tags": ["random", "mixed", "option"], "options": ["iskeyword+=-"]}
+{"id": "mixed-s5-00779", "before": ["key: value", "‸  ", "éaa#end", ""], "keys": "~yiw/value<CR>1|", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00780", "before": ["-- note", "alpha , \"quote‸d text\" a1 BAR", ""], "keys": "*qrgUUq@rmc:g/note/t$<CR>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00781", "before": ["q‸ux  *", "é if three", "12 y if a1"], "keys": "g~~9|:%s/\\<lt>\\w/\\t/<CR>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00782", "before": ["[ | baz 100 a1", "baz", "‸", "f(x) one"], "keys": ":4,4j!<CR>2Iy<Left><Esc>a<BS><Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00783", "before": ["x = \"a \\‸\" b\";", "bar a1", "One. Two!  Three?", " ", "TODO: fix"], "keys": "Vuqra<C-u>yf(x)12<Esc>q@r", "tags": ["random", "mixed", "option"], "options": ["selection=exclusive"]}
+{"id": "mixed-s5-00784", "before": ["foo_bar über x f(x) qux", "-3‸ f(x) 7 0x1f ;"], "keys": "y(Vy:y<CR>", "tags": ["random", "mixed", "option"], "options": ["textwidth=20"]}
+{"id": "mixed-s5-00785", "before": ["endBAR.betaonethe", "word x", "foo.bar(baz)", "    a-b", "‸<"], "keys": "2g~is./betaonethe/e-1<CR>3N", "tags": ["random", "mixed", "option"], "options": ["matchpairs+=<:>"]}
+{"id": "mixed-s5-00786", "before": ["two one { the <", "One. Two!  Three?", "if Foo", "f(x) y f(a, b) bar B‸AR ω", "  a1 foo word 0x1f"], "keys": "I  <CR><Esc><C-v>4eA# <Esc>A<C-w>.<Esc>gUV<Space><C-v>``8|Aé<Esc>u", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00787", "before": ["‸== three TODO: fix a = b + c; BAR foo.bar(baz)"], "keys": "itwo<BS>f(x)<Esc>2>2|:-<CR>v$FRy", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00788", "before": ["y if item2", "\t100 x x", "naïve", "word beta a-b → x = \"a ‸\\\" b\";", "/ foo.bar(baz) ) ( qux a-b", "", "x = \"a \\\" b\"; 0x1f", "'q'"], "keys": "g~~A<CR><BS>two<C-w><Esc>\"CY]p", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00789", "before": ["x.y", "      key: value", ".  ", "bar", "baz \"‸ 100 a", "bar x baz beta  ", "\tß1212ifテスト", "  [1, 2, 3]"], "keys": "Hyiwqqc3asBAR<Esc>q@qX2.\"bdd", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00790", "before": [" ", "      item‸2"], "keys": "2bqra <CR><Esc>xq3@ri<Tab><Esc>E", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00791", "before": ["‸\"quoted text\"", "ß item2 bar the foo"], "keys": "aalphatwox.y日本<Esc>2r9oword<CR>word <Esc>:$<CR>yiw", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00792", "before": ["    * BAR", "if ‸(x) {", "テスト * |", "two end / ; item2", "if\t→", "      the { if baz", "      }", "<a>t</a>"], "keys": "g?vWg~~", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00793", "before": ["", "      a → foo", "one übe‸r one"], "keys": "10|]]A beta<Esc>", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00794", "before": ["      (x ‸[y] {z})", "", "x = \"a \\\" b\";"], "keys": "Ju<C-r>2g~~gUibA\")<Esc>\"CdiW", "tags": ["random", "mixed"]}
+{"id": "mixed-s5-00795", "before": ["‸word ]", "'q'", "a  b   c", "<a>t</a>"], "keys": "A70070x1falpha<Esc>afoo007<Esc>xp?word<CR>R <BS>qux<Esc>4|", "tags": ["random", "mixed", "option"], "options": ["nrformats=alpha"]}
+{"id": "mixed-s5-00796", "before": [",", "item2 y end", "\tthree", "BAR 007  ", "", "  über f(x) a-b the three f(x)", "if (‸x) {", "ω 100 y"], "keys": "qr\"Bd<Space>gUjq@r:normal D<CR>", "tags": ["random", "mixed", "option"], "options": ["nowrapscan"]}
+{"id": "mixed-s5-00797", "before": ["bar f(x)", "  the three é", "foo if 100 7 x", "", "", "‸a1 three テスト"], "keys": "<C-v>4gedR<Tab><Esc>3oathree <Esc>", "tags": ["random", "mixed", "option"], "options": ["ignorecase"]}
+{"id": "mixed-s5-00798", "before": ["a y x.y item2", "0x1f } end on‸e 12", "", "foo a 007"], "keys": "gJ:/a/><CR>qqRa<C-o>x<Esc>o; <Esc>q@q<C-v>Lw3eg?", "tags": ["random", "mixed", "option", "expect-fail"], "options": ["nostartofline"]}
+{"id": "mixed-s5-00799", "before": ["beta ω * ß baz", "‸    ."], "keys": ":t0<CR>g~~:le 2<CR>\"cdiW<C-v>8|d8|", "tags": ["random", "mixed", "option"], "options": ["softtabstop=4", "expandtab"]}

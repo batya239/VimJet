@@ -1,0 +1,652 @@
+{"id": "W-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "e-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word", "expect-fail"]}
+{"id": "E-words-1.2", "before": ["o‸ne two  three", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "w-words-1.3", "before": ["on‸e two  three", "four.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-1.3", "before": ["on‸e two  three", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "ge-words-1.3", "before": ["on‸e two  three", "four.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-1.3", "before": ["on‸e two  three", "four.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-1.4", "before": ["one‸ two  three", "four.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-1.4", "before": ["one‸ two  three", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-words-1.4", "before": ["one‸ two  three", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "b-words-1.5", "before": ["one ‸two  three", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-words-1.5", "before": ["one ‸two  three", "four.five, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-1.5", "before": ["one ‸two  three", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "W-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "gE-words-1.7", "before": ["one tw‸o  three", "four.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-words-1.8", "before": ["one two‸  three", "four.five, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-words-1.8", "before": ["one two‸  three", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "ge-words-1.8", "before": ["one two‸  three", "four.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "b-words-1.9", "before": ["one two ‸ three", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-1.9", "before": ["one two ‸ three", "four.five, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "E-words-1.9", "before": ["one two ‸ three", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-words-1.9", "before": ["one two ‸ three", "four.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-words-1.10", "before": ["one two  ‸three", "four.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "e-words-1.10", "before": ["one two  ‸three", "four.five, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "w-words-1.11", "before": ["one two  t‸hree", "four.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-1.11", "before": ["one two  t‸hree", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "ge-words-1.11", "before": ["one two  t‸hree", "four.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-1.12", "before": ["one two  th‸ree", "four.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "b-words-1.13", "before": ["one two  thr‸ee", "four.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-words-1.13", "before": ["one two  thr‸ee", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "w-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "E-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "gE-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "e-words-2.2", "before": ["one two  three", "f‸our.five, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-2.2", "before": ["one two  three", "f‸our.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-words-2.2", "before": ["one two  three", "f‸our.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "B-words-2.3", "before": ["one two  three", "fo‸ur.five, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-words-2.3", "before": ["one two  three", "fo‸ur.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-2.3", "before": ["one two  three", "fo‸ur.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-2.4", "before": ["one two  three", "fou‸r.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-2.4", "before": ["one two  three", "fou‸r.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-words-2.4", "before": ["one two  three", "fou‸r.five, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "w-words-2.5", "before": ["one two  three", "four‸.five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-words-2.5", "before": ["one two  three", "four‸.five, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-words-2.5", "before": ["one two  three", "four‸.five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-2.5", "before": ["one two  three", "four‸.five, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-words-2.5", "before": ["one two  three", "four‸.five, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-2.5", "before": ["one two  three", "four‸.five, six", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "W-words-2.8", "before": ["one two  three", "four.fi‸ve, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-words-2.8", "before": ["one two  three", "four.fi‸ve, six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "E-words-2.8", "before": ["one two  three", "four.fi‸ve, six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "e-words-2.9", "before": ["one two  three", "four.fiv‸e, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-words-2.9", "before": ["one two  three", "four.fiv‸e, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "W-words-2.10", "before": ["one two  three", "four.five‸, six", "", "  indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-words-2.10", "before": ["one two  three", "four.five‸, six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-words-2.10", "before": ["one two  three", "four.five‸, six", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-words-2.10", "before": ["one two  three", "four.five‸, six", "", "  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "E-words-2.12", "before": ["one two  three", "four.five, ‸six", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "e-words-2.13", "before": ["one two  three", "four.five, s‸ix", "", "  indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-2.13", "before": ["one two  three", "four.five, s‸ix", "", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-words-2.13", "before": ["one two  three", "four.five, s‸ix", "", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "E-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "ge-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-4.2", "before": ["one two  three", "four.five, six", "", " ‸ indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-words-4.2", "before": ["one two  three", "four.five, six", "", " ‸ indented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-words-4.2", "before": ["one two  three", "four.five, six", "", " ‸ indented line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "w-words-4.3", "before": ["one two  three", "four.five, six", "", "  ‸indented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-words-4.3", "before": ["one two  three", "four.five, six", "", "  ‸indented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-words-4.3", "before": ["one two  three", "four.five, six", "", "  ‸indented line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-words-4.3", "before": ["one two  three", "four.five, six", "", "  ‸indented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-words-4.4", "before": ["one two  three", "four.five, six", "", "  i‸ndented line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-words-4.4", "before": ["one two  three", "four.five, six", "", "  i‸ndented line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "E-words-4.4", "before": ["one two  three", "four.five, six", "", "  i‸ndented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-words-4.5", "before": ["one two  three", "four.five, six", "", "  in‸dented line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "b-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-words-4.7", "before": ["one two  three", "four.five, six", "", "  inde‸nted line", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "ge-words-4.7", "before": ["one two  three", "four.five, six", "", "  inde‸nted line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-4.7", "before": ["one two  three", "four.five, six", "", "  inde‸nted line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "b-words-4.8", "before": ["one two  three", "four.five, six", "", "  inden‸ted line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-words-4.8", "before": ["one two  three", "four.five, six", "", "  inden‸ted line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-words-4.8", "before": ["one two  three", "four.five, six", "", "  inden‸ted line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-words-4.9", "before": ["one two  three", "four.five, six", "", "  indent‸ed line", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "gE-words-4.9", "before": ["one two  three", "four.five, six", "", "  indent‸ed line", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "B-words-4.10", "before": ["one two  three", "four.five, six", "", "  indente‸d line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-words-4.10", "before": ["one two  three", "four.five, six", "", "  indente‸d line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-words-4.10", "before": ["one two  three", "four.five, six", "", "  indente‸d line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "b-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "b-words-4.12", "before": ["one two  three", "four.five, six", "", "  indented ‸line", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-words-4.12", "before": ["one two  three", "four.five, six", "", "  indented ‸line", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-words-4.12", "before": ["one two  three", "four.five, six", "", "  indented ‸line", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-4.12", "before": ["one two  three", "four.five, six", "", "  indented ‸line", "last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "b-words-4.13", "before": ["one two  three", "four.five, six", "", "  indented l‸ine", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "gE-words-4.13", "before": ["one two  three", "four.five, six", "", "  indented l‸ine", "last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-words-4.14", "before": ["one two  three", "four.five, six", "", "  indented li‸ne", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-words-4.14", "before": ["one two  three", "four.five, six", "", "  indented li‸ne", "last"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "w-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "E-words-5.1", "before": ["one two  three", "four.five, six", "", "  indented line", "‸last"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-words-5.1", "before": ["one two  three", "four.five, six", "", "  indented line", "‸last"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "e-words-5.2", "before": ["one two  three", "four.five, six", "", "  indented line", "l‸ast"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-words-5.2", "before": ["one two  three", "four.five, six", "", "  indented line", "l‸ast"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "W-words-5.3", "before": ["one two  three", "four.five, six", "", "  indented line", "la‸st"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-words-5.3", "before": ["one two  three", "four.five, six", "", "  indented line", "la‸st"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-words-5.3", "before": ["one two  three", "four.five, six", "", "  indented line", "la‸st"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-5.3", "before": ["one two  three", "four.five, six", "", "  indented line", "la‸st"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "w", "tags": ["motion", "word", "expect-fail"]}
+{"id": "b-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "E", "tags": ["motion", "word", "expect-fail"]}
+{"id": "ge-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "2e-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "3ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3w-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2b-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3ge-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-words-1.6", "before": ["one t‸wo  three", "four.five, six", "", "  indented line", "last"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-1.11", "before": ["one two  t‸hree", "four.five, six", "", "  indented line", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2e-words-1.11", "before": ["one two  t‸hree", "four.five, six", "", "  indented line", "last"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "2ge-words-1.11", "before": ["one two  t‸hree", "four.five, six", "", "  indented line", "last"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2B-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "3w-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3b-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2e-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2E-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2ge-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "3ge-words-2.1", "before": ["one two  three", "‸four.five, six", "", "  indented line", "last"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2w-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2b-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2ge-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-words-2.6", "before": ["one two  three", "four.‸five, six", "", "  indented line", "last"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "3w-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2b-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3b-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-2.11", "before": ["one two  three", "four.five,‸ six", "", "  indented line", "last"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2e-words-2.14", "before": ["one two  three", "four.five, si‸x", "", "  indented line", "last"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-2.14", "before": ["one two  three", "four.five, si‸x", "", "  indented line", "last"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-words-2.14", "before": ["one two  three", "four.five, si‸x", "", "  indented line", "last"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2B-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "3w-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2b-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2B-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2e-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "2E-words-4.1", "before": ["one two  three", "four.five, six", "", "‸  indented line", "last"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2b-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2B-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2e-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "2ge-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "3ge-words-4.6", "before": ["one two  three", "four.five, six", "", "  ind‸ented line", "last"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3b-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2B-words-4.11", "before": ["one two  three", "four.five, six", "", "  indented‸ line", "last"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2W-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3b-words-5.1", "before": ["one two  three", "four.five, six", "", "  indented line", "‸last"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-words-5.1", "before": ["one two  three", "four.five, six", "", "  indented line", "‸last"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2E-words-5.1", "before": ["one two  three", "four.five, six", "", "  indented line", "‸last"], "keys": "2E", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2b-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2B-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2e-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "2e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2ge-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "9w-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9e-words-1.1", "before": ["‸one two  three", "four.five, six", "", "  indented line", "last"], "keys": "9e", "tags": ["motion", "word", "count"]}
+{"id": "9w-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9e-words-1.14", "before": ["one two  thre‸e", "four.five, six", "", "  indented line", "last"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9b-words-2.12", "before": ["one two  three", "four.five, ‸six", "", "  indented line", "last"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-words-2.12", "before": ["one two  three", "four.five, ‸six", "", "  indented line", "last"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9b-words-2.14", "before": ["one two  three", "four.five, si‸x", "", "  indented line", "last"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-words-2.14", "before": ["one two  three", "four.five, si‸x", "", "  indented line", "last"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9b-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-words-3.1", "before": ["one two  three", "four.five, six", "‸", "  indented line", "last"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9ge-words-4.12", "before": ["one two  three", "four.five, six", "", "  indented ‸line", "last"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9w-words-4.15", "before": ["one two  three", "four.five, six", "", "  indented lin‸e", "last"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9e-words-5.4", "before": ["one two  three", "four.five, six", "", "  indented line", "las‸t"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "b-punct-1.3", "before": ["fo‸o(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-punct-1.3", "before": ["fo‸o(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-punct-1.3", "before": ["fo‸o(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-punct-1.3", "before": ["fo‸o(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "E-punct-1.5", "before": ["foo(‸bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "W-punct-1.7", "before": ["foo(ba‸r, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-punct-1.7", "before": ["foo(ba‸r, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-punct-1.7", "before": ["foo(ba‸r, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-punct-1.7", "before": ["foo(ba‸r, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-1.7", "before": ["foo(ba‸r, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "B-punct-1.9", "before": ["foo(bar,‸ baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-punct-1.9", "before": ["foo(bar,‸ baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-punct-1.9", "before": ["foo(bar,‸ baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "W-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "e-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-punct-1.13", "before": ["foo(bar, baz‸) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "B-punct-1.13", "before": ["foo(bar, baz‸) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-punct-1.13", "before": ["foo(bar, baz‸) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-punct-1.13", "before": ["foo(bar, baz‸) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-punct-1.13", "before": ["foo(bar, baz‸) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-1.13", "before": ["foo(bar, baz‸) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "e-punct-1.15", "before": ["foo(bar, baz) ‸= x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "W-punct-1.17", "before": ["foo(bar, baz) = ‸x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "e-punct-1.17", "before": ["foo(bar, baz) = ‸x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "w-punct-1.19", "before": ["foo(bar, baz) = x.‸y;", "a-b_c d__e ...end", "!!! ??"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-punct-1.19", "before": ["foo(bar, baz) = x.‸y;", "a-b_c d__e ...end", "!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-punct-1.19", "before": ["foo(bar, baz) = x.‸y;", "a-b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-punct-1.19", "before": ["foo(bar, baz) = x.‸y;", "a-b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-1.19", "before": ["foo(bar, baz) = x.‸y;", "a-b_c d__e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "gE-punct-1.20", "before": ["foo(bar, baz) = x.y‸;", "a-b_c d__e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "ge-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-punct-2.3", "before": ["foo(bar, baz) = x.y;", "a-‸b_c d__e ...end", "!!! ??"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "B-punct-2.3", "before": ["foo(bar, baz) = x.y;", "a-‸b_c d__e ...end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-punct-2.3", "before": ["foo(bar, baz) = x.y;", "a-‸b_c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-punct-2.3", "before": ["foo(bar, baz) = x.y;", "a-‸b_c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "b-punct-2.5", "before": ["foo(bar, baz) = x.y;", "a-b_‸c d__e ...end", "!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-punct-2.5", "before": ["foo(bar, baz) = x.y;", "a-b_‸c d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-punct-2.5", "before": ["foo(bar, baz) = x.y;", "a-b_‸c d__e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-2.5", "before": ["foo(bar, baz) = x.y;", "a-b_‸c d__e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "e-punct-2.7", "before": ["foo(bar, baz) = x.y;", "a-b_c ‸d__e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "B-punct-2.9", "before": ["foo(bar, baz) = x.y;", "a-b_c d_‸_e ...end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-punct-2.9", "before": ["foo(bar, baz) = x.y;", "a-b_c d_‸_e ...end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-punct-2.9", "before": ["foo(bar, baz) = x.y;", "a-b_c d_‸_e ...end", "!!! ??"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-punct-2.9", "before": ["foo(bar, baz) = x.y;", "a-b_c d_‸_e ...end", "!!! ??"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-2.9", "before": ["foo(bar, baz) = x.y;", "a-b_c d_‸_e ...end", "!!! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "b-punct-2.11", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e‸ ...end", "!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-punct-2.13", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e .‸..end", "!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "W-punct-2.15", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...‸end", "!!! ??"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-punct-2.15", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...‸end", "!!! ??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "W-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "w-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "W-punct-3.3", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!‸! ??"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "gE-punct-3.3", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!‸! ??"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-punct-3.5", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ‸??"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "B-punct-3.5", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ‸??"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "w-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "w", "tags": ["motion", "word", "expect-fail"]}
+{"id": "e-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "e", "tags": ["motion", "word", "expect-fail"]}
+{"id": "ge-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "2w-punct-1.1", "before": ["‸foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "3w-punct-1.1", "before": ["‸foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "3b-punct-1.1", "before": ["‸foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3b", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3ge-punct-1.1", "before": ["‸foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2gE-punct-1.1", "before": ["‸foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "2gE", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2E-punct-1.6", "before": ["foo(b‸ar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "3w-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2B-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2e-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3e-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-punct-1.11", "before": ["foo(bar, b‸az) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "3b-punct-1.16", "before": ["foo(bar, baz) =‸ x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2b-punct-1.20", "before": ["foo(bar, baz) = x.y‸;", "a-b_c d__e ...end", "!!! ??"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2ge-punct-1.20", "before": ["foo(bar, baz) = x.y‸;", "a-b_c d__e ...end", "!!! ??"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2w-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "3b-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2E-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2w-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2W-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3b-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2E-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2ge-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "3ge-punct-2.6", "before": ["foo(bar, baz) = x.y;", "a-b_c‸ d__e ...end", "!!! ??"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "3w-punct-2.11", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e‸ ...end", "!!! ??"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "3b-punct-2.11", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e‸ ...end", "!!! ??"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2E-punct-2.11", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e‸ ...end", "!!! ??"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2B-punct-2.16", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...e‸nd", "!!! ??"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "3ge-punct-2.16", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...e‸nd", "!!! ??"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-punct-2.16", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...e‸nd", "!!! ??"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "3w-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3b-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2E-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2gE-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2gE-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2w-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "2w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3b-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2e-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "2e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3e-punct-3.6", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ?‸?"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-punct-1.1", "before": ["‸foo(bar, baz) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "9e", "tags": ["motion", "word", "count"]}
+{"id": "9w-punct-1.12", "before": ["foo(bar, ba‸z) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9ge-punct-1.12", "before": ["foo(bar, ba‸z) = x.y;", "a-b_c d__e ...end", "!!! ??"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9w-punct-1.20", "before": ["foo(bar, baz) = x.y‸;", "a-b_c d__e ...end", "!!! ??"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9b-punct-1.20", "before": ["foo(bar, baz) = x.y‸;", "a-b_c d__e ...end", "!!! ??"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9b-punct-2.1", "before": ["foo(bar, baz) = x.y;", "‸a-b_c d__e ...end", "!!! ??"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9b-punct-2.12", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ‸...end", "!!! ??"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-punct-2.12", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ‸...end", "!!! ??"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-punct-2.12", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ‸...end", "!!! ??"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9e-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-punct-2.17", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...en‸d", "!!! ??"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9w-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9b-punct-3.1", "before": ["foo(bar, baz) = x.y;", "a-b_c d__e ...end", "‸!!! ??"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "W-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "E-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word", "expect-fail"]}
+{"id": "w-ws-1.2", "before": [" ‸  ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-ws-1.2", "before": [" ‸  ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "e-ws-1.2", "before": [" ‸  ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-ws-1.2", "before": [" ‸  ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "W-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "b", "tags": ["motion", "word"]}
+{"id": "ge-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "ge-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-ws-3.2", "before": ["   ", "", "\t‸a\tb ", "trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-ws-3.2", "before": ["   ", "", "\t‸a\tb ", "trailing  ", "", ""], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-ws-3.2", "before": ["   ", "", "\t‸a\tb ", "trailing  ", "", ""], "keys": "e", "tags": ["motion", "word"]}
+{"id": "w-ws-3.3", "before": ["   ", "", "\ta‸\tb ", "trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "e-ws-3.3", "before": ["   ", "", "\ta‸\tb ", "trailing  ", "", ""], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-ws-3.3", "before": ["   ", "", "\ta‸\tb ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-ws-3.4", "before": ["   ", "", "\ta\t‸b ", "trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "b-ws-3.4", "before": ["   ", "", "\ta\t‸b ", "trailing  ", "", ""], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-ws-3.4", "before": ["   ", "", "\ta\t‸b ", "trailing  ", "", ""], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-ws-3.4", "before": ["   ", "", "\ta\t‸b ", "trailing  ", "", ""], "keys": "E", "tags": ["motion", "word"]}
+{"id": "w-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "b", "tags": ["motion", "word"]}
+{"id": "ge-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "ge-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-ws-4.2", "before": ["   ", "", "\ta\tb ", "t‸railing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "B-ws-4.2", "before": ["   ", "", "\ta\tb ", "t‸railing  ", "", ""], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-ws-4.2", "before": ["   ", "", "\ta\tb ", "t‸railing  ", "", ""], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-ws-4.2", "before": ["   ", "", "\ta\tb ", "t‸railing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-ws-4.2", "before": ["   ", "", "\ta\tb ", "t‸railing  ", "", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-ws-4.3", "before": ["   ", "", "\ta\tb ", "tr‸ailing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "gE-ws-4.3", "before": ["   ", "", "\ta\tb ", "tr‸ailing  ", "", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "E-ws-4.4", "before": ["   ", "", "\ta\tb ", "tra‸iling  ", "", ""], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-ws-4.4", "before": ["   ", "", "\ta\tb ", "tra‸iling  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "W-ws-4.5", "before": ["   ", "", "\ta\tb ", "trai‸ling  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "gE-ws-4.5", "before": ["   ", "", "\ta\tb ", "trai‸ling  ", "", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-ws-4.6", "before": ["   ", "", "\ta\tb ", "trail‸ing  ", "", ""], "keys": "w", "tags": ["motion", "word"]}
+{"id": "B-ws-4.6", "before": ["   ", "", "\ta\tb ", "trail‸ing  ", "", ""], "keys": "B", "tags": ["motion", "word"]}
+{"id": "E-ws-4.6", "before": ["   ", "", "\ta\tb ", "trail‸ing  ", "", ""], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-ws-4.6", "before": ["   ", "", "\ta\tb ", "trail‸ing  ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-ws-4.7", "before": ["   ", "", "\ta\tb ", "traili‸ng  ", "", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-ws-4.8", "before": ["   ", "", "\ta\tb ", "trailin‸g  ", "", ""], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-ws-4.8", "before": ["   ", "", "\ta\tb ", "trailin‸g  ", "", ""], "keys": "B", "tags": ["motion", "word"]}
+{"id": "b-ws-4.9", "before": ["   ", "", "\ta\tb ", "trailing‸  ", "", ""], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-ws-4.9", "before": ["   ", "", "\ta\tb ", "trailing‸  ", "", ""], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-ws-4.10", "before": ["   ", "", "\ta\tb ", "trailing ‸ ", "", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "B-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-ws-6.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "", "‸"], "keys": "W", "tags": ["motion", "word", "expect-fail"]}
+{"id": "e-ws-6.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "", "‸"], "keys": "e", "tags": ["motion", "word", "expect-fail"]}
+{"id": "2e-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3e-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2ge-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "2ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2gE-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "2gE", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2B-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2e-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2W-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2B-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2ge-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "3ge-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2W-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3e-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "3w-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2b-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3b-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2ge-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2w-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2W-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3b-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2ge-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2e-ws-4.6", "before": ["   ", "", "\ta\tb ", "trail‸ing  ", "", ""], "keys": "2e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2gE-ws-4.6", "before": ["   ", "", "\ta\tb ", "trail‸ing  ", "", ""], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "3w-ws-4.10", "before": ["   ", "", "\ta\tb ", "trailing ‸ ", "", ""], "keys": "3w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3b-ws-4.10", "before": ["   ", "", "\ta\tb ", "trailing ‸ ", "", ""], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2w-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "2w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3b-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2B-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2E-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "2E", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3ge-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2w-ws-6.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "", "‸"], "keys": "2w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2ge-ws-6.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "", "‸"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "9b-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "9b", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-ws-1.1", "before": ["‸   ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9w-ws-1.3", "before": ["  ‸ ", "", "\ta\tb ", "trailing  ", "", ""], "keys": "9w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9b-ws-2.1", "before": ["   ", "‸", "\ta\tb ", "trailing  ", "", ""], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-ws-3.1", "before": ["   ", "", "‸\ta\tb ", "trailing  ", "", ""], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9w-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "9w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-ws-3.5", "before": ["   ", "", "\ta\tb‸ ", "trailing  ", "", ""], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-ws-4.1", "before": ["   ", "", "\ta\tb ", "‸trailing  ", "", ""], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9ge-ws-4.10", "before": ["   ", "", "\ta\tb ", "trailing ‸ ", "", ""], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9w-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "9w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-ws-5.1", "before": ["   ", "", "\ta\tb ", "trailing  ", "‸", ""], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "B-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "B", "tags": ["motion", "word", "expect-fail"]}
+{"id": "ge-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "ge", "tags": ["motion", "word", "expect-fail"]}
+{"id": "b-mb-1.3", "before": ["hé‸llo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-mb-1.3", "before": ["hé‸llo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "E-mb-1.3", "before": ["hé‸llo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "ge-mb-1.3", "before": ["hé‸llo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "b-mb-1.5", "before": ["héll‸o wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-mb-1.5", "before": ["héll‸o wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-mb-1.5", "before": ["héll‸o wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "e-mb-1.7", "before": ["héllo ‸wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "E-mb-1.9", "before": ["héllo wö‸rld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-mb-1.9", "before": ["héllo wö‸rld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "b-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "E-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "b-mb-1.15", "before": ["héllo wörld ün‸ï", "日本語 テスト x。y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-mb-1.15", "before": ["héllo wörld ün‸ï", "日本語 テスト x。y", "a→b ←c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "w-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "b-mb-2.3", "before": ["héllo wörld ünï", "日本‸語 テスト x。y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-mb-2.3", "before": ["héllo wörld ünï", "日本‸語 テスト x。y", "a→b ←c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "e-mb-2.3", "before": ["héllo wörld ünï", "日本‸語 テスト x。y", "a→b ←c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-mb-2.5", "before": ["héllo wörld ünï", "日本語 ‸テスト x。y", "a→b ←c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "w-mb-2.7", "before": ["héllo wörld ünï", "日本語 テス‸ト x。y", "a→b ←c"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "W-mb-2.7", "before": ["héllo wörld ünï", "日本語 テス‸ト x。y", "a→b ←c"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "ge-mb-2.7", "before": ["héllo wörld ünï", "日本語 テス‸ト x。y", "a→b ←c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "W-mb-2.9", "before": ["héllo wörld ünï", "日本語 テスト ‸x。y", "a→b ←c"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-mb-2.9", "before": ["héllo wörld ünï", "日本語 テスト ‸x。y", "a→b ←c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "b-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "e-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "ge-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-mb-3.1", "before": ["héllo wörld ünï", "日本語 テスト x。y", "‸a→b ←c"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "w-mb-3.3", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→‸b ←c"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "e-mb-3.3", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→‸b ←c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "gE-mb-3.3", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→‸b ←c"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "w-mb-3.5", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ‸←c"], "keys": "w", "tags": ["motion", "word"]}
+{"id": "E-mb-3.5", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ‸←c"], "keys": "E", "tags": ["motion", "word"]}
+{"id": "gE-mb-3.5", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ‸←c"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "e-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "e", "tags": ["motion", "word", "expect-fail"]}
+{"id": "2w-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2b-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2b", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2e-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "2gE-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2gE", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2w-mb-1.6", "before": ["héllo‸ wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2e-mb-1.6", "before": ["héllo‸ wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "2ge-mb-1.6", "before": ["héllo‸ wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2w-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "3w-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2b-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2e-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-mb-1.11", "before": ["héllo wörl‸d ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "3w-mb-1.15", "before": ["héllo wörld ün‸ï", "日本語 テスト x。y", "a→b ←c"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2B-mb-1.15", "before": ["héllo wörld ün‸ï", "日本語 テスト x。y", "a→b ←c"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "3ge-mb-1.15", "before": ["héllo wörld ün‸ï", "日本語 テスト x。y", "a→b ←c"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "3w-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2b-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3b-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "2e-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3ge-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "3ge", "tags": ["motion", "word", "count"]}
+{"id": "3w-mb-2.6", "before": ["héllo wörld ünï", "日本語 テ‸スト x。y", "a→b ←c"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-mb-2.6", "before": ["héllo wörld ünï", "日本語 テ‸スト x。y", "a→b ←c"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "3e-mb-2.6", "before": ["héllo wörld ünï", "日本語 テ‸スト x。y", "a→b ←c"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2E-mb-2.6", "before": ["héllo wörld ünï", "日本語 テ‸スト x。y", "a→b ←c"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2w-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2b-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3b-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2E-mb-2.11", "before": ["héllo wörld ünï", "日本語 テスト x。‸y", "a→b ←c"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2b-mb-3.1", "before": ["héllo wörld ünï", "日本語 テスト x。y", "‸a→b ←c"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "3b-mb-3.1", "before": ["héllo wörld ünï", "日本語 テスト x。y", "‸a→b ←c"], "keys": "3b", "tags": ["motion", "word", "count"]}
+{"id": "3e-mb-3.1", "before": ["héllo wörld ünï", "日本語 テスト x。y", "‸a→b ←c"], "keys": "3e", "tags": ["motion", "word", "count"]}
+{"id": "2E-mb-3.1", "before": ["héllo wörld ünï", "日本語 テスト x。y", "‸a→b ←c"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2w-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "2w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3w-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "3w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3e-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2E-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "2E", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2ge-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2gE-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "9b-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "9b", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-mb-1.1", "before": ["‸héllo wörld ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "9e", "tags": ["motion", "word", "count"]}
+{"id": "9ge-mb-1.12", "before": ["héllo wörld‸ ünï", "日本語 テスト x。y", "a→b ←c"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9ge-mb-1.15", "before": ["héllo wörld ün‸ï", "日本語 テスト x。y", "a→b ←c"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "9w-mb-2.1", "before": ["héllo wörld ünï", "‸日本語 テスト x。y", "a→b ←c"], "keys": "9w", "tags": ["motion", "word", "count"]}
+{"id": "9w-mb-3.1", "before": ["héllo wörld ünï", "日本語 テスト x。y", "‸a→b ←c"], "keys": "9w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9b-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-mb-3.6", "before": ["héllo wörld ünï", "日本語 テスト x。y", "a→b ←‸c"], "keys": "9ge", "tags": ["motion", "word", "count"]}
+{"id": "W-one-1.1", "before": ["‸x"], "keys": "W", "tags": ["motion", "word", "expect-fail"]}
+{"id": "e-one-1.1", "before": ["‸x"], "keys": "e", "tags": ["motion", "word", "expect-fail"]}
+{"id": "2b-one-1.1", "before": ["‸x"], "keys": "2b", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2B-one-1.1", "before": ["‸x"], "keys": "2B", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2e-one-1.1", "before": ["‸x"], "keys": "2e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3e-one-1.1", "before": ["‸x"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3ge-one-1.1", "before": ["‸x"], "keys": "3ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2gE-one-1.1", "before": ["‸x"], "keys": "2gE", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9w-one-1.1", "before": ["‸x"], "keys": "9w", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-one-1.1", "before": ["‸x"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "b-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "b", "tags": ["motion", "word", "expect-fail"]}
+{"id": "e-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "gE-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "gE", "tags": ["motion", "word", "expect-fail"]}
+{"id": "e-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "e", "tags": ["motion", "word"]}
+{"id": "gE-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "b-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "b", "tags": ["motion", "word"]}
+{"id": "B-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "ge-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "gE-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "gE", "tags": ["motion", "word"]}
+{"id": "W-blank-4.2", "before": ["a", "", "", "b‸ c"], "keys": "W", "tags": ["motion", "word"]}
+{"id": "B-blank-4.2", "before": ["a", "", "", "b‸ c"], "keys": "B", "tags": ["motion", "word"]}
+{"id": "w-blank-4.3", "before": ["a", "", "", "b ‸c"], "keys": "w", "tags": ["motion", "word", "expect-fail"]}
+{"id": "ge-blank-4.3", "before": ["a", "", "", "b ‸c"], "keys": "ge", "tags": ["motion", "word"]}
+{"id": "3w-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "3b-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "3b", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2e-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "2E-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "2E", "tags": ["motion", "word", "count"]}
+{"id": "2ge-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "2ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2w-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "3w-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "3w", "tags": ["motion", "word", "count"]}
+{"id": "2W-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2b-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2B-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "2ge-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "2ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2w-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "2w", "tags": ["motion", "word", "count"]}
+{"id": "2W-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "2W", "tags": ["motion", "word", "count"]}
+{"id": "2b-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "2b", "tags": ["motion", "word", "count"]}
+{"id": "2e-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "2e", "tags": ["motion", "word", "count"]}
+{"id": "3e-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "3ge-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "3ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2gE-blank-3.1", "before": ["a", "", "‸", "b c"], "keys": "2gE", "tags": ["motion", "word", "count"]}
+{"id": "2W-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "2W", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2B-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "2B", "tags": ["motion", "word", "count"]}
+{"id": "3e-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "3e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2E-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "2E", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "2ge-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "2ge-blank-4.3", "before": ["a", "", "", "b ‸c"], "keys": "2ge", "tags": ["motion", "word", "count"]}
+{"id": "9e-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-blank-1.1", "before": ["‸a", "", "", "b c"], "keys": "9ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9b-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "9b", "tags": ["motion", "word", "count"]}
+{"id": "9e-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-blank-2.1", "before": ["a", "‸", "", "b c"], "keys": "9ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-blank-4.1", "before": ["a", "", "", "‸b c"], "keys": "9ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9e-blank-4.3", "before": ["a", "", "", "b ‸c"], "keys": "9e", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "9ge-blank-4.3", "before": ["a", "", "", "b ‸c"], "keys": "9ge", "tags": ["motion", "word", "count", "expect-fail"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-w-1.1", "before": ["‸foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.5", "before": ["foo-‸bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.9", "before": ["foo-bar ‸baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-w-1.21", "before": ["foo-bar baz.qux a_b ‸x:y 12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-1.21", "before": ["foo-bar baz.qux a_b ‸x:y 12-34", "é-ü #tag @name"], "keys": "ge", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-e-1.25", "before": ["foo-bar baz.qux a_b x:y ‸12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.29", "before": ["foo-bar baz.qux a_b x:y 12-3‸4", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-2.1", "before": ["foo-bar baz.qux a_b x:y 12-34", "‸é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-2.1", "before": ["foo-bar baz.qux a_b x:y 12-34", "‸é-ü #tag @name"], "keys": "ge", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-2.9", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag‸ @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-2.13", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @na‸me"], "keys": "b", "options": ["iskeyword=@,48-57,_,-"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.1-2", "before": ["‸foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option", "expect-fail"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-e-1.5-2", "before": ["foo-‸bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-1.5-2", "before": ["foo-‸bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "ge", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-w-1.9-2", "before": ["foo-bar ‸baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.13-2", "before": ["foo-bar baz.‸qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-1.13-2", "before": ["foo-bar baz.‸qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "ge", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-w-1.17-2", "before": ["foo-bar baz.qux ‸a_b x:y 12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.17-2", "before": ["foo-bar baz.qux ‸a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-e-1.17-2", "before": ["foo-bar baz.qux ‸a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-w-1.21-2", "before": ["foo-bar baz.qux a_b ‸x:y 12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-e-1.21-2", "before": ["foo-bar baz.qux a_b ‸x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-1.21-2", "before": ["foo-bar baz.qux a_b ‸x:y 12-34", "é-ü #tag @name"], "keys": "ge", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-1.25-2", "before": ["foo-bar baz.qux a_b x:y ‸12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-w-2.1-2", "before": ["foo-bar baz.qux a_b x:y 12-34", "‸é-ü #tag @name"], "keys": "w", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-e-2.5-2", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü ‸#tag @name"], "keys": "e", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-2.5-2", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü ‸#tag @name"], "keys": "ge", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-b-2.14-2", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @nam‸e"], "keys": "b", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.at.comma.48.minus.57.comma.under.comm-ge-2.14-2", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @nam‸e"], "keys": "ge", "options": ["iskeyword=@,48-57,_,."], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-b-1.5", "before": ["foo-‸bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-e-1.5", "before": ["foo-‸bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-b-1.9", "before": ["foo-bar ‸baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-e-1.9", "before": ["foo-bar ‸baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-e-1.13", "before": ["foo-bar baz.‸qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-b-1.17", "before": ["foo-bar baz.qux ‸a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-w-1.25", "before": ["foo-bar baz.qux a_b x:y ‸12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-ge-1.25", "before": ["foo-bar baz.qux a_b x:y ‸12-34", "é-ü #tag @name"], "keys": "ge", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-e-1.29", "before": ["foo-bar baz.qux a_b x:y 12-3‸4", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-w-2.5", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü ‸#tag @name"], "keys": "w", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-b-2.5", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü ‸#tag @name"], "keys": "b", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-w-2.9", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag‸ @name"], "keys": "w", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-e-2.9", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag‸ @name"], "keys": "e", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-ge-2.9", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag‸ @name"], "keys": "ge", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-w-2.13", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @na‸me"], "keys": "w", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-e-2.13", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @na‸me"], "keys": "e", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-eq.a.minus.z-b-2.14", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @nam‸e"], "keys": "b", "options": ["iskeyword=a-z"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-b-1.1", "before": ["‸foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option", "expect-fail"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-ge-1.1", "before": ["‸foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "ge", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option", "expect-fail"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-e-1.5", "before": ["foo-‸bar baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-w-1.9", "before": ["foo-bar ‸baz.qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-b-1.13", "before": ["foo-bar baz.‸qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-e-1.13", "before": ["foo-bar baz.‸qux a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-b-1.17", "before": ["foo-bar baz.qux ‸a_b x:y 12-34", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-e-1.17", "before": ["foo-bar baz.qux ‸a_b x:y 12-34", "é-ü #tag @name"], "keys": "e", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-w-1.29", "before": ["foo-bar baz.qux a_b x:y 12-3‸4", "é-ü #tag @name"], "keys": "w", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-b-1.29", "before": ["foo-bar baz.qux a_b x:y 12-3‸4", "é-ü #tag @name"], "keys": "b", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-e-2.5", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü ‸#tag @name"], "keys": "e", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-ge-2.5", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü ‸#tag @name"], "keys": "ge", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-ge-2.9", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag‸ @name"], "keys": "ge", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}
+{"id": "isk-plus.eq.colon.comma.hash.comma.at.minus.-b-2.13", "before": ["foo-bar baz.qux a_b x:y 12-34", "é-ü #tag @na‸me"], "keys": "b", "options": ["iskeyword+=:,#,@-@"], "tags": ["motion", "word", "iskeyword", "option"]}

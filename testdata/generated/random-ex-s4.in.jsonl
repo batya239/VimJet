@@ -1,0 +1,497 @@
+{"id": "ex-s4-00000", "before": ["‸'q'"], "keys": "fq:%s/$/&&/<CR>O12footwo<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00001", "before": ["qu‸x"], "keys": ":/qux/s/\\(\\w\\)\\(\\w\\)/\\1-\\2/n<CR>:><CR>:%s/x/\\u&/e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00002", "before": ["a bar f(x)‸ a 日本", "1 + 22 - 333"], "keys": "2W/a<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00003", "before": ["→  >  foo_bar  end.  baz", "f(x) über the", "‸"], "keys": "<BS>/x/e-1<CR>:/f/s/$/~/ge<CR>A -3<Home>baz<Esc>yiwl", "tags": ["random", "ex"]}
+{"id": "ex-s4-00004", "before": ["      && BAR 007 -3 a1", ". = 0x1f x", "\t\" BAR ", "wor‸d if "], "keys": "qq3abeta<Esc>q@q):s/$/-/gi<CR>:s/\\d\\+/\\t/ge<CR>cnthreea-b<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00005", "before": ["    it‸em2", "qux é a = b + c; TODO: fix x"], "keys": ":1normal I# <CR>oitem2qux<C-w><Esc>:1<CR>.2C<BS><C-d><Esc>:%pu!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00006", "before": ["baz Foo ß the alpha‸ =="], "keys": ":1,1s/baz/日/<CR>oa1<BS><Esc>ma", "tags": ["random", "ex"]}
+{"id": "ex-s4-00007", "before": ["    if end one Foo ?", "  f(x) foo_bar foo", "‸qux"], "keys": ":s/x/\\r/g<CR>:v/if/t$<CR>:2y<CR>/if/e<CR>3p", "tags": ["random", "ex"]}
+{"id": "ex-s4-00008", "before": ["bar qux item2 } ?", "100 x.y [1, 2, 3] alpha 12", "ß y ‸x the", "      y"], "keys": "\"ac2|<C-w>a1<Esc>:1,2ri 20<CR>A<C-o>x<Esc>dk", "tags": ["random", "ex"]}
+{"id": "ex-s4-00009", "before": ["12 | 0x1f ‸if the", "(x [y] {z})  "], "keys": "3rX:s/\\w\\+/\\U&/<CR>?x<CR>:$<CR>:g/0x1f/normal Ax<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00010", "before": ["‸==", "", "end.", ""], "keys": "O<Del>two100テスト<Esc>c<C-v><BS> baz7end<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00011", "before": ["  ", "  | y (x [y] {z}) 12", "", "x.y two [1, 2, 3] y 12", "", "if", "    the x = \"a \\\" b\"; } == if bar", "\" 100 one bar a‸-b"], "keys": ":.,$s/\\d\\+/a b/n<CR>:%normal D<CR>:+<CR>1|:.,$><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00012", "before": ["#tag @user", "    a1 [ if -- note", "naïve | a /* c */", "", "BAR‸ two"], "keys": "gqB_:%g/a/normal Ax<CR><C-v>d", "tags": ["random", "ex"]}
+{"id": "ex-s4-00013", "before": ["\t#tag @‸user word naïve beta y 7"], "keys": "g??:%s/\\w\\+/\\U&/ge<CR>.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00014", "before": ["\"‸quoted text\"", "f(x) #tag @user a Foo 007 7  "], "keys": ":1,.s/\\w\\+/<&>/g<CR>:%sort r /\\d/<CR>'':sort n<CR>:1>><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00015", "before": ["al‸pha a 12 !"], "keys": ":1s/\\d\\+/a b/g<CR>:1,1j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00016", "before": ["‸", "foo_bar if (x) { word the"], "keys": ":/x/ce 30<CR>Vi(r-O0x1f<BS><Esc>.:normal ~<CR>yy:.,$pu<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00017", "before": ["/* c */\t0x1f\t007\tbeta\t007\ta1", "‸", "\t", "a  b   c", "7 item2 | x", "two ] two foo_bar", "bar\tfoo\ty\t->\tword", "  (x [y] {z})"], "keys": ":><CR>y3<Space>:-<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00018", "before": ["\t(x [y] {z})", "日本 bar y /* c */", "\t. a-b y", "007 x.y # f(x)", "one item2‸ a-b One. Two!  Three? three a-b"], "keys": "C-37yß<Esc>a <Esc>`^:%y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00019", "before": [" ‸ ", "+\titem2\t12\té"], "keys": ":1k a<CR>:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00020", "before": ["One. Two!  Three? ‸100", "\ta  b   c"], "keys": ":/100/t.<CR>:1,.normal 0x<CR>:1,.s/\\s\\+/&&/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00021", "before": ["‸", "x.y 007 foo", "two three the alpha", "f(a, b)"], "keys": ":t0<CR>:/the/y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00022", "before": ["12 ω the 007 12", "‸f(a, b) "], "keys": ":.,$normal gUU<CR>:>><CR>:%v/the/d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00023", "before": ["", "[1, 2, 3] 日本 f(x) alpha ß", "", "bar", "item2 , (", "key: ‸value"], "keys": "3l:3,4t0<CR>o <BS>=<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00024", "before": [" ‸ ", "\"  Foo  007  beta  one  .", ""], "keys": "2i <Esc>:%t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00025", "before": ["\t[1, 2, 3] [", "\t(x [‸y] {z})  "], "keys": ":%s/x/&&/gi<CR>2<BS>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00026", "before": ["BAR\"if (x) {x.y12  ", "&& ? é", "100 日本 th‸e word a1"], "keys": ":/y12/le 0<CR>:1,.ce 30<CR>ay<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00027", "before": ["naïve\t?\t0x1f  ", "x.y日本007", "foo_bar end →", "      ‸a  b   c", "    1 + 22 - 333", "", "      ω ? 7 Foo f(a, b) a1", "  "], "keys": ":7,8s/\\w\\+/X/ge<CR>\"Bc<C-v>ey<Esc>/0x1f<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00028", "before": ["f(x) = == é", "1 + 22 - 333 . word item2 *", "word word‸ a1 end foo"], "keys": ":g/foo/normal Ax<CR>n:3s/^/日/n<CR>O12a-b<Esc>:1,.s/[aeiou]/~/gi<CR>:%s/\\<lt>\\w/X/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00029", "before": ["<a>t</a>", "qux a-b BAR a-b bar )", "\tone | \"quoted text\" . alpha", "f(x) the -3", "BAR-3foo100if (x) {", "    ‸  f(x) naïve"], "keys": "2B:s/\\d\\+/a b/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00030", "before": ["a  b   c 007 x naïve y baz", "", "", "‸"], "keys": "dv$:%s/b/\\r/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00031", "before": ["key: val‸ue"], "keys": "mb\"bdv4e", "tags": ["random", "ex"]}
+{"id": "ex-s4-00032", "before": ["      007 item2 f(x)  ", "    1 + 22 - 333", "item2\t\"\t-3", "BAR", "alpha word word x.y a-b", "  * foo f(x) a-b naïve", "テ‸スト", "if a 0x1f Foo x word"], "keys": ":g/word/normal dd<CR>:normal >><CR>ialphaifx.y,<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00033", "before": ["> qux one { über", "baz /", "#tag @user", "‸\t", "(x [y] {z})"], "keys": ":%t$<CR>:/one/s/one/\\r/n<CR>u<C-r>~", "tags": ["random", "ex"]}
+{"id": "ex-s4-00034", "before": ["end.", "", "-3 Foo", "foo x foo a-b ß", "1 ‸+ 22 - 333", "beta y 7"], "keys": ":v/ß/m0<CR>sf(x).a<Esc>:pu!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00035", "before": ["\"quoted text\"", "BAR BAR ß three y", " ", "      <a>t</a>", "the two &&", "beta [1, ‸2, 3]", "  + word qux > foo_bar item2", "<a>t</a>"], "keys": ":g/ß/s/^/> /<CR>yy:%pu<CR>o<C-w>threeend<Esc>V<BS>d", "tags": ["random", "ex"]}
+{"id": "ex-s4-00036", "before": ["beta y f(x) 0x1f 日本 0‸07", "    #", "\"quoted text\" x naïve + 007 -3"], "keys": ":%s/[aeiou]/\\r/e<CR>gg", "tags": ["random", "ex"]}
+{"id": "ex-s4-00037", "before": ["a = b + c;", "    [ baz -3 foo_bar -3 a1", "  a word a a1 t‸hree", "foo_bar"], "keys": "mb~:3,4s/\\w\\+/[\\0]/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00038", "before": ["‸", "a 100 a1 foo beta"], "keys": ":+<CR>ma", "tags": ["random", "ex"]}
+{"id": "ex-s4-00039", "before": ["\tbar ? 100 12 b‸az 日本", "", "007 baz f(x) \" TODO: fix qux", ""], "keys": ":1,.<lt><CR>/baz/;/qux<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00040", "before": ["! the", "Foo a-b if foo_bar ‸a1"], "keys": ":$t1<CR>:sort<CR>:$<CR>u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00041", "before": ["foo 1 + 22‸ - 333 {", "    a f(x) the 7 end"], "keys": ":/333/s/\\w\\+/\\U&/e<CR>:s/$/~/ge<CR>vsbetax.y<Esc>mb:$s/\\(\\w\\)\\(\\w\\)/\\2\\1/<CR>:m$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00042", "before": ["  a ‸= b + c;", "", "\t"], "keys": ":g/b/m0<CR>:%t1<CR>g~V4l:/b/normal ww~<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00043", "before": ["two", "foo.bar(baz)", "‸", "bar one x.y three"], "keys": "3G:/baz/s/\\s*$/\\U&/&<CR>:g/bar/normal ~<CR>:.,$s/\\<lt>\\w/\\u&/g<CR>ge(", "tags": ["random", "ex"]}
+{"id": "ex-s4-00044", "before": ["q‸ux"], "keys": ":1<lt><CR>:normal dd<CR><C-v><Esc>:g/qux/m0<CR>:1,.sort u<CR><C-v>o6|Y", "tags": ["random", "ex"]}
+{"id": "ex-s4-00045", "before": ["  f(x)", "  ", "  key: value x.y 100 -3 al‸pha"], "keys": "o<C-w><BS>one7<Esc>.2u6|.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00046", "before": ["‸f(a, b)"], "keys": ":1,1normal $x<CR>):%normal 0x<CR>:/b/normal dw<CR>:$s/\\w\\+/-/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00047", "before": ["1‸2 テスト "], "keys": ":1,.j<CR>:1,1s/\\d\\+/X/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00048", "before": ["007 naïv‸e == a-b x 007", "BAR a-b 0x1f"], "keys": "''/0x1f<CR>:1,.y<CR>s <Esc>Axf(x)f(x)naïve<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00049", "before": ["' ! ‸beta", "", "  ? f(x) end"], "keys": "W:/x/normal dd<CR>:s/$/&&/&<CR>A<C-d><BS><C-t><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00050", "before": ["y three [1, 2, 3] > word", " ", "    -3\tß\titem2\tone\t<", "7 qux über < item2 >", "‸x", "\t", "\t' if", "one"], "keys": "*:%s/\\w\\+/\\t/ge<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00051", "before": ["  f(x) foo a1 -- note 007 bar", "", "é key: value", "three end 'q' baz qux", "'q'7/* c */x.ya1y", "\t‸a , y '", "<a>t</a>", "\tx.y 0x1f TODO: fix 12 baz qux"], "keys": ":%d<CR>:%j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00052", "before": ["f(a, b)", "\t", "‸]"], "keys": ":normal >><CR>qrddo<BS><C-w><Esc>q@r:%t0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00053", "before": ["three /* c */", "/* c */x0x1falpha", "f(x) {", "Foo  .  ‸BAR", "end.", "-> foo a1", "BAR alpha baz naïve 12 (", "#tag @user "], "keys": ":2<CR>/12\\w*<CR>qsyiwq@s2gU(", "tags": ["random", "ex"]}
+{"id": "ex-s4-00054", "before": ["テス‸ト BAR BAR One. Two!  Three? naïve", "", "    (x [y] {z})", "#tag @user"], "keys": "gUU:3,3s/\\w\\+/~/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00055", "before": ["\t‸foo.bar(baz)"], "keys": ":y<CR>:m0<CR>/baz/;/baz<CR>:s/o\\|a/日/&<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00056", "before": ["  007", " ‸     a  b   c", "", ""], "keys": "/b<CR>?c?-1<CR>:m$<CR>Yddp:1,4m$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00057", "before": ["x", "  two", "naïve two", "\tfoo.bar(baz)", "beta a‸ a"], "keys": "I12.f(x)<Esc>mc:d<CR>.:s/o\\|a/\\r/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00058", "before": ["    bar 100 the one a1", "0x1f x . 007 ß  ", "‸    <a>t</a>", "\"  two  BAR", "    foo a"], "keys": ":-<CR>1GqqgUUO<Tab><Esc>q@q", "tags": ["random", "ex"]}
+{"id": "ex-s4-00059", "before": ["a ] qux", "x  a-b  007  日本  ω", "", "BAR ‸Foo if : naïve x", "", "foo 7 key: value 7 0x1f [1, 2, 3]"], "keys": "mc:3,5ri 20<CR>:d<CR>:$<CR>]p", "tags": ["random", "ex"]}
+{"id": "ex-s4-00060", "before": [".twoitem2  ", "\tx  0x1f  100  word  テスト  über", "‸"], "keys": ":%s/\\w\\+/X/g<CR>:g/x/t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00061", "before": ["‸", "naïve < 100 y a ("], "keys": ":/y/>><CR>u:1,.normal gUU<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00062", "before": ["a1 f(x) 12 qux {", "<a>t</‸a>  ", "", "BAR . a Foo a", "the 007 (x [y] {z}) 007", "f(a, b) "], "keys": "\"CddgpoFoo<Esc>:retab! 2<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00063", "before": ["end a  b   c b‸az 0x1f", "alpha #tag @user baz", "100 foo_bar item2 end -- note"], "keys": "yy:pu<CR>:normal ciwX<CR><BS>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00064", "before": ["' [ 日本 a1 \" qux", "x = \"a \\\" b\";", "      if‸ (x) {"], "keys": "hqsyiwq@s?x?e<CR>qr\"cd10|gw8|q@r", "tags": ["random", "ex"]}
+{"id": "ex-s4-00065", "before": ["‸", "\t\" beta 12", "two \"", "", "#tag @user f(x) x 100", "", "end.", "\t"], "keys": "o<Up>7<Esc>/x/e<CR>3.:1,.t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00066", "before": ["    #tag @user", "\tFoo 7 a-b 日本 ‸é"], "keys": ":v/é/m0<CR>:%g/7/><CR>yy:%pu<CR>:1,2s/\\s\\+/<&>/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00067", "before": ["if (x) {  BAR", "at‸wo"], "keys": "/\\<lt>if\\><CR>diW{/BAR/e-1<CR>:s/x/[\\0]/ge<CR>:%s/a/[\\0]/&<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00068", "before": ["x.‸y", "", "100 7 7", "qux\tf(x)\t+\t→\tfoo", "\tbaz : three 007", "007 007 foo_bar é"], "keys": ":%s/\\<lt>\\w/<&>/ge<CR>:2,2d<CR>:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00069", "before": ["word\tbar\t100\tß\t,\tnaïve", "a = b + c;", "  al‸pha x = \"a \\\" b\"; f(a, b) →", "  word one x.y baz foo", "/* c */"], "keys": "~:%sort u<CR>:5,5<lt><CR>:$normal ww~<CR>:4,4s/b//g<CR>.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00070", "before": ["    x = \"a \\\" b\";", "( One. Two!  Three?  ", "      BA‸R ;"], "keys": ":.,$normal >><CR>u[[B", "tags": ["random", "ex"]}
+{"id": "ex-s4-00071", "before": ["end", "* if (x‸) { beta BAR"], "keys": "dV3|:.,$t.<CR>:2<CR>:2,2s/\\s*$/\\U&/ge<CR>Oy<Esc>$", "tags": ["random", "ex"]}
+{"id": "ex-s4-00072", "before": ["BARtw‸o", "TODO: fix"], "keys": "<C-v><lt>:$y<CR>:le 0<CR>:%d<CR>gg2.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00073", "before": ["a  Foo  0x1f  007  日本", "a-b TODO: fix == > key: value beta", "      <a‸>t</a>"], "keys": "qrddpo.<CR>threeend<Esc>q2@r:%d<CR>Obazbaz<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00074", "before": ["x = \"a \\\" b\";", "if (x) {", "‸\t", "* item2 Foo ; 007 007", "the #tag @user qux alpha"], "keys": ":2j<CR>:/x/d<CR>\"Bdd:normal dw<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00075", "before": ["  ;  007  ;  }", "‸", "qux foo_bar < 100 three word", "ωx.y)a1two"], "keys": "]]:d<CR>:4,4normal dd<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00076", "before": ["‸a", "\t"], "keys": ":2<CR><C-v>4gEM\"Ad", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00077", "before": [" ", "\t12 * Foo 12 é 007", "end : ba‸r", "alpha\tBAR\tbaz\tthree", "TODO: fix", "    a end 0x1f"], "keys": "qqyVwq@q:/é/d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00078", "before": ["\tx 100 a1 beta", "007", "f(a, b) <a>t</a> if 1‸00 BAR bar", "x.y beta 7 )"], "keys": "Vo3kcaf(x)yfoo<Esc>u:$s/\\s*$/X/g<CR>vF,ebcBAR<BS><C-w>y<Esc>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00079", "before": ["é beta", "[ ‸foo.bar(baz)", "\tx = \"a \\\" b\";"], "keys": ":%s/$/a b/ge<CR>mb", "tags": ["random", "ex"]}
+{"id": "ex-s4-00080", "before": ["beta y 日本 a1", "  7 three bar", "007", "‸one ) 1 + 22 - 333", "y 007 the a-b 1 + 22 - 333 f(x)"], "keys": "J*:sort u<CR>)%", "tags": ["random", "ex"]}
+{"id": "ex-s4-00081", "before": ["  baz if", "x", "foo one", "  ", "bar baz x.y", "      (x [y] {‸z})"], "keys": "~:t.<CR>:%s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00082", "before": ["it‸em2 word a1", "      ;\tend\t→ ", "key: value a1 BAR"], "keys": ":s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/<CR>u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00083", "before": ["(x ‸[y] {z})", "  12 if qux -3 = 1 + 22 - 333", "if two two {", "word [ a  b   c | alpha x.y", "(x [y] {z})", "  100 baz foo.bar(baz)", "", "end"], "keys": ":%d<CR>:1,.s/1//g<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00084", "before": ["baz ü‸ber"], "keys": "}:1,1d<CR>A.→one<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00085", "before": ["beta && word (x [y] {z}) end the", "テスト beta a-b ]", ".  日本  0x1f  one  BAR", "über bar : {", "7 it‸em2 ]", "    |"], "keys": ":%t0<CR>a0x1f<Esc>:%retab 8<CR>?beta<CR>:ri 30<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00086", "before": ["[1, ‸2, 3]", "baz the ="], "keys": ":g/the/m0<CR>yy:1pu<CR>:d<CR>:g/baz/y A<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00087", "before": ["foo é a 007 baz", "1 + 22 - 333", "a-b  word", "      #tag @user a-b word beta", "      x.y foo", "      0x1f\tω\t|\t>‸\t#\tBAR"], "keys": ":normal ciwX<CR>*:%sort i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00088", "before": ["      日‸本", "qux x.y 007"], "keys": "qsAya1<Esc>q@s:><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00089", "before": ["key: value", "‸ "], "keys": ":1,2s/\\w\\+/\\r/<CR>/value<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00090", "before": ["      k‸ey: value", "", "f(a, b) "], "keys": "#:d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00091", "before": ["    foo 007", "‸\t", "  ", "\t| 100 *", "", "}"], "keys": ":%s/o\\|a/-/gi<CR>:1,.t.<CR>M:t0<CR>mc", "tags": ["random", "ex"]}
+{"id": "ex-s4-00092", "before": ["      x.y\t=", "      0x‸1f  end  x"], "keys": ":normal I# <CR>:g/y/d<CR>M<C-v>c,quxf(x)<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00093", "before": ["‸"], "keys": ":1,1ce 30<CR>:g/foo/t$<CR>:-<CR>mb:%sort i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00094", "before": ["/* c */", "‸\t", "  #tag @user", "> { bar three alpha a1"], "keys": "qryyq@r:%s/\\w\\+/\\r/<CR>qr3gU<C-v>nO7<C-w><Esc>q@r:normal dd<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00095", "before": ["'q‸'"], "keys": "maxp<C-v><Space>ca-bbar<Esc>:$t1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00096", "before": ["f(a, b‸)", "テストa-3yqux12"], "keys": "v2ge>V1|Oy:j<CR>[[:g/f/j<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00097", "before": ["\t", "", "TODO: fix", "\ta = b + c;", "x", "a-b‸ a1 word 100"], "keys": ":sort<CR>gUU", "tags": ["random", "ex"]}
+{"id": "ex-s4-00098", "before": ["end 100 100 alph‸a one", "    x ) baz foo"], "keys": "E(", "tags": ["random", "ex"]}
+{"id": "ex-s4-00099", "before": ["x /* c */", "  a f(‸x) a one naïve beta"], "keys": "Iß<Esc>3<C-a>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00100", "before": ["‸      the [ } baz"], "keys": "maddp", "tags": ["random", "ex"]}
+{"id": "ex-s4-00101", "before": ["    TODO: fix  ", "0x1f", "a  b   c", "7\t100\tif\t日本\tx.y\tfoo_bar", "  /* c */", "", "bar one f‸oo_bar Foo", "item2 y end x x item2"], "keys": ":1,.j<CR>:1,.s/\\s*$/\\u&/g<CR>:y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00102", "before": ["One. Two!  Three?", "  ‸("], "keys": "abara<Esc>?One<CR>:s/One/&&/e<CR>2yEA<C-r>\" <Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00103", "before": ["\té 100 foo.bar(baz) ; one a1", "\t(x [y]‸ {z})", "100 the bar three -3", "bar beta", "= beta alpha"], "keys": ":$normal x<CR>vd3g~~", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00104", "before": ["baz  alpha  日本", "== ‸テスト } BAR 7"], "keys": ":%><CR>:%s/baz/日/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00105", "before": ["", "‸", "( a1 100 ,", "qux ? foo.bar(baz) >"], "keys": "cW<Tab>twothreea-b<Esc>/foo<CR>:%y<CR>:2,3t1<CR>Abar<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00106", "before": ["    ; ' two foo", "BAR", "12 007", "      [", "  ‸&& a1 ,"], "keys": "o thethe<Esc>VO~{", "tags": ["random", "ex"]}
+{"id": "ex-s4-00107", "before": ["a  b   c", "0x1f x", "", "テスト‸ end * baz foo_bar"], "keys": ":4normal $x<CR>:k c<CR>:s/[aeiou]/&&/gi<CR>f_", "tags": ["random", "ex"]}
+{"id": "ex-s4-00108", "before": ["a-b  0x1f  y  007", "-3 { x", "100 BAR bar three alpha ?", "‸y = foo_bar qux >", "foo.bar(baz)"], "keys": "labar<BS>three<Esc>/y\\w*<CR>:s/007/~/e<CR>?x<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00109", "before": ["a  b   c", "'q'", "→ beta Foo a ‸end"], "keys": ":v/end/d<CR>/Foo<CR>*:%g/c/s/\\w\\+/X/<CR>obeta-3 <Esc>:d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00110", "before": [": word Foo", "", "     ‸ 12"], "keys": "qqi <Del><CR><Esc>q@qVg?:%s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/<CR>:%sort<CR>:1,3retab! 8<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00111", "before": ["x 日本 foo ,", "      ' -3 x‸.y"], "keys": "\"bYgw)2a\"onenaïve<Esc>1|qsi <Tab>100<Esc>q2@s", "tags": ["random", "ex"]}
+{"id": "ex-s4-00112", "before": ["&& x y y", "007 ω beta TODO: fix /*‸ c */", "foo qux ! f(x)", "007"], "keys": "vg*o<Esc>2b:2<CR>:2,3s/\\s*$/\\t/gi<CR>dd:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00113", "before": ["\tOne. Two!  Three?", "\t} 12 three f(x) foo_bar if", "f(x) a-b t‸wo a1 baz :"], "keys": ":v/if/s/\\w\\+/X/<CR>k:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00114", "before": [" ‸   . two -3", ",worda-b"], "keys": ":%s/two/\\U&/g<CR>:%s/o\\|a/a b/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00115", "before": [" ‸ ", "beta baz 100 baz baz a-b"], "keys": ":g/100/y A<CR>g~~\"CyawgIthreeone→<BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00116", "before": ["(x [y] ‸{z})", "BAR テスト end 007 -3", "\ta1 if", "y 7 qux |", ":"], "keys": ":%y<CR>:g/a1/normal Ax<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00117", "before": ["", "* 0x1f", "end a-b foo_bar word item2 naïve", "    7 # ß naïve foo_bar item2", "foo.bar(baz) y 100 foo word ‸a1"], "keys": ":%>><CR>:normal x<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00118", "before": ["7 a-b if テス‸ト"], "keys": ":s/\\w\\+/X/n<CR>:%g/7/y A<CR>a<C-w>;<Esc>:%y<CR>:$s/if//i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00119", "before": ["a  b   c ( the テスト", "TODO: fix end -3 Foo baz", "<a>t</a>?end{", "key: value", " ‸   -3 ", "foo BAR a", "x.y foo.bar(baz)", ""], "keys": "athreethreeword<Left><Esc>:normal >><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00120", "before": ["'q' word if x foo a‸1"], "keys": ":1,1t$<CR>yiwu:1,.d<CR>guu", "tags": ["random", "ex"]}
+{"id": "ex-s4-00121", "before": ["a ", "a‸lpha"], "keys": ":m0<CR>:%g/alpha/s/^/> /<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00122", "before": ["‸x.y f(x) foo_bar", "1 + 22 - 333", " "], "keys": "2emb:1,1t1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00123", "before": ["\t", "foo f(x‸) Foo"], "keys": "\"Bx:%d<CR>qq>(q@q:1<CR>mc", "tags": ["random", "ex"]}
+{"id": "ex-s4-00124", "before": ["end alpha", "  baz ", "", "[1, 2, 3]", "\tqux\tf(x)\tif\t.\t12\t*", ") two ) ; f(x) f‸oo", "0x1f a-b (", "    beta\t12\t→\tx.y\ttwo"], "keys": ":5,7d<CR>:s/^/\\r/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00125", "before": ["\tBAR one x 12 [1, 2, 3] BAR", " ", "  a one alpha y 007", "  /* c */", "\tthree item2 x.y baz baz", "      one alpha the‸ a-b"], "keys": ":<lt><CR>fta100ωx.y<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00126", "before": ["BAR 0x1f baz bar", "      1‸ + 22 - 333", "", ""], "keys": "?333<CR>:%ri 0<CR>:g/BAR/s/^/> /<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00127", "before": ["      1 + 22 - 333 x naï‸ve one three", "; ) foo_bar bar"], "keys": ":/1/m.<CR>VSbazthea-bé<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00128", "before": ["*", "x.y ]", "", "\tend ( \"quoted text\"", "    item2 12 ) x Fo‸o \"quoted text\"", "é é", "-- note + -3 the end", "    bar alpha"], "keys": ":%s/\\<lt>\\w/日/i<CR>i(<Esc>Iquxfoo<Esc>#:/é/t.<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00129", "before": ["naïve テスト 12", "a-b y‸ -- note } word"], "keys": "mc/y/;/word<CR>:/note/m1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00130", "before": ["\t}", "a", "[", "", "a1 two 1 + 22‸ - 333"], "keys": ":$<CR>:g/two/normal dd<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00131", "before": ["end → foo_bar if", "<a>t</a>", "12 TODO: fix -- note TODO: fix", "(x [y] {z})", "", "x.‸y two"], "keys": ":%s/\\<lt>\\w/~/i<CR>:%normal yyp<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00132", "before": ["x‸.y", " "], "keys": ":1m$<CR>:normal ww~<CR>:%>><CR>:1,2s/^/日/i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00133", "before": ["‸f(a, b)", "-3 foo end. #tag @user beta", "foo 007 | <"], "keys": "/beta<CR>10|?007?e<CR>>12|0:1,3<lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00134", "before": ["a-b a-b key: value bar } 12", "‸über if"], "keys": "oBAR0x1f<Tab><Esc>`[:2,2<lt><lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00135", "before": ["    alpha", "\t→ three item2 a1 )", "", "7 foo_bar y # Foo (", "    ‸  'q'bar(", "foo", "a1 x.y x", "a-b word"], "keys": "3|:><CR>:5d<CR>:7normal 0x<CR>Aalphay<Esc>:%normal dw<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00136", "before": ["; 7 a", "7 0x1f 0x1f th‸e = -3"], "keys": "yiwdap:s/\\w\\+/日/e<CR>2d6|", "tags": ["random", "ex"]}
+{"id": "ex-s4-00137", "before": [", , f‸(x) 12"], "keys": "\"Cxmb", "tags": ["random", "ex"]}
+{"id": "ex-s4-00138", "before": ["100 if 7 foo 1 + 22 - 333", "One. Two!  Three?", "alphaa1f(x)x = \"a \\\" ‸b\";"], "keys": ":%sort r /\\d/<CR>:v/x/s/^/> /<CR>:s/^/\\u&/<CR>:.,+2normal yyp<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00139", "before": ["‸", "foo.bar(baz)"], "keys": "/bar/s+1<CR><C-v>Od:1normal ww~<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00140", "before": ["‸", "one 100 f(x) -> 100", "  ", "    / . y a y end"], "keys": "R<Tab><Esc>u:%s/\\s\\+//n<CR>:%s/$/日/g<CR>:s/[aeiou]/日/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00141", "before": ["TODO: fix {", "", "‸key: value"], "keys": "A<BS><Esc>aone127<CR><Esc>:g/value/j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00142", "before": ["    oneone", "end f(x) three |", "    'q‸'  "], "keys": "g~]]:3,3t3<CR>]]", "tags": ["random", "ex"]}
+{"id": "ex-s4-00144", "before": ["the b‸eta", "x.y > 007 f(x)", "7 end / *"], "keys": "c2ge bar<Esc>dVgE", "tags": ["random", "ex"]}
+{"id": "ex-s4-00145", "before": ["", "‸", "  テスト beta ω -> qux <a>t</a>"], "keys": ":1,.normal $x<CR>:g/テスト/y A<CR>:%s/[aeiou]/~/g<CR>:.,$normal I# <CR>cve x=<CR><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00146", "before": ["!", "007 a1 12", "      a1One. Two!  Three‸?", "    foo_bar ω Foo ]"], "keys": ":t0<CR>:4,4>><CR>y<C-v>jw", "tags": ["random", "ex"]}
+{"id": "ex-s4-00147", "before": ["日本 { ‸a é", "      f(a, b)", "", "item2"], "keys": "\"c3d2b:.,+1s/é//&<CR>:%normal I# <CR>:v/f/normal ~<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00148", "before": ["  a-b bar ? a1 <a>t</a> f(x)", "‸x\tbar\tone\tnaïve\talpha", "  -3"], "keys": ":g/alpha/normal ~<CR>:%><CR>yy:/one/pu<CR>:$<CR>:s/\\<lt>\\w/a b/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00149", "before": ["BAR TODO: fix foo_bar x.y f(a, b)", "‸", "if a f(x) . y foo"], "keys": "k:s/o\\|a//<CR>:v/x/t$<CR>ma:1,2normal ciwX<CR>:%s/x//g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00150", "before": ["! one", "? 'q' a *", "foo\t&&\t100\titem2\t*\tω", "    'q'", "; ( BAR one", "[‸1, 2, 3]"], "keys": ":%s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/n<CR>:%ri 30<CR>:m4<CR>:2normal J<CR>dL.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00151", "before": ["x = \"a \\\" b\";", "", "f(x) end #", "a =‸ b + c;", "a three 0x1f -3 Foo", "100 -> a", "ß\t-3\tテスト\t>\tfoo_bar\tx", "  "], "keys": ":t$<CR>?ß?e<CR>:7s/\\s\\+/[\\0]/e<CR>ge/a/e<CR>:6,8<lt><lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00152", "before": ["f(x) two qux a-b end end", "== bar if item2", "    12  BAR  word", "", "      word x 12 y ‸baz |", "", "a-b BAR the baz BAR 0x1f", "x bar f(x)"], "keys": ":.,$s/\\(\\w\\)\\(\\w\\)/\\2\\1/n<CR>:/two/d<CR>ddpA the<Esc>o<BS>,<BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00153", "before": ["One. Two!  Thre‸e?", "'q'", "", "yf(x)  ", "", "\t< the item2 x"], "keys": ":/item2/<lt><lt><CR>:1,.s/\\s*$/<&>/&<CR>:1,.t.<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00154", "before": ["‸(x [y] {z})", "baz\t&&\tqux\titem2", "      y x", "      beta naïve Foo -3", ""], "keys": ":.,+2m$<CR>:s/[aeiou]/X/ge<CR>:%s/\\w\\+/\\r/gi<CR>}b:j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00155", "before": [" ", "-‸>", "", "über 日本 12 three :"], "keys": ":s/日本/日/e<CR>yy:pu<CR>:%ri 4<CR>W", "tags": ["random", "ex"]}
+{"id": "ex-s4-00156", "before": ["item2 item2 two foo_bar", "", "(‸x [y] {z})", "-- note", "a1 three über if", "100 x }"], "keys": "<C-v>^rX2a<C-w><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00157", "before": ["      two BAR alpha a  b   c the 100", "‸  <a>t</a>"], "keys": ":1,.s/\\s\\+//g<CR>ma", "tags": ["random", "ex"]}
+{"id": "ex-s4-00158", "before": ["      -- note if beta if (x) {", "00‸7 ==", "", "\t", "! One. Two!  Three? foo"], "keys": ":%s/\\w\\+/\\r/gi<CR>g~~:.,$normal yyp<CR>:3y<CR>:g/007/normal dd<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00159", "before": ["* a foo.bar(baz) #tag @user one three", "  ‸  if\t12\tif"], "keys": "yiw:.,$s/\\w\\+/[\\0]/&<CR>3<lt>V^:1,2s/\\w\\+/\\t/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00160", "before": ["  beta", "  (x [y] {z})  |  →  \"quoted text\"", "= item2 a foo_bar the \"", "100 Foo ω", "  f(x)", "baz { 1‸2 item2 12", "\t[1, 2, 3]", "end = ' three Foo bar"], "keys": "guu:>><CR>yy:3,7pu<CR>}:s/end/\\t/gi<CR>:g/f/j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00161", "before": ["\t", "", "word ‸ foo_bar"], "keys": "vgeHy:$<lt><lt><CR>u<C-v>BD", "tags": ["random", "ex"]}
+{"id": "ex-s4-00162", "before": ["foo.bar(baz)", "", "\tfoo end if -3 a1 y", "foo.bar(baz)", "/* c */ three BAR ) é", "Foo‸é|12", "BAR  one", "ifxbar"], "keys": "^v[[#1Ggq:7,8t$<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00163", "before": ["007 ' x.y [", "-- note a = b + c;  ", "f(x) BAR beta one 007 b‸az", "100 -> a"], "keys": ":/007/s/\\s\\+/\\U&/i<CR>:s/0/&&/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00164", "before": ["\ta-b", "‸", "", ""], "keys": ":1,4y<CR>:s/\\s*$/-/g<CR>a 日本<Esc>cgef(x),007<Esc>ißa<C-t><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00165", "before": ["'q' < / a-b end -3", "bar", "\t{", "‸word bar ", "  "], "keys": ":%normal dw<CR>:$normal ciwX<CR>/bar/e<CR>M/bar<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00166", "before": ["      : 007 Foo 0x‸1f two x.y"], "keys": ":ce 30<CR>O)(-3<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00167", "before": ["thre‸e end <"], "keys": "?end<CR>:/end/s/end/\\u&/e<CR>:t.<CR>u:s/\\(\\w\\)\\(\\w\\)/\\1-\\2/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00168", "before": ["=", "TODO: fix", "7 über", "      007 bar f(a‸, b) テスト"], "keys": "2I <BS>one<Esc>:1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00169", "before": ["\tbar Foo 1 + 22 - 333 b‸az 12"], "keys": ":1<CR>:1t.<CR>:t.<CR>:m0<CR>:1,1t1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00170", "before": ["a = b + c;", "", "‸é", "    ! TODO: fix x = \"a \\\" b\"; テスト ! 100", "( foo_bar three", "      x.y"], "keys": "v#U:%y<CR>:%g/y/s/\\w\\+/X/<CR>3.4x", "tags": ["random", "ex"]}
+{"id": "ex-s4-00171", "before": ["\tend F‸oo ;", "0x1f f(x) three qux ß ß", "テスト x -3"], "keys": ":$d<CR>:g/ß/t.<CR>maqsg~~q@sg~~:s/$/a b/i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00172", "before": ["TODO: fix", "[1, 2, 3]", "", "x.y ba‸z ."], "keys": ":$s/^/~/&<CR>:v/fix/d<CR>/fix/s+1<CR>:1<CR>mb", "tags": ["random", "ex"]}
+{"id": "ex-s4-00173", "before": ["\ty word end #tag @user", "", "the a‸1 #tag @user Foo", "  ß  x  (  a1", "+ item2", "> 1 + 22 - 333 BAR alpha qux"], "keys": ":normal yyp<CR>:1,.s/\\s*$/-/<CR>qqA12ßa1a<Esc>q@q:s/$/\\U&/gi<CR>:<lt><CR>:v/333/y A<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00174", "before": ["‸", "    a = b + c;", "(x [y] {z})", "bar", "one qux [ } alpha"], "keys": "/alpha/+1<CR>3B", "tags": ["random", "ex"]}
+{"id": "ex-s4-00175", "before": ["(  .  007  f(a, b)  a-b  end", "a [ テスト f(x) if f(x)", "007 alpha three two", "Foo\t\"\tx\tBAR\ta1", "\tf(a, b)", "foo.b‸ar(baz)", "", "  テスト x end."], "keys": ":.,+1ri 4<CR>yyp", "tags": ["random", "ex"]}
+{"id": "ex-s4-00176", "before": ["1 + 22 - 333 ", "", "テストitem2word#alphaone", "      ‸7", "  a1", "&& end. qux"], "keys": ":/a1/normal dd<CR>:s/\\s*$/X/gi<CR>:m0<CR>:%sort n<CR>:normal 0x<CR>:s/^/X/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00177", "before": ["{", "#‸tag @user ="], "keys": ":%t$<CR>qqi-3007twox.y<Esc>yiwq@q.:g/foo/normal Ax<CR>2.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00178", "before": ["      /  y  f(x)", "; -3 x \" ω two", "One. Two!  Three? ", "[1, 2, 3‸]"], "keys": "B:%j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00179", "before": ["/ 100 beta one x", "‸a-b"], "keys": ":%normal gUU<CR>:%v/100/s/\\w\\+/X/<CR>:%s/\\s*$/X/e<CR>:.,$d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00180", "before": ["  word -3 x foo three", "", "‸("], "keys": ":s/^/X/gi<CR>:1,3t3<CR>:%j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00181", "before": ["\t. a-b qux beta , if", "x Foo wo‸rd", "", "BAR end"], "keys": "mayy:pu<CR>:d<CR>:g/word/t.<CR>?word<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00182", "before": ["a1", "i‸f 7 a1 qux"], "keys": ":m1<CR>:2,2s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/<CR>i<Del>thebeta<BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00183", "before": ["/* c */", "]", "", "‸", "end *"], "keys": ":%>><CR>qryiwq3@r", "tags": ["random", "ex"]}
+{"id": "ex-s4-00184", "before": ["if‸ word baz", "x.y foo qux BAR 100"], "keys": "qra  alpha <Esc>yiwq@r10|ma", "tags": ["random", "ex"]}
+{"id": "ex-s4-00185", "before": ["baz", "", "12  007  ‸end"], "keys": ":%t.<CR>:%normal I# <CR>/end<CR>:/end/d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00186", "before": ["word", "y naïve <a>t</a> \"quoted text\" f‸(a, b)", "BAR 12 é Foo"], "keys": ":%d<CR>:m$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00187", "before": ["one two [1, 2, 3]‸ (x [y] {z}) 日本", "beta end x = \"a \\\" b\"; ' BAR"], "keys": "2<Space>vt<Space>y", "tags": ["random", "ex"]}
+{"id": "ex-s4-00188", "before": ["  7 12‸ 100", "ωalpha>Foo", "12 ! alpha alpha foo one"], "keys": ":%normal ww~<CR>ddp", "tags": ["random", "ex"]}
+{"id": "ex-s4-00189", "before": ["→", "‸", ""], "keys": ":s/o\\|a/\\r/ge<CR>:g/foo/><CR><C-v>y", "tags": ["random", "ex"]}
+{"id": "ex-s4-00190", "before": ["\"qu‸oted text\" → -3 7 a-b"], "keys": ":d<CR>:m0<CR>gI100<BS>=<Esc>.gg", "tags": ["random", "ex"]}
+{"id": "ex-s4-00191", "before": ["‸", "Foo beta Foo naïve", ""], "keys": "yy:$pu<CR>:v/beta/s/^/> /<CR>:.,$s/\\s\\+/~/n<CR>:y<CR>:.,$><CR>:-<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00192", "before": ["threeifbaz(→", "  ", "x.y", "; three -3", "‸", ""], "keys": ":%g/y/j<CR>:1,1s/\\s\\+/\\U&/e<CR>qqaa1foo<Esc>q3@q:.,+1d<CR>\"ADaFootwo<BS>=<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00193", "before": ["x", "One. Two!  Three?", "      [ alpha a‸ é bar"], "keys": "]]ve(Bd:1<CR>V<BS>d:1,3t$<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00194", "before": ["12 / item2 007", "+ a-‸b 007 a  b   c ?", "TODO: fix"], "keys": "vctwo  <Esc>:sort n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00195", "before": ["<\t→\to‸ne", "日本 テスト 100"], "keys": ":g/100/normal Ax<CR>2oa-bend <Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00196", "before": ["12 tw‸o a"], "keys": "mcy<Space>:1,1le 4<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00197", "before": ["x a1 x naïve‸ one f(x)"], "keys": ":sort u<CR>:%t$<CR>:1s/\\d\\+/\\r/e<CR>gIa-b-3<Tab>a1<Esc>:v/naïve/t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00198", "before": ["1 + 22 - 333", "? 0x1f", "‸x.y one", "\t7  12  Foo  .  100"], "keys": ":%s/\\s*$/&&/ge<CR>u:.,+1s/Foo/日/<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00199", "before": ["日本  baz  →  x  one", "100 100 qux Foo two", "\t}\tx.y", "a-b 7 ( ‸alpha two", "\"quoted text\"", "bar baz 12 two alpha  "], "keys": ":1,.j!<CR>:s/\\<lt>\\w/日/<CR>qrI<CR><BS><Esc>gUUq@r:y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00200", "before": ["? über word \"quoted text\" Foo", "", "three", "one über end y word", "a 007 baz 100 f(x) two", "| ‸qux [1, 2, 3] テスト"], "keys": ":d<CR>guu:2,5s/\\<lt>\\w/\\t/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00201", "before": ["qux  -3  if", "  ! two )", "+  two  foo  テスト  three", "‸"], "keys": "12|:1<CR>:s/$/\\r/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00202", "before": ["<a>t</a>", "‸", "  #tag @user"], "keys": "V$3GkD:1,.s/\\s*$/\\t/i<CR>:'<lt>,'>s/t//<CR><C-v>2W8|trc 0x1f<Esc>o-3(<Esc>.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00203", "before": ["f(a, b) 12 f(x) f(x) ' 0x1f", "    /* c */", "ω‸ 007", "", "    item2  100  BAR"], "keys": ":.,+1s/\\w\\+/-/i<CR>/0x1f/;/x<CR>ibaz007<Esc>:s/o\\|a/[\\0]/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00204", "before": ["x x x.y", "  ", "", "7 ! a", "  item2 x ", "x.y‸ a1 ", "key: value foo bar f(x) ", "12  =  f(x)"], "keys": ":s/\\s\\+/a b/g<CR>?x<CR>vd:g/12/s/\\w\\+/X/<CR>:6,7ce 0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00205", "before": ["baz -3 7 ß ; :", "    ‸end.", "1 + 22 - 333", "", "", "<\tbeta\t(x [y] {z})"], "keys": "3|yy:$pu<CR>``", "tags": ["random", "ex"]}
+{"id": "ex-s4-00206", "before": ["    ‸bar", "Foo", "", "if foo_bar Foo 12 BAR f(x)", "  fooifyfooa1ω"], "keys": "0:s/\\w\\+/\\U&/i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00207", "before": ["the  ", "", "qux fo‸o_bar"], "keys": ":s/\\<lt>\\w/\\r/e<CR>ddp:g/the/j<CR>:1m.<CR>:.,$normal x<CR>qqd3<BS>q@q", "tags": ["random", "ex"]}
+{"id": "ex-s4-00208", "before": ["日‸本", "y x.y", " "], "keys": ":g/x/t$<CR>:.,+2s/\\(\\w\\)\\(\\w\\)/\\1-\\2/g<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00209", "before": ["Fo‸o", "\tthree y / a 日本"], "keys": "x:s/\\w\\+/X/n<CR>:s/\\(\\w\\)\\(\\w\\)/\\2\\1/e<CR>3.^mc", "tags": ["random", "ex"]}
+{"id": "ex-s4-00210", "before": ["  F‸oo word a-b a-b", ""], "keys": ":1,1>><CR>mc:v/Foo/><CR>:<lt><lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00211", "before": ["beta | qux the beta  ", " ", "three 12", "  Foo f‸(x) BAR foo_bar a", "\t", "  1 + 22 - 333"], "keys": ":/beta/s/\\s\\+/日/g<CR>:3s/1/&&/<CR>:4s/$/\\U&/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00212", "before": ["", "", "end beta -3", "    two ‸BAR"], "keys": ":s/[aeiou]/-/n<CR>:m$<CR>qqddpq@q[{", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00213", "before": ["-- note", "beta > 1 + 22 - 333 word alpha", "    x = ‸\"a \\\" b\";", "\tFoo a = b + c;", "( ' item2", "three x |", "", "foo_bar 'q' the 100 100"], "keys": ":.,$t.<CR>Cend -3<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00214", "before": ["(x [y] {z})", "12 foo_bar", "a1\ta1\tfoo_bar\t007\t(", "-3 12 ‸word", "      a/* c */TODO: fixbeta007/", "}", "a-b beta 100 x.y foo_bar ->", "      TODO: fix"], "keys": ":/beta/>><CR>bW:%s/\\(\\w\\)\\(\\w\\)/\\1-\\2/i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00215", "before": ["      foo_bar > BAR Foo if", "1 + ‸22 - 333", "1 + 22 - 333 -3 One. Two!  Three? +", "end", "100 BAR foo_bar", "\tBAR a = b + c; x.y /  "], "keys": ":s/\\<lt>\\w//&<CR>:%s/[aeiou]/日/&<CR>:s/\\s\\+/\\t/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00216", "before": ["'‸q'", "item2 a1 the", "\tx.y Foo !", "f(x) the , three", "\t#tag @user", "  → x.y baz"], "keys": "2c*007BAR<Esc>3h:s/$/<&>/i<CR>yaw:/x/s/\\(\\w\\)\\(\\w\\)/\\1-\\2/n<CR>:1,.s/^/~/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00217", "before": ["-> word bar", "‸", "ω foo_bar three BAR naïve if"], "keys": ":/if/s/o\\|a/\\U&/<CR>:<lt><lt><CR>:1,.s/^/&&/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00218", "before": ["== a-b a foo_bar", "  f(a, b)", "x = \"a‸ \\\" b\";", "a f(x) baz 0x1f BAR"], "keys": "a7betatwo<BS><Esc>O)<Tab>100qux<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00219", "before": ["a", "three", "  f(a, b)", "    a = b + c;  ", "F‸oo foo a1 a1 a", "the 100", "  12 100 one テスト 0x1f x", "three  item2  word  über  y  one"], "keys": ":%le 2<CR>:normal dd<CR>:$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00220", "before": ["end two  ", "‸\tqux → über x x"], "keys": "gIa1→<Esc>Citem2three<Esc>:1,.j<CR><Space>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00221", "before": ["qux > alpha f(x)", "", "-3 12 12 item2 one", "a  b   c a-b three the bar", "a = b + c;", "", "‸}", "+ the ] 0x1f"], "keys": ":.,$normal dw<CR>yy:%pu<CR>:s/0x1f/\\r/e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00222", "before": ["Foo the x.y", "[  x", "f(a, b) 100 0x1f if ß y", "0x1f a-b word -3", "    ‸  key: value 007 /", "two -3"], "keys": ":1,3t3<CR>:.,$normal 0x<CR>B^VgEgex", "tags": ["random", "ex"]}
+{"id": "ex-s4-00223", "before": ["<a>t</a>", "beta foo BAR", "  1 + 22 - 33‸3 ", " ", "-> 0x1f #tag @user One. Two!  Three? alpha é", "\titem2 -3 qux qux 0x1f"], "keys": ":/item2/s/[aeiou]/日/<CR>dis:.,$ri 30<CR>2ko<C-r>\"<Esc>/1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00224", "before": ["x = \"a \\\" b\"; ; alpha -3 #", "[ ‸)", "(x [y] {z})"], "keys": ":y<CR>:2,2><CR>:1,.ri 30<CR><C-v>Oy", "tags": ["random", "ex"]}
+{"id": "ex-s4-00225", "before": ["bar", "-- note", "      if\tnaïve\tß", "x }", "é a1 three 100 word a-b", "end.", ". the", "(‸x [y] {z})"], "keys": ":3,7s/\\s*$/\\U&/gi<CR>:.,$>><CR>Afoo<Esc>:.,$normal A;<CR>/é/;/ß<CR>:/a1/t5<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00226", "before": ["qux 1 + 22 - 333", "\t, *", "if (x) {", "‸a1"], "keys": "qsR<C-w><Esc>q@s:g/a1/normal ~<CR>:d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00227", "before": ["    a  b   c", "a1 a-b", "0x1f\ttwo", "end.", "x two", "→‸ foo_bar BAR"], "keys": "<BS>:.,$j!<CR>[[:.,$s/two/&&/ge<CR>oyif  <Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00228", "before": ["007\tx.‸y\t}\tfoo", "  a beta"], "keys": "dd:s/\\s\\+/\\U&/e<CR>y2G:%s/^/\\U&/i<CR>:g/007/m0<CR>b", "tags": ["random", "ex"]}
+{"id": "ex-s4-00229", "before": ["  && BAR | three a naïve", "    )three", "y baz foo_b‸ar qux foo"], "keys": ":sort u<CR>4G<Space>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00230", "before": ["a-b → 007 Foo if", "\t, word 7 word = Foo", "(x [y‸] {z})", "\tbar ] -- note baz y", "      foo beta item2", "end."], "keys": "2j:/if/><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00231", "before": ["a  b   c", "/0x‸1fBARthreeax.y", "the One. Two!  Three? foo_bar"], "keys": ":.,+1s/\\s\\+/\\U&/g<CR>:1,3d<CR>7|:m$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00232", "before": ["{ 1 + 22 - 333 item2", "/* c */", "7 the ‸0x1f", "x alpha Foo one x", "' 007", "->", "ω alpha x.y naïve", "    12 the foo"], "keys": ":m1<CR>mb", "tags": ["random", "ex"]}
+{"id": "ex-s4-00233", "before": ["#ta‸g @user naïve 1 + 22 - 333 item2", "", "", "-3 x [ x = \"a \\\" b\"; é", "\t", "  "], "keys": "yy:1,.pu<CR>V2aw$gEP:s/ï/[\\0]/<CR>:%s/^//g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00234", "before": ["y x.y <a>t</a> qux", "end naïve . ' 7 7", "‸"], "keys": ":%s/\\s*$/&&/<CR>:%s/qux/~/<CR>yy:%pu<CR>?x?-1<CR>:%s/\\s\\+/-/ge<CR><Space>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00235", "before": ["", "", "if the item2 x key: value", "  one -> →", "‸item2 日本 foo_bar three if"], "keys": "eqrI<BS> the<Esc>q@rd4h:.,$><CR>:%sort i<CR>gIテストthreealphaf(x)<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00236", "before": ["naïve ; f(x) /* ‸c */ foo 100", "' a-b f(x) → item2 if (x) {"], "keys": "oifxFoo<Esc>:.,$s/t/~/&<CR>:1,.s/o\\|a/\\t/i<CR>/f<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00237", "before": ["a  ", ". 1 + 22 - 3‸33"], "keys": ":2,2d<CR>:s/\\s*$/a b/<CR>:m0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00238", "before": ["    the the ? a  b   c", " ‸     three a-b alpha end == item2", "\t", "7  7  one  item2"], "keys": ":m0<CR>:g/item2/normal Ax<CR>:%<lt><CR>:s/o\\|a/[\\0]/i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00239", "before": ["\tfoo.bar‸(baz)", "\"quoted text\"", ", x", "beta -- note the if | ", "three-3fooalphaa1", "end.", "baz one y -3", "foo -3"], "keys": "\"by<C-v>l:.,$s/\\s\\+/a b/ge<CR><lt>#:g/one/t.<CR>B:%g/x/m0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00240", "before": ["BAR baz -3 foo_bar", "<a>t</a>", "    end", "foo.bar(baz)", "→ Foo f(x) a1", "      a  b   c", "‸f(a, b) a-b BAR", "\"quoted text\""], "keys": "Aqux=a-b<Esc>abarbar<Esc>4e", "tags": ["random", "ex"]}
+{"id": "ex-s4-00241", "before": ["}1‸00atwo:12", "three", "", "y beta the beta BAR"], "keys": "qryiwq@r:d<CR>:j<CR>:s/\\<lt>\\w/[\\0]/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00242", "before": ["alpha 日本 baz", "", "    7 x.y‸ 0x1f three && ;"], "keys": "E/three/;/y<CR>:3,3>><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00243", "before": ["‸", "three", "alpha[=ya  b   cthree", ""], "keys": "5|:.,+2s/o\\|a/-/<CR>:y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00244", "before": ["b‸eta über", "", "    ω x.y end f(a, b) 12 12", "a1 y BAR baz"], "keys": "8|qrC<C-u>-3<Esc>2i-3<Esc>q@r:%s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/&<CR>:%sort u<CR>:d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00245", "before": ["end.", "   ‸   qux ß bar if"], "keys": "<Space>:1,.s/\\s*$/X/i<CR>:%j!<CR>:2,2d<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00246", "before": ["BA‸R", "", "0x1f a1"], "keys": "qsaqux. <Esc>q@s:j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00247", "before": ["‸TODO: fix", "\tfoo.bar(baz) ; é [ f(x)"], "keys": "g~~:.,$d<CR>:g/bar/j<CR>:.,$<lt><lt><CR>:s/$/\\t/ge<CR>sa<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00248", "before": ["if (x) {", "BAR‸ foo x.y end &&", "", "->"], "keys": ":$s/^/~/n<CR>ccüber -3<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00249", "before": ["    0x1f .", "\t", "if if テスト x.y y -- note", "  ", "‸bar", "\"quoted text\""], "keys": ":%y<CR>qsgJgUUq2@s", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00250", "before": ["‸a  b   c", "|", "a 100 f(a, b) bar ", "word BAR one ω alpha -3"], "keys": "yy:.,$pu<CR>:%s/100/\\u&/e<CR>:/b/s/^/X/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00251", "before": ["x three tw‸o #tag @user baz", "end 日本 a1 beta one (", "  == the 007 * -3 x", "", "    007", "  > alpha ,", "y {", "item2"], "keys": ":2,3<lt><CR>réI\"=<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00252", "before": ["\tfoo BAR ) foo‸_bar", "{ →"], "keys": "/BAR<CR>:1ri 20<CR>:s/\\s*$/\\r/g<CR>:j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00253", "before": ["      three alpha 100 foo", "      10‸0 one Foo"], "keys": ":g/100/t$<CR>:%s/\\w\\+/\\U&/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00254", "before": ["foo  y  [  three", "beta a-b a two", "", "\"quoted text\" foo_bar <a>t</a> :‸ two BAR"], "keys": ":%d<CR>:m0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00255", "before": ["-> end über", "word /* c */ /* c */ two 7 y", "\t‸0x1f"], "keys": ":sort!<CR>gJ2.:k b<CR>:sort i<CR>cg_<Tab>7007日本<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00256", "before": ["item2 ; ( foo baz  ", "-- not‸e", "<a>t</a>", "    Foo a = b + c;", "foo", "two", " ", "baz qux BAR x one"], "keys": "'':m$<CR>:5j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00257", "before": ["a -3 7 007", "? テスト 100", "> 007 -> the", "\tkey: value", "y bar 100 two fo‸o_bar 007", "beta } alpha qux 007 ("], "keys": "w]}M:g/100/><CR>M:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00258", "before": ["\"q‸uoted text\"", "", "a-b\t:\ta1"], "keys": ":m$<CR>e:1,2j!<CR>:%g/a1/normal Ax<CR>iif<Esc>.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00259", "before": ["naïve", "‸", "    a 100 [1, 2, 3] 7"], "keys": ":$s/$/\\r/n<CR>=''", "tags": ["random", "ex"]}
+{"id": "ex-s4-00260", "before": ["baz\titem2\talpha\t007", "a 7 bar BAR BAR", "item2 -3 ω", "12 > < *", "‸\t"], "keys": "?BAR<CR>:/item2/normal 0x<CR>:1,.s/item2/[\\0]/&<CR>:s/[aeiou]/日/ge<CR>:$s/^/X/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00261", "before": ["f(a, b)", "TODO: fi‸x über", "item2 007 &&", "", "word"], "keys": ":$s/\\s*$/a b/n<CR>:2s/b/日/g<CR>:%t$<CR>:%s/^/\\r/g<CR>:s/\\d\\+//g<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00262", "before": ["baz\ta", " ‸ "], "keys": ":/baz/t0<CR>:/baz/t$<CR>ciwß<C-w><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00263", "before": ["", "", "‸", "x.y ;", "", "    -3-3a-b7end", "TODO: fix x 100 a1", "baz"], "keys": ":t.<CR>:g/a1/s/\\w\\+/X/<CR>:%d<CR>^:%<lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00264", "before": ["\tf‸(x)"], "keys": ":s/f/\\r/n<CR>qqyiwq@q:t0<CR>v<C-a>:s/\\w\\+/\\t/<CR>/f/+1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00265", "before": ["Foo / if a-b word two", "] t‸wo"], "keys": "<C-v>Llk>Awordthree<Esc>I0x1ftwo<Esc>:t2<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00266", "before": ["  ‸  'q'", "baz item2 x.y if two", "    < +", "if 100", "    /* c */"], "keys": "Ibaz\"a-b<Esc>gu<CR>:%ce 0<CR>:.,+2t.<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00267", "before": ["", "‸"], "keys": "<lt>e:%sort!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00268", "before": ["{ a end item2", "‸", "the 7  "], "keys": ":t.<CR>:s/\\s*$/~/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00269", "before": ["      ß ‸one"], "keys": "<C-v>Iab<Esc>3Oテスト<Left>two<Esc>:1,1><CR>/ß/e-1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00270", "before": ["    x -3 BAR 12 ,", "      /quxtheitem2worditem2", "    (x [y] {z})", "\tend.", "‸\t"], "keys": "g_ddpgIalpha<BS>.Foo<Esc>:$m0<CR>g*", "tags": ["random", "ex"]}
+{"id": "ex-s4-00271", "before": ["\talpha baz é # 100", "", "‸a  b   c"], "keys": ":%s/\\w\\+/-/gi<CR>yiw:%retab 4<CR>:2,3normal ciwX<CR>:1d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00272", "before": ["}one100qux", "", "word baz : BA‸R"], "keys": "o=<Esc>Inaïve<BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00273", "before": ["! y", "| über the one", "      ‸#tag @user one Foo if (x) { baz BAR", "&& 12 7"], "keys": "~:m$<CR>:1,.sort u<CR>yiww/y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00274", "before": ["}", "      <a>t</a>", "if (x) {", "B‸AR"], "keys": "qqa日本<Esc>q@q:%s/BAR/a b/e<CR>:3,3ce 0<CR>/\\cif<CR>Athree<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00275", "before": ["Foobar+a-bfoo.bar(baz)007", "\t+ f(x)", "‸", ""], "keys": "yiw:3,4normal >><CR>mb/007/s+1<CR>3p", "tags": ["random", "ex"]}
+{"id": "ex-s4-00276", "before": ["‸\t"], "keys": "guuyiw:1>><CR>h:%s/\\s\\+/X/g<CR>u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00277", "before": ["f(a, ‸b)", "x.y if (x) {", "    #tag @user"], "keys": ":%g/b/s/^/> /<CR>:2,3y<CR>4~:%>><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00278", "before": ["‸foo", "barend+foo_bar)", "\t", "foo.bar(baz) ", "    x.y beta ω 0x1f a-b a-b", "    1 + 22 - 333", "", "if one a one beta"], "keys": "[[$>]]:/one/m5<CR>:%<lt><CR>V<BS>y", "tags": ["random", "ex"]}
+{"id": "ex-s4-00279", "before": ["\ta1\t,\t0x1f\tx\ta-b\t#", "/ baz ‸über", "bar", "f(a, b)", "BARathreeFooBARx.y"], "keys": ":$d<CR>gE:%>><CR>:%s/\\<lt>\\w/\\t/<CR>uu", "tags": ["random", "ex"]}
+{"id": "ex-s4-00280", "before": ["12 y x ‸|", "", "      → Foo x.y two -3 *"], "keys": "Iif.<Esc>E:.,$j!<CR>:m0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00281", "before": ["‸word", "      a", "\tfoo", "ω qux if beta über"], "keys": ":.,$s/\\w\\+/日/g<CR>:%t2<CR>$:g/beta/><CR>I<C-u>naïve BAR<Esc>g_", "tags": ["random", "ex"]}
+{"id": "ex-s4-00282", "before": ["      item‸2", "\t-3 foo Foo", "foo.bar(baz)", "7 ] three 日本 é"], "keys": ":4,4s/\\s*$/\\t/&<CR>2<C-x>:1,.d<CR>:normal gUU<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00283", "before": ["      ‸beta one end x item2 qux", "    one\tfoo\tfoo\ty\ta  b   c"], "keys": "d2dguu12|Aa1two<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00284", "before": ["    One. Two!  Three?", "‸\t"], "keys": ":.,$le 2<CR>:1s/[aeiou]/a b/gi<CR>11|iFoo<Esc>:sort u<CR>:v/One/j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00285", "before": ["    ‸7 if", "\t", "three beta"], "keys": ":s/\\<lt>\\w/\\r/i<CR>vMOy/beta/e-1<CR>:sort r /\\d/<CR>:%g/7/j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00286", "before": ["", "  foo 12 7 /* c */ a-b", "12 !", "foo_bar item2 ‸BAR y", "'q'", "baz foo", "      0x1f a f(x)", ""], "keys": ":v/a/t$<CR>mc:g/a/t$<CR>:%s/\\w\\+/&&/gi<CR>:m.<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00287", "before": [";\tx.y\ttwo\t007\tfoo_bar", "-> 12 beta foo", "", "\tFoo (x [y] {‸z}) |"], "keys": "vD:v/beta/m0<CR>:/two/t.<CR>:.,+1s/^/a b/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00288", "before": ["{three-3a-bf(x)", "    one bar", "\ta end‸ word"], "keys": ":g/word/y A<CR>:s/a/-/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00290", "before": ["foo_bar -- note", "fo‸o_bar"], "keys": ":1,2d<CR>:%j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00291", "before": ["two\talpha\t(\tbar\t[", "007 f(a, b‸) alpha x a-b one ", "\tx bar word a-b テスト", "", "a a-b > 0x1f", "baz item2 BAR 1 + 22 - 333 word"], "keys": ":.,$j<CR>k", "tags": ["random", "ex"]}
+{"id": "ex-s4-00292", "before": [": one -> /", "‸y", "", "\ta  b   c", "      Foo a1 f(x) f(x)", "the bar", "the ! f(x) y", "three ß . { a-b foo_bar"], "keys": ":6y<CR>Vp", "tags": ["random", "ex"]}
+{"id": "ex-s4-00293", "before": ["->", "", "a = b + c;", "7 ß", "   ‸   one 7 0x1f two three three", "three -3 three 0x1f baz BAR", " ", "      word"], "keys": "e:%s/=/~/e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00294", "before": ["  baz end word 7 two", "", "‸; three", "word"], "keys": "9|j8|", "tags": ["random", "ex"]}
+{"id": "ex-s4-00295", "before": ["BA‸R alpha end."], "keys": "/alpha<CR>yiw", "tags": ["random", "ex"]}
+{"id": "ex-s4-00296", "before": ["", "‸", "| one"], "keys": ":t1<CR>:.,+2s/one/日/g<CR><C-v>awg?", "tags": ["random", "ex"]}
+{"id": "ex-s4-00297", "before": ["    BAR", "end end a1 -- note 7 ‸if (x) {", ""], "keys": "7|ma", "tags": ["random", "ex"]}
+{"id": "ex-s4-00299", "before": ["  ", "BAR 日本 a1 x.y 7 a", "(x [y] {z})", "", "      alpha 12 baz -3 テスト 00‸7", "\tfoo.bar(baz)"], "keys": ":1y<CR>qr\"acc-3one<Esc>q@r", "tags": ["random", "ex"]}
+{"id": "ex-s4-00300", "before": ["\t} baz baz 7", "    y", "baz", "two ! <a>t‸</a> { &&"], "keys": ":d<CR>:4,4s/\\<lt>\\w/[\\0]/n<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00301", "before": ["end‸ a  b   c"], "keys": "<C-v>$Aab<Esc>:1t0<CR>:%s/$/&&/&<CR>/b/s+1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00302", "before": ["‸", "qux ω alpha", "  ", "item2 , BAR", "key: value #tag @user ] BAR", "ω"], "keys": ":.,+2sort i<CR>yyp4E:m.<CR>:pu!<CR>w", "tags": ["random", "ex"]}
+{"id": "ex-s4-00303", "before": ["      qux 100", "two", "item2 item2 a‸1", "      BAR über", "  ", ". foo.bar(baz) 007 ; =="], "keys": "/foo<CR>:.,$s/r/日/e<CR>:1,6s/baz/[\\0]/g<CR>:%s/\\s*$/\\u&/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00304", "before": ["f(x) } テスト item2 item2 three", "foo_bar", "      TODO: fix", "      a‸lpha x", "foo 007 ω if (x) { baz"], "keys": ":%d<CR>:1,.normal $x<CR>:%retab! 8<CR>Vwd", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00305", "before": ["Foo #tag @user a 0x1f |", "      über . >", "ω 日本 1 + 22 - 333 baz", "'q'", "x = \"a \\\" b\";", "\t", "  7", "f(x) テスト /* c */ if 0‸x1f"], "keys": "yiw/f<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00306", "before": ["baz  é  ,", "0x1f if a1", "foo_bar ' the [ foo =", "a1 y", "TODO: fix baz && 0x1f == a1", "", "‸", "| one ω ß the"], "keys": "aa1 <Esc>:1,.normal yyp<CR>:/one/s/foo/\\t/ge<CR>:3,5le 2<CR>:s/[aeiou]/日/<CR>V3<Space>biWd", "tags": ["random", "ex"]}
+{"id": "ex-s4-00307", "before": ["'q'a1bar>o‸ne"], "keys": ":%g/foo/s/^/> /<CR>C x<Home><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00308", "before": ["x =‸ \"a \\\" b\";", "-3 foo_bar BAR 100 beta", "\"quoted text\""], "keys": "qsguuo.item2<Esc>q@s:%d<CR>2.2u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00309", "before": ["\tend.", "-> <a>t</a> three end", "      bar 7 end", "    7 three :", "7‸  "], "keys": ":3,3s/\\s*$/a b/e<CR>:3,4s/\\s\\+/[\\0]/e<CR>:4s/\\s*$/a b/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00310", "before": ["", "      two beta item2 ! | -3", "", "if (‸x) {"], "keys": "W:/if/s/\\<lt>\\w/X/n<CR>/two<CR>Obar <Esc>uR <BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00311", "before": ["‸"], "keys": "ddp:s/\\<lt>\\w/~/ge<CR>:pu!<CR>qqIテスト<Esc>q@q}", "tags": ["random", "ex"]}
+{"id": "ex-s4-00312", "before": ["  a\t<a>t</a>\tx.y\tbar", "", "item2 word end", "a-b qux BA‸R", "(x [y] {z})", "    word ? 100 x.y"], "keys": "ma:d<CR>:g/BAR/normal Ax<CR>:1,.s/y/\\U&/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00313", "before": ["x.yüberω  ", "\t! three", "", "  ‸naïve , if"], "keys": "IFoo<BS><Esc>:g/if/t.<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00314", "before": ["'q'foo_bar", "‸ "], "keys": ":normal A;<CR>2gUh*3.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00315", "before": ["ω 日本 f(‸x)", "    alpha if", "", "Foo"], "keys": "gub:g/f/normal Ax<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00316", "before": ["x = \"a \\\" b\";", "<a‸>t</a> three f(x)", "", "-- note 0x1f a1 ( , 0x1f"], "keys": ":s/\\<lt>\\w/~/&<CR>:%t.<CR>:-<CR>:g/note/><CR>4yyp", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00317", "before": ["‸", "f(a, b)", "", ""], "keys": "/f/+1<CR>mc:g/f/d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00318", "before": ["f(x) y F‸oo -3 two", "\"quoted text\""], "keys": "aa1<Esc>:g/x/normal dd<CR>:%s/^/&&/i<CR>V<Esc>:+<CR>:m.<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00319", "before": ["über word Foo", "", "the bar < a1", "#tag @‸user100foo-3", "7 é"], "keys": "/Foo/;/Foo<CR>Wqqc4|a.<BS><Esc>d4<Space>q3@q2u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00320", "before": ["three x.y if", "y", "One. Two!  Three? word", "/* c */", "qux  qux  alpha  -3", "      foo 12 three Foo  ", "‸foo_bar a-b", "a1 if BAR"], "keys": "W:$<CR>:1,.j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00321", "before": ["\tfo‸oqux", "テスト a-b two"], "keys": "<Space>/fooqux/s+1<CR>:.,$s/\\w\\+/[\\0]/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00322", "before": ["/* c */", "two foo", "", "", "TODO: fix", "\ta 100 item2 \"‸quoted text\"", "    BAR x = \"a \\\" b\"; →", "    end 100"], "keys": ":.,+1s/\\s\\+/日/g<CR>g~~ue:d<CR>?a?e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00323", "before": ["    item2 naïve three == one BAR", "\"quoted text\"", "the", "‸x", "[1, 2, 3]"], "keys": "<Space>:%normal gUU<CR>:.,$<lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00324", "before": ["foo_bar a two baz‸ Foo 0x1f", "TODO: fix ' the", " "], "keys": ":v/two/j<CR>/two/;/a<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00325", "before": ["100 Foo", "\tif x ‸{ beta Foo three", "Foo  a  bar  x.y  a1  item2"], "keys": ":s/[aeiou]/日/ge<CR>N", "tags": ["random", "ex"]}
+{"id": "ex-s4-00326", "before": ["three 12", "007a1", "‸", "/ #", "alpha 007 12 ß 100", "item2 One. Two!  Three? 7", "y  a  baz  x.y  テスト  f(x)", "' -> f(x) ω -- note two"], "keys": ":%s/\\<lt>\\w/\\U&/i<CR>/two<CR>Iテスト<BS>item2naïve<Esc>Abeta<C-w>テストone<Esc><BS><Space>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00327", "before": ["a = b + c;", "", "\tend if the }‸ "], "keys": "guu:3s/[aeiou]/X/g<CR>:%s/$/~/e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00328", "before": ["* the 7 :", "beta", "      thre‸e x two end. >", "beta"], "keys": "gUU:1,4normal ~<CR>gIa1f(x)<Esc>:m3<CR>:normal I# <CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00329", "before": [" ", "   ‸ (x [y] {z})"], "keys": "``A;end<Esc><C-v>O6|A-- <Esc>:%><CR>?x<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00330", "before": ["TODO: fix", "a = ‸b + c;"], "keys": "e4J:.,$d<CR>AFoo0x1f.<C-w><Esc>o→end<C-u><Esc>dW", "tags": ["random", "ex"]}
+{"id": "ex-s4-00331", "before": [" ", "", "", "qux foo_bar [1, 2, 3]", "‸"], "keys": "AFoo<Esc>gE:j<CR>:t.<CR>a日本Foothe<Esc>guw", "tags": ["random", "ex"]}
+{"id": "ex-s4-00332", "before": ["(x [y]‸ {z})", " "], "keys": "c(x.y<Esc>vc<BS>foo<Home><Esc>:+<CR>:1,.s/x/[\\0]/ge<CR>Vd", "tags": ["random", "ex"]}
+{"id": "ex-s4-00333", "before": ["f(x) [ ß 'q' ‸f(x)", "(x [y] {z}) if"], "keys": ":g/x/t.<CR>:s/\\s\\+/&&/<CR>:s/o\\|a/\\t/e<CR>db4ddpc_<C-w><BS>\"<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00334", "before": ["", "", "12100bazテストfoo_bar", "      x.y", "be‸taalphax"], "keys": "yy:5pu<CR>?y?e<CR>ix<Del>über<Esc>:2pu!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00335", "before": ["end  テスト", "      x.y (x [y] {z}) foo y alpha a-b", "", "ω one the baz 'q' 7", "TODO: fix b‸az"], "keys": "qqyiw]pq@qVp:sort n<CR>O(xx.y<Esc>/one<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00336", "before": ["\tkey: value", "", "a1 foo → { two", "\"quoted text\"", "      7 1 + 22 - 333 foo", "   ‸ !"], "keys": ":3s/^/<&>/g<CR>:1,.normal dw<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00337", "before": ["the a1 x", "\t‸bar"], "keys": "y<BS>:s/x/&&/e<CR>gp", "tags": ["random", "ex"]}
+{"id": "ex-s4-00338", "before": ["    qux", "", "f‸oo"], "keys": "qrI<C-o>l<Esc>q@r:.,$s/^/[\\0]/e<CR>/\\<lt>qux\\><CR>:.,$s/\\s*$/&&/ge<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00339", "before": ["\ta =‸ b + c;"], "keys": ":retab 8<CR>yy:/b/pu<CR>:s/b/~/ge<CR>/b<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00340", "before": ["\t12 .‸ x.y", "  'q' one word"], "keys": ":%t2<CR>:1,.s/\\s*$/~/&<CR>L:%normal ~<CR>}:%normal dw<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00341", "before": ["One. Two‸!  Three?", "[1, 2, 3] Foo a = b + c; key: value three end"], "keys": ":%t.<CR>u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00342", "before": ["テスト 0x1f qux 12", "", "‸"], "keys": "a  <BS> <Esc>:1,.s/\\d\\+/日/&<CR>:1,.s/1/\\t/gi<CR>:1j!<CR>:s/\\w\\+/日/&<CR>a<CR>item20x1f<Del><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00343", "before": ["baz a-b key: v‸alue (x [y] {z})", ""], "keys": "vcbetabarthethree<Esc>:$y<CR>:2y<CR>3sFoo( x.y<Esc>P", "tags": ["random", "ex"]}
+{"id": "ex-s4-00344", "before": ["foo_‸bar"], "keys": "Cbaz<C-w>ß<Esc>Fo:/foo/s/$/[\\0]/ge<CR>v1GO<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00345", "before": ["‸      Foo > ( word 日本 the", "      -> é → f(a, b) BAR beta", "", "", "item2"], "keys": ":$d<CR>:1,.s/\\w\\+/\\U&/<CR>:k a<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00346", "before": ["two ‸foo the", "\t[1, 2, 3] 100 end", " ", ""], "keys": ":$s/^/\\u&/e<CR>10|:s/\\<lt>\\w/\\u&/ge<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00347", "before": ["‸a"], "keys": "yiwqqgJq@q", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00348", "before": ["T‸ODO: fix", "-3 qux 日本", "end | word > the if"], "keys": "qq2oif .alpha<Esc>q@q:g/word/m0<CR>:g/end/normal dd<CR>u<C-r>:1,.y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00349", "before": [" ‸ . -3 7 0x1f the ", "qux ) 7 0x1f 12 end"], "keys": ":%y<CR>/\\v<lt>the><CR>byE:/7/s/$//g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00350", "before": ["", "x.y , a-b", "      12  beta‸  Foo"], "keys": ":m1<CR><CR>a<Tab>→ßalpha<Esc>yiw2yas", "tags": ["random", "ex"]}
+{"id": "ex-s4-00351", "before": ["      7 0x‸1f", "      f(a, b)", "\t", "{ ß a"], "keys": ":%<lt><lt><CR>:s/f/日/e<CR>{", "tags": ["random", "ex"]}
+{"id": "ex-s4-00352", "before": ["f(x)", "      key: value", "‸", "' 0x1f : foo.bar(baz) the é", "end."], "keys": ":1,.s/\\w\\+/<&>/&<CR>J:normal dd<CR>:g/0x1f/y A<CR>Vs12bazbeta<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00353", "before": ["-3barx.ythr‸ee", "007 one foo.bar(baz)"], "keys": ":$s/\\d\\+/日/<CR>abazifalpha<Esc>ié<Esc>:2m.<CR>d}", "tags": ["random", "ex"]}
+{"id": "ex-s4-00354", "before": ["  a‸1", "three 7 foo if beta 7", "\"quoted text\" 7 } one one x = \"a \\\" b\";", "    * <a>t</a> one a1 -- note three"], "keys": "B:%sort n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00355", "before": ["  ‸100 three", "  "], "keys": ":%s/[aeiou]/[\\0]/n<CR>:m0<CR>:1,.>><CR>V$HJ)", "tags": ["random", "ex"]}
+{"id": "ex-s4-00356", "before": ["end < foo", "x.y three two", "‸'q'", "baz f(a, b) -3 | bar ("], "keys": "xp:%sort!<CR>:3,4y<CR>:g/f/y A<CR>:%pu!<CR>:1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00357", "before": ["x", " ", "beta ‸if /", "a  b   c", "      Foo x.y 12 x baz "], "keys": "ifoo_barendFoobaz<Esc>Oüber-3<Esc>:m3<CR>:>><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00358", "before": ["/* c ‸*/"], "keys": ":s/c/a b/<CR>:v/c/s/\\w\\+/X/<CR>:s/^/~/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00359", "before": ["y", "‸", "  #"], "keys": ":1,.d<CR>:%d<CR>:$s/\\d\\+/\\U&/&<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00360", "before": ["two a-b y bar en‸d the", "", "ω\t12\ty\tword\tnaïve"], "keys": "/two/e-1<CR>:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00361", "before": ["7 One. Two!  Three? { + baz テスト", "One. Two!  Three?  a-b  a  alpha", ": one", "foo_bar t‸hree", "bar  alpha  テスト"], "keys": "/One/e<CR>:%g/bar/normal dd<CR>w:s/^/\\U&/n<CR>:%s/o\\|a/&&/i<CR>3w", "tags": ["random", "ex"]}
+{"id": "ex-s4-00362", "before": ["‸qux { +", "      a = b + c;", ""], "keys": "J:%v/qux/normal Ax<CR>:%sort i<CR>yy:$pu<CR>:retab 8<CR>:3,3s/\\<lt>\\w/[\\0]/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00363", "before": [":", "‸"], "keys": ":2m.<CR>:g/foo/t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00364", "before": ["x = \"a \\\" b\"; Foo foo (x [y] {z})", "\t‸( a = b + c; one"], "keys": ":v/b/normal ~<CR>:normal gUU<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00365", "before": ["baz on‸e y } ?", "      }"], "keys": "D:g/one/t.<CR>yyp:.,$normal x<CR>b:%g/one/normal dd<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00366", "before": ["    a-bf(x)ifbar", "two -> 0x1f foo", "naïve  foo_bar  end  *  f(x)", "a = b + c;", "a = b + c;", " ‸ ", "\tif 7 < qux foo_bar 0x1f", "two > Foo [ a1 Foo"], "keys": ":k c<CR>]]:1,.s/\\w\\+/\\r/i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00367", "before": ["-3 Foo -3 x.y = x.y", "qux '", "", "/* c */ a1 two ‸über ( One. Two!  Three?", "/ bar bar / 007 word"], "keys": ":m0<CR>:%s/[aeiou]//g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00368", "before": ["\tx x‸.y [ a ]"], "keys": "/a/+1<CR>:%sort!<CR>:%normal yyp<CR>12|", "tags": ["random", "ex"]}
+{"id": "ex-s4-00369", "before": ["f(a‸, b)", "\t,"], "keys": "g~~:v/f/s/^/> /<CR>i <C-t><Esc>:g/f/t.<CR>aFoo)<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00370", "before": ["‸"], "keys": "1G:g/foo/j<CR>3|:%y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00371", "before": ["a1 100 12 ‸the two beta"], "keys": ":%normal dw<CR>[[", "tags": ["random", "ex"]}
+{"id": "ex-s4-00372", "before": ["BAR item2 12", "\"quoted text\"", "Foo über two x", "three \" x.‸y f(x) alpha"], "keys": ":s/\\<lt>\\w/\\u&/<CR>:%s/[aeiou]/-/<CR>:sort i<CR>da\"", "tags": ["random", "ex"]}
+{"id": "ex-s4-00373", "before": ["      beta qux 007 \" ‸ß"], "keys": ":/ß/normal ~<CR>A two007<Esc>:m0<CR>:m$<CR>mc", "tags": ["random", "ex"]}
+{"id": "ex-s4-00374", "before": ["", "", "‸", "1 + 22 - 333"], "keys": ":%normal A;<CR>:v/22/t.<CR>10|c{日本<Esc>u", "tags": ["random", "ex"]}
+{"id": "ex-s4-00375", "before": ["the alpha foo : 0x1f", "‸the end. foo_bar"], "keys": ":m0<CR>:+<CR>guu", "tags": ["random", "ex"]}
+{"id": "ex-s4-00376", "before": [" ‸     12ifendFoo", "= é if ; 0x1f"], "keys": ":%d<CR>:m1<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00377", "before": ["the x.y { ]", "", "the word . 100 beta", "‸*"], "keys": "L:g/beta/j<CR>I<C-w><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00378", "before": ["", "‸", "if (x) {"], "keys": ":1,.j<CR>a7naïve<C-o>bthe<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00379", "before": ["a qux", "<‸a>t</a>", "\ta-b  日本  0x1f", "\t"], "keys": "o<BS><BS><Esc>:%sort n<CR>:g/qux/j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00380", "before": [" ", "      alpha 12 beta", "\t-3 Foo item2", "1‸00 naïve"], "keys": "Oy-3two<Left><Esc>:s/\\w\\+/\\U&/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00381", "before": ["a = b + c;", "if (‸x) {"], "keys": ":1,.t0<CR>:k b<CR>3a<C-d>0x1f<CR><BS><Esc>:1s/b/\\r/g<CR>X", "tags": ["random", "ex"]}
+{"id": "ex-s4-00382", "before": ["日本\ta\tfoo\tOne. Two!  Three?\tif\t-3", "", "word  '  two  100  foo", "#tag @user", "\ta1 # ‸a", "", "      foo_bar 0x1f &&", "007\tthree\titem2  "], "keys": "+:1,7s/o\\|a//e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00383", "before": ["it‸em2", "[1, 2, 3]", "/* c */"], "keys": ":1<lt><lt><CR>:.,$s/^/~/i<CR>:d<CR>3Oitem2<Esc>:%s/^/a b/<CR>C<BS>x.y  <Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00384", "before": ["item2 w‸ord foo foo", "", "0x1f\tBAR\tf(x)\tbar\ta"], "keys": "O,<C-w>foo_bar<Esc>:%t$<CR>U", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00385", "before": ["  ", "\t‸qux", "end", "Foo"], "keys": ":m0<CR>v6|Gd:m$<CR>D", "tags": ["random", "ex"]}
+{"id": "ex-s4-00386", "before": ["\tテスト foo ω x = \"a \\\" b\"; 0x‸1f 0x1f", "\tfoo_bar a1 baz", "'q'"], "keys": ":.,$sort<CR>:s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/&<CR>:%j!<CR>2gE", "tags": ["random", "ex"]}
+{"id": "ex-s4-00387", "before": ["(x [y] {z}) ‸baz baz item2", " ", "qux y naïve a 100 ->", "word BAR", "      }", "if (x) {  "], "keys": "/y/s+1<CR>:6,6s/\\<lt>\\w/&&/g<CR>mc:4,6d<CR>:k c<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00388", "before": [" ‸ -- note", "", "a = b + c;"], "keys": "b2<lt>4|03.v#h$gJ", "tags": ["random", "ex"]}
+{"id": "ex-s4-00389", "before": ["<‸a>t</a>"], "keys": "gq(v$c)if<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00390", "before": ["key: value", "\"\tbaz\t12\ty", "foo.bar(baz)", "item2 7 alpha [ a f(x)", "-3", "    foo_bar", "\tfo‸o テスト x alpha a1 a", "    item2"], "keys": ":s/[aeiou]/-/i<CR>:.,$sort n<CR>/a/s+1<CR>I (Foo<Esc>othreef(x)<Esc>:/7/normal >><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00391", "before": ["alpha a1 → x a1", "x.y ß 7 three word 100", "ite‸m2", ""], "keys": "<C-v>yJ:%v/ß/normal dd<CR>.:.,$s/\\s*$/\\t/&<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00392", "before": [" ‸ ", "", "(x [y] {z})", "<a>t</a>"], "keys": ":4,4t$<CR>:%s/^/\\r/<CR>2J", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00393", "before": ["    x.y t‸he \" 日本 ω x"], "keys": ":1s/\\s\\+/<&>/n<CR>:%ri 30<CR>:%s/\\(\\w\\)\\(\\w\\)/\\1-\\2/gi<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00394", "before": [" ‸     bar", "Foo word BAR a-b beta", "a = b + c;"], "keys": ":.,+1s/o\\|a/~/i<CR>:%v/a/normal Ax<CR>:%d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00395", "before": ["\t#", "foo_ba‸r>"], "keys": "d2B?foo<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00396", "before": ["the -3 the the", "#tag @‸user", "  テスト"], "keys": ":1,.normal dd<CR>:normal gUU<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00397", "before": ["item2", "the foo_bar Foo a-b two three", "{ 007 100 one", "th‸e"], "keys": ":m0<CR>:<lt><lt><CR>:/three/m2<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00398", "before": ["  \"quoted text\"", "two x.y bar item2‸ Foo"], "keys": "'':k b<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00399", "before": ["", "  ", " ‸ ", "日本 = a-b word 7"], "keys": "X.d{]p", "tags": ["random", "ex"]}
+{"id": "ex-s4-00400", "before": ["a1 : 100 x.y", "    12", "two bar bar f(x)", "f(x) if a x.y naïve", "-- note", "\"quoted text‸\""], "keys": ":%j!<CR>:g/y/normal Ax<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00401", "before": ["\t", "qux", "key: value", "", "/‸* c */"], "keys": "v<Space>d:'<lt>,'><lt><CR>:/c/s/\\s\\+/[\\0]/g<CR>i<BS>item2<Esc>:pu<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00402", "before": ["x == a  b   c BAR", "<a>t</a> item2 alpha Foo ( 7", "x.y alpha f(a, b) ‸a", "0x1f -3 12"], "keys": ":s/\\<lt>\\w/<&>/<CR>qsR <BS>a-b<Esc>yiwq3@s", "tags": ["random", "ex"]}
+{"id": "ex-s4-00403", "before": ["(x [‸y] {z})", ""], "keys": "mcVBw#o<Esc>i<BS>0x1f(<C-w><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00404", "before": ["Foo 'q' == two end", "→ item2 f(x)", "BAR 7 a1 'q' word‸ ["], "keys": ":/word/s/\\s*$/\\u&/g<CR>:normal ciwX<CR>\"Cdh.:$s/\\s\\+/\\t/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00405", "before": ["    x‸ .", "f(a, b)", "    } #tag @user the", "  f(x) + = a1  ", "#tag @user"], "keys": ":/x/d<CR>0?f?-1<CR>:%s/^/<&>/i<CR>:s/\\s\\+/[\\0]/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00406", "before": ["-- no‸te", "100 naïve == item2", "    two foo_bar foo_bar baz x.y three", "\t1 + 22 - 333"], "keys": "<lt>B:.,$s/y/<&>/e<CR>_qr\"B3y1Gq@r.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00407", "before": ["<a>t</a>", "テスト thre‸e x.y", "100  ", "end", "BAR", "; == beta baz", "", ""], "keys": ":1<CR>''", "tags": ["random", "ex"]}
+{"id": "ex-s4-00408", "before": ["{ ] x foo.bar(baz) a 12", "  naïve ite‸m2 7 é", "  'q'", "item2 ? \""], "keys": ":.,$y<CR>1|gJmb:normal ciwX<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00409", "before": ["ß", "Fooa = ‸b + c;"], "keys": ":2,2y<CR>Vgg(y", "tags": ["random", "ex"]}
+{"id": "ex-s4-00410", "before": ["‸  ", "      alpha } alpha 0x1f baz", "    a ' two", "    y ", "0x1f one", "} two foo_bar beta"], "keys": "qqs100a1\"<Esc>gpq@q2a=a<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00411", "before": ["‸", "", "      foo.bar(baz)"], "keys": ":%d<CR>:m$<CR>qri<CR>x.yfoo_barfoo_bar<Esc>q@r/bar\\w*<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00412", "before": ["12 y ' :", "<a>t</a>", "beta end one", "TODO: f‸ix word"], "keys": "<Space>V9|ged", "tags": ["random", "ex"]}
+{"id": "ex-s4-00413", "before": ["foo item2 && 'q' 007", "foo_bar a a1 12 ‸alpha"], "keys": "/12<CR>:$s/\\s*$/\\U&/gi<CR>N:/foo/s/\\s\\+/-/g<CR>/item2/;/alpha<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00414", "before": ["T‸ODO: fix", "two BAR baz ω 12", "über == . y"], "keys": "ma:.,+1j<CR>:.,+1d<CR>gq4<Space>I\"a<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00415", "before": ["TODO: fix", "==a  b   ‸c"], "keys": "v<lt>yiw", "tags": ["random", "ex"]}
+{"id": "ex-s4-00416", "before": ["      12 12", "a  b‸   c", "", "< { ! item2 foo y"], "keys": ":1,3s/\\d\\+/日/n<CR>3sfoo_bar<Esc>k`^", "tags": ["random", "ex"]}
+{"id": "ex-s4-00417", "before": ["  ", "    7qux7?", "a = b + c;", "      1 + 22 - 333", " ‸ ", "|", "? 100", "    1 + 22 - 333 x"], "keys": ":8,8sort r /\\d/<CR>'':6d<CR>:normal A;<CR>:g/333/s/^/> /<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00418", "before": ["", "‸: é テスト qux", "007"], "keys": "}:ce 0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00419", "before": ["  /* c */", "\ta  b   c", "  a  b   ‸c", "} qux x.y the a = b + c; >"], "keys": ":/b/s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/n<CR>gE:g/qux/s/\\w\\+/X/<CR>:s/\\s*$/[\\0]/n<CR>r<CR>3.", "tags": ["random", "ex"]}
+{"id": "ex-s4-00420", "before": ["bar B‸AR ! Foo  ", "foo_bar ->", "two", "    -- note"], "keys": "M<C-v>cFoof(x)x.y<Esc>:t0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00421", "before": ["; \"", "‸ ", "x.y  |  =  two  -- note", "  ", "a", "=="], "keys": "vElMo<Esc>/two/;/a<CR>b2dn:g/y/normal .<CR>gp", "tags": ["random", "ex"]}
+{"id": "ex-s4-00422", "before": ["ω a-b", "=", "[1, 2, 3]", "one\tend.\t'q'  ", "    }", "", "‸(x [y] {z})  ", "foo é"], "keys": "<C-v>cnaïvebeta<Tab><Esc>:%retab! 2<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00423", "before": ["two", "    foo.bar(baz) baz 日本", "テスト -3", "foo_bar  foo_bar  a1  three ‸ 100  word"], "keys": ":%s/word/-/n<CR>nqsceFooquxy <Esc>q@s:g/テスト/y A<CR><C-v>du", "tags": ["random", "ex"]}
+{"id": "ex-s4-00424", "before": ["", "a three x One. Two!  Three?", "! one word ] Foo", "\t‸end", ""], "keys": "3G:.,+1s/F/&&/&<CR>:%>><CR>2c5|x <Esc>:g/one/normal ~<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00425", "before": ["a\tOne. Two!  Three?\tone\tx.y\t>", "日‸本", "; é", "if 12 7 foo"], "keys": ":/a/m.<CR>gg:normal ~<CR>yy:$pu<CR>/é/;/One<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00426", "before": ["three f(x) Foo", " ‸ }", "\ttwo"], "keys": "gI <Esc><Space>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00427", "before": ["\t‸word", "One. Two!  Three? x.y 100 x", ")", "    x"], "keys": ":%y<CR>:.,$t$<CR><BS>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00428", "before": ["two", "    a = b + c;", "if if BAR 12 BAR‸ the", "a  b   c"], "keys": "{aa1alpha <BS><Esc>V3Gd/c<CR>dd", "tags": ["random", "ex"]}
+{"id": "ex-s4-00429", "before": ["x.y foo", "a‸1", "foo ! word 12 y"], "keys": ":3s/\\d\\+/a b/<CR>g~ta:1,2j<CR>i<Tab>naïve<Esc>yiw:t0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00430", "before": [" ", "; baz end == → a1", "a-b ' word foo x -3", "foo_bar\tqux\tbar\t‸;\t日本", "", ""], "keys": ":s/\\s\\+//<CR>:.,$y<CR>c9|theBAR<BS>if<Esc>:+<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00431", "before": ["BAR -- note \" ==", "007 the three ( über", "a-b end", ", two é テスト beta", "a<a>t</a>a1", "foo.bar(baz)", "naïve -3 BAR baz 12", "‸  }"], "keys": "[[HIxBAR<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00432", "before": ["", "12 x item2 bar [1, 2, 3]", "if -- note", "‸", "y alpha a = b + c; end"], "keys": ":s/\\s*$/<&>/i<CR>gI日本<Esc>iüberfoo_bartwo<Esc>:.,$s/\\(\\w\\)\\(\\w\\)/\\1-\\2/i<CR>:g/a/m0<CR>da>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00433", "before": ["<a>t</a>", "-3quxend)]", "x.y -3 Foo", ";‸ ω", ""], "keys": "/\\<lt>x\\><CR>:1,.s/o\\|a/&&/n<CR>:t$<CR>:d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00434", "before": ["foow‸ord\"007y", "#tag @user"], "keys": "qs~q@s:%v/foo/normal dd<CR>Aa1item2foo<Esc>k", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00435", "before": ["日本‸ 0x1f one if the naïve", "bar-3naïveFoox", "", "    key: value"], "keys": "/one/+1<CR>:%s/\\s\\+/\\u&/n<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00436", "before": ["foo'q'‸foo_barx", "naïve\titem2"], "keys": "qsAtwo<Esc>A<BS>foo<C-w><Esc>q@sb", "tags": ["random", "ex"]}
+{"id": "ex-s4-00437", "before": ["\ton‸e two qux naïve x item2"], "keys": ":.,$d<CR>:%s/\\s*$/~/n<CR>afoo7x.yqux<Esc>:1,1pu<CR>:%<lt><CR>:1,.y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00438", "before": ["-3 + a1", "\t", "‸\t"], "keys": ":2normal D<CR>yiw", "tags": ["random", "ex"]}
+{"id": "ex-s4-00439", "before": ["      item2 x.y baz x.y", "On‸e. Two!  Three?"], "keys": "<C-v>A# <Esc>#:2,2t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00440", "before": ["\tbeta", "naïve two 7 if the ( ", "x fo‸o_bar y", "", "end"], "keys": ":3,3normal ww~<CR>ma", "tags": ["random", "ex"]}
+{"id": "ex-s4-00441", "before": ["-- note 12", "BAR qux qux  ", "f(x) 0x1f ß three", ": two ( Foo key‸: value", "the x.y テスト qux 12 alpha", "", "  three  a1  three  *  007  two", "Foo"], "keys": "1|y(:/テスト/t.<CR>:2d<CR>:1y<CR>2A<Tab>-3<BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00442", "before": ["the beta two", "    /* c */", "three bar key: value 100 baz", "\t7quxtwoFo‸obazfoo", "", "'q'", "#tag @user", "f(a, b)"], "keys": ":%s/\\s\\+/\\u&/&<CR>2|2B:normal $x<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00443", "before": ["0x1f  two  alpha  foo  foo  BAR", "}", "‸", ""], "keys": "/alpha<CR>geyiw:1j<CR>o<BS><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00444", "before": ["| word three", "", "1 + 22 - ‸333"], "keys": ":%y<CR>qsa→f(x)\"<Esc>>g*q@s:d<CR>k<C-v>citem2  <C-u><Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00445", "before": ["the x beta 007", "word bar , ,", "‸"], "keys": ":%t0<CR>:-<CR>:%t1<CR>:/x/<lt><lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00446", "before": ["12 one → <a>t</a> word baz", "}", "#tag @user", "      7 7 a-b bar", "y‸ :", "oneFoobetaa  "], "keys": "Byy:%pu<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00447", "before": [". Foo a", "a  b   c", "}", "      end Foo foo.bar(baz) == ( (x [y] {z})", "'q'", "[1, 2, 3]  qux  |  the  ‸foo"], "keys": ":%s/\\d\\+/\\u&/i<CR>:3>><CR>:d<CR>:1,.>><CR>:%s/$/-/n<CR>Vjo<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00448", "before": ["y  \"  two  foo_bar‸  the  100", "-3 7", "-3 a word"], "keys": "/a/+1<CR>:3<lt><lt><CR>qsyy<C-a>q@s", "tags": ["random", "ex"]}
+{"id": "ex-s4-00449", "before": ["key: ‸value alpha one"], "keys": ":1le 0<CR>:%d<CR><C-v>d", "tags": ["random", "ex"]}
+{"id": "ex-s4-00450", "before": ["\tO‸ne. Two!  Three?"], "keys": ":s/$/X/<CR>:%s/\\<lt>\\w/&&/ge<CR>w:.,$t$<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00451", "before": ["foo_bar } a y foo_bar", "‸  : → 0x1f if qux ω", "qux 007", ""], "keys": ":/0x1f/t.<CR>c3c1212<C-t>7<Esc>:2s/\\s\\+/\\r/i<CR>/if<CR>11|", "tags": ["random", "ex"]}
+{"id": "ex-s4-00452", "before": ["‸ω"], "keys": ":m$<CR>:.,$s/o\\|a/~/e<CR>:1normal dd<CR>:.,$d<CR>:v/ω/s/^/> /<CR>:1m0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00453", "before": ["‸  日本", "one", "", "BAR alpha ß item2"], "keys": "/ß<CR>:g/alpha/d<CR>yiwvb_\"By:j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00454", "before": ["‸\t7 }"], "keys": "*:1<CR>:v/7/t$<CR>O.bazxtwo<Esc>:/7/y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00455", "before": ["end ω ‸ß foo.bar(baz)", "      three < > word", "baz 007 {", "+"], "keys": "3i100<Esc><C-v>Ha\"fdAx<Esc>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00456", "before": ["TODO: fix end qux", "end a end baz", "    100 é a 7 é", "7 item2 é Foo a-b 日本", "", " ", "\tqux > 1 + 22 - 33‸3", "the 7 Foo -3 "], "keys": "Vd:g/é/t$<CR>I<BS>ß<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00457", "before": ["two bar end item2 7 ", "x", "the 10‸0 =", "-3 12 7"], "keys": ":%s/\\<lt>\\w/\\r/i<CR>:%s/\\<lt>\\w/\\r/<CR>{", "tags": ["random", "ex"]}
+{"id": "ex-s4-00458", "before": ["‸  ", "\"", "key: value", "[1, 2, 3] y f(x) -3 12"], "keys": "3gue:sort r /\\d/<CR>:%le 4<CR>/y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00459", "before": ["foo_bar end ‸100", "", "", "f(a, b)  x.y  007  x  foo", "x baz three 0x1f é -3", "\""], "keys": "\"bc2h<BS><Esc>ca\"  <Esc>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00460", "before": ["\"quoted text\"", ", one Foo * BAR 0‸07"], "keys": ":s/one/\\r/i<CR>:/BAR/t.<CR>:%s/\\<lt>\\w/~/gi<CR>:m1<CR>:1s/\\s\\+/X/e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00461", "before": ["alpha ω key: value ‸one end", "{", "\t'q'"], "keys": "geox.y<BS>f(x)y<Esc>:g/value/y A<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00462", "before": ["[ beta ] a =", "three | &&", "‸  }", "\talpha y -3 a1 7 alpha", "7 alpha", "bar word ="], "keys": ":v/7/t$<CR>:j!<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00463", "before": ["qux  TODO: fix", "", ",  ‸;  ω  a-b", "", "  -3 a-b", "", "7 BAR a", " "], "keys": "Ifoo_bar <Esc><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00464", "before": ["/* c */", "é x 0x1f = beta t‸wo", "  "], "keys": "ld5|1|4ge3GgE", "tags": ["random", "ex"]}
+{"id": "ex-s4-00465", "before": ["aend12naïvequx", "? über", "one 100 0x1f", "-‸3\ta1", "", "      One. Two!  Three?"], "keys": "1|:%s/\\s*$/[\\0]/g<CR>:1,.j!<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00466", "before": ["One. Two!  Three? y > three", "  ‸>"], "keys": ":1,2s/\\<lt>\\w//&<CR>mc", "tags": ["random", "ex"]}
+{"id": "ex-s4-00467", "before": ["  ‸    if (x) {", "foo x = \"a \\\" b\"; y x.y "], "keys": ":m$<CR>):%s/x/日/&<CR>4|", "tags": ["random", "ex"]}
+{"id": "ex-s4-00468", "before": ["f(a, b)", " ‸   a1 ]", "a  b   c", "", "qux { 7 end '"], "keys": ":/b/s/o\\|a/<&>/i<CR>:s/^/X/e<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00469", "before": ["    <a>t</a>", "a‸  b   c", "= One. Two!  Three? a1 f(x) if -- note", "/* c */", ",", "  "], "keys": ":.,+1s/o\\|a/X/<CR>:%ri 30<CR>:normal I# <CR><BS>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00470", "before": ["    1 + ‸22 - 333", "テスト item2 0x1f three"], "keys": ":.,$j!<CR>:/333/y<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00471", "before": ["beta a1 'q'", "a-b x.y 100 bar three", "if (x) {", "  ß y if alpha word", "ω wor‸d", "(x [y] {z}) the", "    foo item2 one a1", "word Foo"], "keys": ":normal dd<CR>:2<CR>:/alpha/s/\\s*$/<&>/<CR>:normal A;<CR>uuo7<Del> テスト<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00472", "before": [". -3 if", "beta ω the", "    +alphatwo0x1f", "; a1", "  bar 'q'", "‸", "", "bar three + a1"], "keys": "vky\"AX:7<lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00473", "before": ["end", "    -- note", "ba‸r", "日本 bar 7 baz \"quoted text\" ->", "qux = qux 0x1f", "日本  a-b  alpha", "a\t/* c */\ta\tbeta", "\tf(x) 0x1f . naïve"], "keys": ":+<CR>yy:/note/pu<CR>:%d<CR>:><CR>:g/7/t$<CR>qsgUUq@s", "tags": ["random", "ex"]}
+{"id": "ex-s4-00474", "before": ["‸+", "threethe7", "= | -3 f(x) one x", "100-3item2"], "keys": ":4,4t2<CR>l:/threethe7/m.<CR><C-v>rX:.,+1d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00475", "before": ["‸beta"], "keys": ":%sort u<CR>uu", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00476", "before": ["key: value", "(x [y] {z}) 0x1f BAR item2 ) a", "", "‸", "a BAR 0x1f x bar One. Two!  Three?", "alpha 7 f(x)"], "keys": ":.,+1>><CR>V5|=<C-v>6|Iab<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00477", "before": ["ß bar f(x) if", "a = b + c;", "two 7", "  ß word", "qux 0x1f ‸( 0x1f", "    beta", " ", "7"], "keys": "/ß\\|zzz<CR>:7,8normal x<CR>:%s/[aeiou]/~/&<CR>:v/0x1f/d<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00478", "before": ["a1\tnaïve\tend\tfo‸o", ""], "keys": "mcguh:/naïve/j<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00479", "before": ["‸\t"], "keys": ":1t1<CR>:/foo/s/a/\\r/&<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00480", "before": ["      ; the e‸nd Foo", "y alpha"], "keys": "A)quxthree<Esc>:1,.s/$/日/&<CR>yy:pu<CR>dVge3yas:g/alpha/normal Ax<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00481", "before": ["-> a-b beta", "\t(x [y] {z}) end  ", "(x [y] {‸z})", "007 + a-b x  ", "TODO: fix"], "keys": "0<lt><C-v>10|D", "tags": ["random", "ex"]}
+{"id": "ex-s4-00482", "before": ["end Foo -3‸ qux", "one end.", "three"], "keys": "3S <BS>0x1f<Esc>:%le 2<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00483", "before": ["y -3 100 über", "‸f(x) {"], "keys": ":2t$<CR>2aif<Esc>g~~:.,$s/\\s\\+/\\r/<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00484", "before": ["\tüber f(x) end", "‸      <a>t</a>"], "keys": ":g/über/t$<CR>4kC<BS>end<Esc>:m$<CR>:$<CR>)", "tags": ["random", "ex"]}
+{"id": "ex-s4-00485", "before": ["f(a, b) ", "", "a‸ = b + c;", "\tOne. Two!  Three?"], "keys": ":%t$<CR>:+<CR>\"BD", "tags": ["random", "ex"]}
+{"id": "ex-s4-00486", "before": ["alpha y ( end. f(x)", " ", "beta 'q' item2 ", ". über |", "  über one テスト foo_bar x.y  ", "\t", "0‸x1f", "  "], "keys": ":/y/><CR>:m2<CR>:%g/y/normal Ax<CR>:%s/\\s\\+/&&/&<CR>y3G:g/alpha/normal Ax<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00487", "before": ["qux -3 ‸bar", ": two ? 007 100 qux", "foo.bar(baz)", "a = b + c;"], "keys": "*:%d<CR>iüberテストthree<Esc>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00488", "before": ["‸", "日本 two ="], "keys": "v11|d:%t0<CR>:2,2m.<CR>/two<CR>:g/日本/s/\\w\\+/X/<CR>>B", "tags": ["random", "ex"]}
+{"id": "ex-s4-00489", "before": ["", "==", "x.y end foo beta the", "alpha f(x) a 12 qux ", "one foo_bar )", "    foo_bar /* c */ wo‸rd qux"], "keys": "yiw:6d<CR>\"Ac<C-v>Balphay7<Down><Esc>:%sort<CR>:<lt><CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00490", "before": ["\"quoted tex‸t\""], "keys": ":k a<CR><BS>:%d<CR>>1|:m0<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00491", "before": ["baz naïve", "\tbaz word end. qux item2 foo_bar", "      a-b foo #tag @user f(x)", "qux  ==", "a", "i‸f"], "keys": "aa-b<Esc>:%s/word/日/<CR>dd:s/^/\\r/g<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00492", "before": ["\t-- note ", "key:‸ value", "y", "\tone x.y"], "keys": ":d<CR>C<C-w><C-w><C-w> <Esc>:1,2t0<CR>s<CR>word<End><Esc>vU:s/[aeiou]/[\\0]/ge<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00493", "before": ["alpha 'q' : ß Foo y", "    foo_bar 007 if item2 -3 if", "key: va‸lue", "end x.y", "", "Foo\tbeta\tend\t100"], "keys": ":v/y/normal Ax<CR>:s/\\(\\w\\)\\(\\w\\)/\\2\\1/g<CR>}:ri 0<CR>:/item2/s/\\(\\w\\)\\(\\w\\)/\\1-\\2/e<CR>3E", "tags": ["random", "ex"]}
+{"id": "ex-s4-00494", "before": ["", "<a>t</a> y 0‸07 ;", "x = \"a \\\" b\";", ""], "keys": ":4,4s/\\s/X/e<CR>N:/x/s/[aeiou]/<&>/ge<CR>:$s/\\(\\w\\)\\(\\w\\)/\\U\\1\\E\\2/&<CR>:3,3s/\\d\\+//g<CR>", "tags": ["random", "ex", "expect-fail"]}
+{"id": "ex-s4-00495", "before": ["'q'", "a  b   c x.y → é‸ y -3  "], "keys": ":m$<CR>iword→beta<Esc>:g/y/s/^/> /<CR>:2,2t.<CR>:normal dw<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00496", "before": ["'q'", "‸", "  -3 TODO: fix beta 100"], "keys": ":$s/\\d\\+/&&/g<CR>:%sort!<CR>:%sort i<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00497", "before": ["x.y Foo item2 [ über bar", "      'q'", "    <a>t</a>", "\t:", "( foo [ : ‸100", "a  b   c", "one naïve bar", "if"], "keys": "?bar<CR>:/bar/normal ~<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00498", "before": ["", "i‸f (x) {", "baz 007 f(x) end", "a  b   c"], "keys": "Rnaïve<End> bar<Esc>:s/$/-/n<CR>/a/;/x<CR>", "tags": ["random", "ex"]}
+{"id": "ex-s4-00499", "before": ["a ' 0x1f x", "Foo = a1‸ alpha", "beta テスト && word"], "keys": ":normal I# <CR>:2,2s/\\d\\+/X/e<CR>:.,$d<CR>", "tags": ["random", "ex"]}

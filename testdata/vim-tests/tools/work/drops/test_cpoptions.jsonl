@@ -1,0 +1,1 @@
+{"why": "text differs from test", "fn": "Test_cpo_B", "lnum": 76, "keys": "iabc ", "pre": [""], "precur": [1, 1, 0, 1], "want": ["abd "], "wantcur": [1, 4], "got": {"keys": "iabc <Esc>", "opts": [], "after": ["abc‸ "], "mode": "n", "aborted": null, "error": ""}}

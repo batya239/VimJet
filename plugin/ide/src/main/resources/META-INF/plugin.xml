@@ -1,0 +1,39 @@
+<idea-plugin>
+    <id>org.vimjet</id>
+    <name>VimJet</name>
+    <vendor>Dmitrii Batkovich</vendor>
+    <description><![CDATA[
+        <p>Modal, Vim-style editing for the editor of IntelliJ-based IDEs: an independent implementation written
+        from Vim's documentation and checked against Vim itself on more than 20,000 recorded cases.</p>
+        <ul>
+            <li>Normal, Insert, Replace, Visual (character, line, block) and command-line modes</li>
+            <li>Operators, motions, text objects, counts, registers, marks, macros and repeat with <code>.</code></li>
+            <li>Search with Vim regular expressions, <code>:s</code>, <code>:g</code> and other Ex commands</li>
+            <li>The current mode as a coloured badge in the status bar, for light and dark themes</li>
+            <li>Works in Remote Development: the plugin runs in the client</li>
+        </ul>
+        <p>Switch it on and off with <b>Tools | VimJet Emulation</b>.</p>
+        <p>Not supported yet: key mappings, abbreviations, folds, filters through external programs, and IDE
+        completion popups or auto-closing brackets while typing in Insert mode.</p>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <p><b>0.1.0</b>: first release.</p>
+    ]]></change-notes>
+
+    <dependencies>
+        <plugin id="com.intellij.modules.platform"/>
+    </dependencies>
+
+    <!--
+      Plugin model v2: the main module holds only this descriptor. All code lives in content modules,
+      each packaged as lib/modules/<name>.jar with its own descriptor <name>.xml and its own classloader.
+        vimjet.engine    the Vim engine, pure Kotlin, no platform dependencies
+        vimjet.frontend  the editor integration; needs intellij.platform.frontend, so in Remote Development
+                          it is loaded in the client (where keys are typed) and not on the backend host
+    -->
+    <content>
+        <module name="vimjet.engine" loading="required"/>
+        <module name="vimjet.frontend"/>
+    </content>
+</idea-plugin>

@@ -1,0 +1,537 @@
+{"id": "range-none-d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-none-t0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot-j-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot-gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-co0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct-t.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":%t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct-m.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":%m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-3-j.bang-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":3j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3-le-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":3le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-j-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-co0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-gt.gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-k.sp.z.bar.apos.zd-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-t.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-normal.sp.Ax-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-normal.bang.sp.0x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-gt.gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-k.sp.z.bar.apos.zd-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dot-d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,.d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dot-normal.sp.Ax-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,.normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.plus.2-t0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,+2t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.plus.2-gt.gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,+2>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus.1.comma.plus.1-normal.bang.sp.0x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-1,+1normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus.1.comma.plus.1-g.slash.e.slash.d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-1,+1g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.2-y.bar.pu-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.2-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.2-s.slash.e.slash.E.slash-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.2-le-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus-d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus-y.bar.pu-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus-gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus-lt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus-t.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus-normal.bang.sp.0x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus-t0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus-le-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus-y.sp.a.bar.dollar.pu.sp.a-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.plus-gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":++><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.apos.b-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'a,'bd x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.dot-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'a,.m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.dot-le-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'a,.le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.one.qm-y.bar.pu-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":?one?y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.one.qm-m.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":?one?m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.six.slash.comma.slash.nine.slash-co0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/six/,/nine/co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.six.slash.comma.slash.nine.slash-t0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/six/,/nine/t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.t.slash.semi.slash.t.slash-j-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/t/;/t/j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.semi.plus.2-g.slash.e.slash.d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.;+2g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.plus.2-t0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;+2t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.minus.1-j.bang-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/-1j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.minus.1-y.sp.a.bar.dollar.pu.sp.a-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/-1y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2-d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2-gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-m.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2,$m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-j.bang-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2,$j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-m.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2,$m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-normal.bang.sp.0x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,$normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,$d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-comma-gt.gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":,>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-j-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":0j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-lt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":0<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-m.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":0m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-11-y.bar.pu-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":11y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-11-s.slash.e.slash.E.slash-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":11s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.plus.1-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.+1m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.plus.1-s.slash.e.slash.E.slash-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.+1s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-slash.e.slash.semi.slash.slash.semi.slas-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/e/;//;//m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.e.slash.semi.slash.slash.semi.slas-normal.sp.Ax-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/e/;//;//normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-bslash.slash-t.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":\\/t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-bslash.slash-le-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":\\/le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-bslash.slash-y.sp.a.bar.dollar.pu.sp.a-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":\\/y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-j-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.-2,.+2j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-t.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.-2,.+2t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-4.comma.4-m.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":4,4m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-4.comma.4-gt.gt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":4,4>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-4.comma.4-g.slash.e.slash.d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":4,4g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-m.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$,$m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-s.slash.e.slash.E.slash-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$,$s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-normal.bang.sp.0x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$,$normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$,$d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.b.comma.dollar-t.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'b,$t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bm0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-t.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bt$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-m.dot-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bm.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.1.comma.plus.3-m0-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+1,+3m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.zzz.slash-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/zzz/d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.q-d.sp.x.bar.pu.sp.x-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'qd x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.q-j.bang-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'qj!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-pct.sp-d-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":% d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct.sp-s.slash.e.slash.E.slash-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":% s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.sp.comma.sp.4-y.bar.pu-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2 , 4y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-lt-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4,6<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-j-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;4;6j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-s.slash.e.slash.E.slash-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;4;6s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-y.sp.a.bar.dollar.pu.sp.a-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;4;6y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-t.dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-y.sp.a.bar.dollar.pu.sp.a-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-k.sp.z.bar.apos.zd-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "goto-dollar-5", "before": ["one", "  two", "three 3", "", "fi‸ve", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "goto"]}
+{"id": "range-none-d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-none-t.dot-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-none-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-none-le-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-t.dot-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-s.slash.e.slash.E.slash-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-gt.gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct-d.sp.x.bar.pu.sp.x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":%d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct-t0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":%t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":3<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-m0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.dollar-gt.gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,$>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dot-s.slash.e.slash.E.slash-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,.s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.plus.2-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,+2<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.plus.2-m0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,+2m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus.1.comma.plus.1-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-1,+1<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus.1.comma.plus.1-t0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-1,+1t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus.1.comma.plus.1-gt.gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":-1,+1>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.2-normal.bang.sp.0x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.2-g.slash.e.slash.d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.plus-gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":++><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.plus-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":++<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.plus-normal.sp.Ax-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":++normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.plus-y.sp.a.bar.dollar.pu.sp.a-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":++y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-minus.minus-gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":--><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.a-normal.bang.sp.0x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'anormal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.apos.b-co0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'a,'bco0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-j-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.one.qm-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":?one?j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.one.qm-gt.gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":?one?>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.six.slash.comma.slash.nine.slash-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/six/,/nine/j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.t.slash.semi.slash.t.slash-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/t/;/t/j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.semi.plus.2-co0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.;+2co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.plus.2-m0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;+2m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.plus.2-s.slash.e.slash.E.slash-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;+2s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.plus.2-d.sp.x.bar.pu.sp.x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;+2d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.plus.2-k.sp.z.bar.apos.zd-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;+2k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.minus.1-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/-1j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.minus.1-y.sp.a.bar.dollar.pu.sp.a-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/five/-1y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2-normal.bang.sp.0x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2,$d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$-2,$t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,$<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-m0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,$m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-y.sp.a.bar.dollar.pu.sp.a-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1,$y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-comma.3-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":,3t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-semi.3-m.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":;3m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-semi.3-t.dot-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":;3t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-semi.3-d.sp.x.bar.pu.sp.x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":;3d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-semi.3-y.sp.a.bar.dollar.pu.sp.a-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":;3y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-comma-y.bar.pu-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":,y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-comma-k.sp.z.bar.apos.zd-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":,k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":0t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-t0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":0t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-11-t.dot-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":11t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-11-gt.gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":11>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.plus.1-gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.+1><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.plus.1-j-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2+1j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.e.slash.semi.slash.slash.semi.slas-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/e/;//;//t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.t.qm.qm.t.qm-d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":?t??t?d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-y.bar.pu-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.-2,.+2y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-co0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.-2,.+2co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-4.comma.4-j-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":4,4j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-4.comma.4-d.sp.x.bar.pu.sp.x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":4,4d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-gt.gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":$,$>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.b.comma.dollar-y.bar.pu-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'b,$y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.b.comma.dollar-m.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'b,$m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.b.comma.dollar-s.slash.e.slash.E.slash-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'b,$s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.b.comma.dollar-t0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'b,$t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-m0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bm0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-m.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bm$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bj!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.apos.b-t0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":.,'bt0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.1.comma.plus.3-j-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+1,+3j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.zzz.slash-lt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/zzz/<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-slash.zzz.slash-normal.bang.sp.0x-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/zzz/normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-slash.zzz.slash-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/zzz/j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.q-normal.sp.Ax-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'qnormal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.q-s.slash.e.slash.E.slash-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":'qs/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-1.semi.slash.t.slash.semi.plus.1-co0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":1;/t/;+1co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct.sp-j.bang-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":% j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct.sp-g.slash.e.slash.d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":% g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.sp.comma.sp.4-gt-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2 , 4><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.sp.comma.sp.4-m.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2 , 4m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.sp.comma.sp.4-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2 , 4t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.sp.comma.sp.4-normal.sp.Ax-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2 , 4normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4,6d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-j-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4,6j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-t.dot-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2,4,6t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-s.slash.e.slash.E.slash-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;4;6s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-t0-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":2;4;6t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-t.dollar-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-m.dot-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-g.slash.e.slash.d-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":/i/;+1;+1g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "goto-plus.2-1", "before": ["‸one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "ten"], "keys": ":+2<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "goto"]}
+{"id": "range-none-y.bar.pu-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-none-m.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot-m0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot-k.sp.z.bar.apos.zd-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-t0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3-j-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":3j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3-gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":3><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":3t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":3y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-lt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2,4<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-s.slash.e.slash.E.slash-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2,4s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2,4le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dot-normal.sp.Ax-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":1,.normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dot-k.sp.z.bar.apos.zd-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":1,.k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.comma.plus.2-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.,+2m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.comma.plus.2-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.,+2t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.2-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+2le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.2-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+2>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-minus-j.bang-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":-j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus-t.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus-normal.bang.sp.0x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.plus-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":++m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.plus-t.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":++t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.plus-s.slash.e.slash.E.slash-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":++s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.plus-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":++d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-minus.minus-normal.sp.Ax-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":--normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a-lt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'a<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.apos.b-d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'a,'bd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.dot-y.bar.pu-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'a,.y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.dot-gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'a,.><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-apos.a.comma.dot-m0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'a,.m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-s.slash.e.slash.E.slash-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-m.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash-k.sp.z.bar.apos.zd-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.one.qm-m.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":?one?m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.six.slash.comma.slash.nine.slash-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/six/,/nine/>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.six.slash.comma.slash.nine.slash-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/six/,/nine/g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.t.slash.semi.slash.t.slash-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/t/;/t/t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.t.slash.semi.slash.t.slash-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/t/;/t/le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.semi.plus.2-d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.;+2d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.semi.plus.2-m0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.;+2m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.semi.plus.2-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.;+2t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.semi.plus.2-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.;+2d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.semi.plus.2-t0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.;+2t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-2.semi.plus.2-d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2;+2d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.plus.1-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/+1d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.plus.1-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/+1le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.plus.1-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/+1g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.plus.1-k.sp.z.bar.apos.zd-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/+1k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.minus.1-d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/-1d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.five.slash.minus.1-t0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/five/-1t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2-d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$-2d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$-2m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$-2,$><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-normal.sp.Ax-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$-2,$normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.minus.2.comma.dollar-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$-2,$g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":1,$m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-1.comma.dollar-t0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":1,$t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-3.comma-s.slash.e.slash.E.slash-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":3,s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-comma-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":,m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":0t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-j.bang-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":0j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-0-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":0>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.plus.1-normal.sp.Ax-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.+1normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.plus.1-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.+1d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.plus.1-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.+1>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.plus.1-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.+1y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-2.plus.1-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2+1d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.plus.1-j.bang-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2+1j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.plus.1-k.sp.z.bar.apos.zd-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2+1k z|'zd<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.e.slash.semi.slash.slash.semi.slas-lt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/e/;//;//<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.e.slash.semi.slash.slash.semi.slas-t.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/e/;//;//t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.e.slash.semi.slash.slash.semi.slas-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/e/;//;//d x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-bslash.slash-t0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":\\/t0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-qm.t.qm.qm.t.qm-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":?t??t?t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.t.qm.qm.t.qm-j.bang-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":?t??t?j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.t.qm.qm.t.qm-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":?t??t?le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-qm.t.qm.qm.t.qm-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":?t??t?g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-lt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.-2,.+2<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-m0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.-2,.+2m0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.-2,.+2le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-dot.minus.2.comma.dot.plus.2-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":.-2,.+2>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-4.comma.4-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":4,4>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-4.comma.4-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":4,4y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-y.bar.pu-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$,$y|pu<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-m.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$,$m.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-le-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$,$le<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$,$y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-dollar.comma.dollar-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":$,$g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-plus.1.comma.plus.3-t.dot-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+1,+3t.<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.1.comma.plus.3-co0-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+1,+3co0<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.1.comma.plus.3-s.slash.e.slash.E.slash-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+1,+3s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-plus.1.comma.plus.3-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":+1,+3y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.q-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'qm$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-apos.q-d.sp.x.bar.pu.sp.x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":'qd x|pu x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "expect-fail"]}
+{"id": "range-1.semi.slash.t.slash.semi.plus.1-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":1;/t/;+1>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct.sp-t.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":% t$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-pct.sp-y.sp.a.bar.dollar.pu.sp.a-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":% y a|$pu a<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.sp.comma.sp.4-d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2 , 4d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2,4,6><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-s.slash.e.slash.E.slash-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2,4,6s/e/E/<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.comma.4.comma.6-gt.gt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2,4,6>><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-j-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2;4;6j<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-lt-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2;4;6<lt><CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-normal.sp.Ax-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2;4;6normal Ax<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-j.bang-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2;4;6j!<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-2.semi.4.semi.6-g.slash.e.slash.d-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":2;4;6g/e/d<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-m.dollar-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/i/;+1;+1m$<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "range-slash.i.slash.semi.plus.1.semi.plus.1-normal.bang.sp.0x-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":/i/;+1;+1normal! 0x<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range"]}
+{"id": "goto-none-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "goto"]}
+{"id": "goto-3-10", "before": ["one", "  two", "three 3", "", "five", "six 6", "seven", "eight 8", "nine", "t‸en"], "keys": ":3<CR>", "marks": {"a": [3, 1], "b": [7, 3]}, "tags": ["ex", "range", "goto"]}
+{"id": "sort-sort-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.bang-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort!<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.n-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort n<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.n-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort n<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.n.bang-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort n!<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-sort.sp.n.bang-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort n!<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-sort.sp.i-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort i<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.u-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort u<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.u-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort u<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.ui-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort ui<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.ui-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort ui<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.x-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort x<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.x-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort x<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.o-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort o<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.b-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort b<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.f-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort f<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.bslash.a.sp.slash-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /\\a /<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.bslash.a.sp.slash-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /\\a /<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.bslash.a.sp.slash.sp.n-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /\\a / n<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.bslash.a.sp.slash.sp.n-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /\\a / n<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.bslash.d.bslash.plus.slash-1-2", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /\\d\\+/ rn<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.bslash.d.bslash.plus.slash-6-2", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /\\d\\+/ rn<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.nu-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort nu<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.nu-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort nu<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-2.comma.6sort-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":2,6sort<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.dot.slash-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /./<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.slash.dot.slash-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /./<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-3.comma.dollar.sort.sp.n-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":3,$sort n<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.r.sp.slash.bslash.d.slash-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort r /\\d/<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.r.sp.slash.bslash.d.slash-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort r /\\d/<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.iu.bang-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort iu!<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-apos.a.comma.apos.bsort-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":'a,'bsort<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-apos.a.comma.apos.bsort-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":'a,'bsort<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "sort-sort.sp.z-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort z<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-sort.sp.n.sp.x-1", "before": ["‸b 2", "a 10", "C 1", "b 2", "", "a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort n x<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-sort.sp.n.sp.x-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort n x<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-sort.sp.slash.lbrk.slash-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":sort /[/<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort", "expect-fail"]}
+{"id": "sort-1sort-6", "before": ["b 2", "a 10", "C 1", "b 2", "", "‸a 9", "0x1F z", "c 03", "  d -5", "B 2.5"], "keys": ":1sort<CR>", "marks": {"a": [2, 1], "b": [8, 1]}, "tags": ["ex", "sort"]}
+{"id": "global-g.slash.a.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-v.slash.a.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":v/a/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.m0", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/m0<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.t.dot", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/t.<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.t.dollar", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/t$<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.caret.slash.m0", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/^/m0<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.Ax", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal Ax<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.dd", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal dd<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.s.slash.a.slash.X.slash", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/s/a/X/<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.j", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/j<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.a.slash.gt", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/><CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.d.sp.A", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/d A<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.plus.1d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/+1d<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.a.slash.dot.comma.plus.1d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/.,+1d<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.a.slash.dot.comma.plus.1j", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/.,+1j<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.b.slash.comma.slash.c.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/b/,/c/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-2.comma.5g.slash.a.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":2,5g/a/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.ixx", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal ixx<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.zzz.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/zzz/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g//d<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.a.slash.d.bar.s.slash.c.slash.C.slash", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/d|s/c/C/<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.hash.a.hash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g#a#d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.caret.slash.t.dot", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/^/t.<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.bslash.d.slash.normal.sp.x", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/\\d/normal x<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.yyP", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal yyP<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.gt.gt", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal >><CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.dot", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal .<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.5.slash.normal.sp.ggdd", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/5/normal ggdd<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.pu", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/pu<CR>", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.a.slash.co0", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/co0<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.d.cr.u", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/d<CR>u", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.d.cr.tick.tick", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/d<CR>``", "tags": ["ex", "global", "expect-fail"]}
+{"id": "global-g.slash.a.slash.s.slash.a.slash.X.slash.cr.u", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/s/a/X/<CR>u", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.normal.sp.Ax.cr.dot", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/normal Ax<CR>.", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.d.cr.colon.g.slash.b.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/d<CR>:g/b/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.s.slash.dollar.slash.bang.slash.cr", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/s/$/!/<CR>&", "tags": ["ex", "global"]}
+{"id": "global-g.slash.lbrk.slash.d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/[/d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a3.slash.1.comma.2d", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a3/1,2d<CR>", "tags": ["ex", "global"]}
+{"id": "global-g.slash.a.slash.s.slash.bslash.d.slash.hash.slash", "before": ["‸a1", "b2", "a3", "c4", "a5", "", "a7"], "keys": ":g/a/s/\\d/#/<CR>", "tags": ["ex", "global"]}
+{"id": "normal-normal.sp.dw-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal dw<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.bang.sp.dw-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal! dw<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.bang.sp.dw-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal! dw<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-pct.normal.sp.Ax-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":%normal Ax<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-2.comma.3normal.sp.Ix-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":2,3normal Ix<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.2dw-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal 2dw<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.ihello-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal ihello<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.ihello.lt.Esc.gt-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal ihello<lt>Esc><CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.d-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal d<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.fzx-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal fzx<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-normal.sp.fzx-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal fzx<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-pct.normal.sp.fox-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:%normal fox<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-normal.sp.jjdd-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal jjdd<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.jjdd-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal jjdd<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.dot-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal .<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-normal.sp.dot-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal .<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.u-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal u<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-pct.normal.sp.dot-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":%normal .<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-pct.normal.sp.dot-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:%normal .<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.v-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal v<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.vd-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal vd<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.vd-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal vd<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.viw-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal viw<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.viw-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal viw<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-pct.normal.sp.dollar.x-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":%normal $x<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-pct.normal.sp.dollar.x-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:%normal $x<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.G-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal G<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.G-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal G<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.gg-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal gg<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.gg-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal gg<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-4normal.sp.ix-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":4normal ix<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-4normal.sp.ix-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:4normal ix<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.ia.bar.b-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal ia|b<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.ia.bar.b-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal ia|b<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.x.bar.normal.sp.x-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal x|normal x<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-norm.sp.x-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":norm x<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-norm.sp.x-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:norm x<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-norm.bang.sp.x-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":norm! x<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-norm.bang.sp.x-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:norm! x<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-normal.sp.qaxq-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal qaxq<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.qaxq-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal qaxq<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.slash.four-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal /four<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.slash.four-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal /four<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-normal.sp.star-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":normal *<CR>", "tags": ["ex", "normal"]}
+{"id": "normal-pct.normal.sp.tilde-plain", "before": ["‸one two", "three four", "five six", ""], "keys": ":%normal ~<CR>", "tags": ["ex", "normal", "expect-fail"]}
+{"id": "normal-normal.sp.A.sp.z-x", "before": ["‸one two", "three four", "five six", ""], "keys": "x:normal A z<CR>", "tags": ["ex", "normal"]}
+{"id": "m-cursor-on-moved-line", "before": ["‸a", "b", "c", "d", "e"], "keys": ":m3<CR>", "tags": ["ex", "move"]}
+{"id": "m-range-cursor-last-moved", "before": ["‸a", "b", "c", "d", "e"], "keys": ":1,2m$<CR>", "tags": ["ex", "move"]}
+{"id": "m-into-own-range-fails", "before": ["‸a", "b", "c", "d", "e"], "keys": ":1,3m2<CR>", "tags": ["ex", "move", "expect-fail"]}
+{"id": "m-same-place-noop", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2m2<CR>", "tags": ["ex", "move"]}
+{"id": "m-undo", "before": ["‸a", "b", "c", "d", "e"], "keys": ":m$<CR>u", "tags": ["ex", "move", "undo"]}
+{"id": "m-marks", "before": ["‸a", "b", "c", "d", "e"], "keys": "jma:m$<CR>'a", "tags": ["ex", "move", "marks"]}
+{"id": "t-cursor-on-last-copied", "before": ["‸a", "b", "c", "d", "e"], "keys": ":1,2t$<CR>", "tags": ["ex", "copy"]}
+{"id": "t-to-zero", "before": ["‸a", "b", "c", "d", "e"], "keys": ":3t0<CR>", "tags": ["ex", "copy"]}
+{"id": "co-relative", "before": ["‸a", "b", "c", "d", "e"], "keys": "jj:co-2<CR>", "tags": ["ex", "copy"]}
+{"id": "t-registers-untouched", "before": ["‸a", "b", "c", "d", "e"], "keys": ":t.<CR>", "tags": ["ex", "copy", "register"]}
+{"id": "d-cursor-after-delete-middle", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2,3d<CR>", "tags": ["ex", "delete"]}
+{"id": "d-cursor-after-delete-end", "before": ["‸a", "b", "c", "d", "e"], "keys": ":4,5d<CR>", "tags": ["ex", "delete"]}
+{"id": "d-all", "before": ["‸a", "b", "c", "d", "e"], "keys": ":%d<CR>", "tags": ["ex", "delete"]}
+{"id": "d-single-line-register-1-not-small", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<CR>", "tags": ["ex", "delete", "register"]}
+{"id": "y-no-cursor-move", "before": ["‸a", "b", "c", "d", "e"], "keys": "jj:1,2y<CR>", "tags": ["ex", "yank"]}
+{"id": "pu-cursor-last-line-put", "before": ["‸a", "b", "c", "d", "e"], "keys": ":1,2y<CR>:$pu<CR>", "tags": ["ex", "put"]}
+{"id": "j-range-cursor", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2,4j<CR>", "tags": ["ex", "join"]}
+{"id": "j-single-address-joins-next", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2j<CR>", "tags": ["ex", "join"]}
+{"id": "shift-count-chars", "before": ["‸a", "b", "c"], "keys": ":>> 2<CR>", "tags": ["ex", "shift"]}
+{"id": "shift-range-cursor-last-line", "before": ["‸a", "b", "c"], "keys": ":1,2><CR>", "tags": ["ex", "shift"]}
+{"id": "bar-chain-stops-on-error", "before": ["‸a", "b", "c", "d", "e"], "keys": ":s/zzz/x/|d<CR>", "tags": ["ex", "chain", "expect-fail"]}
+{"id": "bar-chain-three", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2d|3d|1d<CR>", "tags": ["ex", "chain"]}
+{"id": "bar-in-normal-is-argument", "before": ["‸a", "b", "c", "d", "e"], "keys": ":normal ix|y<CR>", "tags": ["ex", "chain"]}
+{"id": "bar-in-global-is-argument", "before": ["‸a", "b", "c", "d", "e"], "keys": ":g/a/d|pu<CR>", "tags": ["ex", "chain"]}
+{"id": "address-pattern-wraps", "before": ["‸a", "b", "c", "d", "e"], "keys": "G:/b/d<CR>", "tags": ["ex", "address"]}
+{"id": "address-pattern-nowrapscan-fails", "before": ["‸a", "b", "c", "d", "e"], "keys": "G:/b/d<CR>", "options": ["nowrapscan"], "tags": ["ex", "address", "option", "expect-fail"]}
+{"id": "address-pattern-starts-after-cursor-line", "before": ["‸x", "x", "y"], "keys": ":/x/d<CR>", "tags": ["ex", "address"]}
+{"id": "address-backward-pattern", "before": ["x", "y", "‸x"], "keys": ":?x?d<CR>", "tags": ["ex", "address"]}
+{"id": "address-semicolon-sets-cursor", "before": ["‸a", "b", "c", "d", "b", "e"], "keys": ":/b/;/b/d<CR>", "tags": ["ex", "address"]}
+{"id": "address-comma-does-not-set-cursor", "before": ["‸a", "b", "c", "d", "b", "e"], "keys": ":/b/,/b/d<CR>", "tags": ["ex", "address"]}
+{"id": "address-last-search", "before": ["‸a", "b", "c", "b"], "keys": "/b<CR>:\\/d<CR>", "tags": ["ex", "address"]}
+{"id": "address-last-substitute-pattern", "before": ["‸a x", "b", "a y", "b"], "keys": ":s/a/A/<CR>/b<CR>:\\&d<CR>", "tags": ["ex", "address"]}
+{"id": "address-mark-other-case", "before": ["‸a", "b", "c", "d", "e"], "keys": "jjmx:'xd<CR>", "tags": ["ex", "address"]}
+{"id": "address-visual-marks", "before": ["‸a", "b", "c", "d", "e"], "keys": "jVj<Esc>gg:'<lt>,'>d<CR>", "tags": ["ex", "address"]}
+{"id": "address-out-of-range", "before": ["‸a", "b", "c", "d", "e"], "keys": ":9d<CR>", "tags": ["ex", "address", "expect-fail"]}
+{"id": "address-negative-out-of-range", "before": ["‸a", "b", "c", "d", "e"], "keys": ":-3d<CR>", "tags": ["ex", "address", "expect-fail"]}
+{"id": "address-zero-for-d-is-line-1", "before": ["‸a", "b", "c", "d", "e"], "keys": ":0d<CR>", "tags": ["ex", "address"]}
+{"id": "address-count-suffix", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2d 3<CR>", "tags": ["ex", "address"]}
+{"id": "address-plus-default-one", "before": ["‸a", "b", "c", "d", "e"], "keys": ":+d<CR>", "tags": ["ex", "address"]}
+{"id": "address-number-plus-number", "before": ["‸a", "b", "c", "d", "e"], "keys": ":1+2d<CR>", "tags": ["ex", "address"]}
+{"id": "address-number-plus-number-2", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2+1d<CR>", "tags": ["ex", "address"]}
+{"id": "goto-line-number", "before": ["‸a", "b", "c", "d", "e"], "keys": ":3<CR>", "tags": ["ex", "goto"]}
+{"id": "goto-line-too-big", "before": ["‸a", "b", "c", "d", "e"], "keys": ":99<CR>", "tags": ["ex", "goto"]}
+{"id": "goto-range-goes-to-last", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2,4<CR>", "tags": ["ex", "goto"]}
+{"id": "goto-dollar", "before": ["‸a", "b", "c", "d", "e"], "keys": ":$<CR>", "tags": ["ex", "goto"]}
+{"id": "goto-first-nonblank", "before": ["‸a", "   b"], "keys": ":2<CR>", "tags": ["ex", "goto"]}
+{"id": "goto-keeps-column-nostartofline", "before": ["ab‸c", "   bcdef"], "keys": ":2<CR>", "options": ["nostartofline"], "tags": ["ex", "goto", "option"]}
+{"id": "count-then-colon-inserts-range", "before": ["‸a", "b", "c", "d", "e"], "keys": "3:", "tags": ["ex", "cmdline"]}
+{"id": "count-colon-range-executes", "before": ["‸a", "b", "c", "d", "e"], "keys": "3:d<CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-esc-cancels", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<Esc>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-ctrl-c-cancels", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<C-c>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-bs-on-empty-cancels", "before": ["‸a", "b", "c", "d", "e"], "keys": ":<BS>x", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-editing-left-right", "before": ["‸a", "b", "c", "d", "e"], "keys": ":3d<Left><Left>2,<CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-home-end", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<Home>2,3<End><CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-ctrl-b-ctrl-e", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<C-b>2<C-e><CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-ctrl-w", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2d foo<C-w><CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-ctrl-u", "before": ["‸a", "b", "c", "d", "e"], "keys": ":zzz<C-u>3d<CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-ctrl-r-register", "before": ["‸a", "b", "c", "d", "e"], "keys": "yl:s/<C-r>0/X/<CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-ctrl-r-ctrl-w", "before": ["‸foo bar"], "keys": ":s/<C-r><C-w>/X/<CR>", "tags": ["ex", "cmdline"]}
+{"id": "cmdline-history-up", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2d<CR>:<Up><CR>", "tags": ["ex", "cmdline", "history"]}
+{"id": "cmdline-history-prefix", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2d<CR>:1s/a/A/<CR>:2<Up><CR>", "tags": ["ex", "cmdline", "history"]}
+{"id": "at-colon-repeats", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<CR>@:", "tags": ["ex", "repeat"]}
+{"id": "at-colon-count", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d<CR>2@:", "tags": ["ex", "repeat"]}
+{"id": "ex-comment-quote", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2d \" comment<CR>", "tags": ["ex", "comment"]}
+{"id": "ex-leading-colons-and-spaces", "before": ["‸a", "b", "c", "d", "e"], "keys": ":: 2d<CR>", "tags": ["ex", "syntax"]}
+{"id": "ex-abbreviated-names", "before": ["‸a", "b", "c", "d", "e"], "keys": ":2de<CR>:1ya<CR>:$pu<CR>", "tags": ["ex", "syntax"]}
+{"id": "ex-unknown-command", "before": ["‸a", "b", "c", "d", "e"], "keys": ":frobnicate<CR>", "tags": ["ex", "expect-fail"]}
+{"id": "ex-trailing-chars", "before": ["‸a", "b", "c", "d", "e"], "keys": ":d x y z<CR>", "tags": ["ex", "expect-fail"]}
+{"id": "set-shiftwidth-then-shift", "before": ["‸a"], "keys": ":set sw=2<CR>>>", "tags": ["ex", "set"]}
+{"id": "set-multiple", "before": ["‸a"], "keys": ":set sw=3 et<CR>>>", "tags": ["ex", "set"]}
+{"id": "set-no-prefix", "before": ["‸a b"], "keys": ":set noai nosi<CR>:set ai<CR>I  <Esc>ox<Esc>", "tags": ["ex", "set"]}
+{"id": "set-inv-and-bang", "before": ["‸Foo foo"], "keys": ":set invic<CR>/foo<CR>:set ic!<CR>n", "tags": ["ex", "set"]}
+{"id": "set-plus-equal-number", "before": ["‸a"], "keys": ":set sw=2<CR>:set sw+=2<CR>>>", "tags": ["ex", "set"]}
+{"id": "set-plus-equal-list", "before": ["a-b‸ c-d"], "keys": ":set isk+=-<CR>diw", "tags": ["ex", "set"]}
+{"id": "set-minus-equal-list", "before": ["a_b‸ c_d"], "keys": ":set isk-=_<CR>bdiw", "tags": ["ex", "set"]}
+{"id": "set-caret-equal", "before": ["‸5"], "keys": ":set nf^=alpha<CR>:set nf-=alpha<CR><C-a>", "tags": ["ex", "set"]}
+{"id": "set-ampersand-default", "before": ["‸a"], "keys": ":set sw=2<CR>:set sw&<CR>>>", "tags": ["ex", "set"]}
+{"id": "set-unknown-option", "before": ["‸a"], "keys": ":set nosuchoption<CR>", "tags": ["ex", "set", "expect-fail"]}
+{"id": "set-invalid-value", "before": ["‸a"], "keys": ":set sw=abc<CR>", "tags": ["ex", "set", "expect-fail"]}
+{"id": "set-textwidth-then-insert", "before": ["‸a"], "keys": ":set tw=10<CR>A bbb ccc ddd eee<Esc>", "tags": ["ex", "set"]}
+{"id": "set-ignorecase-then-search", "before": ["‸a FOO foo"], "keys": ":set ic<CR>/foo<CR>", "tags": ["ex", "set"]}
+{"id": "set-wrapscan-off", "before": ["a ‸foo", "x"], "keys": ":set nows<CR>/foo<CR>", "tags": ["ex", "set", "expect-fail"]}
+{"id": "set-tildeop", "before": ["‸foo bar"], "keys": ":set top<CR>~w", "tags": ["ex", "set"]}
+{"id": "set-virtualedit", "before": ["‸ab"], "keys": ":set ve=all<CR>5lix<Esc>", "tags": ["ex", "set"]}
+{"id": "set-selection-exclusive", "before": ["‸abc def"], "keys": ":set sel=exclusive<CR>vey", "tags": ["ex", "set"]}
+{"id": "set-whichwrap", "before": ["a‸b", "cd"], "keys": ":set ww+=l<CR>ll", "tags": ["ex", "set"]}
+{"id": "set-nrformats", "before": ["‸007"], "keys": ":set nf=<CR><C-a>", "tags": ["ex", "set"]}
+{"id": "set-matchpairs", "before": ["‸<a>"], "keys": ":set mps+=<lt>:><CR>%", "tags": ["ex", "set"]}
+{"id": "set-backspace", "before": ["a‸bc"], "keys": ":set bs=<CR>i<BS>x<BS><Esc>", "tags": ["ex", "set", "expect-fail"]}
+{"id": "set-joinspaces-off", "before": ["‸a.", "b"], "keys": ":set nojs<CR>J", "tags": ["ex", "set"]}
+{"id": "set-startofline-off", "before": ["ab‸c", "defgh", "ijklm"], "keys": ":set nosol<CR>G", "tags": ["ex", "set"]}
+{"id": "set-expandtab-softtabstop", "before": ["‸x"], "keys": ":set et sts=4 sw=4<CR>i<Tab><Tab><BS><Esc>", "tags": ["ex", "set"]}
+{"id": "set-scrolloff", "before": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "‸30"], "keys": ":set so=3<CR>gg10j", "size": [10, 40], "tags": ["ex", "set", "scroll"]}
+{"id": "setlocal-works", "before": ["‸a"], "keys": ":setlocal sw=2<CR>>>", "tags": ["ex", "set"]}

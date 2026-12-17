@@ -1,0 +1,2 @@
+{"why": "text differs from test", "fn": "Test_undo_messages", "lnum": 1041, "keys": ":undo<CR>", "pre": ["foo"], "precur": [1, 1, 0, 1], "want": [""], "wantcur": [1, 1], "got": {"keys": ":undo<CR>", "opts": [], "after": ["‸foo"], "mode": "n", "aborted": null, "error": ""}}
+{"why": "text differs from test", "fn": "Test_undo_messages", "lnum": 1057, "keys": ":undo<CR>", "pre": ["foo"], "precur": [1, 1, 0, 1], "want": [""], "wantcur": [1, 1], "got": {"keys": ":undo<CR>:undo<CR>", "opts": [], "after": ["‸foo"], "mode": "n", "aborted": null, "error": ""}}

@@ -1,0 +1,18 @@
+# Upstream Vim checkout (reference oracle): clone https://github.com/vim/vim.git into vim-src/
+# Last used at 3db023a9e9228e86727348010959108cbf2dc9f7 (patch 9.2.1531)
+/vim-src/
+/vim-build.log
+
+# Gradle / IntelliJ Platform / Kotlin
+.gradle/
+build/
+.intellijPlatform/
+.kotlin/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+
+.DS_Store

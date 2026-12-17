@@ -1,0 +1,388 @@
+{"id": "x-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "xU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dw-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dw2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dw-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dwu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dd-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ddUu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dd-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dduU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dd-uu.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dduu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "D-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "DuU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "D-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "D2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "D-g.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Dg-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cwX.esc-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cwX<Esc>U", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cwX.esc-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cwX<Esc>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cwX.esc-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cwX<Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "cwX.esc-ug.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cwX<Esc>ug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ox.esc-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ox<Esc>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ox.esc-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ox<Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "Ox.esc-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Ox<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "Ox.esc-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Ox<Esc>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Ox.esc-ug.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Ox<Esc>ug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "J-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Ju<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "J-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "J2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "J-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "JjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gJ-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gJu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gJ-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gJu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gJ-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gJu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gJ-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gJu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gt.gt-u2.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ">>u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gt.gt-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ">>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gt.gt-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ">>u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gt.gt-uu.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ">>uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "tilde-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "~uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "tilde-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "~u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "tilde-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "~u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "tilde-uu.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "~uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "rx-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "rxg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "rx-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "rxu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "P-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Pu<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "yyp-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "yypjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "yyp-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "yypu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ddp-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ddpu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ddp-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ddpu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xp-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "xpu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xp-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "xpu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "3xuu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "3x-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "3xU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "3xg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "3xjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "2dd-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "2ddu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "2dd-u2.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "2ddu2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "2dd-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "2ddu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "guiw-u2.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "guiwu2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "guiw-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "guiwu`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "g.tilde.tilde-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "g~~u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "g.tilde.tilde-u.tick.tick-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "g~~u``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "g.tilde.tilde-uu.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "g~~uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "Rab.esc-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Rab<Esc>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Rab<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Rab<Esc>u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "A.sp.x.esc-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "A x<Esc>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "A.sp.x.esc-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "A x<Esc>u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "A.sp.x.esc-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "A x<Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "A.sp.x.esc-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "A x<Esc>g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "I.sp.x.esc-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "I x<Esc>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "I.sp.x.esc-ug.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "I x<Esc>ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.s.slash.o.slash.0.slash.g.cr-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":s/o/0/g<CR>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.s.slash.o.slash.0.slash.g.cr-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":s/o/0/g<CR>u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>u.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-ug.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>ug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-g.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.2d.cr-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":2d<CR>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.2d.cr-u2.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":2d<CR>u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.m.dollar.cr-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":m$<CR>U", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.t.dot.cr-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":t.<CR>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.t.dot.cr-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":t.<CR>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.t.dot.cr-u.tick.tick-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":t.<CR>u``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.2.comma.3j.cr-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":2,3j<CR>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.2.comma.3j.cr-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":2,3j<CR>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.2.comma.3j.cr-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":2,3j<CR>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.2.comma.3j.cr-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":2,3j<CR>u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.g.slash.e.slash.s.slash.e.slash.E.-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":g/e/s/e/E/<CR>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.normal.sp.xx.cr-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":normal xx<CR>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.normal.sp.xx.cr-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":normal xx<CR>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.normal.sp.xx.cr-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":normal xx<CR>u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.normal.sp.xx.cr-ug.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":normal xx<CR>ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.normal.sp.xx.cr-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":normal xx<CR>u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.normal.sp.xx.cr-u.tick.tick-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":normal xx<CR>u``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "vjd-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "vjduu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "vjd-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "vjdu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "vjd-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "vjdUu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "vjd-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "vjdu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Vjd-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Vjdu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Vjd-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "VjdU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "Vjd-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "Vjdu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cv.jld-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "<C-v>jldu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cv.jIx.esc-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "<C-v>jIx<Esc>g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "viwc!<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "viwc.bang.esc-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "viwc!<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "viwc!<Esc>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-UU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "viwc!<Esc>UU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "viwc!<Esc>u.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-uu.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "viwc!<Esc>uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ca-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "<C-a>u.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ca-g.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "<C-a>g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ca-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "<C-a>u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ca-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "<C-a>u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dip-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dipu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dip-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dipuU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dip-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dipu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dip-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dipg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dip-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dipjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dip-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dipu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ciwab.sp.cd.esc-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ciwab cd<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "S.esc-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "S<Esc>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cc.esc-u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cc<Esc>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cc.esc-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cc<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "cc.esc-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cc<Esc>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cc.esc-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cc<Esc>g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cc.esc-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "cc<Esc>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xx-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "xxUu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xx-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "xx2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-UU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "x.UU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "x.uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "x.u.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-ug.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "x.ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dw.dot-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dw.g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dw.dot-jU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dw.jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ixy.esc.dot-Uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ixy<Esc>.Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ixy.esc.dot-ug.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "ixy<Esc>.ug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "qaxq.at.a-uu-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "qaxq@auu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "qaxq.at.a-g.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "qaxq@ag-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.sort.cr-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":sort<CR>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.sort.cr-u2.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": ":sort<CR>u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gqip-u.cr.u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gqipu<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gqip-uU-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gqipuU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gqip-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gqip2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gqip-g.minus.g.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gqipg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gqip-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "gqipu`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "eq.eq-u.cr.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "==u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "eq.eq-u.tick.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "==u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "eq.eq-u.tick.lbrk-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "==u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dG-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dGu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dG-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dGU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dgg-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dgg2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dgg-ug.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dggug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dgg-ug.plus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "dggug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "s.cr.esc-u.cr-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "s<CR><Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "s.cr.esc-U-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "s<CR><Esc>U", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "s.cr.esc-u.dot-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "s<CR><Esc>u.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "s.cr.esc-2u-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "s<CR><Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "s.cr.esc-g.minus-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "s<CR><Esc>g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "s.cr.esc-u.tick.tick-1", "before": ["one ‸two three", "  four five", "six", "seven eight"], "keys": "s<CR><Esc>u``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "x-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "x2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "x-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xu`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dw-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dwuU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dd-UU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ddUU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dd-u.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ddu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "D-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Dg-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cwX.esc-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "cwX<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cwX.esc-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "cwX<Esc>u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "cwX.esc-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "cwX<Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "cwX.esc-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "cwX<Esc>u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ix.esc-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ix<Esc>u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ax.cr.y.esc-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ax<CR>y<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ax.cr.y.esc-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ax<CR>y<Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ax.cr.y.esc-ug.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ax<CR>y<Esc>ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ax.cr.y.esc-uu.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ax<CR>y<Esc>uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ox.esc-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ox<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ox.esc-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ox<Esc>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ox.esc-UU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ox<Esc>UU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ox.esc-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ox<Esc>u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ox.esc-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ox<Esc>u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Ox.esc-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Ox<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Ox.esc-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Ox<Esc>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Ox.esc-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Ox<Esc>u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "J-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Ju", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gJ-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "gJu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gJ-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "gJg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gt.gt-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ">>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gt.gt-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ">>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gt.gt-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ">>u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "tilde-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "~u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "tilde-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "~g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "rx-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "rxu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "rx-ug.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "rxug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "p-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "pjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "p-uu.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "puu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "yyp-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "yypu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "yyp-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "yypu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "yyp-u.tick.tick-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "yypu``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ddp-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ddpu<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ddp-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ddpU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ddp-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ddpuU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ddp-u.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ddpu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xp-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xp2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "3xUu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "3xg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "3xjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "3x-u.tick.tick-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "3xu``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "2dd-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "2dduu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "2dd-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "2dd2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "2dd-uu.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "2dduu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dj-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dju<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dj-UU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "djUU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dj-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "djuU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dj-ug.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "djug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dj-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dju`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "guiw-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "guiwU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "guiw-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "guiwUu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "guiw-ug.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "guiwug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "guiw-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "guiwjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "g.tilde.tilde-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "g~~u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "g.tilde.tilde-ug.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "g~~ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "g.tilde.tilde-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "g~~g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Rab<Esc>U", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Rab<Esc>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Rab<Esc>u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "Rab.esc-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Rab<Esc>g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Rab<Esc>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Rab.esc-u.tick.tick-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Rab<Esc>u``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "A.sp.x.esc-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "A x<Esc>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "I.sp.x.esc-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "I x<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "I.sp.x.esc-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "I x<Esc>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "I.sp.x.esc-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "I x<Esc>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "I.sp.x.esc-ug.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "I x<Esc>ug+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.s.slash.o.slash.0.slash.g.cr-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":s/o/0/g<CR>U", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.s.slash.o.slash.0.slash.g.cr-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":s/o/0/g<CR>g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.pct.s.slash.e.slash.E.slash.g.cr-uu.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":%s/e/E/g<CR>uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.2d.cr-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":2d<CR>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.2d.cr-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":2d<CR>g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.m.dollar.cr-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":m$<CR>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.m.dollar.cr-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":m$<CR>uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.t.dot.cr-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":t.<CR>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.t.dot.cr-uu.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":t.<CR>uu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.2.comma.3j.cr-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":2,3j<CR>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.2.comma.3j.cr-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":2,3j<CR>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.2.comma.3j.cr-ug.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":2,3j<CR>ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.g.slash.e.slash.s.slash.e.slash.E.-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":g/e/s/e/E/<CR>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.normal.sp.xx.cr-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":normal xx<CR>u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.normal.sp.xx.cr-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":normal xx<CR>u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "vjd-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "vjdU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "vjd-ug.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "vjdug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "Vjd-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "VjdjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "Vjd-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "Vjdu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cv.jld-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-v>jldU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "cv.jIx.esc-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-v>jIx<Esc>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "cv.jIx.esc-UU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-v>jIx<Esc>UU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cv.jIx.esc-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-v>jIx<Esc>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "viwc!<Esc>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "viwc!<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "viwc!<Esc>u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "viwc.bang.esc-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "viwc!<Esc>g-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ca-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-a>uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ca-UU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-a>UU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ca-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "<C-a>2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dip-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dipUu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dip-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dipg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dip-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dipjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "ciwab.sp.cd.esc-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ciwab cd<Esc>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ciwab.sp.cd.esc-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ciwab cd<Esc>u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "S.esc-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "S<Esc>u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "S.esc-ug.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "S<Esc>ug-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "S.esc-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "S<Esc>g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cc.esc-Uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "cc<Esc>Uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "cc.esc-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "cc<Esc>jU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xx-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xxu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xx-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xxU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xx-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xxu2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "xx-g.minus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xxg-", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "xx-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "xxg-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "x.uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "x.u<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-u.cr.u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "x.u<C-r>u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-2u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "x.2u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "x.dot-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "x.u`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dw.dot-u-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dw.u", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dw.dot-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dw.u2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dw.dot-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dw.u`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ixy.esc.dot-U-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ixy<Esc>.U", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "ixy.esc.dot-u.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "ixy<Esc>.u<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "qaxq.at.a-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "qaxq@au2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "qaxq.at.a-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "qaxq@au`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "colon.sort.cr-UU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":sort<CR>UU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "colon.sort.cr-g.minus.g.plus-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": ":sort<CR>g-g+", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gqip-u.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "gqipu.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "gqip-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "gqipu2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "gqip-u.tick.tick-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "gqipu``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "eq.eq-uu-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "==uu", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "eq.eq-uU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "==uU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dG-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dGu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dG-jU-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dGjU", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dG-u.tick.dot-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dGu`.", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dG-u.tick.lbrk-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dGu`[", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dG-uu.cr.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dGuu<C-r><C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "dgg-u.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dggu<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "dgg-u2.cr-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "dggu2<C-r>", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix", "expect-fail"]}
+{"id": "s.cr.esc-u.tick.tick-2", "before": ["one two three", "  four‸ five", "six", "seven eight"], "keys": "s<CR><Esc>u``", "registers": {"\"": {"text": ["PUT"], "type": "v"}}, "tags": ["undo", "matrix"]}
+{"id": "insert-is-one-undo-block", "before": ["‸one two three", "four", "five"], "keys": "iab cd ef<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-with-cr-one-block", "before": ["‸one two three", "four", "five"], "keys": "ia<CR>b<CR>c<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-arrow-splits-block", "before": ["‸one two three", "four", "five"], "keys": "iab<Left>cd<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-arrow-splits-block-uu", "before": ["‸one two three", "four", "five"], "keys": "iab<Left>cd<Esc>uu", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-g-u-splits", "before": ["‸one two three", "four", "five"], "keys": "iab<C-g>ucd<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-g-U-left-keeps-block", "before": ["‸one two three", "four", "five"], "keys": "iab<C-g>U<Left>cd<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-o-splits", "before": ["‸one two three", "four", "five"], "keys": "iab<C-o>lcd<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-o-change-separate", "before": ["‸one two three", "four", "five"], "keys": "iab<C-o>xcd<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-o-change-uuu", "before": ["‸one two three", "four", "five"], "keys": "iab<C-o>xcd<Esc>uuu", "tags": ["undo", "block"]}
+{"id": "insert-home-end-split", "before": ["‸one two three", "four", "five"], "keys": "iab<End>cd<Home>ef<Esc>uu", "tags": ["undo", "block"]}
+{"id": "insert-up-down-split", "before": ["‸one two three", "four", "five"], "keys": "jiab<Up>cd<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-bs-in-block", "before": ["‸one two three", "four", "five"], "keys": "iabc<BS><BS>d<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-w-in-block", "before": ["‸one two three", "four", "five"], "keys": "A foo bar<C-w><C-w>z<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-u-in-block", "before": ["‸one two three", "four", "five"], "keys": "A foo<C-u>z<Esc>u", "tags": ["undo", "block"]}
+{"id": "insert-ctrl-r-in-block", "before": ["‸one two three", "four", "five"], "keys": "ywA <C-r>0!<Esc>u", "tags": ["undo", "block"]}
+{"id": "count-insert-one-block", "before": ["‸one two three", "four", "five"], "keys": "3ix<Esc>u", "tags": ["undo", "block"]}
+{"id": "o-with-count-one-block", "before": ["‸one two three", "four", "five"], "keys": "3ox<Esc>u", "tags": ["undo", "block"]}
+{"id": "cw-is-one-block", "before": ["‸one two three", "four", "five"], "keys": "cwfoo bar<Esc>u", "tags": ["undo", "block"]}
+{"id": "dot-repeat-separate-blocks", "before": ["‸one two three", "four", "five"], "keys": "x..uu", "tags": ["undo", "block"]}
+{"id": "count-dot-one-block", "before": ["‸one two three", "four", "five"], "keys": "x3.u", "tags": ["undo", "block"]}
+{"id": "macro-execution-is-one-undo-block", "before": ["‸one two three", "four", "five"], "keys": "qaxxxq@au", "tags": ["undo", "block", "macro"]}
+{"id": "macro-undo-then-recorded-commands-one-by-one", "before": ["‸one two three", "four", "five"], "keys": "qaxxxq@auuu", "tags": ["undo", "block", "macro"]}
+{"id": "normal-cmd-one-block", "before": ["‸one two three", "four", "five"], "keys": ":normal xxx<CR>u", "tags": ["undo", "block"]}
+{"id": "global-one-block", "before": ["‸one two three", "four", "five"], "keys": ":g/./s/^/> /<CR>u", "tags": ["undo", "block"]}
+{"id": "global-normal-one-block", "before": ["‸one two three", "four", "five"], "keys": ":g/./normal Ax<CR>u", "tags": ["undo", "block"]}
+{"id": "visual-block-insert-one-block", "before": ["‸one two three", "four", "five"], "keys": "<C-v>jjIab<Esc>u", "tags": ["undo", "block"]}
+{"id": "replace-mode-one-block", "before": ["‸one two three", "four", "five"], "keys": "Rabc<Esc>u", "tags": ["undo", "block"]}
+{"id": "textwidth-wrap-in-block", "before": ["‸aaa bbb"], "keys": "A ccc ddd eee<Esc>u", "options": ["textwidth=10"], "tags": ["undo", "block"]}
+{"id": "autoindent-o-esc-undo", "before": ["  ‸a"], "keys": "o<Esc>u", "options": ["autoindent"], "tags": ["undo", "block"]}
+{"id": "cursor-after-undo-x", "before": ["one tw‸o three"], "keys": "xggu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-dd", "before": ["a", "  ‸b", "c"], "keys": "ddggu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-multi-dd", "before": ["a", "b", "‸c", "d", "e"], "keys": "2ddggu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-insert", "before": ["one ‸two"], "keys": "ixyz<Esc>$u", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-append-eol", "before": ["one ‸two"], "keys": "Axyz<Esc>0u", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-o", "before": ["a", "‸b", "c"], "keys": "ox<Esc>ggu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-O", "before": ["a", "‸b", "c"], "keys": "Ox<Esc>Gu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-J", "before": ["a", "‸b", "c"], "keys": "JGu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-put-line", "before": ["a", "‸b", "c"], "keys": "yypGu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-substitute-all", "before": ["a", "‸b a", "c a"], "keys": ":%s/a/X/<CR>u", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-shift", "before": ["a", "‸b", "c"], "keys": ">jGu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-visual-delete", "before": ["one ‸two three", "four five"], "keys": "vjdGu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-block-delete", "before": ["one ‸two three", "four five six"], "keys": "<C-v>jlldGu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-redo-x", "before": ["one tw‸o three"], "keys": "xggu$<C-r>", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-redo-dd", "before": ["a", "  ‸b", "c"], "keys": "ddugg<C-r>", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-redo-insert", "before": ["one ‸two"], "keys": "ixyz<Esc>u$<C-r>", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-redo-o", "before": ["a", "‸b", "c"], "keys": "ox<Esc>ugg<C-r>", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-last-line-deleted", "before": ["a", "b", "‸c"], "keys": "ddu", "tags": ["undo", "cursor"]}
+{"id": "cursor-after-undo-cw-multibyte", "before": ["日本 ‸語 x"], "keys": "cwab<Esc>0u", "tags": ["undo", "cursor", "multibyte"]}
+{"id": "curswant-after-undo", "before": ["abc‸def", "x"], "keys": "xuj", "tags": ["undo", "cursor"]}
+{"id": "U-undoes-all-on-line", "before": ["‸one two three", "four", "five"], "keys": "xxxU", "tags": ["undo", "U"]}
+{"id": "U-is-itself-undoable", "before": ["‸one two three", "four", "five"], "keys": "xxxUu", "tags": ["undo", "U"]}
+{"id": "U-twice-redoes", "before": ["‸one two three", "four", "five"], "keys": "xxxUU", "tags": ["undo", "U"]}
+{"id": "U-after-moving-away-and-back", "before": ["‸one two three", "four", "five"], "keys": "xxjkU", "tags": ["undo", "U"]}
+{"id": "U-restores-last-changed-line-from-other-line", "before": ["‸one two three", "four", "five"], "keys": "xxjxkU", "tags": ["undo", "U"]}
+{"id": "U-other-line-only-last", "before": ["‸one two three", "four", "five"], "keys": "xxjxxU", "tags": ["undo", "U"]}
+{"id": "U-after-u", "before": ["‸one two three", "four", "five"], "keys": "xxuU", "tags": ["undo", "U"]}
+{"id": "U-nothing-to-undo", "before": ["‸one two three", "four", "five"], "keys": "U", "tags": ["undo", "U", "expect-fail"]}
+{"id": "U-after-insert", "before": ["‸one two three", "four", "five"], "keys": "ia<Esc>ib<Esc>U", "tags": ["undo", "U"]}
+{"id": "U-after-line-join", "before": ["‸one two three", "four", "five"], "keys": "xJU", "tags": ["undo", "U"]}
+{"id": "U-after-dd-on-next", "before": ["‸one two three", "four", "five"], "keys": "xjddkU", "tags": ["undo", "U", "expect-fail"]}
+{"id": "U-counts-as-change-for-dot", "before": ["‸one two three", "four", "five"], "keys": "xxU.", "tags": ["undo", "U", "repeat"]}
+{"id": "u-count", "before": ["‸one two three", "four", "five"], "keys": "xxxx3u", "tags": ["undo", "count"]}
+{"id": "u-count-too-big", "before": ["‸one two three", "four", "five"], "keys": "xx5u", "tags": ["undo", "count", "expect-fail"]}
+{"id": "redo-count", "before": ["‸one two three", "four", "five"], "keys": "xxxxuuuu3<C-r>", "tags": ["undo", "count"]}
+{"id": "u-nothing", "before": ["‸one two three", "four", "five"], "keys": "u", "tags": ["undo", "expect-fail"]}
+{"id": "redo-nothing", "before": ["‸one two three", "four", "five"], "keys": "x<C-r>", "tags": ["undo", "expect-fail"]}
+{"id": "redo-after-new-change-fails", "before": ["‸one two three", "four", "five"], "keys": "xux<C-r>", "tags": ["undo", "expect-fail", "branch"]}
+{"id": "undo-at-oldest", "before": ["‸one two three", "four", "five"], "keys": "xuu", "tags": ["undo", "expect-fail"]}
+{"id": "g-minus-visits-other-branch", "before": ["‸one two three", "four", "five"], "keys": "xuiA<Esc>g-g-", "tags": ["undo", "branch"]}
+{"id": "g-plus-returns", "before": ["‸one two three", "four", "five"], "keys": "xuiA<Esc>g-g-g+g+", "tags": ["undo", "branch"]}
+{"id": "ex-undo-N", "before": ["‸one two three", "four", "five"], "keys": "xxx:undo 1<CR>", "tags": ["undo", "branch", "ex"]}
+{"id": "ex-undo-0", "before": ["‸one two three", "four", "five"], "keys": "xxx:undo 0<CR>", "tags": ["undo", "branch", "ex"]}
+{"id": "ex-undo-N-other-branch", "before": ["‸one two three", "four", "five"], "keys": "xuiA<Esc>:undo 1<CR>", "tags": ["undo", "branch", "ex"]}
+{"id": "ex-undo-plain", "before": ["‸one two three", "four", "five"], "keys": "xx:undo<CR>", "tags": ["undo", "ex"]}
+{"id": "ex-redo", "before": ["‸one two three", "four", "five"], "keys": "xxu:redo<CR>", "tags": ["undo", "ex"]}
+{"id": "ex-earlier-count", "before": ["‸one two three", "four", "five"], "keys": "xxxx:earlier 2<CR>", "tags": ["undo", "branch", "ex"]}
+{"id": "ex-later-count", "before": ["‸one two three", "four", "five"], "keys": "xxxxuuu:later 2<CR>", "tags": ["undo", "branch", "ex"]}
+{"id": "ex-earlier-too-many", "before": ["‸one two three", "four", "five"], "keys": "xx:earlier 10<CR>", "tags": ["undo", "branch", "ex"]}
+{"id": "g-minus-count", "before": ["‸one two three", "four", "five"], "keys": "xxxx2g-", "tags": ["undo", "branch"]}
+{"id": "undolevels-zero-toggles", "before": ["‸one two three", "four", "five"], "keys": "xxxuu", "options": ["undolevels=0"], "tags": ["undo", "option"]}
+{"id": "undolevels-one", "before": ["‸one two three", "four", "five"], "keys": "xxxuu", "options": ["undolevels=1"], "tags": ["undo", "option"]}
+{"id": "undolevels-minus-one-no-undo", "before": ["‸one two three", "four", "five"], "keys": "xxu", "options": ["undolevels=-1"], "tags": ["undo", "option", "expect-fail"]}
+{"id": "undo-registers-untouched", "before": ["‸one two three", "four", "five"], "keys": "dwdwu", "tags": ["undo", "register"]}
+{"id": "undo-restores-mark-on-deleted-line", "before": ["a", "‸b", "c"], "keys": "maddu`a", "tags": ["undo", "marks"]}
+{"id": "undo-seq-checkpoints", "before": ["‸one two three", "four", "five"], "keys": "x<CP>x<CP>u<CP>u<CP><C-r><CP>iz<Esc>", "tags": ["undo", "checkpoint"]}
+{"id": "undo-block-checkpoints-in-insert", "before": ["‸one two three", "four", "five"], "keys": "ia<CP><Left>b<CP><Esc>u<CP>u", "tags": ["undo", "checkpoint", "block"]}
+{"id": "dot-after-undo-repeats-undone-change", "before": ["‸one two three", "four", "five"], "keys": "dwu.", "tags": ["undo", "repeat"]}
+{"id": "dot-after-undo-put-numbered", "before": ["‸a", "b", "c", "d"], "keys": "dddd\"1pu.", "tags": ["undo", "repeat"]}
